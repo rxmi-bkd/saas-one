@@ -1,6 +1,6 @@
 # SaaS
 
-A SaaS platform where Users authenticate from a web frontend or a mobile application.
+A SaaS platform where Users authenticate from a web frontend or a mobile application, and follow interactive Prophet Stories on the mobile application.
 
 ## Language
 
@@ -79,3 +79,35 @@ _Avoid_: Target, objective, streak
 **Reminder**:
 The moment of the day the User wants a daily notification to come back and learn, picked during onboarding: morning, lunchtime or evening. The User can also choose to get none.
 _Avoid_: Notification, alarm, schedule
+
+**Prophet Story**:
+The interactive retelling of one prophet's life, written in a single language and divided into ordered Episodes.
+_Avoid_: Story, tale, course, lesson (a Lesson is a Step)
+
+**Episode**:
+One chapter of a Prophet Story, opened by a Hook and made of ordered Steps.
+_Avoid_: Chapter, part
+
+**Hook**:
+The single sentence that sets the scene before an Episode begins.
+_Avoid_: Intro, teaser
+
+**Step**:
+One screen of an Episode that the User goes through in order. A Step is a Narration, an Interaction or a Lesson.
+_Avoid_: Card, screen, slide
+
+**Narration**:
+A Step that tells a short passage of the Prophet Story.
+_Avoid_: Text, paragraph
+
+**Interaction**:
+A Step that asks the User a question about the Prophet Story and then gives an explanation. Its Mechanism determines what kind of answer is expected.
+_Avoid_: Quiz, question, exercise
+
+**Mechanism**:
+The kind of thinking an Interaction asks for: anticipation (guess what happens next), motivation (why a character acts), contrast (compare two attitudes or moments) or chronology (put events back in order).
+_Avoid_: Interaction type, question type
+
+**Lesson**:
+A Step that states the moral the User should take away from an Episode.
+_Avoid_: Moral, takeaway, conclusion
