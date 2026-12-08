@@ -1,0 +1,203 @@
+{
+  "storyTitle": "Adam, le premier homme et le premier prophète",
+  "numberOfEpisodes": 4,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La création d'Adam et le refus d'Iblis",
+      "hook": "Avant l'apparition de l'humanité, une annonce divine bouleverse l'ordre établi parmi les créatures de l'univers.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Bien avant l'apparition du premier être humain, seuls les anges faits de lumière et les djinns créés d'un feu sans fumée peuplaient l'univers. Un jour, Dieu annonça aux anges qu'Il allait placer sur Terre un khalifa, un représentant chargé d'y faire régner le bien. Surpris, les anges demandèrent pourquoi créer des êtres capables de faire le mal, mais Dieu leur répondit simplement qu'Il savait des choses qu'ils ne savaient pas."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Dieu façonna alors le premier homme à partir de différentes terres prélevées aux quatre coins du monde, puis Il lui insuffla la vie : Adam ouvrit les yeux. Pour montrer pourquoi Adam méritait sa place, Dieu lui enseigna le nom et l'utilité de toutes choses. Les anges reconnurent humblement qu'ils ne savaient rien d'autre que ce que Dieu leur avait appris, tandis qu'Adam nomma chaque élément avec précision. L'humanité venait de révéler son cadeau unique : la capacité d'apprendre et de comprendre le monde."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Quelle différence fondamentale oppose l'attitude des anges à celle d'Adam face au savoir de la création ?",
+          "options": [
+            "Les anges reconnaissent humblement les limites de leur savoir, tandis qu'Adam démontre sa capacité unique à apprendre et nommer toute chose.",
+            "Les anges refusent de répondre par fierté, alors qu'Adam cherche à prouver sa supériorité sur eux.",
+            "Les anges connaissent l'utilité de chaque créature, mais seul Adam sait comment les diriger sur Terre."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ce contraste met en lumière la vocation particulière de l'être humain : doté d'intelligence et de capacité de réflexion, il est préparé à habiter la Terre et à y faire régner le bien."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Dieu ordonna ensuite aux anges de se prosterner devant Adam en signe de profond respect, et tous s'exécutèrent aussitôt. Pourtant, un djinn présent parmi eux, nommé Iblis ou Shaytan, resta debout par pure arrogance en affirmant que le feu dont il était fait valait mieux que la terre d'Adam. Éloigné de la miséricorde divine par cette fierté mal placée, il refusa de demander pardon. Au contraire, il obtint un délai jusqu'à la fin des temps et jura d'éloigner Adam et ses descendants du droit chemin."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Qu'est-ce qui pousse Iblis à désobéir à l'ordre divin et à jurer la perte de l'humanité ?",
+          "options": [
+            "La crainte de perdre sa place auprès des anges dans l'univers.",
+            "Une fierté mal placée et une arrogance liées à sa nature de feu face à la terre d'Adam.",
+            "L'incompréhension face au rôle de représentant confié aux êtres humains."
+          ],
+          "correctAnswer": 1,
+          "explanation": "L'orgueil aveugle Iblis au point qu'il s'estime supérieur à la création de Dieu, transformant son refus d'obéir en une hostilité durable envers Adam et ses futurs enfants."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Le piège de l'orgueil face à l'humilité",
+          "moral": "La véritable grandeur réside dans l'humilité et la capacité d'apprendre, tandis que l'orgueil et le sentiment de supériorité éloignent de la miséricorde et conduisent à l'égarement."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Le Paradis, l'épreuve de l'arbre et le repentir",
+      "hook": "Installés dans un jardin merveilleux sans faim ni tristesse, Adam et Hawwa vont affronter la ruse de leur ennemi juré.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Pour qu'Adam ne vive pas seul, Dieu créa pour lui une compagne issue de lui-même, Hawwa, afin qu'ils trouvent paix et réconfort l'un auprès de l'autre. Dieu les installa au Paradis, un jardin magnifique où la fatigue et la tristesse n'existaient pas. Il leur permit de profiter librement de tout, à une seule condition : ne jamais s'approcher d'un arbre précis ni manger de ses fruits."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Sachant qu'Iblis guette la moindre occasion de se venger, comment va-t-il tenter de piéger Adam et Hawwa au Paradis ?",
+          "options": [
+            "En les menaçant directement de les chasser du jardin s'ils refusent de lui obéir.",
+            "En utilisant des paroles douces et trompeuses pour semer le doute sur la raison de l'interdiction.",
+            "En cueillant lui-même les fruits interdits pour les faire accuser ensuite devant Dieu."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Iblis agit par la ruse et la séduction : en se présentant comme un conseiller bienveillant, il exploite leur désir d'éternité pour leur faire oublier l'avertissement divin."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Iblis s'approcha effectivement d'eux avec des paroles douces, leur jurant que cet arbre n'était interdit que pour les empêcher de devenir des anges ou de vivre éternellement. Le doute s'installa dans leur esprit et, oubliant l'avertissement de Dieu, Adam et Hawwa goûtèrent au fruit défendu. Aussitôt, ils prirent conscience de leur faute en découvrant leur nudité et se couvrirent avec des feuilles du jardin. Cet événement marqua le signal de leur descente du Paradis vers la Terre, où Dieu avait déjà prévu que l'humanité vivrait."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Sur Terre, profondément triste et honteux, Adam regrettait sincèrement sa désobéissance mais ne trouvait pas les mots justes pour revenir vers Dieu. Par pure bonté, Dieu Lui-même lui souffla les paroles de la tawba, le repentir sincère, pour reconnaître sa faute avec humilité et implorer le pardon. Dieu accueillit leur repentir, leur pardonna entièrement et fit d'Adam le tout premier prophète chargé de guider les humains. Il lui promit que ceux qui suivraient les guides envoyés sur Terre vivraient en paix."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Qu'est-ce qui distingue fondamentalement la réaction d'Adam après son erreur de celle d'Iblis après sa désobéissance ?",
+          "options": [
+            "Adam cherche à dissimuler son acte aux yeux de Dieu, tandis qu'Iblis assume ouvertement son choix.",
+            "Adam reconnaît sa faute avec humilité et demande pardon, alors qu'Iblis cherche des excuses et s'entête dans sa fierté.",
+            "Adam rejette la responsabilité sur Hawwa, tandis qu'Iblis demande du temps pour réparer sa faute."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Là où l'arrogance enferme Iblis dans sa chute, le regret sincère et l'humilité permettent à Adam d'obtenir le pardon divin et d'être élevé au rang de premier prophète."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "La force du repentir sincère",
+          "moral": "L'erreur fait partie de la nature humaine : ce qui compte aux yeux de Dieu n'est pas d'être parfait, mais de savoir reconnaître ses torts et demander pardon avec sincérité."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Le drame de Qabil et Habil",
+      "hook": "Tandis que la première famille humaine s'organise sur Terre, un désaccord entre deux frères va conduire au tout premier drame de l'histoire.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sur Terre, Adam et Hawwa durent apprendre à cultiver le sol, récolter leur nourriture et bâtir un abri. Leur famille s'agrandit rapidement, et Adam enseigna à ses enfants comment remercier Dieu, vivre honnêtement et se méfier des pièges d'Iblis. Pourtant, la plus terrible épreuve allait bientôt frapper son propre foyer à travers ses deux fils, Qabil et Habil."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Un jour, Qabil et Habil entrèrent en désaccord, et Adam leur demanda de présenter chacun un qurban, une offrande à Dieu, pour régler leur différend avec justice. Habil, qui était berger, offrit avec joie le plus beau et le plus sain de ses moutons, et son offrande fut acceptée. Qabil, cultivateur, choisit à contrecœur quelques mauvais épis de blé, voyant ainsi son offrande refusée."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi l'offrande de Habil a-t-elle été acceptée par Dieu contrairement à celle de Qabil ?",
+          "options": [
+            "Parce que Dieu préférait les offrandes des bergers à celles des cultivateurs.",
+            "Parce que Habil a offert le meilleur avec joie et sincérité, tandis que Qabil a donné à contrecœur de mauvais épis.",
+            "Parce que Habil était le fils préféré d'Adam et Hawwa."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Le qurban exprime la sincérité et le respect envers Dieu : la générosité joyeuse de Habil contraste avec le manque d'engagement et de sincérité de Qabil."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Au lieu de se remettre en question, Qabil laissa la jalousie et la colère envahir son cœur. Malgré les paroles apaisantes de Habil, qui lui assura qu'il ne lèverait jamais la main sur lui par respect pour Dieu, Qabil écouta les mauvaises idées soufflées par Iblis et tua son propre frère. Désemparé devant le corps sans vie, il comprit comment l'enterrer en observant un corbeau gratter la terre pour inhumer un autre corbeau, et fut envahi d'un regret amer. Malgré leur immense douleur, Adam et Hawwa restèrent patients et poursuivirent leur mission éducative, notamment auprès de leur fils Shith."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remettez dans l'ordre chronologique les événements tragiques qui ont suivi le refus de l'offrande de Qabil :",
+          "options": [
+            "Un corbeau montre à Qabil comment inhumer le corps sans vie de son frère.",
+            "Habil affirme avec calme qu'il ne lèvera jamais la main sur son frère par respect pour Dieu.",
+            "Poussé par la jalousie et les murmures d'Iblis, Qabil commet le tout premier meurtre sur Terre."
+          ],
+          "correctAnswer": [
+            1,
+            2,
+            0
+          ],
+          "explanation": "Face à l'attitude pacifique et fraternelle de Habil, Qabil cède à sa colère intérieure et commet l'irréparable, avant de découvrir la sépulture et le poids du remords."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Se protéger du poison de la jalousie",
+          "moral": "La jalousie et le refus de se remettre en question détruisent les liens fraternels, tandis que la patience, le calme et le fait de se réjouir du bien qui arrive aux autres protègent le cœur."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "L'héritage d'Adam et la famille humaine",
+      "hook": "Après près de mille ans d'existence sur Terre, le premier prophète rassemble les siens pour transmettre son ultime message.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Selon la tradition prophétique, Adam vécut près de mille ans sur Terre. Sentant sa fin approcher, il rassembla ses nombreux enfants et petits-enfants pour leur laisser un dernier conseil : rester unis, garder confiance en Dieu et ne jamais laisser la jalousie ou l'orgueil briser leurs liens. Lorsqu'il s'éteignit, les anges descendirent eux-mêmes pour laver son corps et l'enterrer, montrant ainsi aux humains comment honorer leurs défunts avec respect."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "À la lumière de tout le récit d'Adam, quel enseignement fondamental son parcours laisse-t-il sur le lien qui unit tous les êtres humains ?",
+          "options": [
+            "Que chaque peuple doit défendre la supériorité de sa terre d'origine face aux autres.",
+            "Que tous les humains forment une seule et même famille partageant la même origine, la même dignité et la responsabilité de la Terre.",
+            "Que seuls quelques élus sont responsables de préserver le bien sur Terre."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Descendants d'un même père et d'une même mère façonnés à partir de terres du monde entier, tous les êtres humains partagent une origine commune et le devoir de prendre soin de la Terre."
+        },
+        {
+          "index": 3,
+          "type": "lesson",
+          "lessonTitle": "Une seule famille humaine sur une Terre confiée",
+          "moral": "Tous les êtres humains descendent d'une même origine et partagent la même dignité : leur devoir commun est de rester unis, d'écarter l'orgueil et la jalousie, et de prendre soin de la Terre qui leur a été confiée."
+        }
+      ]
+    }
+  ]
+}

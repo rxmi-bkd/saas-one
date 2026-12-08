@@ -31,6 +31,7 @@
 ## Code style
 
 - Always assign intermediate objects to a named local variable before passing them to a call or returning them; do not nest object creation inline in call arguments.
+- In TypeScript, put one concept per file, not one type per file. A union and its variants are one concept and share a file (e.g. `Step` with `Narration`, `Interaction` and `Lesson` in `models/step.ts`). Name the file after the main type in kebab-case.
 
 ## Agent skills
 
