@@ -6,7 +6,9 @@ import { SummaryCard, SummaryRow } from "@/features/onboarding/components/summar
 import { GOAL_PERIODS, type GoalTotal, getGoalTotal } from "@/features/onboarding/models/goal-total";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 
-function goToNextQuestion() {}
+function goToNextQuestion() {
+  router.push("/sign-up");
+}
 
 export function GoalMotivationScreen() {
   const { t } = useTranslation();
