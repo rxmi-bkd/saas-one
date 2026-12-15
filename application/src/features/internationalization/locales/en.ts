@@ -108,6 +108,12 @@ export const en = {
       reminder: "Reminder",
       noReminder: "None",
     },
+    commitment: {
+      title: "Make a commitment",
+      subtitle: "Small steps every day lead to great knowledge.",
+      pledge: "I, {{firstName}}, commit to learning {{minutes}} minutes a day for the next {{days}} days.",
+      submit: "I commit",
+    },
   },
   profile: {
     title: "Profile Screen",

@@ -110,6 +110,12 @@ export const fr: typeof en = {
       reminder: "Rappel",
       noReminder: "Aucun",
     },
+    commitment: {
+      title: "Prenez un engagement",
+      subtitle: "De petits pas chaque jour mènent à de grandes connaissances.",
+      pledge: "Moi, {{firstName}}, je m'engage à apprendre {{minutes}} minutes par jour pendant {{days}} jours.",
+      submit: "Je m'engage",
+    },
   },
   profile: {
     title: "Écran de profil",
