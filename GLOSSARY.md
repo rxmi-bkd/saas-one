@@ -55,3 +55,7 @@ _Avoid_: Target, objective, streak
 **Reminder**:
 The moment of the day the User wants a daily notification to come back and learn, picked during onboarding: morning, lunchtime or evening. The User can also choose to get none.
 _Avoid_: Notification, alarm, schedule
+
+**Learning Plan**:
+The summary of the User's Knowledge Level, Daily Goal and Reminder, built from their onboarding answers and shown to them once they are signed up.
+_Avoid_: Plan, program, subscription
