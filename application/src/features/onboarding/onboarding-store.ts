@@ -20,6 +20,9 @@ type OnboardingState = {
   setDailyGoal: (dailyGoal: DailyGoal) => void;
   reminder: Reminder | null;
   setReminder: (reminder: Reminder) => void;
+  firstName: string | null;
+  email: string | null;
+  setAccountDetails: (firstName: string, email: string) => void;
 };
 
 export const useOnboardingStore = create<OnboardingState>()((set, get) => {
@@ -60,6 +63,11 @@ export const useOnboardingStore = create<OnboardingState>()((set, get) => {
     set(update);
   }
 
+  function setAccountDetails(firstName: string, email: string) {
+    const update: Partial<OnboardingState> = { firstName, email };
+    set(update);
+  }
+
   const initialState: OnboardingState = {
     interests: [],
     toggleInterest,
@@ -73,6 +81,9 @@ export const useOnboardingStore = create<OnboardingState>()((set, get) => {
     setDailyGoal,
     reminder: null,
     setReminder,
+    firstName: null,
+    email: null,
+    setAccountDetails,
   };
 
   return initialState;
