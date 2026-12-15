@@ -78,6 +78,16 @@ export const fr: typeof en = {
       },
       skip: "Ne pas me rappeler",
     },
+    goalMotivation: {
+      title: "{{minutes}} minutes par jour, ça s'accumule",
+      subtitle: "De petits pas, chaque jour : voici où ils vous mènent.",
+      periods: { week: "En une semaine", month: "En un mois", year: "En un an" },
+      minutes: "{{minutes}} min",
+      hours: "{{hours}} h",
+      hoursAndMinutes: "{{hours}} h {{minutes}} min",
+      steps_one: "{{count}} étape",
+      steps_other: "{{count}} étapes",
+    },
   },
   profile: {
     title: "Écran de profil",

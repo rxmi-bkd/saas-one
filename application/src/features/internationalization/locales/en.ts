@@ -76,6 +76,16 @@ export const en = {
       },
       skip: "Don't remind me",
     },
+    goalMotivation: {
+      title: "{{minutes}} minutes a day adds up",
+      subtitle: "Small steps, every day: here's where they take you.",
+      periods: { week: "In a week", month: "In a month", year: "In a year" },
+      minutes: "{{minutes}} min",
+      hours: "{{hours}} h",
+      hoursAndMinutes: "{{hours}} h {{minutes}} min",
+      steps_one: "{{count}} step",
+      steps_other: "{{count}} steps",
+    },
   },
   profile: {
     title: "Profile Screen",
