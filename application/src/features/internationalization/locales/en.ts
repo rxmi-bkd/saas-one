@@ -99,6 +99,15 @@ export const en = {
       hidePassword: "Hide password",
       submit: "Create account",
     },
+    planReady: {
+      title: "Your plan is ready, {{firstName}}!",
+      subtitle: "Built from your answers, made for you.",
+      level: "Level",
+      dailyGoal: "Daily goal",
+      minutes: "{{minutes}} minutes",
+      reminder: "Reminder",
+      noReminder: "None",
+    },
   },
   profile: {
     title: "Profile Screen",

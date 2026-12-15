@@ -101,6 +101,15 @@ export const fr: typeof en = {
       hidePassword: "Masquer le mot de passe",
       submit: "Créer le compte",
     },
+    planReady: {
+      title: "Votre plan est prêt, {{firstName}} !",
+      subtitle: "Construit d'après vos réponses, fait pour vous.",
+      level: "Niveau",
+      dailyGoal: "Objectif quotidien",
+      minutes: "{{minutes}} minutes",
+      reminder: "Rappel",
+      noReminder: "Aucun",
+    },
   },
   profile: {
     title: "Écran de profil",
