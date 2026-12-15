@@ -1,10 +1,13 @@
+import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { SummaryCard, SummaryRow } from "@/features/onboarding/components/summary-card";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 
-function goToNextQuestion() {}
+function goToNextQuestion() {
+  router.push("/commitment");
+}
 
 export function PlanReadyScreen() {
   const { t } = useTranslation();
