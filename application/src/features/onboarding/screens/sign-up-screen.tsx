@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Pressable, StyleSheet } from "react-native";
@@ -19,7 +20,9 @@ import {
 } from "@/features/onboarding/models/sign-up";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 
-function goToNextQuestion() {}
+function goToNextQuestion() {
+  router.push("/plan-ready");
+}
 
 export function SignUpScreen() {
   const { t } = useTranslation();
