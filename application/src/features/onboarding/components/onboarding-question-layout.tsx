@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ScrollView, StyleSheet, Text } from "react-native";
+import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Text } from "react-native";
 
 import { BackButton } from "@/shared/components/back-button";
 import { GoldButton } from "@/shared/components/gold-button";
@@ -23,23 +23,32 @@ type OnboardingQuestionLayoutProps = {
 export function OnboardingQuestionLayout({ title, subtitle, action, children }: OnboardingQuestionLayoutProps) {
   return (
     <OnboardingLayout>
-      <BackButton />
+      <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={styles.keyboardAvoider}>
+        <BackButton />
 
-      <Text accessibilityRole="header" style={styles.title}>
-        {title}
-      </Text>
-      {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
+        <Text accessibilityRole="header" style={styles.title}>
+          {title}
+        </Text>
+        {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
 
-      <ScrollView style={styles.answers} contentContainerStyle={styles.answersContent}>
-        {children}
-      </ScrollView>
+        <ScrollView
+          keyboardShouldPersistTaps="handled"
+          style={styles.answers}
+          contentContainerStyle={styles.answersContent}
+        >
+          {children}
+        </ScrollView>
 
-      <GoldButton label={action.label} onPress={action.onPress} disabled={action.disabled} />
+        <GoldButton label={action.label} onPress={action.onPress} disabled={action.disabled} />
+      </KeyboardAvoidingView>
     </OnboardingLayout>
   );
 }
 
 const styles = StyleSheet.create({
+  keyboardAvoider: {
+    flex: 1,
+  },
   title: {
     marginTop: spacing.xl,
     fontFamily: fonts.serif,
