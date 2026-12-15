@@ -59,3 +59,7 @@ _Avoid_: Notification, alarm, schedule
 **Learning Plan**:
 The summary of the User's Knowledge Level, Daily Goal and Reminder, built from their onboarding answers and shown to them once they are signed up.
 _Avoid_: Plan, program, subscription
+
+**Commitment**:
+The User's pledge, made at the end of onboarding, to follow their Daily Goal for the next 7 days.
+_Avoid_: Promise, challenge, contract
