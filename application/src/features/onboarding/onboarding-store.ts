@@ -23,6 +23,8 @@ type OnboardingState = {
   firstName: string | null;
   email: string | null;
   setAccountDetails: (firstName: string, email: string) => void;
+  hasCommitted: boolean;
+  commit: () => void;
 };
 
 export const useOnboardingStore = create<OnboardingState>()((set, get) => {
@@ -68,6 +70,11 @@ export const useOnboardingStore = create<OnboardingState>()((set, get) => {
     set(update);
   }
 
+  function commit() {
+    const update: Partial<OnboardingState> = { hasCommitted: true };
+    set(update);
+  }
+
   const initialState: OnboardingState = {
     interests: [],
     toggleInterest,
@@ -84,6 +91,8 @@ export const useOnboardingStore = create<OnboardingState>()((set, get) => {
     firstName: null,
     email: null,
     setAccountDetails,
+    hasCommitted: false,
+    commit,
   };
 
   return initialState;
