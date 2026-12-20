@@ -3,7 +3,7 @@ import { Logo } from '../../ui/logo/logo';
 import { Ornament } from '../../ui/ornament/ornament';
 import { TextField } from '../../ui/text-field/text-field';
 
-/** Sign in screen: email and password, with links to Password Reset and Sign up. */
+/** Sign in screen: email and password, with a link to Password Reset. */
 @Component({
   imports: [Logo, Ornament, TextField],
   selector: 'app-sign-in',

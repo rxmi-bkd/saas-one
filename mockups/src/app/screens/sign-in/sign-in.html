@@ -1,16 +1,15 @@
 <app-ornament class="absolute -top-20 -right-24 size-64 opacity-30" />
 
-<!-- Header: logo, title and subtitle on the cream background -->
+<!-- Header: logo, title on the cream background -->
 <header class="relative px-8 pt-[110px] text-center">
   <app-logo class="mx-auto size-[72px]" surface="light" />
 
   <h1 class="mt-6 font-serif text-[36px] leading-tight text-forest-700">Welcome back</h1>
-  <p class="mt-2 text-[17px] text-ink-muted">Sign in to continue your journey</p>
 </header>
 
 <!-- Form card -->
 <form
-  class="relative mx-5 mt-10 flex flex-col gap-5 rounded-[32px] bg-cream-50 p-6 shadow-xl shadow-forest-800/10 ring-1 ring-cream-200"
+  class="relative mx-5 mt-10 mb-[50px] flex flex-col gap-5 rounded-[32px] bg-cream-50 p-6 shadow-xl shadow-forest-800/10 ring-1 ring-cream-200"
 >
   <app-text-field label="Email" type="email" placeholder="you@example.com" value="alex@example.com">
     <!-- Envelope -->
@@ -58,9 +57,3 @@
     Sign in
   </button>
 </form>
-
-<!-- Footer: link to Sign up -->
-<p class="mt-8 pb-[50px] text-center text-[15px] text-ink-muted">
-  New here?
-  <a class="font-semibold text-forest-600" href="#">Create an account</a>
-</p>
