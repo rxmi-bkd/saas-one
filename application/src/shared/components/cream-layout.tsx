@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet } from "react-native";
+import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Ornament } from "@/shared/components/ornament";
@@ -9,16 +9,20 @@ const ORNAMENT_SIZE = 256;
 
 type CreamLayoutProps = {
   children: ReactNode;
+  // Pinned above the scrollable content, top left (e.g. a back button).
+  header?: ReactNode;
 };
 
-// The layout of the cream pages: a corner ornament and centered, scrollable content.
-export function CreamLayout({ children }: CreamLayoutProps) {
+// The layout of the cream pages: a corner ornament, an optional header and centered, scrollable content.
+export function CreamLayout({ children, header }: CreamLayoutProps) {
   const insets = useSafeAreaInsets();
-  const contentStyle = [styles.content, { paddingTop: insets.top, paddingBottom: insets.bottom + spacing.xl }];
+  const containerStyle = [styles.container, { paddingTop: insets.top }];
+  const contentStyle = [styles.content, { paddingBottom: insets.bottom + spacing.xl }];
 
   return (
-    <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} style={styles.container}>
+    <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} style={containerStyle}>
       <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={styles.ornament} />
+      {header !== undefined ? <View style={styles.header}>{header}</View> : null}
       <ScrollView contentContainerStyle={contentStyle} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
@@ -35,6 +39,11 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: -80,
     right: -96,
+  },
+  header: {
+    alignItems: "flex-start",
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.md,
   },
   content: {
     flexGrow: 1,

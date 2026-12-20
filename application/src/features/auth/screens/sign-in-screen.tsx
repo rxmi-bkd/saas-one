@@ -6,7 +6,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { z } from "zod";
 
 import { useAuthStore } from "@/features/auth/auth-store";
-import { type ApiErrorKind, classifyApiError } from "@/shared/api/errors/classify-api-error";
+import { mapApiError } from "@/shared/api/errors/classify-api-error";
 import { Button } from "@/shared/components/button";
 import { CreamLayout } from "@/shared/components/cream-layout";
 import { FormTextInput } from "@/shared/components/form-text-input";
@@ -18,15 +18,8 @@ const LOGO_SIZE = 72;
 
 type SignInError = "invalidCredentials" | "network" | "other";
 
-const SIGN_IN_ERRORS = {
-  network: "network",
-  unauthorized: "invalidCredentials",
-  conflict: "other",
-  other: "other",
-} as const satisfies Record<ApiErrorKind, SignInError>;
-
 function toSignInError(error: unknown): SignInError {
-  return SIGN_IN_ERRORS[classifyApiError(error)];
+  return mapApiError<SignInError>(error, { network: "network", unauthorized: "invalidCredentials" }, "other");
 }
 
 // The password has no minimum length: that rule belongs to sign up.

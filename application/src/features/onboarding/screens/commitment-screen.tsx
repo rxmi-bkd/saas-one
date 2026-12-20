@@ -6,21 +6,14 @@ import { signUp } from "@/features/auth/auth-api";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { type ApiErrorKind, classifyApiError } from "@/shared/api/errors/classify-api-error";
+import { mapApiError } from "@/shared/api/errors/classify-api-error";
 import { Card } from "@/shared/components/card";
 import { fontSizes, fonts, lineHeights, palette } from "@/shared/theme";
 
 type CommitmentError = "emailAlreadyUsed" | "network" | "other";
 
-const COMMITMENT_ERRORS = {
-  network: "network",
-  unauthorized: "other",
-  conflict: "emailAlreadyUsed",
-  other: "other",
-} as const satisfies Record<ApiErrorKind, CommitmentError>;
-
 function toCommitmentError(error: unknown): CommitmentError {
-  return COMMITMENT_ERRORS[classifyApiError(error)];
+  return mapApiError<CommitmentError>(error, { network: "network", conflict: "emailAlreadyUsed" }, "other");
 }
 
 export function CommitmentScreen() {
