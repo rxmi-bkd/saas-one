@@ -30,7 +30,7 @@ export function CommitmentScreen() {
   const email = useOnboardingStore((state) => state.email);
   const password = useOnboardingStore((state) => state.password);
   const setPassword = useOnboardingStore((state) => state.setPassword);
-  const login = useAuthStore((state) => state.login);
+  const signIn = useAuthStore((state) => state.signIn);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<CommitmentError | null>(null);
@@ -47,7 +47,7 @@ export function CommitmentScreen() {
         await signUp(email, password);
         setIsSignedUp(true);
       }
-      await login(email, password);
+      await signIn(email, password);
       setPassword("");
     } catch (caught) {
       setError(toCommitmentError(caught));

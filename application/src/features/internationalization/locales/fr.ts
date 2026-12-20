@@ -104,6 +104,6 @@ export const fr: typeof en = {
   profile: {
     title: "Écran de profil",
     email: "E-mail : {{email}}",
-    logout: "Se déconnecter",
+    signOut: "Se déconnecter",
   },
 };

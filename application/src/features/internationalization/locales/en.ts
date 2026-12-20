@@ -98,6 +98,6 @@ export const en = {
   profile: {
     title: "Profile Screen",
     email: "E-mail: {{email}}",
-    logout: "Log out",
+    signOut: "Sign out",
   },
 };
