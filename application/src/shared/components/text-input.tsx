@@ -8,17 +8,22 @@ import {
 
 import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/shared/theme";
 
-type TextInputProps = NativeTextInputProps & {
+export type TextInputProps = NativeTextInputProps & {
   label: string;
   error?: string;
+  // "dark" is for the deep green pages, "light" for the cream ones.
+  surface: "dark" | "light";
 };
 
-export function TextInput({ label, error, style, ...props }: TextInputProps) {
-  const inputStyle = [styles.input, error ? styles.inputError : null, style];
+export function TextInput({ label, error, surface, style, ...props }: TextInputProps) {
+  const surfaceStyles = surfaces[surface];
+  const labelStyle = [styles.label, surfaceStyles.label];
+  const inputStyle = [styles.input, surfaceStyles.input, error ? styles.inputError : null, style];
+  const errorStyle = [styles.error, surfaceStyles.error];
 
   return (
     <View style={styles.field}>
-      <Text style={styles.label}>{label}</Text>
+      <Text style={labelStyle}>{label}</Text>
       <NativeTextInput
         placeholderTextColor={palette.inkMuted}
         selectionColor={palette.gold500}
@@ -26,7 +31,7 @@ export function TextInput({ label, error, style, ...props }: TextInputProps) {
         {...props}
         style={inputStyle}
       />
-      {error ? <Text style={styles.error}>{error}</Text> : null}
+      {error ? <Text style={errorStyle}>{error}</Text> : null}
     </View>
   );
 }
@@ -39,15 +44,12 @@ const styles = StyleSheet.create({
     paddingLeft: spacing.xs,
     fontSize: fontSizes.sm,
     fontWeight: fontWeights.medium,
-    color: withOpacity(palette.cream50, 0.85),
   },
   input: {
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
     borderRadius: radii["2xl"],
     borderWidth: 2,
-    borderColor: "transparent",
-    backgroundColor: palette.cream100,
     fontSize: fontSizes.lg,
     color: palette.ink,
   },
@@ -56,6 +58,18 @@ const styles = StyleSheet.create({
   },
   error: {
     fontSize: fontSizes.sm,
-    color: palette.danger300,
   },
 });
+
+const surfaces = {
+  dark: StyleSheet.create({
+    label: { color: withOpacity(palette.cream50, 0.85) },
+    input: { borderColor: "transparent", backgroundColor: palette.cream100 },
+    error: { color: palette.danger300 },
+  }),
+  light: StyleSheet.create({
+    label: { color: palette.ink },
+    input: { borderColor: palette.cream200, backgroundColor: palette.white },
+    error: { color: palette.danger600 },
+  }),
+};
