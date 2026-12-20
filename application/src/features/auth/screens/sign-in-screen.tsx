@@ -22,6 +22,7 @@ const SIGN_IN_ERRORS = {
   network: "network",
   unauthorized: "invalidCredentials",
   conflict: "other",
+  tooManyRequests: "other",
   other: "other",
 } as const satisfies Record<ApiErrorKind, SignInError>;
 

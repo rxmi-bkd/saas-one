@@ -9,25 +9,40 @@ export const fr: typeof en = {
       title: "Bon retour",
       email: {
         label: "E-mail",
-        placeholder: "vous@exemple.com",
-        invalid: "Saisissez une adresse e-mail valide.",
+        placeholder: "toi@exemple.com",
+        invalid: "Saisis une adresse e-mail valide.",
       },
       password: {
         label: "Mot de passe",
-        placeholder: "Votre mot de passe",
-        required: "Saisissez votre mot de passe.",
+        placeholder: "Ton mot de passe",
+        required: "Saisis ton mot de passe.",
       },
       forgotPassword: "Mot de passe oublié ?",
       submit: "Se connecter",
       errors: {
         invalidCredentials: "E-mail ou mot de passe incorrect.",
-        network: "Impossible de joindre le serveur. Vérifiez votre connexion.",
-        other: "Une erreur s'est produite. Réessayez.",
+        network: "Impossible de joindre le serveur. Vérifie ta connexion.",
+        other: "Une erreur s'est produite. Réessaie.",
       },
     },
     forgotPassword: {
-      title: "Écran de mot de passe oublié",
-      submit: "Mot de passe oublié",
+      title: "Mot de passe oublié ?",
+      subtitle: "On t'envoie un lien pour définir un nouveau mot de passe.",
+      email: {
+        label: "E-mail",
+        placeholder: "toi@exemple.com",
+        invalid: "Saisis une adresse e-mail valide.",
+      },
+      submit: "Envoyer le lien",
+      errors: {
+        network: "Impossible de joindre le serveur. Vérifie ta connexion.",
+        tooManyRequests: "Trop de tentatives. Réessaie dans un moment.",
+        other: "Une erreur s'est produite. Réessaie.",
+      },
+      sent: {
+        title: "Vérifie ta boîte mail",
+        message: "On a envoyé un lien pour définir un nouveau mot de passe à",
+      },
     },
   },
   onboarding: {

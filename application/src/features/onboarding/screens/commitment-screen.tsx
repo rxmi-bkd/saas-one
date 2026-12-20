@@ -16,6 +16,7 @@ const COMMITMENT_ERRORS = {
   network: "network",
   unauthorized: "other",
   conflict: "emailAlreadyUsed",
+  tooManyRequests: "other",
   other: "other",
 } as const satisfies Record<ApiErrorKind, CommitmentError>;
 

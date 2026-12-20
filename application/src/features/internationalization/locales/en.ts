@@ -24,8 +24,23 @@ export const en = {
       },
     },
     forgotPassword: {
-      title: "Forgot Password Screen",
-      submit: "Forgot Password",
+      title: "Forgot password?",
+      subtitle: "We'll send you a link to set a new password.",
+      email: {
+        label: "Email",
+        placeholder: "you@example.com",
+        invalid: "Enter a valid email address.",
+      },
+      submit: "Send reset link",
+      errors: {
+        network: "Can't reach the server. Check your connection.",
+        tooManyRequests: "Too many attempts. Try again in a little while.",
+        other: "Something went wrong. Try again.",
+      },
+      sent: {
+        title: "Check your email",
+        message: "We sent a link to set a new password to",
+      },
     },
   },
   onboarding: {
