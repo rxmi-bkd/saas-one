@@ -2,7 +2,7 @@ export const SUPPORTED_LANGUAGES = ["en", "fr"] as const;
 
 export type Language = (typeof SUPPORTED_LANGUAGES)[number];
 
-export const FALLBACK_LANGUAGE: Language = "en";
+export const FALLBACK_LANGUAGE: Language = "fr";
 
 export const LANGUAGE_NAMES: Record<Language, string> = {
   en: "English",
