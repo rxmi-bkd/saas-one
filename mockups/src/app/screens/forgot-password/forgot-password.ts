@@ -4,14 +4,13 @@ import { TextField } from '../../ui/text-field/text-field';
 
 /**
  * Forgot password screen: requests the Password Reset email; the new password is set on the Web Client.
- * Once the email is sent, it can be drawn as "Check your email": the address the link went to and a link
- * back to Sign in.
+ * Once the email is sent, it can be drawn as "Check your email": the address the link went to.
  */
 @Component({
   imports: [Ornament, TextField],
   selector: 'app-forgot-password',
   host: {
-    class: 'relative block min-h-full overflow-hidden bg-gradient-to-b from-cream-50 to-cream-100',
+    class: 'relative flex min-h-full flex-col overflow-hidden bg-gradient-to-b from-cream-50 to-cream-100',
   },
   templateUrl: './forgot-password.html',
 })
