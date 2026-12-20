@@ -2,7 +2,7 @@ import { create } from "zustand";
 
 import type { User } from "@/features/users/models/user";
 import { fetchCurrentUser } from "@/features/users/users-api";
-import { ApiError } from "@/shared/api/errors/api-error";
+import { classifyApiError } from "@/shared/api/errors/classify-api-error";
 import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/shared/storage/token-storage";
 
 import { login as login_ } from "./auth-api";
@@ -45,7 +45,7 @@ export const useAuthStore = create<AuthState>()((set) => {
       const response = await fetchCurrentUser();
       setSession(response.data);
     } catch (error) {
-      if (error instanceof ApiError && error.status === 401) {
+      if (classifyApiError(error) === "unauthorized") {
         await logout();
         return;
       }
