@@ -10,7 +10,7 @@ type BackButtonProps = Omit<PressableProps, "children" | "style"> & {
   surface?: "dark" | "light";
 };
 
-export const BACK_BUTTON_SIZE = 44;
+const SIZE = 44;
 const ICON_SIZE = 20;
 
 function goBack() {
@@ -45,8 +45,8 @@ export function BackButton({ onPress = goBack, surface = "dark", ...props }: Bac
 
 const styles = StyleSheet.create({
   button: {
-    width: BACK_BUTTON_SIZE,
-    height: BACK_BUTTON_SIZE,
+    width: SIZE,
+    height: SIZE,
     alignItems: "center",
     justifyContent: "center",
     borderRadius: radii.full,

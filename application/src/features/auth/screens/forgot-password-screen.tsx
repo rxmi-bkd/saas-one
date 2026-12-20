@@ -5,7 +5,8 @@ import { StyleSheet, Text, View } from "react-native";
 import { z } from "zod";
 
 import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
-import { type ApiErrorKind, classifyApiError } from "@/shared/api/errors/classify-api-error";
+import { mapApiError } from "@/shared/api/errors/classify-api-error";
+import { BackButton } from "@/shared/components/back-button";
 import { Button } from "@/shared/components/button";
 import { CreamLayout } from "@/shared/components/cream-layout";
 import { FormTextInput } from "@/shared/components/form-text-input";
@@ -14,16 +15,10 @@ import { fontSizes, fontWeights, fonts, lineHeights, palette, spacing } from "@/
 
 type ForgotPasswordError = "network" | "tooManyRequests" | "other";
 
-const FORGOT_PASSWORD_ERRORS = {
-  network: "network",
-  unauthorized: "other",
-  conflict: "other",
-  tooManyRequests: "tooManyRequests",
-  other: "other",
-} as const satisfies Record<ApiErrorKind, ForgotPasswordError>;
+type Status = { kind: "idle" } | { kind: "failed"; error: ForgotPasswordError } | { kind: "sent"; email: string };
 
 function toForgotPasswordError(error: unknown): ForgotPasswordError {
-  return FORGOT_PASSWORD_ERRORS[classifyApiError(error)];
+  return mapApiError<ForgotPasswordError>(error, { network: "network", tooManyRequests: "tooManyRequests" }, "other");
 }
 
 function createForgotPasswordSchema(t: TFunction) {
@@ -46,7 +41,7 @@ function Sent({ email }: SentProps) {
   const { t } = useTranslation();
 
   return (
-    <View style={styles.header}>
+    <View style={styles.titles}>
       <Text accessibilityRole="header" style={styles.title}>
         {t("auth.forgotPassword.sent.title")}
       </Text>
@@ -59,72 +54,69 @@ function Sent({ email }: SentProps) {
 
 export function ForgotPasswordScreen() {
   const { t } = useTranslation();
-  const [error, setError] = useState<ForgotPasswordError | null>(null);
-  const [sentTo, setSentTo] = useState<string | null>(null);
+  const [status, setStatus] = useState<Status>({ kind: "idle" });
 
   const defaultValues: ForgotPasswordForm = { email: "" };
   const { control, handleSubmit, formState } = useZodForm(createForgotPasswordSchema, defaultValues);
   const { isValid, isSubmitting } = formState;
 
   async function submit(values: ForgotPasswordForm) {
-    setError(null);
+    setStatus({ kind: "idle" });
     try {
       await sendForgottenPasswordEmail(values.email);
-      setSentTo(values.email);
+      setStatus({ kind: "sent", email: values.email });
     } catch (caught) {
-      setError(toForgotPasswordError(caught));
+      setStatus({ kind: "failed", error: toForgotPasswordError(caught) });
     }
   }
 
-  if (sentTo !== null) {
-    return (
-      <CreamLayout showBackButton>
-        <Sent email={sentTo} />
-      </CreamLayout>
-    );
-  }
-
-  return (
-    <CreamLayout showBackButton>
-      <View style={styles.header}>
-        <Text accessibilityRole="header" style={styles.title}>
-          {t("auth.forgotPassword.title")}
-        </Text>
-        <Text style={styles.subtitle}>{t("auth.forgotPassword.subtitle")}</Text>
-      </View>
-
-      <View style={styles.form}>
-        <FormTextInput
-          control={control}
-          name="email"
-          surface="light"
-          label={t("auth.forgotPassword.email.label")}
-          placeholder={t("auth.forgotPassword.email.placeholder")}
-          autoCapitalize="none"
-          autoComplete="email"
-          keyboardType="email-address"
-          textContentType="emailAddress"
-        />
-
-        {error !== null ? (
-          <Text accessibilityRole="alert" style={styles.error}>
-            {t(`auth.forgotPassword.errors.${error}`)}
+  const header = <BackButton surface="light" />;
+  const content =
+    status.kind === "sent" ? (
+      <Sent email={status.email} />
+    ) : (
+      <>
+        <View style={styles.titles}>
+          <Text accessibilityRole="header" style={styles.title}>
+            {t("auth.forgotPassword.title")}
           </Text>
-        ) : null}
+          <Text style={styles.subtitle}>{t("auth.forgotPassword.subtitle")}</Text>
+        </View>
 
-        <Button
-          variant="forest"
-          label={t("auth.forgotPassword.submit")}
-          onPress={() => void handleSubmit(submit)()}
-          disabled={!isValid || isSubmitting}
-        />
-      </View>
-    </CreamLayout>
-  );
+        <View style={styles.form}>
+          <FormTextInput
+            control={control}
+            name="email"
+            surface="light"
+            label={t("auth.forgotPassword.email.label")}
+            placeholder={t("auth.forgotPassword.email.placeholder")}
+            autoCapitalize="none"
+            autoComplete="email"
+            keyboardType="email-address"
+            textContentType="emailAddress"
+          />
+
+          {status.kind === "failed" ? (
+            <Text accessibilityRole="alert" style={styles.error}>
+              {t(`auth.forgotPassword.errors.${status.error}`)}
+            </Text>
+          ) : null}
+
+          <Button
+            variant="forest"
+            label={t("auth.forgotPassword.submit")}
+            onPress={() => void handleSubmit(submit)()}
+            disabled={!isValid || isSubmitting}
+          />
+        </View>
+      </>
+    );
+
+  return <CreamLayout header={header}>{content}</CreamLayout>;
 }
 
 const styles = StyleSheet.create({
-  header: {
+  titles: {
     alignItems: "center",
     gap: spacing.xs,
   },
