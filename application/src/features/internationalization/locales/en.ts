@@ -3,10 +3,25 @@ export const en = {
     back: "Back",
   },
   auth: {
-    login: {
-      title: "Log in Screen",
-      submit: "Log in",
-      forgotPassword: "Forgot password",
+    signIn: {
+      title: "Welcome back",
+      email: {
+        label: "Email",
+        placeholder: "you@example.com",
+        invalid: "Enter a valid email address.",
+      },
+      password: {
+        label: "Password",
+        placeholder: "Your password",
+        required: "Enter your password.",
+      },
+      forgotPassword: "Forgot password?",
+      submit: "Sign in",
+      errors: {
+        invalidCredentials: "Incorrect email or password.",
+        network: "Can't reach the server. Check your connection.",
+        other: "Something went wrong. Try again.",
+      },
     },
     forgotPassword: {
       title: "Forgot Password Screen",
@@ -98,6 +113,6 @@ export const en = {
   profile: {
     title: "Profile Screen",
     email: "E-mail: {{email}}",
-    logout: "Log out",
+    signOut: "Sign out",
   },
 };

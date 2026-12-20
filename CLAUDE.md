@@ -1,11 +1,10 @@
 # Project rules
 
-## Keep `docs/` in sync
+## `docs/`
 
-- Every time you change code, config or workflows, check whether a file in `docs/` describes it, and update that doc in the same change.
-- Update only the part the change affects.
-- Never leave a doc describing behavior the project no longer has.
-- When you add a new topic that deserves documentation, add a file in `docs/`.
+- `docs/` is for humans: write every file there to be read by a person, in plain, clear language.
+- Never add or edit a file in `docs/` on your own initiative. Do it only when the user asks.
+- When a change makes a doc inaccurate, tell the user instead of updating it.
 
 ## Branch names
 

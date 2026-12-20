@@ -5,10 +5,25 @@ export const fr: typeof en = {
     back: "Retour",
   },
   auth: {
-    login: {
-      title: "Écran de connexion",
+    signIn: {
+      title: "Bon retour",
+      email: {
+        label: "E-mail",
+        placeholder: "vous@exemple.com",
+        invalid: "Saisissez une adresse e-mail valide.",
+      },
+      password: {
+        label: "Mot de passe",
+        placeholder: "Votre mot de passe",
+        required: "Saisissez votre mot de passe.",
+      },
+      forgotPassword: "Mot de passe oublié ?",
       submit: "Se connecter",
-      forgotPassword: "Mot de passe oublié",
+      errors: {
+        invalidCredentials: "E-mail ou mot de passe incorrect.",
+        network: "Impossible de joindre le serveur. Vérifiez votre connexion.",
+        other: "Une erreur s'est produite. Réessayez.",
+      },
     },
     forgotPassword: {
       title: "Écran de mot de passe oublié",
@@ -104,6 +119,6 @@ export const fr: typeof en = {
   profile: {
     title: "Écran de profil",
     email: "E-mail : {{email}}",
-    logout: "Se déconnecter",
+    signOut: "Se déconnecter",
   },
 };

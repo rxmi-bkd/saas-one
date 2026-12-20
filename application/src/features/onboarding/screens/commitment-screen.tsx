@@ -6,19 +6,21 @@ import { signUp } from "@/features/auth/auth-api";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { ApiError } from "@/shared/api/errors/api-error";
-import { NetworkError } from "@/shared/api/errors/network-error";
+import { type ApiErrorKind, classifyApiError } from "@/shared/api/errors/classify-api-error";
 import { Card } from "@/shared/components/card";
 import { fontSizes, fonts, lineHeights, palette } from "@/shared/theme";
 
-const HTTP_CONFLICT = 409;
-
 type CommitmentError = "emailAlreadyUsed" | "network" | "other";
 
+const COMMITMENT_ERRORS = {
+  network: "network",
+  unauthorized: "other",
+  conflict: "emailAlreadyUsed",
+  other: "other",
+} as const satisfies Record<ApiErrorKind, CommitmentError>;
+
 function toCommitmentError(error: unknown): CommitmentError {
-  if (error instanceof NetworkError) return "network";
-  if (error instanceof ApiError && error.status === HTTP_CONFLICT) return "emailAlreadyUsed";
-  return "other";
+  return COMMITMENT_ERRORS[classifyApiError(error)];
 }
 
 export function CommitmentScreen() {
@@ -28,7 +30,7 @@ export function CommitmentScreen() {
   const email = useOnboardingStore((state) => state.email);
   const password = useOnboardingStore((state) => state.password);
   const setPassword = useOnboardingStore((state) => state.setPassword);
-  const login = useAuthStore((state) => state.login);
+  const signIn = useAuthStore((state) => state.signIn);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<CommitmentError | null>(null);
@@ -45,7 +47,7 @@ export function CommitmentScreen() {
         await signUp(email, password);
         setIsSignedUp(true);
       }
-      await login(email, password);
+      await signIn(email, password);
       setPassword("");
     } catch (caught) {
       setError(toCommitmentError(caught));
