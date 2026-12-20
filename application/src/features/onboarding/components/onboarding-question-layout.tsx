@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { ScrollView, StyleSheet, Text } from "react-native";
 
 import { BackButton } from "@/shared/components/back-button";
-import { GoldButton } from "@/shared/components/gold-button";
+import { Button } from "@/shared/components/button";
 import { fontSizes, fonts, palette, spacing } from "@/shared/theme";
 
 import { OnboardingLayout } from "./onboarding-layout";
@@ -32,7 +32,7 @@ export function OnboardingQuestionLayout({ title, action, children }: Onboarding
         {children}
       </ScrollView>
 
-      <GoldButton label={action.label} onPress={action.onPress} disabled={action.disabled} />
+      <Button variant="gold" label={action.label} onPress={action.onPress} disabled={action.disabled} />
     </OnboardingLayout>
   );
 }

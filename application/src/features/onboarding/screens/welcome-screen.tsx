@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { StyleSheet, Text, View, useWindowDimensions } from "react-native";
 
 import { OnboardingLayout } from "@/features/onboarding/components/onboarding-layout";
-import { GoldButton } from "@/shared/components/gold-button";
+import { Button } from "@/shared/components/button";
 import { Logo } from "@/shared/components/logo";
 import { Ornament } from "@/shared/components/ornament";
 import { fontSizes, fontWeights, fonts, lineHeights, palette, spacing, withOpacity } from "@/shared/theme";
@@ -59,7 +59,7 @@ export function WelcomeScreen() {
       </View>
 
       <View style={styles.bottomContent}>
-        <GoldButton label={t("onboarding.welcome.getStarted")} onPress={() => router.push("/interests")} />
+        <Button variant="gold" label={t("onboarding.welcome.getStarted")} onPress={() => router.push("/interests")} />
         <AlreadyHaveAnAccount />
       </View>
     </OnboardingLayout>
