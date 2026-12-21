@@ -131,6 +131,10 @@ export const fr: typeof en = {
       },
     },
   },
+  tabs: {
+    home: "Accueil",
+    profile: "Profil",
+  },
   profile: {
     title: "Écran de profil",
     email: "E-mail : {{email}}",

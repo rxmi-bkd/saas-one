@@ -125,6 +125,10 @@ export const en = {
       },
     },
   },
+  tabs: {
+    home: "Home",
+    profile: "Profile",
+  },
   profile: {
     title: "Profile Screen",
     email: "E-mail: {{email}}",
