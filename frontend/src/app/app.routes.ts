@@ -1,4 +1,5 @@
 import { Routes } from '@angular/router';
+import { Main } from './layout/main/main';
 import { Home } from './pages/home/home';
 import { SignIn } from './pages/sign-in/sign-in';
 import { ForgotPassword } from './pages/forgot-password/forgot-password';
@@ -18,64 +19,70 @@ import { ROUTE_PATHS } from './core/constant/route.constant';
 
 export const routes: Routes = [
   {
-    path: ROUTE_PATHS.home,
-    component: Home,
-  },
-  {
-    path: ROUTE_PATHS.home,
-    canActivate: [guestGuard],
+    path: '',
+    component: Main,
     children: [
       {
-        path: ROUTE_PATHS.signIn,
-        component: SignIn,
+        path: ROUTE_PATHS.home,
+        component: Home,
       },
       {
-        path: ROUTE_PATHS.signUp,
-        component: SignUp,
+        path: ROUTE_PATHS.home,
+        canActivate: [guestGuard],
+        children: [
+          {
+            path: ROUTE_PATHS.signIn,
+            component: SignIn,
+          },
+          {
+            path: ROUTE_PATHS.signUp,
+            component: SignUp,
+          },
+          {
+            path: ROUTE_PATHS.forgotPassword,
+            component: ForgotPassword,
+          },
+          {
+            path: ROUTE_PATHS.resetPassword,
+            component: ResetPassword,
+          },
+          {
+            path: ROUTE_PATHS.passwordUpdated,
+            component: PasswordUpdated,
+          },
+          {
+            path: ROUTE_PATHS.emailSent,
+            component: EmailSent,
+          },
+          {
+            path: ROUTE_PATHS.enableAccount,
+            component: EnableAccount,
+          },
+        ],
       },
       {
-        path: ROUTE_PATHS.forgotPassword,
-        component: ForgotPassword,
+        path: ROUTE_PATHS.home,
+        canActivate: [authenticationGuard],
+        children: [
+          {
+            path: ROUTE_PATHS.profile,
+            component: Profile,
+          },
+        ],
       },
       {
-        path: ROUTE_PATHS.resetPassword,
-        component: ResetPassword,
+        path: ROUTE_PATHS.admin,
+        canActivate: [authenticationGuard, adminGuard],
+        component: Admin,
       },
       {
-        path: ROUTE_PATHS.passwordUpdated,
-        component: PasswordUpdated,
+        path: ROUTE_PATHS.accessDenied,
+        component: AccessDenied,
       },
       {
-        path: ROUTE_PATHS.emailSent,
-        component: EmailSent,
-      },
-      {
-        path: ROUTE_PATHS.enableAccount,
-        component: EnableAccount,
+        path: '**',
+        component: NotFound,
       },
     ],
-  },
-  {
-    path: ROUTE_PATHS.home,
-    canActivate: [authenticationGuard],
-    children: [
-      {
-        path: ROUTE_PATHS.profile,
-        component: Profile,
-      },
-    ],
-  },
-  {
-    path: ROUTE_PATHS.admin,
-    canActivate: [authenticationGuard, adminGuard],
-    component: Admin,
-  },
-  {
-    path: ROUTE_PATHS.accessDenied,
-    component: AccessDenied,
-  },
-  {
-    path: '**',
-    component: NotFound,
   },
 ];
