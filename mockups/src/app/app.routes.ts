@@ -13,5 +13,10 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./galleries/application/application').then((m) => m.ApplicationGallery),
   },
+  {
+    path: 'landing',
+    title: 'Landing page mockup',
+    loadComponent: () => import('./landing/landing').then((m) => m.Landing),
+  },
   { path: '**', redirectTo: 'onboarding' },
 ];
