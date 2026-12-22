@@ -4,6 +4,7 @@ import { KeyboardAvoidingView, StyleSheet } from "react-native";
 import { z } from "zod";
 
 import { createEmailRule, createMinPasswordRule } from "@/features/auth/credential-rules";
+import { LegalNotice } from "@/features/onboarding/components/legal-notice";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
@@ -47,9 +48,11 @@ export function OnboardingSignUpScreen() {
     disabled: !isValid,
   };
 
+  const notice = <LegalNotice />;
+
   return (
     <KeyboardAvoidingView behavior="padding" style={styles.container}>
-      <OnboardingQuestionLayout title={t("onboarding.onboardingSignUp.title")} action={action}>
+      <OnboardingQuestionLayout title={t("onboarding.onboardingSignUp.title")} action={action} notice={notice}>
         <FormTextInput
           control={control}
           name="firstName"

@@ -16,10 +16,12 @@ type OnboardingQuestionAction = {
 type OnboardingQuestionLayoutProps = {
   title: string;
   action: OnboardingQuestionAction;
+  // Drawn just above the action, and stays in place while the answers scroll.
+  notice?: ReactNode;
   children: ReactNode;
 };
 
-export function OnboardingQuestionLayout({ title, action, children }: OnboardingQuestionLayoutProps) {
+export function OnboardingQuestionLayout({ title, action, notice, children }: OnboardingQuestionLayoutProps) {
   return (
     <OnboardingLayout>
       <BackButton />
@@ -31,6 +33,8 @@ export function OnboardingQuestionLayout({ title, action, children }: Onboarding
       <ScrollView style={styles.answers} contentContainerStyle={styles.answersContent}>
         {children}
       </ScrollView>
+
+      {notice}
 
       <Button variant="gold" label={action.label} onPress={action.onPress} disabled={action.disabled} />
     </OnboardingLayout>

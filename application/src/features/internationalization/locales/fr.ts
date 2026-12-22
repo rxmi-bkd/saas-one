@@ -115,6 +115,9 @@ export const fr: typeof en = {
     onboardingSignUp: {
       title: "Crée ton compte",
       submit: "Créer le compte",
+      // The tags mark the links: keep them around the name of each document.
+      legalNotice:
+        "En créant un compte, tu acceptes les <terms>Conditions d'utilisation</terms>. Consulte notre <privacy>Politique de confidentialité</privacy> pour savoir comment nous utilisons tes données.",
       firstName: { label: "Prénom", required: "Saisis ton prénom" },
       email: { label: "E-mail", invalid: "Saisis un e-mail valide" },
       password: {
