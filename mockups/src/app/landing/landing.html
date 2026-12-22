@@ -1,0 +1,65 @@
+<!-- Green top: the header and the hero share one background -->
+<div
+  class="flex flex-1 flex-col bg-gradient-to-b from-forest-600 via-forest-700 to-forest-800 text-cream-50"
+>
+  <header class="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
+    <app-logo class="size-20" />
+
+    <!-- Language picker: a native select, with its own chevron in place of the browser's -->
+    <div class="relative">
+      <select
+        #picker
+        class="h-11 cursor-pointer appearance-none rounded-full border border-cream-50/40 bg-transparent pr-11 pl-5 font-semibold transition-colors hover:bg-cream-50/10 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-gold-300"
+        [attr.aria-label]="copy().languagePicker"
+        (change)="pickLanguage(picker.value)"
+      >
+        @for (option of languages; track option.value) {
+          <option
+            class="bg-cream-50 text-ink"
+            [value]="option.value"
+            [selected]="option.value === language()"
+          >
+            {{ option.label }}
+          </option>
+        }
+      </select>
+      <svg
+        class="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="m6 9 6 6 6-6" />
+      </svg>
+    </div>
+  </header>
+
+  <!-- Hero: text and store buttons, centered -->
+  <main
+    class="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center px-5 py-20 text-center sm:px-8"
+  >
+    <h1 class="font-serif text-5xl leading-[1.05] text-balance sm:text-6xl lg:text-7xl">
+      {{ copy().headline }}
+    </h1>
+    <p class="mt-6 text-xl leading-relaxed text-balance sm:text-2xl">{{ copy().subheadline }}</p>
+    <app-store-buttons class="mt-10 justify-center" [copy]="copy()" />
+  </main>
+</div>
+
+<!-- Footer: the links lead nowhere in the mockup -->
+<footer class="bg-forest-900 text-cream-50">
+  <div class="mx-auto flex max-w-6xl justify-center px-5 py-8 sm:px-8">
+    <nav class="flex flex-wrap justify-center gap-x-8 gap-y-3">
+      <a class="underline-offset-4 hover:underline" href="#" (click)="$event.preventDefault()">{{
+        copy().terms
+      }}</a>
+      <a class="underline-offset-4 hover:underline" href="#" (click)="$event.preventDefault()">{{
+        copy().privacy
+      }}</a>
+    </nav>
+  </div>
+</footer>
