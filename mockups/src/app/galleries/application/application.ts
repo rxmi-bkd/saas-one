@@ -8,7 +8,6 @@ import { Language } from '../../screens/language/language';
 import { OutOfLives } from '../../screens/out-of-lives/out-of-lives';
 import { Profile } from '../../screens/profile/profile';
 import { SignIn } from '../../screens/sign-in/sign-in';
-import { SignUp } from '../../screens/sign-up/sign-up';
 import { Splash } from '../../screens/splash/splash';
 import { Step } from '../../screens/step/step';
 import { StepComplete } from '../../screens/step-complete/step-complete';
@@ -25,7 +24,6 @@ import { StepComplete } from '../../screens/step-complete/step-complete';
     OutOfLives,
     Profile,
     SignIn,
-    SignUp,
     Splash,
     Step,
     StepComplete,
