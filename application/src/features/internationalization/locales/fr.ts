@@ -134,4 +134,7 @@ export const fr: typeof en = {
     title: "Profil",
     signOut: "Se déconnecter",
   },
+  language: {
+    title: "Langue",
+  },
 };

@@ -129,4 +129,7 @@ export const en = {
     title: "Profile",
     signOut: "Sign out",
   },
+  language: {
+    title: "Language",
+  },
 };

@@ -5,11 +5,12 @@ export const unstable_settings = { anchor: "(tabs)" };
 
 const screenOptions = { headerShown: false };
 
-// The signed-in area: the tabs.
+// The signed-in area: the tabs, and the screens that open above them without the tab bar.
 export default function AppLayout() {
   return (
     <Stack screenOptions={screenOptions}>
       <Stack.Screen name="(tabs)" />
+      <Stack.Screen name="language" />
     </Stack>
   );
 }
