@@ -10,6 +10,7 @@ import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/cre
 import { mapApiError } from "@/shared/api/errors/classify-api-error";
 import { Button } from "@/shared/components/button";
 import { CreamLayout } from "@/shared/components/cream-layout";
+import { ErrorMessage } from "@/shared/components/error-message";
 import { FormTextInput } from "@/shared/components/form-text-input";
 import { Logo } from "@/shared/components/logo";
 import { useZodForm } from "@/shared/hooks/use-zod-form";
@@ -94,7 +95,7 @@ export function SignInScreen() {
           {t("auth.signIn.forgotPassword")}
         </Link>
 
-        {error !== null ? <Text style={styles.error}>{t(`auth.signIn.errors.${error}`)}</Text> : null}
+        {error !== null ? <ErrorMessage message={t(`auth.signIn.errors.${error}`)} /> : null}
 
         <Button
           variant="forest"
@@ -134,10 +135,5 @@ const styles = StyleSheet.create({
     fontSize: fontSizes.base,
     fontWeight: fontWeights.medium,
     color: palette.gold500,
-  },
-  error: {
-    textAlign: "center",
-    fontSize: fontSizes.sm,
-    color: palette.danger600,
   },
 });

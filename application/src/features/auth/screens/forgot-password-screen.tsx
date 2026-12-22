@@ -10,6 +10,7 @@ import { mapApiError } from "@/shared/api/errors/classify-api-error";
 import { BackButton } from "@/shared/components/back-button";
 import { Button } from "@/shared/components/button";
 import { CreamLayout } from "@/shared/components/cream-layout";
+import { ErrorMessage } from "@/shared/components/error-message";
 import { FormTextInput } from "@/shared/components/form-text-input";
 import { useZodForm } from "@/shared/hooks/use-zod-form";
 import { fontSizes, fontWeights, fonts, lineHeights, palette, spacing } from "@/shared/theme";
@@ -94,11 +95,7 @@ export function ForgotPasswordScreen() {
             textContentType="emailAddress"
           />
 
-          {status.kind === "failed" ? (
-            <Text accessibilityRole="alert" style={styles.error}>
-              {t(`auth.forgotPassword.errors.${status.error}`)}
-            </Text>
-          ) : null}
+          {status.kind === "failed" ? <ErrorMessage message={t(`auth.forgotPassword.errors.${status.error}`)} /> : null}
 
           <Button
             variant="forest"
@@ -136,10 +133,5 @@ const styles = StyleSheet.create({
   },
   form: {
     gap: spacing.lg,
-  },
-  error: {
-    textAlign: "center",
-    fontSize: fontSizes.sm,
-    color: palette.danger600,
   },
 });
