@@ -7,12 +7,10 @@ export const en = {
       title: "Welcome back",
       email: {
         label: "Email",
-        placeholder: "you@example.com",
         invalid: "Enter a valid email address.",
       },
       password: {
         label: "Password",
-        placeholder: "Your password",
         required: "Enter your password.",
       },
       forgotPassword: "Forgot password?",
@@ -28,7 +26,6 @@ export const en = {
       subtitle: "We'll send you a link to set a new password.",
       email: {
         label: "Email",
-        placeholder: "you@example.com",
         invalid: "Enter a valid email address.",
       },
       submit: "Send reset link",
@@ -110,9 +107,9 @@ export const en = {
     onboardingSignUp: {
       title: "Create your account",
       submit: "Create account",
-      firstName: { label: "First name", placeholder: "Your first name", required: "Enter your first name" },
-      email: { label: "Email", placeholder: "you@example.com", invalid: "Enter a valid email" },
-      password: { label: "Password", placeholder: "At least 8 characters", tooShort: "Use at least 8 characters" },
+      firstName: { label: "First name", required: "Enter your first name" },
+      email: { label: "Email", invalid: "Enter a valid email" },
+      password: { label: "Password", tooShort: "Use at least 8 characters" },
     },
     commitment: {
       title: "Make a commitment",

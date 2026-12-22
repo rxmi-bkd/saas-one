@@ -9,12 +9,10 @@ export const fr: typeof en = {
       title: "Bon retour",
       email: {
         label: "E-mail",
-        placeholder: "toi@exemple.com",
         invalid: "Saisis une adresse e-mail valide.",
       },
       password: {
         label: "Mot de passe",
-        placeholder: "Ton mot de passe",
         required: "Saisis ton mot de passe.",
       },
       forgotPassword: "Mot de passe oublié ?",
@@ -30,7 +28,6 @@ export const fr: typeof en = {
       subtitle: "On t'envoie un lien pour définir un nouveau mot de passe.",
       email: {
         label: "E-mail",
-        placeholder: "toi@exemple.com",
         invalid: "Saisis une adresse e-mail valide.",
       },
       submit: "Envoyer le lien",
@@ -112,11 +109,10 @@ export const fr: typeof en = {
     onboardingSignUp: {
       title: "Crée ton compte",
       submit: "Créer le compte",
-      firstName: { label: "Prénom", placeholder: "Ton prénom", required: "Saisis ton prénom" },
-      email: { label: "E-mail", placeholder: "toi@exemple.com", invalid: "Saisis un e-mail valide" },
+      firstName: { label: "Prénom", required: "Saisis ton prénom" },
+      email: { label: "E-mail", invalid: "Saisis un e-mail valide" },
       password: {
         label: "Mot de passe",
-        placeholder: "Au moins 8 caractères",
         tooShort: "Utilise au moins 8 caractères",
       },
     },
