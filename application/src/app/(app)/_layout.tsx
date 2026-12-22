@@ -1,31 +1,15 @@
-import { Tabs } from "expo-router/js-tabs";
-import { useTranslation } from "react-i18next";
-import type { ColorValue } from "react-native";
+import { Stack } from "expo-router";
 
-import { HomeIcon } from "@/shared/components/icons/home-icon";
-import { ProfileIcon } from "@/shared/components/icons/profile-icon";
-import { TabBar } from "@/shared/components/tab-bar";
+// Keeps the tabs under a screen opened directly, so its back button always has somewhere to go.
+export const unstable_settings = { anchor: "(tabs)" };
 
 const screenOptions = { headerShown: false };
 
+// The signed-in area: the tabs.
 export default function AppLayout() {
-  const { t } = useTranslation();
-
-  const homeOptions = {
-    title: t("tabs.home"),
-    tabBarIcon: ({ color, size, focused }: TabIconProps) => <HomeIcon size={size} color={color} filled={focused} />,
-  };
-  const profileOptions = {
-    title: t("tabs.profile"),
-    tabBarIcon: ({ color, size, focused }: TabIconProps) => <ProfileIcon size={size} color={color} filled={focused} />,
-  };
-
   return (
-    <Tabs tabBar={(props) => <TabBar {...props} />} screenOptions={screenOptions}>
-      <Tabs.Screen name="index" options={homeOptions} />
-      <Tabs.Screen name="profile" options={profileOptions} />
-    </Tabs>
+    <Stack screenOptions={screenOptions}>
+      <Stack.Screen name="(tabs)" />
+    </Stack>
   );
 }
-
-type TabIconProps = { color: ColorValue; size: number; focused: boolean };
