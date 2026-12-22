@@ -32,6 +32,10 @@ _Avoid_: JWT, bearer, auth token
 The flow where a User who cannot sign in asks for an email link and sets a new password on the Web Client. The Mobile Client only requests the email.
 _Avoid_: Forgot password flow
 
+**Account Deletion**:
+The act of a User permanently erasing themselves from the platform, confirmed with their password.
+_Avoid_: Deactivation, unsubscribe, account closure
+
 **Topic**:
 A theme of the history of Islam a User can learn about, such as Al-Andalus.
 _Avoid_: Subject, category
