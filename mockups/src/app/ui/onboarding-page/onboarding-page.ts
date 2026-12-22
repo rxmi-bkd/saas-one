@@ -19,4 +19,6 @@ export class OnboardingPage {
   readonly title = input.required<string>();
   /** Label of the gold button at the bottom; empty to draw no button. */
   readonly action = input('Continue');
+  /** Whether the gold button is drawn as disabled, while the question has no answer yet. */
+  readonly actionDisabled = input(false);
 }
