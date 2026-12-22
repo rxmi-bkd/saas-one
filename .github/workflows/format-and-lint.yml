@@ -3,14 +3,14 @@ name: format and lint
 on:
   pull_request:
   push:
-    branches: [develop]
+    branches: [master]
   workflow_call:
 
 permissions:
   contents: read
 
 concurrency:
-  group: format-and-lint-${{ github.ref }}
+  group: format-and-lint-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
