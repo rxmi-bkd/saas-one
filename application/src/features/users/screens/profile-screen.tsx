@@ -12,7 +12,6 @@ import { SettingsSection } from "@/features/users/components/settings-section";
 import { Button } from "@/shared/components/button";
 import { ChevronRightIcon } from "@/shared/components/icons/chevron-right-icon";
 import { GlobeIcon } from "@/shared/components/icons/globe-icon";
-import { MessageIcon } from "@/shared/components/icons/message-icon";
 import { PadlockIcon } from "@/shared/components/icons/padlock-icon";
 import { SignOutIcon } from "@/shared/components/icons/sign-out-icon";
 import { ListRow } from "@/shared/components/list-row";
@@ -26,7 +25,6 @@ const CHEVRON_SIZE = 16;
 
 // The Profile tab: the User's email, their settings in sections, then Sign out and Delete account.
 // The Legal rows open their document in the in-app browser.
-// Contact support has no destination yet, so it is given no onPress.
 // The tab bar below already covers the bottom safe area.
 export function ProfileScreen() {
   const { t } = useTranslation();
@@ -39,7 +37,7 @@ export function ProfileScreen() {
   const signOutIcon = <SignOutIcon size={ICON_SIZE} color={palette.cream50} />;
   const chevron = <ChevronRightIcon size={CHEVRON_SIZE} color={palette.inkMuted} />;
   const languageIcon = (
-    <IconTile variant="forest">
+    <IconTile>
       <GlobeIcon size={ICON_SIZE} color={palette.forest600} />
     </IconTile>
   );
@@ -50,13 +48,8 @@ export function ProfileScreen() {
     </>
   );
   const passwordIcon = (
-    <IconTile variant="forest">
+    <IconTile>
       <PadlockIcon size={ICON_SIZE} color={palette.forest600} />
-    </IconTile>
-  );
-  const supportIcon = (
-    <IconTile variant="gold">
-      <MessageIcon size={ICON_SIZE} color={palette.gold500} />
     </IconTile>
   );
 
@@ -89,10 +82,6 @@ export function ProfileScreen() {
             trailing={chevron}
             onPress={() => router.push("/change-password")}
           />
-        </SettingsSection>
-
-        <SettingsSection title={t("profile.support.title")}>
-          <ListRow label={t("profile.support.contact")} icon={supportIcon} trailing={chevron} />
         </SettingsSection>
 
         <SettingsSection title={t("profile.legal.title")}>

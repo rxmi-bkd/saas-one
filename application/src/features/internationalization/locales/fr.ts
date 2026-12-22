@@ -150,10 +150,6 @@ export const fr: typeof en = {
       title: "Sécurité",
       changePassword: "Changer le mot de passe",
     },
-    support: {
-      title: "Assistance",
-      contact: "Contacter l'assistance",
-    },
     legal: {
       title: "Mentions légales",
       terms: "Conditions d'utilisation",

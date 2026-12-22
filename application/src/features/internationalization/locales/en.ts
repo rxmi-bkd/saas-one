@@ -145,10 +145,6 @@ export const en = {
       title: "Security",
       changePassword: "Change password",
     },
-    support: {
-      title: "Support",
-      contact: "Contact support",
-    },
     legal: {
       title: "Legal",
       terms: "Terms of Service",
