@@ -12,6 +12,7 @@ export default function AppLayout() {
       <Stack.Screen name="(tabs)" />
       <Stack.Screen name="language" />
       <Stack.Screen name="change-password" />
+      <Stack.Screen name="delete-account" />
     </Stack>
   );
 }

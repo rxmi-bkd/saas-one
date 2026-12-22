@@ -167,4 +167,17 @@ export const en = {
       backToProfile: "Back to profile",
     },
   },
+  deleteAccount: {
+    title: "Delete account?",
+    password: {
+      label: "Confirm with your password",
+      required: "Enter your password.",
+    },
+    submit: "Delete my account",
+    cancel: "Cancel",
+    errors: {
+      wrongPassword: "Incorrect password. Your account was not deleted.",
+      ...passwordErrors,
+    },
+  },
 };

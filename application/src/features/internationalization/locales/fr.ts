@@ -172,4 +172,17 @@ export const fr: typeof en = {
       backToProfile: "Retour au profil",
     },
   },
+  deleteAccount: {
+    title: "Supprimer le compte ?",
+    password: {
+      label: "Confirme avec ton mot de passe",
+      required: "Saisis ton mot de passe.",
+    },
+    submit: "Supprimer mon compte",
+    cancel: "Annuler",
+    errors: {
+      wrongPassword: "Mot de passe incorrect. Ton compte n'a pas été supprimé.",
+      ...passwordErrors,
+    },
+  },
 };
