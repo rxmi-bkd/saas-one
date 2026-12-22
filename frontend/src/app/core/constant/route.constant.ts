@@ -10,6 +10,8 @@ export const ROUTE_PATHS = {
   profile: 'profile',
   admin: 'admin',
   accessDenied: 'access-denied',
+  terms: 'terms',
+  privacy: 'privacy',
 };
 
 export const ROUTE_URLS = {
@@ -24,4 +26,6 @@ export const ROUTE_URLS = {
   profile: `/${ROUTE_PATHS.profile}`,
   admin: `/${ROUTE_PATHS.admin}`,
   accessDenied: `/${ROUTE_PATHS.accessDenied}`,
+  terms: `/${ROUTE_PATHS.terms}`,
+  privacy: `/${ROUTE_PATHS.privacy}`,
 };

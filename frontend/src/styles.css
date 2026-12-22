@@ -22,4 +22,28 @@
   .ui-input {
     @apply bg-red-500;
   }
+
+  .ui-legal-document {
+    @apply leading-relaxed wrap-break-word;
+
+    h1 {
+      @apply text-3xl font-bold leading-tight mb-2;
+    }
+
+    h2 {
+      @apply text-xl font-bold leading-snug mt-10 mb-3;
+    }
+
+    h3 {
+      @apply font-bold mt-6 mb-2;
+    }
+
+    p {
+      @apply my-3;
+    }
+
+    ul {
+      @apply list-disc pl-6 my-3 space-y-2;
+    }
+  }
 }

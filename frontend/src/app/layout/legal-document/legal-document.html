@@ -1,0 +1,10 @@
+<main class="mx-auto max-w-prose p-6">
+  <article class="ui-legal-document" [attr.lang]="language()">
+    <h1>{{ heading() }}</h1>
+    <p>
+      {{ updatedLabel() }}
+      <time [attr.datetime]="updatedOn()">{{ updatedOn() | date: 'd MMMM y' : undefined : language() }}</time>
+    </p>
+    <ng-content />
+  </article>
+</main>
