@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { Ornament } from '../../ui/ornament/ornament';
 import { TabBar } from '../../ui/tab-bar/tab-bar';
 
-/** Profile screen: title and User's email, language, change password, contact support, legal, sign out and delete account, with the tab bar at the bottom. */
+/** Profile screen: title and User's email, language, change password, legal, sign out and delete account, with the tab bar at the bottom. */
 @Component({
   imports: [Ornament, TabBar],
   selector: 'app-profile',
