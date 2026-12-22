@@ -2,6 +2,7 @@ import { create } from "zustand";
 
 import type { User } from "@/features/users/models/user";
 import { fetchCurrentUser } from "@/features/users/users-api";
+import { setUnauthorizedHandler } from "@/shared/api/backend";
 import { classifyApiError } from "@/shared/api/errors/classify-api-error";
 import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/shared/storage/token-storage";
 
@@ -14,10 +15,12 @@ type AuthState = {
   /** Checks the stored Access Token at startup. */
   restore: () => Promise<void>;
   signIn: (email: string, password: string) => Promise<void>;
+  /** Creates the account, then signs the User in. Calling it again after a failed Sign In does not sign up twice. */
+  signUp: (email: string, password: string) => Promise<void>;
   signOut: () => Promise<void>;
 };
 
-export const useAuthStore = create<AuthState>()((set) => {
+export const useAuthStore = create<AuthState>()((set, get) => {
   function setSession(user: User) {
     const session: Partial<AuthState> = { user, isAuthenticated: true };
     set(session);
@@ -66,11 +69,28 @@ export const useAuthStore = create<AuthState>()((set) => {
     }
   }
 
+  // The email whose account was created, so a retry after a failed Sign In skips the sign up.
+  let signedUpEmail: string | null = null;
+
+  async function signUp(email: string, password: string) {
+    if (signedUpEmail !== email) {
+      await authApi.signUp(email, password);
+      signedUpEmail = email;
+    }
+    await signIn(email, password);
+  }
+
+  // An Access Token rejected on any later request ends the Session. While no User is signed in, a 401 is only a failed Sign In.
+  setUnauthorizedHandler(() => {
+    if (get().isAuthenticated) void signOut();
+  });
+
   const initialState: AuthState = {
     isAuthenticated: false,
     user: null,
     restore,
     signIn,
+    signUp,
     signOut,
   };
 

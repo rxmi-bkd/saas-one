@@ -1,10 +1,10 @@
-import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 
 import { Bars } from "@/features/onboarding/components/bars";
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { KNOWLEDGE_LEVELS, type KnowledgeLevel } from "@/features/onboarding/models/knowledge-level";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 
 const BARS: Record<KnowledgeLevel, 1 | 2 | 3> = {
@@ -13,10 +13,6 @@ const BARS: Record<KnowledgeLevel, 1 | 2 | 3> = {
   advanced: 3,
 };
 
-function goToNextQuestion() {
-  router.push("/daily-goal");
-}
-
 export function KnowledgeLevelScreen() {
   const { t } = useTranslation();
   const knowledgeLevel = useOnboardingStore((state) => state.knowledgeLevel);
@@ -24,7 +20,7 @@ export function KnowledgeLevelScreen() {
 
   const action = {
     label: t("onboarding.continue"),
-    onPress: goToNextQuestion,
+    onPress: () => goToNextStep("knowledgeLevel"),
     disabled: knowledgeLevel === null,
   };
 

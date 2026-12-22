@@ -20,9 +20,24 @@ async function attachAccessToken(config: InternalAxiosRequestConfig): Promise<In
   return config;
 }
 
+const HTTP_UNAUTHORIZED = 401;
+
+type UnauthorizedHandler = () => void;
+
+let onUnauthorized: UnauthorizedHandler | null = null;
+
+// Registers who to tell when the server rejects a request as unauthorized, so that an expired Access Token ends the Session wherever it is noticed.
+export function setUnauthorizedHandler(handler: UnauthorizedHandler) {
+  onUnauthorized = handler;
+}
+
 function mapError(error: unknown): never {
   if (!axios.isAxiosError(error) || error.response === undefined) {
     throw new NetworkError();
+  }
+
+  if (error.response.status === HTTP_UNAUTHORIZED) {
+    onUnauthorized?.();
   }
 
   throw new ApiError(error.response.status);

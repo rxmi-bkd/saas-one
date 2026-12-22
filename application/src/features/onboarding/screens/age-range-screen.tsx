@@ -1,14 +1,10 @@
-import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { AGE_RANGES } from "@/features/onboarding/models/age-range";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-
-function goToNextQuestion() {
-  router.push("/knowledge-level");
-}
 
 export function AgeRangeScreen() {
   const { t } = useTranslation();
@@ -17,7 +13,7 @@ export function AgeRangeScreen() {
 
   const action = {
     label: t("onboarding.continue"),
-    onPress: goToNextQuestion,
+    onPress: () => goToNextStep("ageRange"),
     disabled: ageRange === null,
   };
 

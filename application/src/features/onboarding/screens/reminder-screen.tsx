@@ -1,4 +1,3 @@
-import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 import { Pressable, StyleSheet, Text } from "react-native";
 
@@ -6,12 +5,9 @@ import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { ReminderIcon } from "@/features/onboarding/components/reminder-icon";
 import { REMINDER_MOMENTS } from "@/features/onboarding/models/reminder";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 import { fontSizes, fontWeights, palette, spacing } from "@/shared/theme";
-
-function goToNextQuestion() {
-  router.push("/goal-motivation");
-}
 
 export function ReminderScreen() {
   const { t } = useTranslation();
@@ -20,12 +16,12 @@ export function ReminderScreen() {
 
   function skipReminder() {
     setReminder("none");
-    goToNextQuestion();
+    goToNextStep("reminder");
   }
 
   const action = {
     label: t("onboarding.continue"),
-    onPress: goToNextQuestion,
+    onPress: () => goToNextStep("reminder"),
     disabled: reminder === null,
   };
 
