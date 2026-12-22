@@ -1,5 +1,12 @@
 import type { en } from "./en";
 
+// Shared by the screens that ask for the User's password: change password and delete account.
+const passwordErrors = {
+  tooManyRequests: "Trop de tentatives. Réessaie dans un moment.",
+  network: "Impossible de joindre le serveur. Vérifie ta connexion.",
+  other: "Une erreur s'est produite. Réessaie.",
+};
+
 export const fr: typeof en = {
   common: {
     back: "Retour",
@@ -136,5 +143,33 @@ export const fr: typeof en = {
   },
   language: {
     title: "Langue",
+  },
+  changePassword: {
+    title: "Changer le mot de passe",
+    currentPassword: {
+      label: "Mot de passe actuel",
+      required: "Saisis ton mot de passe actuel.",
+    },
+    newPassword: {
+      label: "Nouveau mot de passe",
+      placeholder: "Au moins 8 caractères",
+      blank: "N'utilise pas que des espaces.",
+      tooShort: "Utilise au moins 8 caractères.",
+      tooLong: "Utilise au maximum 64 caractères.",
+      tooManyBytes: "Trop long : les accents et les emojis prennent plus de place. Mets-en moins ou raccourcis-le.",
+    },
+    confirmation: {
+      label: "Confirme le nouveau mot de passe",
+      mismatch: "Les deux mots de passe sont différents.",
+    },
+    submit: "Mettre à jour",
+    errors: {
+      wrongPassword: "Ton mot de passe actuel est incorrect.",
+      ...passwordErrors,
+    },
+    updated: {
+      title: "Mot de passe mis à jour",
+      backToProfile: "Retour au profil",
+    },
   },
 };

@@ -11,6 +11,7 @@ export default function AppLayout() {
     <Stack screenOptions={screenOptions}>
       <Stack.Screen name="(tabs)" />
       <Stack.Screen name="language" />
+      <Stack.Screen name="change-password" />
     </Stack>
   );
 }

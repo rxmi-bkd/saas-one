@@ -1,3 +1,10 @@
+// Shared by the screens that ask for the User's password: change password and delete account.
+const passwordErrors = {
+  tooManyRequests: "Too many attempts. Try again in a little while.",
+  network: "Can't reach the server. Check your connection.",
+  other: "Something went wrong. Try again.",
+};
+
 export const en = {
   common: {
     back: "Back",
@@ -131,5 +138,33 @@ export const en = {
   },
   language: {
     title: "Language",
+  },
+  changePassword: {
+    title: "Change password",
+    currentPassword: {
+      label: "Current password",
+      required: "Enter your current password.",
+    },
+    newPassword: {
+      label: "New password",
+      placeholder: "At least 8 characters",
+      blank: "Use more than just spaces.",
+      tooShort: "Use at least 8 characters.",
+      tooLong: "Use at most 64 characters.",
+      tooManyBytes: "Too long: accents and emoji take more space. Use fewer of them or a shorter password.",
+    },
+    confirmation: {
+      label: "Confirm new password",
+      mismatch: "The two passwords don't match.",
+    },
+    submit: "Update password",
+    errors: {
+      wrongPassword: "Your current password is incorrect.",
+      ...passwordErrors,
+    },
+    updated: {
+      title: "Password updated",
+      backToProfile: "Back to profile",
+    },
   },
 };
