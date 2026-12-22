@@ -1,14 +1,10 @@
-import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { TOPIC_IDS } from "@/features/onboarding/models/topic";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-
-function goToNextQuestion() {
-  router.push("/gender");
-}
 
 export function InterestsScreen() {
   const { t } = useTranslation();
@@ -17,7 +13,7 @@ export function InterestsScreen() {
 
   const action = {
     label: t("onboarding.continue"),
-    onPress: goToNextQuestion,
+    onPress: () => goToNextStep("interests"),
     disabled: interests.length === 0,
   };
 

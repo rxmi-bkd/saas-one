@@ -1,8 +1,9 @@
-import { Link, router } from "expo-router";
+import { Link } from "expo-router";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, Text, View, useWindowDimensions } from "react-native";
 
 import { OnboardingLayout } from "@/features/onboarding/components/onboarding-layout";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { Button } from "@/shared/components/button";
 import { Logo } from "@/shared/components/logo";
 import { Ornament } from "@/shared/components/ornament";
@@ -59,7 +60,7 @@ export function WelcomeScreen() {
       </View>
 
       <View style={styles.bottomContent}>
-        <Button variant="gold" label={t("onboarding.welcome.getStarted")} onPress={() => router.push("/interests")} />
+        <Button variant="gold" label={t("onboarding.welcome.getStarted")} onPress={() => goToNextStep("welcome")} />
         <AlreadyHaveAnAccount />
       </View>
     </OnboardingLayout>

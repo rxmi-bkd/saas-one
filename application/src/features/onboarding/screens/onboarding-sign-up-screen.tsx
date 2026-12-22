@@ -1,10 +1,10 @@
-import { router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
 import { KeyboardAvoidingView, StyleSheet } from "react-native";
 import { z } from "zod";
 
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 import { FormTextInput } from "@/shared/components/form-text-input";
 import { useZodForm } from "@/shared/hooks/use-zod-form";
@@ -25,10 +25,6 @@ function createSignUpSchema(t: TFunction) {
 
 type SignUpForm = z.infer<ReturnType<typeof createSignUpSchema>>;
 
-function goToNextQuestion() {
-  router.push("/commitment");
-}
-
 export function OnboardingSignUpScreen() {
   const { t } = useTranslation();
   const firstName = useOnboardingStore((state) => state.firstName);
@@ -46,7 +42,7 @@ export function OnboardingSignUpScreen() {
     setFirstName(values.firstName);
     setEmail(values.email);
     setPassword(values.password);
-    goToNextQuestion();
+    goToNextStep("signUp");
   }
 
   const action = {

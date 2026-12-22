@@ -1,15 +1,11 @@
-import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { GenderMedallion } from "@/features/onboarding/components/gender-medallion";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { GENDERS } from "@/features/onboarding/models/gender";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-
-function goToNextQuestion() {
-  router.push("/age-range");
-}
 
 export function GenderScreen() {
   const { t } = useTranslation();
@@ -18,7 +14,7 @@ export function GenderScreen() {
 
   const action = {
     label: t("onboarding.continue"),
-    onPress: goToNextQuestion,
+    onPress: () => goToNextStep("gender"),
     disabled: gender === null,
   };
 

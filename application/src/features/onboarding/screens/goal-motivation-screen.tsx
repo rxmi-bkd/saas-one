@@ -1,8 +1,8 @@
-import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import type { DailyGoal } from "@/features/onboarding/models/daily-goal";
+import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 import { LabelValueCard } from "@/shared/components/label-value-card";
 
@@ -11,10 +11,6 @@ const PERIOD_DAYS = { week: 7, month: 30, year: 365 } as const;
 const PERIODS = Object.keys(PERIOD_DAYS) as (keyof typeof PERIOD_DAYS)[];
 
 const MINUTES_PER_HOUR = 60;
-
-function goToNextQuestion() {
-  router.push("/onboarding-sign-up");
-}
 
 type GoalTime = { hours: number; minutes: number };
 
@@ -52,7 +48,7 @@ export function GoalMotivationScreen() {
 
   const action = {
     label: t("onboarding.continue"),
-    onPress: goToNextQuestion,
+    onPress: () => goToNextStep("goalMotivation"),
   };
 
   const rows = PERIODS.map((period) => {
