@@ -3,6 +3,7 @@ package org.bkd.saas.user.rest;
 import static org.bkd.saas.user.rest.Routes.CREATE_USER_ENDPOINT;
 import static org.bkd.saas.user.rest.Routes.ME_ENDPOINT;
 import static org.bkd.saas.user.rest.Routes.MOBILE_ME_ENDPOINT;
+import static org.bkd.saas.user.rest.Routes.MOBILE_UPDATE_USER_PASSWORD_ENDPOINT;
 import static org.bkd.saas.user.rest.Routes.UPDATE_USER_PASSWORD_ENDPOINT;
 
 import lombok.RequiredArgsConstructor;
@@ -100,6 +101,26 @@ public class UserClient {
   public ResponseEntity<ErrorDto> updateUserPasswordKo(UpdateUserPasswordRequest request) {
     return restClient.put()
                      .uri(UPDATE_USER_PASSWORD_ENDPOINT)
+                     .contentType(MediaType.APPLICATION_JSON)
+                     .body(request)
+                     .retrieve()
+                     .toEntity(ErrorDto.class);
+  }
+
+  public ResponseEntity<Void> updateUserPasswordMobileOk(String accessToken, UpdateUserPasswordRequest request) {
+    return restClient.put()
+                     .uri(MOBILE_UPDATE_USER_PASSWORD_ENDPOINT)
+                     .headers(h -> h.setBearerAuth(accessToken))
+                     .contentType(MediaType.APPLICATION_JSON)
+                     .body(request)
+                     .retrieve()
+                     .toBodilessEntity();
+  }
+
+  public ResponseEntity<ErrorDto> updateUserPasswordMobileKo(String accessToken, UpdateUserPasswordRequest request) {
+    return restClient.put()
+                     .uri(MOBILE_UPDATE_USER_PASSWORD_ENDPOINT)
+                     .headers(h -> h.setBearerAuth(accessToken))
                      .contentType(MediaType.APPLICATION_JSON)
                      .body(request)
                      .retrieve()
