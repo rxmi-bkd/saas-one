@@ -35,7 +35,7 @@
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues (`rxmi-bkd-organization/saas`) via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues (`rxmi-bkd/saas-one`) via the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
