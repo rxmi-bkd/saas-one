@@ -5,6 +5,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { z } from "zod";
 
 import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
+import { createEmailRule } from "@/features/auth/credential-rules";
 import { mapApiError } from "@/shared/api/errors/classify-api-error";
 import { BackButton } from "@/shared/components/back-button";
 import { Button } from "@/shared/components/button";
@@ -22,9 +23,7 @@ function toForgotPasswordError(error: unknown): ForgotPasswordError {
 }
 
 function createForgotPasswordSchema(t: TFunction) {
-  const invalidMessage = t("auth.forgotPassword.email.invalid");
-  const validEmail = z.email(invalidMessage);
-  const email = z.string().trim().pipe(validEmail);
+  const email = createEmailRule(t("auth.forgotPassword.email.invalid"));
   const shape = { email };
   const schema = z.object(shape);
   return schema;

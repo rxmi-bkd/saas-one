@@ -3,22 +3,18 @@ import { useTranslation } from "react-i18next";
 import { KeyboardAvoidingView, StyleSheet } from "react-native";
 import { z } from "zod";
 
+import { createEmailRule, createMinPasswordRule } from "@/features/auth/credential-rules";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
 import { FormTextInput } from "@/shared/components/form-text-input";
 import { useZodForm } from "@/shared/hooks/use-zod-form";
 
-const MIN_PASSWORD_LENGTH = 8;
-
 function createSignUpSchema(t: TFunction) {
   const schema = z.object({
     firstName: z.string().trim().min(1, t("onboarding.onboardingSignUp.firstName.required")),
-    email: z
-      .string()
-      .trim()
-      .pipe(z.email(t("onboarding.onboardingSignUp.email.invalid"))),
-    password: z.string().min(MIN_PASSWORD_LENGTH, t("onboarding.onboardingSignUp.password.tooShort")),
+    email: createEmailRule(t("onboarding.onboardingSignUp.email.invalid")),
+    password: createMinPasswordRule(t("onboarding.onboardingSignUp.password.tooShort")),
   });
   return schema;
 }

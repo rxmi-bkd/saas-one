@@ -6,6 +6,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { z } from "zod";
 
 import { useAuthStore } from "@/features/auth/auth-store";
+import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
 import { mapApiError } from "@/shared/api/errors/classify-api-error";
 import { Button } from "@/shared/components/button";
 import { CreamLayout } from "@/shared/components/cream-layout";
@@ -22,14 +23,10 @@ function toSignInError(error: unknown): SignInError {
   return mapApiError<SignInError>(error, { network: "network", unauthorized: "invalidCredentials" }, "other");
 }
 
-// The password has no minimum length: that rule belongs to sign up.
 function createSignInSchema(t: TFunction) {
   const schema = z.object({
-    email: z
-      .string()
-      .trim()
-      .pipe(z.email(t("auth.signIn.email.invalid"))),
-    password: z.string().min(1, t("auth.signIn.password.required")),
+    email: createEmailRule(t("auth.signIn.email.invalid")),
+    password: createRequiredPasswordRule(t("auth.signIn.password.required")),
   });
   return schema;
 }
