@@ -1,4 +1,4 @@
-package org.bkd.saas.security.exception;
+package org.bkd.saas.shared.exception;
 
 import lombok.Getter;
 

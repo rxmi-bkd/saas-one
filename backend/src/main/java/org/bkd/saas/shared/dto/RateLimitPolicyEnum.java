@@ -1,4 +1,4 @@
-package org.bkd.saas.security.dto;
+package org.bkd.saas.shared.dto;
 
 import java.time.Duration;
 import lombok.Getter;

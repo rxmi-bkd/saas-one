@@ -1,4 +1,4 @@
-package org.bkd.saas.security.service;
+package org.bkd.saas.shared.service;
 
 import com.github.benmanes.caffeine.cache.Cache;
 import com.github.benmanes.caffeine.cache.Caffeine;
@@ -8,8 +8,8 @@ import io.github.bucket4j.ConsumptionProbe;
 import io.github.bucket4j.EstimationProbe;
 import java.time.Duration;
 import java.util.Arrays;
-import org.bkd.saas.security.dto.RateLimitPolicyEnum;
-import org.bkd.saas.security.exception.TooManyRequestsException;
+import org.bkd.saas.shared.dto.RateLimitPolicyEnum;
+import org.bkd.saas.shared.exception.TooManyRequestsException;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
