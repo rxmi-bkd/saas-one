@@ -5,15 +5,11 @@ interface LanguageOption {
   readonly code: string;
   /** Name of the language, written in that language. */
   readonly name: string;
-  /** Name of the language in English. */
-  readonly englishName: string;
 }
 
 const LANGUAGES: readonly LanguageOption[] = [
-  { code: 'en', name: 'English', englishName: 'English' },
-  { code: 'fr', name: 'Français', englishName: 'French' },
-  { code: 'es', name: 'Español', englishName: 'Spanish' },
-  { code: 'ar', name: 'العربية', englishName: 'Arabic' },
+  { code: 'en', name: 'English' },
+  { code: 'fr', name: 'Français' },
 ];
 
 /** Code of the language drawn as picked. */
@@ -24,7 +20,7 @@ const PICKED = 'en';
   imports: [Ornament],
   selector: 'app-language',
   host: {
-    class: 'relative block min-h-full overflow-hidden bg-gradient-to-b from-cream-50 to-cream-100',
+    class: 'relative flex min-h-full flex-col overflow-hidden bg-cream-100',
   },
   templateUrl: './language.html',
 })

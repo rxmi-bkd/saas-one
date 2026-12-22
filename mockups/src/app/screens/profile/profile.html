@@ -1,23 +1,21 @@
 <app-ornament class="absolute -top-20 -right-24 size-64 opacity-30" />
 
-<!-- Scrolling content, between the safe area at the top and the tab bar; it starts under the status bar
-     and fades out over its top 24px, so nothing scrolls into the safe area -->
+<!-- Scrolling content, between the safe area at the top and the tab bar; it starts under the status bar,
+     so nothing scrolls into the safe area -->
 <div
-  class="relative mt-[62px] min-h-0 flex-1 overflow-x-hidden overflow-y-auto [scrollbar-width:none] [mask-image:linear-gradient(to_bottom,transparent,black_24px)]"
+  class="relative mt-[62px] flex min-h-0 flex-1 flex-col gap-6 overflow-x-hidden overflow-y-auto px-5 pt-4 pb-6 [scrollbar-width:none]"
 >
   <!-- Header: the screen title, with the User's email under it -->
-  <header class="relative px-6 pt-4">
-    <h1 class="font-serif text-[34px] leading-tight text-forest-700">Profile</h1>
-    <p class="mt-1 truncate text-[17px] text-ink-muted">alex@example.com</p>
+  <header>
+    <h1 class="font-serif text-4xl text-forest-700">Profile</h1>
+    <p class="mt-1 truncate text-lg leading-tight text-ink-muted">alex@example.com</p>
   </header>
 
   <!-- Language: a row showing the picked language, opening the Language screen -->
-  <section class="relative mx-5 mt-8">
-    <h2 class="mb-2 pl-1 text-[13px] font-semibold tracking-wide text-ink-muted uppercase">
-      Language
-    </h2>
+  <section>
+    <h2 class="mb-2 pl-1 text-sm font-semibold tracking-wide text-ink-muted uppercase">Language</h2>
     <a
-      class="flex h-16 items-center gap-4 rounded-3xl bg-cream-50 px-5 shadow-lg shadow-forest-800/5 ring-1 ring-cream-200 active:bg-cream-100"
+      class="flex min-h-[62px] items-center gap-4 rounded-3xl border border-cream-200 bg-cream-50 px-5 py-2 shadow-lg shadow-forest-800/5 active:bg-cream-100"
       href="#"
     >
       <!-- Globe on a green tile -->
@@ -37,8 +35,8 @@
           />
         </svg>
       </span>
-      <span class="flex-1 text-[17px] text-ink">App language</span>
-      <span class="text-[17px] text-ink-muted">English</span>
+      <span class="flex-1 text-lg leading-tight text-ink">App language</span>
+      <span class="text-lg leading-tight text-ink-muted">English</span>
       <!-- Chevron -->
       <svg
         class="size-4 shrink-0 text-ink-muted"
@@ -55,12 +53,10 @@
   </section>
 
   <!-- Security: a row that opens the Change password screen -->
-  <section class="relative mx-5 mt-7">
-    <h2 class="mb-2 pl-1 text-[13px] font-semibold tracking-wide text-ink-muted uppercase">
-      Security
-    </h2>
+  <section>
+    <h2 class="mb-2 pl-1 text-sm font-semibold tracking-wide text-ink-muted uppercase">Security</h2>
     <a
-      class="flex h-16 items-center gap-4 rounded-3xl bg-cream-50 px-5 shadow-lg shadow-forest-800/5 ring-1 ring-cream-200 active:bg-cream-100"
+      class="flex min-h-[62px] items-center gap-4 rounded-3xl border border-cream-200 bg-cream-50 px-5 py-2 shadow-lg shadow-forest-800/5 active:bg-cream-100"
       href="#"
     >
       <!-- Padlock on a green tile -->
@@ -78,7 +74,7 @@
           <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke-linecap="round" />
         </svg>
       </span>
-      <span class="flex-1 text-[17px] text-ink">Change password</span>
+      <span class="flex-1 text-lg leading-tight text-ink">Change password</span>
       <!-- Chevron -->
       <svg
         class="size-4 shrink-0 text-ink-muted"
@@ -95,12 +91,10 @@
   </section>
 
   <!-- Support -->
-  <section class="relative mx-5 mt-7">
-    <h2 class="mb-2 pl-1 text-[13px] font-semibold tracking-wide text-ink-muted uppercase">
-      Support
-    </h2>
+  <section>
+    <h2 class="mb-2 pl-1 text-sm font-semibold tracking-wide text-ink-muted uppercase">Support</h2>
     <a
-      class="flex h-16 items-center gap-4 rounded-3xl bg-cream-50 px-5 shadow-lg shadow-forest-800/5 ring-1 ring-cream-200 active:bg-cream-100"
+      class="flex min-h-[62px] items-center gap-4 rounded-3xl border border-cream-200 bg-cream-50 px-5 py-2 shadow-lg shadow-forest-800/5 active:bg-cream-100"
       href="#"
     >
       <!-- Speech bubble on a gold tile -->
@@ -121,10 +115,7 @@
           <path d="M8.5 9h7M8.5 12.5h4.5" stroke-linecap="round" />
         </svg>
       </span>
-      <span class="flex-1">
-        <span class="block text-[17px] text-ink">Contact support</span>
-        <span class="block text-[13px] text-ink-muted">We usually reply within a day</span>
-      </span>
+      <span class="flex-1 text-lg leading-tight text-ink">Contact support</span>
       <!-- Chevron -->
       <svg
         class="size-4 shrink-0 text-ink-muted"
@@ -141,16 +132,14 @@
   </section>
 
   <!-- Legal: Terms of Service and Privacy Policy, as rows in one card -->
-  <section class="relative mx-5 mt-7">
-    <h2 class="mb-2 pl-1 text-[13px] font-semibold tracking-wide text-ink-muted uppercase">
-      Legal
-    </h2>
+  <section>
+    <h2 class="mb-2 pl-1 text-sm font-semibold tracking-wide text-ink-muted uppercase">Legal</h2>
     <ul
-      class="divide-y divide-cream-200 overflow-hidden rounded-3xl bg-cream-50 shadow-lg shadow-forest-800/5 ring-1 ring-cream-200"
+      class="divide-y divide-cream-200 overflow-hidden rounded-3xl border border-cream-200 bg-cream-50 shadow-lg shadow-forest-800/5"
     >
       <li>
-        <a class="flex h-[52px] items-center px-5 active:bg-cream-100" href="#">
-          <span class="flex-1 text-[17px] text-ink">Terms of Service</span>
+        <a class="flex min-h-15 items-center gap-4 px-5 py-2 active:bg-cream-100" href="#">
+          <span class="flex-1 text-lg leading-tight text-ink">Terms of Service</span>
           <!-- Chevron -->
           <svg
             class="size-4 shrink-0 text-ink-muted"
@@ -166,8 +155,8 @@
         </a>
       </li>
       <li>
-        <a class="flex h-[52px] items-center px-5 active:bg-cream-100" href="#">
-          <span class="flex-1 text-[17px] text-ink">Privacy Policy</span>
+        <a class="flex min-h-15 items-center gap-4 px-5 py-2 active:bg-cream-100" href="#">
+          <span class="flex-1 text-lg leading-tight text-ink">Privacy Policy</span>
           <!-- Chevron -->
           <svg
             class="size-4 shrink-0 text-ink-muted"
@@ -186,10 +175,10 @@
   </section>
 
   <!-- Sign out: filled red button, with the Delete account link under it -->
-  <div class="relative mx-5 mt-8 pb-10">
+  <div class="flex flex-col gap-2 pt-2">
     <button
       type="button"
-      class="flex h-14 w-full items-center justify-center gap-2 rounded-full text-[17px] font-semibold bg-red-700 text-cream-50 shadow-lg shadow-red-700/25 active:bg-red-800"
+      class="flex w-full items-center justify-center gap-2 rounded-full bg-danger-700 px-5 py-5 text-lg leading-tight font-semibold text-cream-50 shadow-lg shadow-danger-700/25 active:bg-danger-800"
     >
       <svg
         class="size-5"
@@ -207,7 +196,7 @@
     </button>
 
     <!-- Delete account: plain red text, set apart from Sign out -->
-    <button type="button" class="mx-auto mt-4 block text-[15px] font-medium text-red-700">
+    <button type="button" class="min-h-11 self-center px-4 text-base font-medium text-danger-700">
       Delete account
     </button>
   </div>
