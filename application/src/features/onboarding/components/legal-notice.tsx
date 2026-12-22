@@ -34,7 +34,6 @@ const styles = StyleSheet.create({
   },
   link: {
     fontWeight: fontWeights.semibold,
-    textDecorationLine: "underline",
     color: palette.gold300,
   },
 });
