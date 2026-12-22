@@ -23,7 +23,6 @@ export const en = {
     },
     forgotPassword: {
       title: "Forgot password?",
-      subtitle: "We'll send you a link to set a new password.",
       email: {
         label: "Email",
         invalid: "Enter a valid email address.",
@@ -36,7 +35,7 @@ export const en = {
       },
       sent: {
         title: "Check your email",
-        message: "We sent a link to set a new password to",
+        backToSignIn: "Back to sign in",
       },
     },
   },

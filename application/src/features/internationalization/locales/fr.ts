@@ -25,7 +25,6 @@ export const fr: typeof en = {
     },
     forgotPassword: {
       title: "Mot de passe oublié ?",
-      subtitle: "On t'envoie un lien pour définir un nouveau mot de passe.",
       email: {
         label: "E-mail",
         invalid: "Saisis une adresse e-mail valide.",
@@ -38,7 +37,7 @@ export const fr: typeof en = {
       },
       sent: {
         title: "Vérifie ta boîte mail",
-        message: "On a envoyé un lien pour définir un nouveau mot de passe à",
+        backToSignIn: "Retour à la connexion",
       },
     },
   },

@@ -1,7 +1,8 @@
+import { router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
 import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
@@ -12,12 +13,17 @@ import { Button } from "@/shared/components/button";
 import { CreamLayout } from "@/shared/components/cream-layout";
 import { ErrorMessage } from "@/shared/components/error-message";
 import { FormTextInput } from "@/shared/components/form-text-input";
+import { EnvelopeIcon } from "@/shared/components/icons/envelope-icon";
+import { RoundBadge } from "@/shared/components/round-badge";
+import { ScreenTitles } from "@/shared/components/screen-titles";
 import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { fontSizes, fontWeights, fonts, lineHeights, palette, spacing } from "@/shared/theme";
+import { palette, spacing } from "@/shared/theme";
+
+const BADGE_ICON_SIZE = 34;
 
 type ForgotPasswordError = "network" | "tooManyRequests" | "other";
 
-type Status = { kind: "idle" } | { kind: "failed"; error: ForgotPasswordError } | { kind: "sent"; email: string };
+type Status = { kind: "idle" } | { kind: "failed"; error: ForgotPasswordError } | { kind: "sent" };
 
 function toForgotPasswordError(error: unknown): ForgotPasswordError {
   return mapApiError<ForgotPasswordError>(error, { network: "network", tooManyRequests: "tooManyRequests" }, "other");
@@ -32,23 +38,23 @@ function createForgotPasswordSchema(t: TFunction) {
 
 type ForgotPasswordForm = z.infer<ReturnType<typeof createForgotPasswordSchema>>;
 
-type SentProps = {
-  email: string;
-};
+// Not a plain "back": opened by a direct link, this screen may not have Sign in under it.
+function backToSignIn() {
+  router.dismissTo("/sign-in");
+}
 
-// The "Check your email" state: the address the reset link went to.
-function Sent({ email }: SentProps) {
+// The "Check your email" state, once the reset link is sent.
+function Sent() {
   const { t } = useTranslation();
 
   return (
-    <View style={styles.titles}>
-      <Text accessibilityRole="header" style={styles.title}>
-        {t("auth.forgotPassword.sent.title")}
-      </Text>
-      <Text style={styles.subtitle}>
-        {t("auth.forgotPassword.sent.message")} <Text style={styles.email}>{email}</Text>.
-      </Text>
-    </View>
+    <>
+      <RoundBadge variant="success">
+        <EnvelopeIcon size={BADGE_ICON_SIZE} color={palette.gold300} />
+      </RoundBadge>
+      <ScreenTitles align="center" title={t("auth.forgotPassword.sent.title")} />
+      <Button variant="forest" label={t("auth.forgotPassword.sent.backToSignIn")} onPress={backToSignIn} />
+    </>
   );
 }
 
@@ -64,7 +70,7 @@ export function ForgotPasswordScreen() {
     setStatus({ kind: "idle" });
     try {
       await sendForgottenPasswordEmail(values.email);
-      setStatus({ kind: "sent", email: values.email });
+      setStatus({ kind: "sent" });
     } catch (caught) {
       setStatus({ kind: "failed", error: toForgotPasswordError(caught) });
     }
@@ -73,15 +79,10 @@ export function ForgotPasswordScreen() {
   const header = <BackButton surface="light" />;
   const content =
     status.kind === "sent" ? (
-      <Sent email={status.email} />
+      <Sent />
     ) : (
       <>
-        <View style={styles.titles}>
-          <Text accessibilityRole="header" style={styles.title}>
-            {t("auth.forgotPassword.title")}
-          </Text>
-          <Text style={styles.subtitle}>{t("auth.forgotPassword.subtitle")}</Text>
-        </View>
+        <ScreenTitles align="center" title={t("auth.forgotPassword.title")} />
 
         <View style={styles.form}>
           <FormTextInput
@@ -111,26 +112,6 @@ export function ForgotPasswordScreen() {
 }
 
 const styles = StyleSheet.create({
-  titles: {
-    alignItems: "center",
-    gap: spacing.xs,
-  },
-  title: {
-    textAlign: "center",
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["4xl"],
-    lineHeight: lineHeights["4xl"],
-    color: palette.forest700,
-  },
-  subtitle: {
-    textAlign: "center",
-    fontSize: fontSizes.lg,
-    color: palette.inkMuted,
-  },
-  email: {
-    fontWeight: fontWeights.semibold,
-    color: palette.ink,
-  },
   form: {
     gap: spacing.lg,
   },
