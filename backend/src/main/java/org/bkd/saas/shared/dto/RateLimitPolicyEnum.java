@@ -9,6 +9,7 @@ import lombok.RequiredArgsConstructor;
 public enum RateLimitPolicyEnum {
   LOGIN_BY_IP(20, Duration.ofMinutes(15)),
   LOGIN_FAILURES_BY_EMAIL(5, Duration.ofMinutes(15)),
+  PASSWORD_CONFIRMATION_FAILURES_BY_USER(5, Duration.ofMinutes(15)),
   SEND_EMAIL_BY_IP(3, Duration.ofHours(1)),
   SEND_EMAIL_BY_RECIPIENT(3, Duration.ofHours(1)),
   SIGNUP_BY_IP(5, Duration.ofHours(1)),
