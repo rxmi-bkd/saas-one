@@ -1,59 +1,27 @@
 <app-ornament class="absolute -top-20 -right-24 size-64 opacity-30" />
 
-<!-- Header: logo, title on the cream background -->
-<header class="relative px-8 pt-[110px] text-center">
-  <app-logo class="mx-auto size-[72px]" surface="light" />
+<!-- Content: centered in the space under the status bar -->
+<div class="relative flex flex-1 flex-col justify-center gap-8 px-5 pt-[62px] pb-[58px]">
+  <!-- Header: logo, title on the cream background -->
+  <header class="flex flex-col items-center gap-6">
+    <app-logo class="size-[72px]" surface="light" />
+    <h1 class="text-center font-serif text-4xl text-forest-700">Welcome back</h1>
+  </header>
 
-  <h1 class="mt-6 font-serif text-[36px] leading-tight text-forest-700">Welcome back</h1>
-</header>
-
-<!-- Form card -->
-<form
-  class="relative mx-5 mt-10 mb-[50px] flex flex-col gap-5 rounded-[32px] bg-cream-50 p-6 shadow-xl shadow-forest-800/10 ring-1 ring-cream-200"
->
-  <app-text-field label="Email" type="email" placeholder="you@example.com" value="alex@example.com">
-    <!-- Envelope -->
-    <svg
-      leading
-      class="size-5 shrink-0"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.6"
-    >
-      <rect x="3" y="5" width="18" height="14" rx="3" />
-      <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
-    </svg>
-  </app-text-field>
-
-  <app-text-field label="Password" type="password" placeholder="Your password" value="correcthorse">
-    <!-- Padlock -->
-    <svg
-      leading
-      class="size-5 shrink-0"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.6"
-    >
-      <rect x="4.5" y="10.5" width="15" height="10" rx="2.5" />
-      <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke-linecap="round" />
-    </svg>
-    <!-- Show password -->
-    <button trailing type="button" class="shrink-0 text-ink-muted">
-      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-        <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
-        <circle cx="12" cy="12" r="3" />
-      </svg>
-    </button>
-  </app-text-field>
-
-  <a class="-mt-1 self-end text-[15px] font-medium text-gold-500" href="#">Forgot password?</a>
-
-  <button
-    type="submit"
-    class="h-14 rounded-full bg-forest-600 text-[17px] font-semibold text-cream-50 shadow-lg shadow-forest-700/25 active:bg-forest-700"
+  <!-- Form card -->
+  <form
+    class="flex flex-col gap-5 rounded-[32px] border border-cream-200 bg-cream-50 p-6 shadow-xl shadow-forest-800/10"
   >
-    Sign in
-  </button>
-</form>
+    <app-text-field label="Email" type="email" value="alex@example.com" />
+    <app-text-field label="Password" type="password" value="correcthorse" />
+
+    <a class="self-end text-base font-medium text-gold-500" href="#">Forgot password?</a>
+
+    <button
+      type="submit"
+      class="rounded-full bg-forest-600 py-5 text-center text-lg leading-tight font-semibold text-cream-50 shadow-lg shadow-forest-700/25 active:bg-forest-700"
+    >
+      Sign in
+    </button>
+  </form>
+</div>

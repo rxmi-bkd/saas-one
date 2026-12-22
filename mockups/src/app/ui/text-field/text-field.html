@@ -1,22 +1,24 @@
-<label class="flex flex-col gap-2">
+<label class="flex flex-col gap-1">
   <span
-    class="pl-1 text-sm font-medium"
+    class="pl-2 text-sm font-medium"
     [class.text-ink]="surface() === 'light'"
-    [class.text-cream-50]="surface() === 'dark'"
+    [class.text-cream-50/85]="surface() === 'dark'"
   >
     {{ label() }}
   </span>
-  <!-- Input box: cream fill, green ring on focus -->
+  <!-- Input box: white with a cream border on cream pages, plain cream on deep green ones -->
   <span
-    class="flex h-14 items-center gap-3 rounded-2xl bg-cream-100 px-4 text-ink-muted ring-1 ring-cream-300 transition focus-within:bg-cream-50 focus-within:ring-2 focus-within:ring-forest-500"
+    class="flex items-center rounded-2xl border-2 px-5 py-4"
+    [class.border-cream-200]="surface() === 'light'"
+    [class.bg-white]="surface() === 'light'"
+    [class.border-transparent]="surface() === 'dark'"
+    [class.bg-cream-100]="surface() === 'dark'"
   >
-    <ng-content select="[leading]" />
     <input
-      class="min-w-0 flex-1 bg-transparent text-[17px] text-ink outline-none placeholder:text-ink-muted/70"
+      class="min-w-0 flex-1 bg-transparent text-lg leading-tight text-ink outline-none placeholder:text-ink-muted"
       [type]="type()"
       [placeholder]="placeholder()"
       [value]="value()"
     />
-    <ng-content select="[trailing]" />
   </span>
 </label>
