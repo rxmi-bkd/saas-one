@@ -134,7 +134,25 @@ export const en = {
   },
   profile: {
     title: "Profile",
+    language: {
+      title: "Language",
+      appLanguage: "App language",
+    },
+    security: {
+      title: "Security",
+      changePassword: "Change password",
+    },
+    support: {
+      title: "Support",
+      contact: "Contact support",
+    },
+    legal: {
+      title: "Legal",
+      terms: "Terms of Service",
+      privacy: "Privacy Policy",
+    },
     signOut: "Sign out",
+    deleteAccount: "Delete account",
   },
   language: {
     title: "Language",
