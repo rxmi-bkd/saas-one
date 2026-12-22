@@ -135,6 +135,14 @@ public class UserService {
     userRepository.save(user);
   }
 
+  @Transactional
+  public void deleteUser(UUID userId, String password) {
+    AppUserEntity user = userRepository.findById(userId).orElseThrow(() -> new UserNotFoundException(userId));
+    checkPasswordWithLimitOrThrow(user, password);
+    userRepository.delete(user);
+    userEventPublisher.publishUserDeletedEvent(userId);
+  }
+
   private void checkPasswordWithLimitOrThrow(AppUserEntity user, String password) {
     String key = user.getId().toString();
     rateLimitService.checkAvailableOrThrow(RateLimitPolicyEnum.PASSWORD_CONFIRMATION_FAILURES_BY_USER, key);

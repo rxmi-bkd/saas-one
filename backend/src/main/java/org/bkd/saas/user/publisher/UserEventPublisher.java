@@ -3,6 +3,7 @@ package org.bkd.saas.user.publisher;
 import java.util.UUID;
 import lombok.RequiredArgsConstructor;
 import org.bkd.saas.user.event.UserCreatedEvent;
+import org.bkd.saas.user.event.UserDeletedEvent;
 import org.bkd.saas.user.event.UserPasswordUpdatedEvent;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Component;
@@ -25,6 +26,11 @@ public class UserEventPublisher {
 
   public void publishUserPasswordUpdatedEvent(UUID userId, String currentSessionId) {
     UserPasswordUpdatedEvent event = new UserPasswordUpdatedEvent(userId, currentSessionId);
+    eventPublisher.publishEvent(event);
+  }
+
+  public void publishUserDeletedEvent(UUID userId) {
+    UserDeletedEvent event = new UserDeletedEvent(userId);
     eventPublisher.publishEvent(event);
   }
 }

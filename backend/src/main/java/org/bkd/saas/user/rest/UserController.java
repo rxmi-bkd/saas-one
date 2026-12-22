@@ -8,6 +8,7 @@ import java.util.UUID;
 import lombok.RequiredArgsConstructor;
 import org.bkd.saas.user.dto.UserDto;
 import org.bkd.saas.user.rest.request.CreateUserRequest;
+import org.bkd.saas.user.rest.request.DeleteUserRequest;
 import org.bkd.saas.user.rest.request.UpdateUserPasswordRequest;
 import org.bkd.saas.user.service.UserService;
 import org.springframework.http.HttpStatus;
@@ -47,6 +48,13 @@ public class UserController {
   public ResponseEntity<Void> updateUserPasswordMobile(@AuthenticationPrincipal UUID userId,
                                                        @Valid @RequestBody UpdateUserPasswordRequest request) {
     userService.updateUserPassword(userId, request.oldPassword(), request.newPassword(), NO_CURRENT_SESSION);
+    return ResponseEntity.noContent().build();
+  }
+
+  @DeleteMapping(MOBILE_ME_ENDPOINT)
+  public ResponseEntity<Void> deleteUserMobile(@AuthenticationPrincipal UUID userId,
+                                               @Valid @RequestBody DeleteUserRequest request) {
+    userService.deleteUser(userId, request.password());
     return ResponseEntity.noContent().build();
   }
 
