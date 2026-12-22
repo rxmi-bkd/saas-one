@@ -113,6 +113,9 @@ export const en = {
     onboardingSignUp: {
       title: "Create your account",
       submit: "Create account",
+      // The tags mark the links: keep them around the name of each document.
+      legalNotice:
+        "By creating an account, you agree to the <terms>Terms of Service</terms>. Read our <privacy>Privacy Policy</privacy> to see how we use your data.",
       firstName: { label: "First name", required: "Enter your first name" },
       email: { label: "Email", invalid: "Enter a valid email" },
       password: { label: "Password", tooShort: "Use at least 8 characters" },
