@@ -2,7 +2,7 @@ import { Link } from "expo-router";
 import type { TFunction } from "i18next";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
 import { useAuthStore } from "@/features/auth/auth-store";
@@ -13,8 +13,9 @@ import { CreamLayout } from "@/shared/components/cream-layout";
 import { ErrorMessage } from "@/shared/components/error-message";
 import { FormTextInput } from "@/shared/components/form-text-input";
 import { Logo } from "@/shared/components/logo";
+import { ScreenTitles } from "@/shared/components/screen-titles";
 import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { fontSizes, fontWeights, fonts, lineHeights, palette, radii, spacing, withOpacity } from "@/shared/theme";
+import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/shared/theme";
 
 const LOGO_SIZE = 72;
 
@@ -40,9 +41,7 @@ function Header() {
   return (
     <View style={styles.header}>
       <Logo size={LOGO_SIZE} surface="light" />
-      <Text accessibilityRole="header" style={styles.title}>
-        {t("auth.signIn.title")}
-      </Text>
+      <ScreenTitles align="center" title={t("auth.signIn.title")} />
     </View>
   );
 }
@@ -111,15 +110,7 @@ export function SignInScreen() {
 const styles = StyleSheet.create({
   header: {
     alignItems: "center",
-    gap: spacing.xs,
-  },
-  title: {
-    marginTop: spacing.md,
-    textAlign: "center",
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["4xl"],
-    lineHeight: lineHeights["4xl"],
-    color: palette.forest700,
+    gap: spacing.xl,
   },
   card: {
     gap: spacing.lg,
