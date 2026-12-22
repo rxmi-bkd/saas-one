@@ -132,8 +132,7 @@ export const fr: typeof en = {
     profile: "Profil",
   },
   profile: {
-    title: "Écran de profil",
-    email: "E-mail : {{email}}",
+    title: "Profil",
     signOut: "Se déconnecter",
   },
 };

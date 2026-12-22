@@ -127,8 +127,7 @@ export const en = {
     profile: "Profile",
   },
   profile: {
-    title: "Profile Screen",
-    email: "E-mail: {{email}}",
+    title: "Profile",
     signOut: "Sign out",
   },
 };
