@@ -19,6 +19,14 @@ import { ROUTE_PATHS } from './core/constant/route.constant';
 
 export const routes: Routes = [
   {
+    path: ROUTE_PATHS.terms,
+    loadComponent: () => import('./pages/terms/terms').then((module) => module.Terms),
+  },
+  {
+    path: ROUTE_PATHS.privacy,
+    loadComponent: () => import('./pages/privacy/privacy').then((module) => module.Privacy),
+  },
+  {
     path: '',
     component: Main,
     children: [
