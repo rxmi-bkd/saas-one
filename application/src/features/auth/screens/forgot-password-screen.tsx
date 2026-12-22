@@ -88,7 +88,6 @@ export function ForgotPasswordScreen() {
             name="email"
             surface="light"
             label={t("auth.forgotPassword.email.label")}
-            placeholder={t("auth.forgotPassword.email.placeholder")}
             autoCapitalize="none"
             autoComplete="email"
             keyboardType="email-address"

@@ -55,7 +55,6 @@ export function OnboardingSignUpScreen() {
           name="firstName"
           surface="dark"
           label={t("onboarding.onboardingSignUp.firstName.label")}
-          placeholder={t("onboarding.onboardingSignUp.firstName.placeholder")}
           autoCapitalize="words"
           autoComplete="given-name"
           textContentType="givenName"
@@ -65,7 +64,6 @@ export function OnboardingSignUpScreen() {
           name="email"
           surface="dark"
           label={t("onboarding.onboardingSignUp.email.label")}
-          placeholder={t("onboarding.onboardingSignUp.email.placeholder")}
           autoCapitalize="none"
           autoComplete="email"
           keyboardType="email-address"
@@ -76,7 +74,6 @@ export function OnboardingSignUpScreen() {
           name="password"
           surface="dark"
           label={t("onboarding.onboardingSignUp.password.label")}
-          placeholder={t("onboarding.onboardingSignUp.password.placeholder")}
           autoCapitalize="none"
           autoComplete="new-password"
           secureTextEntry

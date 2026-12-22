@@ -74,7 +74,6 @@ export function SignInScreen() {
           name="email"
           surface="light"
           label={t("auth.signIn.email.label")}
-          placeholder={t("auth.signIn.email.placeholder")}
           autoCapitalize="none"
           autoComplete="email"
           keyboardType="email-address"
@@ -85,7 +84,6 @@ export function SignInScreen() {
           name="password"
           surface="light"
           label={t("auth.signIn.password.label")}
-          placeholder={t("auth.signIn.password.placeholder")}
           autoCapitalize="none"
           autoComplete="current-password"
           secureTextEntry
