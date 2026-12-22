@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Pressable, type PressableProps, StyleSheet, Text } from "react-native";
 
 import { fontSizes, fontWeights, gradients, palette, radii, spacing, withOpacity } from "@/shared/theme";
@@ -6,15 +7,29 @@ type ButtonProps = Omit<PressableProps, "children" | "style"> & {
   label: string;
   // "gold" is for the deep green pages, "forest" for the cream ones.
   variant: "gold" | "forest";
+  // Drawn before the label.
+  icon?: ReactNode;
 };
 
-export function Button({ label, variant, disabled, ...props }: ButtonProps) {
+export function Button({ label, variant, icon, disabled, ...props }: ButtonProps) {
   const variantStyles = variants[variant];
-  const buttonStyle = [styles.button, variantStyles.button, disabled && variantStyles.buttonDisabled];
-  const labelStyle = [styles.label, variantStyles.label, disabled && variantStyles.labelDisabled];
+  const hasIcon = icon !== undefined;
+  const buttonStyle = [
+    styles.button,
+    hasIcon && styles.buttonWithIcon,
+    variantStyles.button,
+    disabled && variantStyles.buttonDisabled,
+  ];
+  const labelStyle = [
+    styles.label,
+    hasIcon && styles.labelWithIcon,
+    variantStyles.label,
+    disabled && variantStyles.labelDisabled,
+  ];
 
   return (
     <Pressable accessibilityRole="button" disabled={disabled} style={buttonStyle} {...props}>
+      {icon}
       <Text style={labelStyle}>{label}</Text>
     </Pressable>
   );
@@ -26,8 +41,17 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  buttonWithIcon: {
+    flexDirection: "row",
+    gap: spacing.xs,
+    paddingHorizontal: spacing.lg,
+  },
   label: {
     fontSize: fontSizes.lg,
+  },
+  // Lets a long label wrap beside the icon instead of overflowing.
+  labelWithIcon: {
+    flexShrink: 1,
   },
 });
 
