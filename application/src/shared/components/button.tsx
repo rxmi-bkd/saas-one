@@ -5,8 +5,8 @@ import { fontSizes, fontWeights, gradients, palette, radii, spacing, withOpacity
 
 type ButtonProps = Omit<PressableProps, "children" | "style"> & {
   label: string;
-  // "gold" is for the deep green pages, "forest" for the cream ones.
-  variant: "gold" | "forest";
+  // "gold" is for the deep green pages, "forest" for the cream ones, "danger" for actions that stand apart, like signing out.
+  variant: "gold" | "forest" | "danger";
   // Drawn before the label.
   icon?: ReactNode;
 };
@@ -80,6 +80,22 @@ const variants = {
     },
     buttonDisabled: {
       backgroundColor: withOpacity(palette.forest600, 0.4),
+      boxShadow: "none",
+    },
+    label: {
+      fontWeight: fontWeights.semibold,
+      color: palette.cream50,
+    },
+    labelDisabled: {},
+  }),
+  danger: StyleSheet.create({
+    button: {
+      borderRadius: radii.full,
+      backgroundColor: palette.danger700,
+      boxShadow: `0 10px 15px -3px ${withOpacity(palette.danger700, 0.25)}`,
+    },
+    buttonDisabled: {
+      backgroundColor: withOpacity(palette.danger700, 0.4),
       boxShadow: "none",
     },
     label: {
