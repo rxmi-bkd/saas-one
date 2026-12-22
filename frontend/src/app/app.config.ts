@@ -10,7 +10,7 @@ import {
   provideBrowserGlobalErrorListeners,
 } from '@angular/core';
 
-import { provideRouter } from '@angular/router';
+import { InMemoryScrollingOptions, provideRouter, withInMemoryScrolling } from '@angular/router';
 
 import { provideTransloco } from '@jsverse/transloco';
 
@@ -22,10 +22,13 @@ import { TranslocoHttpLoader } from './core/service/transloco-loader';
 
 registerLocaleData(localeFr);
 
+// Opens each page at its top: following a link at the end of a long page must not land in the middle of the next one.
+const scrollingOptions: InMemoryScrollingOptions = { scrollPositionRestoration: 'enabled' };
+
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideRouter(routes),
+    provideRouter(routes, withInMemoryScrolling(scrollingOptions)),
     provideHttpClient(
       withXsrfConfiguration({
         cookieName: 'XSRF-TOKEN',
