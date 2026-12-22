@@ -2,7 +2,6 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, Text } from "react-native";
 
-import { signUp } from "@/features/auth/auth-api";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
@@ -23,11 +22,10 @@ export function CommitmentScreen() {
   const email = useOnboardingStore((state) => state.email);
   const password = useOnboardingStore((state) => state.password);
   const setPassword = useOnboardingStore((state) => state.setPassword);
-  const signIn = useAuthStore((state) => state.signIn);
+  const signUp = useAuthStore((state) => state.signUp);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<CommitmentError | null>(null);
-  const [isSignedUp, setIsSignedUp] = useState(false);
 
   if (dailyGoal === null) return null;
 
@@ -36,11 +34,7 @@ export function CommitmentScreen() {
     setError(null);
 
     try {
-      if (!isSignedUp) {
-        await signUp(email, password);
-        setIsSignedUp(true);
-      }
-      await signIn(email, password);
+      await signUp(email, password);
       setPassword("");
     } catch (caught) {
       setError(toCommitmentError(caught));
