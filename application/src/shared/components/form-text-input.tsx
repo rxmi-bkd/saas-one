@@ -8,11 +8,20 @@ type FormTextInputProps<TForm extends FieldValues> = Omit<
 > & {
   control: Control<TForm>;
   name: FieldPathByValue<TForm, string>;
+  // Another field to validate again when this one changes, because its rule depends on this one.
+  revalidates?: FieldPathByValue<TForm, string>;
 };
 
 // A TextInput bound to a form field. Its error only shows once the field has been touched.
-export function FormTextInput<TForm extends FieldValues>({ control, name, ...props }: FormTextInputProps<TForm>) {
-  const { field, fieldState } = useController({ control, name });
+export function FormTextInput<TForm extends FieldValues>({
+  control,
+  name,
+  revalidates,
+  ...props
+}: FormTextInputProps<TForm>) {
+  const rules = { deps: revalidates };
+  const controllerOptions = { control, name, rules };
+  const { field, fieldState } = useController(controllerOptions);
   const error = fieldState.isTouched ? fieldState.error?.message : undefined;
 
   return <TextInput {...props} value={field.value} onChangeText={field.onChange} onBlur={field.onBlur} error={error} />;

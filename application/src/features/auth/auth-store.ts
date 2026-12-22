@@ -1,7 +1,7 @@
 import { create } from "zustand";
 
 import type { User } from "@/features/users/models/user";
-import { fetchCurrentUser } from "@/features/users/users-api";
+import { deleteCurrentUser, fetchCurrentUser } from "@/features/users/users-api";
 import { setUnauthorizedHandler } from "@/shared/api/backend";
 import { classifyApiError } from "@/shared/api/errors/classify-api-error";
 import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/shared/storage/token-storage";
@@ -18,6 +18,8 @@ type AuthState = {
   /** Creates the account, then signs the User in. Calling it again after a failed Sign In does not sign up twice. */
   signUp: (email: string, password: string) => Promise<void>;
   signOut: () => Promise<void>;
+  /** Permanently deletes the User's account, then signs them out. */
+  deleteAccount: (password: string) => Promise<void>;
 };
 
 export const useAuthStore = create<AuthState>()((set, get) => {
@@ -80,6 +82,18 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     await signIn(email, password);
   }
 
+  async function deleteAccount(password: string) {
+    try {
+      await deleteCurrentUser(password);
+    } catch (error) {
+      // The User is already gone: an earlier request deleted them, but its response was lost.
+      if (classifyApiError(error) !== "notFound") throw error;
+    }
+    // The email is free again, so signing up with it must create a new account.
+    signedUpEmail = null;
+    await signOut();
+  }
+
   // An Access Token rejected on any later request ends the Session. While no User is signed in, a 401 is only a failed Sign In.
   setUnauthorizedHandler(() => {
     if (get().isAuthenticated) void signOut();
@@ -92,6 +106,7 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     signIn,
     signUp,
     signOut,
+    deleteAccount,
   };
 
   return initialState;

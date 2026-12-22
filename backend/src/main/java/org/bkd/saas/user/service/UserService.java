@@ -3,6 +3,8 @@ package org.bkd.saas.user.service;
 import java.util.Optional;
 import java.util.UUID;
 import lombok.RequiredArgsConstructor;
+import org.bkd.saas.shared.dto.RateLimitPolicyEnum;
+import org.bkd.saas.shared.service.RateLimitService;
 import org.bkd.saas.user.db.AppUserEntity;
 import org.bkd.saas.user.db.UserRepository;
 import org.bkd.saas.user.dto.RoleEnum;
@@ -27,6 +29,7 @@ public class UserService {
   private final PasswordEncoder passwordEncoder;
   private final UserMapper userMapper;
   private final UserEventPublisher userEventPublisher;
+  private final RateLimitService rateLimitService;
 
   @Transactional
   public UserDto createUser(String email, String password, boolean publishUserCreatedEvent) {
@@ -119,13 +122,7 @@ public class UserService {
   @Transactional
   public void updateUserPassword(UUID userId, String oldPassword, String newPassword, String currentSessionId) {
     AppUserEntity user = userRepository.findById(userId).orElseThrow(() -> new UserNotFoundException(userId));
-
-    boolean isOldPasswordCorrect = passwordEncoder.matches(oldPassword, user.getPassword());
-
-    if (!isOldPasswordCorrect) {
-      throw new PasswordMismatchException();
-    }
-
+    checkPasswordWithLimitOrThrow(user, oldPassword);
     setPassword(user, newPassword);
     userRepository.save(user);
     userEventPublisher.publishUserPasswordUpdatedEvent(userId, currentSessionId);
@@ -136,5 +133,24 @@ public class UserService {
     AppUserEntity user = userRepository.findById(userId).orElseThrow(() -> new UserNotFoundException(userId));
     user.setRole(role);
     userRepository.save(user);
+  }
+
+  @Transactional
+  public void deleteUser(UUID userId, String password) {
+    AppUserEntity user = userRepository.findById(userId).orElseThrow(() -> new UserNotFoundException(userId));
+    checkPasswordWithLimitOrThrow(user, password);
+    userRepository.delete(user);
+    userEventPublisher.publishUserDeletedEvent(userId);
+  }
+
+  private void checkPasswordWithLimitOrThrow(AppUserEntity user, String password) {
+    String key = user.getId().toString();
+    rateLimitService.checkAvailableOrThrow(RateLimitPolicyEnum.PASSWORD_CONFIRMATION_FAILURES_BY_USER, key);
+    boolean isPasswordCorrect = passwordEncoder.matches(password, user.getPassword());
+
+    if (!isPasswordCorrect) {
+      rateLimitService.consume(RateLimitPolicyEnum.PASSWORD_CONFIRMATION_FAILURES_BY_USER, key);
+      throw new PasswordMismatchException();
+    }
   }
 }

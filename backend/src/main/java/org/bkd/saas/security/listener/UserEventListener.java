@@ -3,6 +3,7 @@ package org.bkd.saas.security.listener;
 import lombok.RequiredArgsConstructor;
 import org.bkd.saas.security.service.SessionService;
 import org.bkd.saas.user.event.UserCreatedEvent;
+import org.bkd.saas.user.event.UserDeletedEvent;
 import org.bkd.saas.user.event.UserPasswordUpdatedEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;
@@ -25,5 +26,10 @@ public class UserEventListener {
     else {
       sessionService.deleteOtherSessions(event.userId(), event.currentSessionId());
     }
+  }
+
+  @EventListener
+  public void onUserDeletedEvent(UserDeletedEvent event) {
+    sessionService.deleteAllSessions(event.userId());
   }
 }

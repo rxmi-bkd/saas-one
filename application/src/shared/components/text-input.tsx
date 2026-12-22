@@ -25,7 +25,11 @@ export function TextInput({ label, error, surface, style, ...props }: TextInputP
     <View style={styles.field}>
       <Text style={labelStyle}>{label}</Text>
       <NativeTextInput selectionColor={palette.gold500} accessibilityLabel={label} {...props} style={inputStyle} />
-      {error ? <Text style={errorStyle}>{error}</Text> : null}
+      {error ? (
+        <Text accessibilityRole="alert" style={errorStyle}>
+          {error}
+        </Text>
+      ) : null}
     </View>
   );
 }

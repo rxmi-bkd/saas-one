@@ -1,4 +1,4 @@
-<app-onboarding-page title="What time would you like your daily reminder?">
+<app-onboarding-page title="What time would you like your daily reminder?" [actionDisabled]="true">
   <!-- Moments: one row each, with an icon and the time; none picked -->
   <ul class="flex flex-col gap-3">
     @for (moment of moments; track moment.time) {
@@ -41,5 +41,5 @@
     }
   </ul>
 
-  <a class="mt-6 self-center text-[15px] font-semibold text-gold-300" href="#">Don't remind me</a>
+  <a class="mt-7 self-center text-base font-semibold text-gold-300" href="#">Don't remind me</a>
 </app-onboarding-page>

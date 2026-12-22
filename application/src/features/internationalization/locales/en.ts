@@ -1,3 +1,10 @@
+// Shared by the screens that ask for the User's password: change password and delete account.
+const passwordErrors = {
+  tooManyRequests: "Too many attempts. Try again in a little while.",
+  network: "Can't reach the server. Check your connection.",
+  other: "Something went wrong. Try again.",
+};
+
 export const en = {
   common: {
     back: "Back",
@@ -23,7 +30,6 @@ export const en = {
     },
     forgotPassword: {
       title: "Forgot password?",
-      subtitle: "We'll send you a link to set a new password.",
       email: {
         label: "Email",
         invalid: "Enter a valid email address.",
@@ -36,7 +42,7 @@ export const en = {
       },
       sent: {
         title: "Check your email",
-        message: "We sent a link to set a new password to",
+        backToSignIn: "Back to sign in",
       },
     },
   },
@@ -128,6 +134,68 @@ export const en = {
   },
   profile: {
     title: "Profile",
+    language: {
+      title: "Language",
+      appLanguage: "App language",
+    },
+    security: {
+      title: "Security",
+      changePassword: "Change password",
+    },
+    support: {
+      title: "Support",
+      contact: "Contact support",
+    },
+    legal: {
+      title: "Legal",
+      terms: "Terms of Service",
+      privacy: "Privacy Policy",
+    },
     signOut: "Sign out",
+    deleteAccount: "Delete account",
+  },
+  language: {
+    title: "Language",
+  },
+  changePassword: {
+    title: "Change password",
+    currentPassword: {
+      label: "Current password",
+      required: "Enter your current password.",
+    },
+    newPassword: {
+      label: "New password",
+      placeholder: "At least 8 characters",
+      blank: "Use more than just spaces.",
+      tooShort: "Use at least 8 characters.",
+      tooLong: "Use at most 64 characters.",
+      tooManyBytes: "Too long: accents and emoji take more space. Use fewer of them or a shorter password.",
+    },
+    confirmation: {
+      label: "Confirm new password",
+      mismatch: "The two passwords don't match.",
+    },
+    submit: "Update password",
+    errors: {
+      wrongPassword: "Your current password is incorrect.",
+      ...passwordErrors,
+    },
+    updated: {
+      title: "Password updated",
+      backToProfile: "Back to profile",
+    },
+  },
+  deleteAccount: {
+    title: "Delete account?",
+    password: {
+      label: "Confirm with your password",
+      required: "Enter your password.",
+    },
+    submit: "Delete my account",
+    cancel: "Cancel",
+    errors: {
+      wrongPassword: "Incorrect password. Your account was not deleted.",
+      ...passwordErrors,
+    },
   },
 };

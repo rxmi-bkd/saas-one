@@ -11,13 +11,15 @@ type CreamLayoutProps = {
   children: ReactNode;
   // Pinned above the scrollable content, top left (e.g. a back button).
   header?: ReactNode;
+  // Where the content rests when it is shorter than the screen.
+  align?: "center" | "top";
 };
 
-// The layout of the cream pages: a corner ornament, an optional header and centered, scrollable content.
-export function CreamLayout({ children, header }: CreamLayoutProps) {
+// The layout of the cream pages: a corner ornament, an optional header and scrollable content.
+export function CreamLayout({ children, header, align = "center" }: CreamLayoutProps) {
   const insets = useSafeAreaInsets();
   const containerStyle = [styles.container, { paddingTop: insets.top }];
-  const contentStyle = [styles.content, { paddingBottom: insets.bottom + spacing.xl }];
+  const contentStyle = [styles.content, alignStyles[align], { paddingBottom: insets.bottom + spacing.xl }];
 
   return (
     <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} style={containerStyle}>
@@ -47,8 +49,16 @@ const styles = StyleSheet.create({
   },
   content: {
     flexGrow: 1,
-    justifyContent: "center",
     paddingHorizontal: spacing.lg,
     gap: spacing["2xl"],
+  },
+});
+
+const alignStyles = StyleSheet.create({
+  center: {
+    justifyContent: "center",
+  },
+  top: {
+    paddingTop: spacing.xl,
   },
 });

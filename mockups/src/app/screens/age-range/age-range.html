@@ -1,4 +1,4 @@
-<app-onboarding-page title="What's your age range?">
+<app-onboarding-page title="What's your age range?" [actionDisabled]="true">
   <!-- Age ranges: one row each; none picked -->
   <ul class="flex flex-col gap-3">
     @for (range of ageRanges; track range) {

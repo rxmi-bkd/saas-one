@@ -1,5 +1,12 @@
 import type { en } from "./en";
 
+// Shared by the screens that ask for the User's password: change password and delete account.
+const passwordErrors = {
+  tooManyRequests: "Trop de tentatives. Réessaie dans un moment.",
+  network: "Impossible de joindre le serveur. Vérifie ta connexion.",
+  other: "Une erreur s'est produite. Réessaie.",
+};
+
 export const fr: typeof en = {
   common: {
     back: "Retour",
@@ -25,7 +32,6 @@ export const fr: typeof en = {
     },
     forgotPassword: {
       title: "Mot de passe oublié ?",
-      subtitle: "On t'envoie un lien pour définir un nouveau mot de passe.",
       email: {
         label: "E-mail",
         invalid: "Saisis une adresse e-mail valide.",
@@ -38,7 +44,7 @@ export const fr: typeof en = {
       },
       sent: {
         title: "Vérifie ta boîte mail",
-        message: "On a envoyé un lien pour définir un nouveau mot de passe à",
+        backToSignIn: "Retour à la connexion",
       },
     },
   },
@@ -133,6 +139,68 @@ export const fr: typeof en = {
   },
   profile: {
     title: "Profil",
+    language: {
+      title: "Langue",
+      appLanguage: "Langue de l'app",
+    },
+    security: {
+      title: "Sécurité",
+      changePassword: "Changer le mot de passe",
+    },
+    support: {
+      title: "Assistance",
+      contact: "Contacter l'assistance",
+    },
+    legal: {
+      title: "Mentions légales",
+      terms: "Conditions d'utilisation",
+      privacy: "Politique de confidentialité",
+    },
     signOut: "Se déconnecter",
+    deleteAccount: "Supprimer le compte",
+  },
+  language: {
+    title: "Langue",
+  },
+  changePassword: {
+    title: "Changer le mot de passe",
+    currentPassword: {
+      label: "Mot de passe actuel",
+      required: "Saisis ton mot de passe actuel.",
+    },
+    newPassword: {
+      label: "Nouveau mot de passe",
+      placeholder: "Au moins 8 caractères",
+      blank: "N'utilise pas que des espaces.",
+      tooShort: "Utilise au moins 8 caractères.",
+      tooLong: "Utilise au maximum 64 caractères.",
+      tooManyBytes: "Trop long : les accents et les emojis prennent plus de place. Mets-en moins ou raccourcis-le.",
+    },
+    confirmation: {
+      label: "Confirme le nouveau mot de passe",
+      mismatch: "Les deux mots de passe sont différents.",
+    },
+    submit: "Mettre à jour",
+    errors: {
+      wrongPassword: "Ton mot de passe actuel est incorrect.",
+      ...passwordErrors,
+    },
+    updated: {
+      title: "Mot de passe mis à jour",
+      backToProfile: "Retour au profil",
+    },
+  },
+  deleteAccount: {
+    title: "Supprimer le compte ?",
+    password: {
+      label: "Confirme avec ton mot de passe",
+      required: "Saisis ton mot de passe.",
+    },
+    submit: "Supprimer mon compte",
+    cancel: "Annuler",
+    errors: {
+      wrongPassword: "Mot de passe incorrect. Ton compte n'a pas été supprimé.",
+      ...passwordErrors,
+    },
   },
 };

@@ -8,7 +8,7 @@ import { TextField } from '../../ui/text-field/text-field';
   imports: [Logo, Ornament, TextField],
   selector: 'app-sign-in',
   host: {
-    class: 'relative block min-h-full overflow-hidden bg-gradient-to-b from-cream-50 to-cream-100',
+    class: 'relative flex min-h-full flex-col overflow-hidden bg-cream-100',
   },
   templateUrl: './sign-in.html',
 })

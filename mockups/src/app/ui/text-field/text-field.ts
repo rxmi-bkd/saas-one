@@ -1,6 +1,6 @@
 import { Component, input } from '@angular/core';
 
-/** Labeled text input with an optional leading icon (`[leading]`) and trailing action (`[trailing]`). */
+/** Labeled text input. */
 @Component({
   selector: 'app-text-field',
   host: {

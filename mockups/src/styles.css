@@ -2,7 +2,7 @@
 
 @import 'tailwindcss';
 
-/* Palette: warm cream backgrounds, deep green for primary actions, soft gold accents */
+/* Palette: warm cream backgrounds, deep green for primary actions, soft gold accents, red for danger */
 @theme {
   --color-cream-50: #fdfaf4;
   --color-cream-100: #f8f1e5;
@@ -20,6 +20,9 @@
   --color-gold-600: #a07d3a;
   --color-ink: #2d3a31;
   --color-ink-muted: #8a7f6c;
+  --color-danger-600: #dc2626;
+  --color-danger-700: #b91c1c;
+  --color-danger-800: #991b1b;
 
   --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
 

@@ -1,15 +1,10 @@
 <app-onboarding-page [title]="dailyMinutes + ' minutes a day adds up'">
   <!-- Totals: one row per period in one cream card -->
-  <ul
-    class="divide-y divide-cream-200 rounded-3xl bg-cream-50 outline-2 outline-offset-[3px] outline-gold-300/70 shadow-[0_10px_24px_rgb(0_0_0/0.35)] px-5"
-  >
+  <ul class="divide-y divide-cream-200 rounded-3xl border-4 border-gold-300/70 bg-cream-50 p-5">
     @for (total of totals; track total.period) {
-      <li class="flex items-center py-4">
-        <span class="flex-1 text-[16px] text-ink-muted">{{ total.period }}</span>
-        <span class="flex flex-col items-end">
-          <span class="font-serif text-[22px] leading-tight text-forest-700">{{ total.time }}</span>
-          <span class="text-[14px] text-gold-600">{{ total.steps }}</span>
-        </span>
+      <li class="flex items-center gap-4 py-4">
+        <span class="flex-1 text-base text-ink-muted">{{ total.period }}</span>
+        <span class="text-base font-semibold text-forest-800">{{ total.time }}</span>
       </li>
     }
   </ul>

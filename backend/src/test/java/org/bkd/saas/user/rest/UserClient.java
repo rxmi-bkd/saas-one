@@ -3,14 +3,17 @@ package org.bkd.saas.user.rest;
 import static org.bkd.saas.user.rest.Routes.CREATE_USER_ENDPOINT;
 import static org.bkd.saas.user.rest.Routes.ME_ENDPOINT;
 import static org.bkd.saas.user.rest.Routes.MOBILE_ME_ENDPOINT;
+import static org.bkd.saas.user.rest.Routes.MOBILE_UPDATE_USER_PASSWORD_ENDPOINT;
 import static org.bkd.saas.user.rest.Routes.UPDATE_USER_PASSWORD_ENDPOINT;
 
 import lombok.RequiredArgsConstructor;
 import org.bkd.saas.shared.dto.ErrorDto;
 import org.bkd.saas.user.dto.UserDto;
 import org.bkd.saas.user.rest.request.CreateUserRequest;
+import org.bkd.saas.user.rest.request.DeleteUserRequest;
 import org.bkd.saas.user.rest.request.UpdateUserPasswordRequest;
 import org.springframework.http.HttpHeaders;
+import org.springframework.http.HttpMethod;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.client.RestClient;
@@ -100,6 +103,46 @@ public class UserClient {
   public ResponseEntity<ErrorDto> updateUserPasswordKo(UpdateUserPasswordRequest request) {
     return restClient.put()
                      .uri(UPDATE_USER_PASSWORD_ENDPOINT)
+                     .contentType(MediaType.APPLICATION_JSON)
+                     .body(request)
+                     .retrieve()
+                     .toEntity(ErrorDto.class);
+  }
+
+  public ResponseEntity<Void> updateUserPasswordMobileOk(String accessToken, UpdateUserPasswordRequest request) {
+    return restClient.put()
+                     .uri(MOBILE_UPDATE_USER_PASSWORD_ENDPOINT)
+                     .headers(h -> h.setBearerAuth(accessToken))
+                     .contentType(MediaType.APPLICATION_JSON)
+                     .body(request)
+                     .retrieve()
+                     .toBodilessEntity();
+  }
+
+  public ResponseEntity<ErrorDto> updateUserPasswordMobileKo(String accessToken, UpdateUserPasswordRequest request) {
+    return restClient.put()
+                     .uri(MOBILE_UPDATE_USER_PASSWORD_ENDPOINT)
+                     .headers(h -> h.setBearerAuth(accessToken))
+                     .contentType(MediaType.APPLICATION_JSON)
+                     .body(request)
+                     .retrieve()
+                     .toEntity(ErrorDto.class);
+  }
+
+  public ResponseEntity<Void> deleteUserMobileOk(String accessToken, DeleteUserRequest request) {
+    return restClient.method(HttpMethod.DELETE)
+                     .uri(MOBILE_ME_ENDPOINT)
+                     .headers(h -> h.setBearerAuth(accessToken))
+                     .contentType(MediaType.APPLICATION_JSON)
+                     .body(request)
+                     .retrieve()
+                     .toBodilessEntity();
+  }
+
+  public ResponseEntity<ErrorDto> deleteUserMobileKo(String accessToken, DeleteUserRequest request) {
+    return restClient.method(HttpMethod.DELETE)
+                     .uri(MOBILE_ME_ENDPOINT)
+                     .headers(h -> h.setBearerAuth(accessToken))
                      .contentType(MediaType.APPLICATION_JSON)
                      .body(request)
                      .retrieve()
