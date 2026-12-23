@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
 
 import { HttpErrorResponse } from '@angular/common/http';
-import { Router, RouterLink } from '@angular/router';
+import { Router } from '@angular/router';
 
 import { email, form, required } from '@angular/forms/signals';
 
@@ -15,13 +15,11 @@ import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-sign-in-form',
-  imports: [FormContainer, FormField, RouterLink, TranslocoPipe],
+  imports: [FormContainer, FormField, TranslocoPipe],
   templateUrl: './sign-in-form.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class SignInForm {
-  protected readonly ROUTE_URLS = ROUTE_URLS;
-
   private readonly router = inject(Router);
   private readonly authenticationService = inject(AuthenticationService);
   private readonly errorMessageService = inject(ErrorMessageService);

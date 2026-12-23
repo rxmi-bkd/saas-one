@@ -11,7 +11,6 @@ export class AuthenticationService {
 
   private readonly _user = signal<User | null>(null);
 
-  readonly user = this._user.asReadonly();
   readonly isAuthenticated = computed(() => this._user() != null);
   readonly isAdmin = computed(() => this._user()?.role === 'ROLE_ADMIN');
 
@@ -32,10 +31,6 @@ export class AuthenticationService {
 
   async enableUser(jwt: string): Promise<void> {
     await firstValueFrom(this.securityHttp.enableUser(jwt));
-  }
-
-  async sendForgottenPasswordEmail(email: string): Promise<void> {
-    await firstValueFrom(this.securityHttp.sendForgottenPasswordEmail(email));
   }
 
   async resetPassword(jwt: string, newPassword: string): Promise<void> {
