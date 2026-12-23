@@ -1,6 +1,5 @@
 import { router } from "expo-router";
 import type { TFunction } from "i18next";
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
@@ -14,7 +13,7 @@ import { FormTextInput } from "@/components/form-text-input";
 import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
-import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
+import { useSendForgottenPasswordEmail } from "@/features/auth/auth-mutations";
 import { createEmailRule } from "@/features/auth/credential-rules";
 import { useZodForm } from "@/hooks/use-zod-form";
 import { palette, spacing } from "@/theme";
@@ -22,8 +21,6 @@ import { palette, spacing } from "@/theme";
 const BADGE_ICON_SIZE = 34;
 
 type ForgotPasswordError = "network" | "tooManyRequests" | "other";
-
-type Status = { kind: "idle" } | { kind: "failed"; error: ForgotPasswordError } | { kind: "sent" };
 
 function toForgotPasswordError(error: unknown): ForgotPasswordError {
   return mapApiError<ForgotPasswordError>(error, { network: "network", tooManyRequests: "tooManyRequests" }, "other");
@@ -60,25 +57,20 @@ function Sent() {
 
 export function ForgotPasswordScreen() {
   const { t } = useTranslation();
-  const [status, setStatus] = useState<Status>({ kind: "idle" });
+  const sendEmail = useSendForgottenPasswordEmail();
+  const error = sendEmail.isError ? toForgotPasswordError(sendEmail.error) : null;
 
   const defaultValues: ForgotPasswordForm = { email: "" };
   const { control, handleSubmit, formState } = useZodForm(createForgotPasswordSchema, defaultValues);
-  const { isValid, isSubmitting } = formState;
+  const { isValid } = formState;
 
-  async function submit(values: ForgotPasswordForm) {
-    setStatus({ kind: "idle" });
-    try {
-      await sendForgottenPasswordEmail(values.email);
-      setStatus({ kind: "sent" });
-    } catch (caught) {
-      setStatus({ kind: "failed", error: toForgotPasswordError(caught) });
-    }
+  function submit(values: ForgotPasswordForm) {
+    sendEmail.mutate(values);
   }
 
   const header = <BackButton surface="light" />;
   const content =
-    status.kind === "sent" ? (
+    sendEmail.status === "success" ? (
       <Sent />
     ) : (
       <>
@@ -96,13 +88,13 @@ export function ForgotPasswordScreen() {
             textContentType="emailAddress"
           />
 
-          {status.kind === "failed" ? <ErrorMessage message={t(`auth.forgotPassword.errors.${status.error}`)} /> : null}
+          {error !== null ? <ErrorMessage message={t(`auth.forgotPassword.errors.${error}`)} /> : null}
 
           <Button
             variant="forest"
             label={t("auth.forgotPassword.submit")}
             onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid || isSubmitting}
+            disabled={!isValid || sendEmail.isPending}
           />
         </View>
       </>

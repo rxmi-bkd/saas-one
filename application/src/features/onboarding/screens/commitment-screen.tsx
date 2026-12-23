@@ -1,9 +1,8 @@
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, Text } from "react-native";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
-import { useAuthStore } from "@/features/auth/auth-store";
+import { useSignUp } from "@/features/auth/auth-mutations";
 import { Card } from "@/features/onboarding/components/card";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
@@ -22,30 +21,17 @@ export function CommitmentScreen() {
   const email = useOnboardingStore((state) => state.email);
   const password = useOnboardingStore((state) => state.password);
   const setPassword = useOnboardingStore((state) => state.setPassword);
-  const signUp = useAuthStore((state) => state.signUp);
 
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [error, setError] = useState<CommitmentError | null>(null);
+  const signUp = useSignUp({ onSuccess: () => setPassword("") });
+  const error = signUp.isError ? toCommitmentError(signUp.error) : null;
 
   if (dailyGoal === null) return null;
 
-  async function commit() {
-    setIsSubmitting(true);
-    setError(null);
-
-    try {
-      await signUp(email, password);
-      setPassword("");
-    } catch (caught) {
-      setError(toCommitmentError(caught));
-      setIsSubmitting(false);
-    }
-  }
-
   const action = {
     label: t("onboarding.commitment.submit"),
-    onPress: () => void commit(),
-    disabled: isSubmitting,
+    onPress: () => signUp.mutate({ email, password }),
+    // Still disabled once signed up: the password is gone, and the route guard is leaving this screen.
+    disabled: signUp.isPending || signUp.isSuccess,
   };
 
   const pledgeParams = { firstName, minutes: dailyGoal };

@@ -1,6 +1,5 @@
 import { router, usePreventRemove } from "expo-router";
 import type { TFunction } from "i18next";
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
@@ -16,7 +15,8 @@ import { ScreenTitles } from "@/components/screen-titles";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { createRequiredPasswordRule } from "@/features/auth/credential-rules";
 import { TextButton } from "@/features/users/components/text-button";
-import { type PasswordError, toPasswordError } from "@/features/users/password-error";
+import { toPasswordError } from "@/features/users/password-error";
+import { useDeleteAccount } from "@/features/users/user-mutations";
 import { useZodForm } from "@/hooks/use-zod-form";
 import { palette, spacing } from "@/theme";
 
@@ -34,29 +34,23 @@ type DeleteAccountForm = z.infer<ReturnType<typeof createDeleteAccountSchema>>;
 export function DeleteAccountScreen() {
   const { t } = useTranslation();
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
-  const deleteAccount = useAuthStore((state) => state.deleteAccount);
-  const [error, setError] = useState<PasswordError | null>(null);
+  const deleteAccount = useDeleteAccount();
+  const error = deleteAccount.isError ? toPasswordError(deleteAccount.error) : null;
 
   const defaultValues: DeleteAccountForm = { password: "" };
   const { control, handleSubmit, formState } = useZodForm(createDeleteAccountSchema, defaultValues);
-  const { isValid, isSubmitting } = formState;
+  const { isValid } = formState;
 
   // Leaving while the request runs would not stop the deletion, so nothing leads out of the screen meanwhile: this
   // stops Android back and the iOS swipe. Once signed out, it must not stop the route guard's redirect.
-  usePreventRemove(isSubmitting && isAuthenticated);
+  usePreventRemove(deleteAccount.isPending && isAuthenticated);
 
   // The route guard leaves this screen for the welcome screen once the account is deleted.
-  async function submit(values: DeleteAccountForm) {
-    setError(null);
-    try {
-      await deleteAccount(values.password);
-    } catch (caught) {
-      const passwordError = toPasswordError(caught);
-      setError(passwordError);
-    }
+  function submit(values: DeleteAccountForm) {
+    deleteAccount.mutate(values);
   }
 
-  const header = <BackButton surface="light" disabled={isSubmitting} />;
+  const header = <BackButton surface="light" disabled={deleteAccount.isPending} />;
 
   return (
     <CreamLayout header={header} align="top">
@@ -84,13 +78,13 @@ export function DeleteAccountScreen() {
           variant="danger"
           label={t("deleteAccount.submit")}
           onPress={() => void handleSubmit(submit)()}
-          disabled={!isValid || isSubmitting}
+          disabled={!isValid || deleteAccount.isPending}
         />
         <TextButton
           variant="forest"
           label={t("deleteAccount.cancel")}
           onPress={() => router.back()}
-          disabled={isSubmitting}
+          disabled={deleteAccount.isPending}
         />
       </View>
     </CreamLayout>

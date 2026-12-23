@@ -4,6 +4,7 @@ import { AppState } from "react-native";
 import { ApiError } from "./errors/api-error";
 
 const MAX_RETRIES = 2;
+const ONE_SECOND = 1000;
 
 // The server refused the request: sending it again would give the same answer.
 function isRefused(error: Error): boolean {
@@ -18,8 +19,9 @@ export const queryClient = new QueryClient({
     },
     mutations: {
       retry: false,
-      // A mutation remembers what was submitted, passwords included: forget it as soon as its screen is gone.
-      gcTime: 0,
+      // A mutation remembers what was submitted, passwords included: forget it once its screen is gone.
+      // Not 0: a request still running then would be checked again without any pause.
+      gcTime: ONE_SECOND,
     },
   },
 });

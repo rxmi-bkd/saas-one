@@ -14,6 +14,7 @@ import { openLegalDocument } from "@/features/legal/open-legal-document";
 import { IconTile } from "@/features/users/components/icon-tile";
 import { SettingsSection } from "@/features/users/components/settings-section";
 import { TextButton } from "@/features/users/components/text-button";
+import { useCurrentUser } from "@/features/users/use-current-user";
 import { fontSizes, fonts, gradients, lineHeights, palette, spacing } from "@/theme";
 
 const ORNAMENT_SIZE = 256;
@@ -26,7 +27,7 @@ const CHEVRON_SIZE = 16;
 export function ProfileScreen() {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
-  const user = useAuthStore((state) => state.user);
+  const { data: user } = useCurrentUser();
   const language = useLanguageStore((state) => state.language);
   const signOut = useAuthStore((state) => state.signOut);
 
