@@ -8,7 +8,7 @@ export const fonts = {
   }),
 } as const;
 
-export const fontSizes = {
+const fontSizes = {
   xs: 12,
   sm: 14,
   base: 16,
@@ -24,7 +24,7 @@ export const fontSizes = {
   "9xl": 128,
 } as const;
 
-export const lineHeights = {
+const lineHeights = {
   xs: 16,
   sm: 20,
   base: 24,
