@@ -1,6 +1,6 @@
 import { type Control, type FieldPathByValue, type FieldValues, useController } from "react-hook-form";
 
-import { TextInput, type TextInputProps } from "@/shared/components/text-input";
+import { TextInput, type TextInputProps } from "@/components/text-input";
 
 type FormTextInputProps<TForm extends FieldValues> = Omit<
   TextInputProps,

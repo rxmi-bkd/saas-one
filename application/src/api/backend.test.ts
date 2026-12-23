@@ -1,7 +1,7 @@
+import { ApiError } from "@/api/errors/api-error";
+import { NetworkError } from "@/api/errors/network-error";
 import { signUp } from "@/features/auth/auth-api";
 import { fetchCurrentUser } from "@/features/users/users-api";
-import { ApiError } from "@/shared/api/errors/api-error";
-import { NetworkError } from "@/shared/api/errors/network-error";
 import { fakeNetwork } from "@/testing/fake-network";
 import { fakeSecureStore } from "@/testing/fake-secure-store";
 

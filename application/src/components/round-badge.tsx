@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 
-import { gradients, palette, radii, withOpacity } from "@/shared/theme";
+import { gradients, palette, radii, withOpacity } from "@/theme";
 
 type RoundBadgeProps = {
   variant: "success" | "danger";

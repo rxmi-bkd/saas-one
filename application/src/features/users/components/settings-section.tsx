@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { StyleSheet, Text, View } from "react-native";
 
-import { ListCard } from "@/shared/components/list-card";
-import { fontSizes, fontWeights, palette, spacing } from "@/shared/theme";
+import { ListCard } from "@/components/list-card";
+import { fontSizes, fontWeights, palette, spacing } from "@/theme";
 
 type SettingsSectionProps = {
   title: string;

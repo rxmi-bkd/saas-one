@@ -1,10 +1,10 @@
 import { useTranslation } from "react-i18next";
 
+import { LabelValueCard } from "@/features/onboarding/components/label-value-card";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import type { DailyGoal } from "@/features/onboarding/models/daily-goal";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { LabelValueCard } from "@/shared/components/label-value-card";
 
 const PERIOD_DAYS = { week: 7, month: 30, year: 365 } as const;
 

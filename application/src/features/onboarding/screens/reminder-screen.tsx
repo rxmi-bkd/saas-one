@@ -7,7 +7,7 @@ import { ReminderIcon } from "@/features/onboarding/components/reminder-icon";
 import { REMINDER_MOMENTS } from "@/features/onboarding/models/reminder";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { fontSizes, fontWeights, palette, spacing } from "@/shared/theme";
+import { fontSizes, fontWeights, palette, spacing } from "@/theme";
 
 export function ReminderScreen() {
   const { t } = useTranslation();

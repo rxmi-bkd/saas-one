@@ -2,7 +2,7 @@ import { useIsFocused } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { StyleSheet, View } from "react-native";
 
-import { gradients } from "@/shared/theme";
+import { gradients } from "@/theme";
 
 // The Home tab: for now only the forest background. Tabs stay mounted when left, so the light
 // status bar is set only while Home is focused, or it would stay on the cream Profile tab.

@@ -6,7 +6,7 @@ import {
   View,
 } from "react-native";
 
-import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/shared/theme";
+import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/theme";
 
 export type TextInputProps = NativeTextInputProps & {
   label: string;

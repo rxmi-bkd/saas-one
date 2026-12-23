@@ -1,8 +1,8 @@
 import * as WebBrowser from "expo-web-browser";
 
+import { WEB_BASE_URL } from "@/constants";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import type { Language } from "@/features/internationalization/languages";
-import { WEB_BASE_URL } from "@/shared/config";
 
 // Each value is the path of the document on the Web Client.
 export type LegalDocument = "terms" | "privacy";

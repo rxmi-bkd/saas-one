@@ -1,6 +1,6 @@
 import { StyleSheet, Text } from "react-native";
 
-import { fontSizes, fonts, lineHeights, palette } from "@/shared/theme";
+import { fontSizes, fonts, lineHeights, palette } from "@/theme";
 
 type ScreenTitlesProps = {
   title: string;

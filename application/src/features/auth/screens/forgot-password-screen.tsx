@@ -5,19 +5,19 @@ import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
+import { mapApiError } from "@/api/errors/classify-api-error";
+import { BackButton } from "@/components/back-button";
+import { Button } from "@/components/button";
+import { CreamLayout } from "@/components/cream-layout";
+import { ErrorMessage } from "@/components/error-message";
+import { FormTextInput } from "@/components/form-text-input";
+import { RoundBadge } from "@/components/round-badge";
+import { ScreenTitles } from "@/components/screen-titles";
 import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
+import { EnvelopeIcon } from "@/features/auth/components/icons/envelope-icon";
 import { createEmailRule } from "@/features/auth/credential-rules";
-import { mapApiError } from "@/shared/api/errors/classify-api-error";
-import { BackButton } from "@/shared/components/back-button";
-import { Button } from "@/shared/components/button";
-import { CreamLayout } from "@/shared/components/cream-layout";
-import { ErrorMessage } from "@/shared/components/error-message";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { EnvelopeIcon } from "@/shared/components/icons/envelope-icon";
-import { RoundBadge } from "@/shared/components/round-badge";
-import { ScreenTitles } from "@/shared/components/screen-titles";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { palette, spacing } from "@/shared/theme";
+import { useZodForm } from "@/hooks/use-zod-form";
+import { palette, spacing } from "@/theme";
 
 const BADGE_ICON_SIZE = 34;
 
