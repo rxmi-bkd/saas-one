@@ -1,9 +1,15 @@
-<label class="grid gap-2">
-  {{ label() }}
-  <input [type]="type()" [formField]="field()" />
+<label class="grid gap-1">
+  <span class="pl-2 text-sm font-medium text-cream-50/85">{{ label() }}</span>
+  <input
+    class="w-full rounded-2xl border-2 bg-cream-100 px-5 py-4 text-lg leading-tight text-ink focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-gold-300"
+    [class.border-transparent]="!showErrors()"
+    [class.border-danger-400]="showErrors()"
+    [type]="type()"
+    [formField]="field()"
+  />
 </label>
-@if (field()().touched()) {
+@if (showErrors()) {
   @for (error of field()().errors(); track error.kind) {
-    <p>{{ error.message }}</p>
+    <p class="mt-1 pl-2 text-sm text-danger-300">{{ error.message }}</p>
   }
 }
