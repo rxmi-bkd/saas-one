@@ -1,4 +1,3 @@
-import { Link } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
 import { View } from "react-native";
@@ -11,10 +10,12 @@ import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
 import { Logo } from "@/components/logo";
 import { ScreenTitles } from "@/components/screen-titles";
+import { Text } from "@/components/text";
+import { TextLink } from "@/components/text-link";
 import { useSignIn } from "@/features/auth/auth-mutations";
 import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
 import { useZodForm } from "@/hooks/use-zod-form";
-import { palette, radii, spacing, textStyles, withOpacity } from "@/theme";
+import { palette, radii, spacing, withOpacity } from "@/theme";
 
 const LOGO_SIZE = 72;
 
@@ -94,21 +95,11 @@ export function SignInScreen() {
           textContentType="password"
         />
 
-        <Link
-          href={"/forgot-password"}
-          // The padding enlarges the touch target to at least 48, and the negative margin keeps the layout as it was.
-          style={[
-            textStyles.calloutMedium,
-            {
-              alignSelf: "flex-end",
-              paddingVertical: spacing.md,
-              marginVertical: -spacing.md,
-              color: palette.gold500,
-            },
-          ]}
-        >
-          {t("auth.signIn.forgotPassword")}
-        </Link>
+        <TextLink href="/forgot-password" align="end">
+          <Text variant="calloutMedium" style={{ color: palette.gold500 }}>
+            {t("auth.signIn.forgotPassword")}
+          </Text>
+        </TextLink>
 
         {error !== null ? <ErrorMessage message={t(`auth.signIn.errors.${error}`)} /> : null}
 

@@ -31,7 +31,7 @@ These win over the Expo skills wherever they disagree.
 - Write one-off styles inline, even long ones. Variants and styles used more than once are plain objects typed `ViewStyle` or `Record<Variant, ViewStyle>`, above the component. This replaces `StyleSheet.create`; `StyleSheet.absoluteFill` is fine.
 - The React Compiler memoizes: add no `useMemo` or `useCallback`.
 - Take colors, spacing, radii and gradients from `@/theme`. The brand palette replaces the system colors (`Color`, `PlatformColor`), and the app is light only.
-- Write text with `Text` from `@/components/text` and a named `variant`. A `Link`, a text input or a native header takes `textStyles.<name>` through its style. Add a named style rather than setting a font size on a screen.
+- Write text with `Text` from `@/components/text` and a named `variant`. A text input or a native header takes `textStyles.<name>` through its style. Add a named style rather than setting a font size on a screen.
 
 ### Interface
 
@@ -40,6 +40,7 @@ These win over the Expo skills wherever they disagree.
 - Rows are `ListCard` and `ListRow`, and form fields are `FormTextInput`. `@expo/ui` is not installed: its rows cannot take the brand colors on iOS.
 - Generic icons go through `Icon`, which pairs an SF Symbol with a Material Symbol. Brand drawings (logo, ornament, onboarding figures) are SVG components.
 - Pages with fields scroll through `FormScrollView`, which `CreamLayout` and `OnboardingLayout` with `isForm` already use.
+- Text that opens another screen is a `TextLink`: the `Link` of Expo Router cannot show that it is pressed.
 - Every `Pressable` shows that it is pressed and has an accessibility role. Touch targets are at least 48, except for links inside a sentence.
 
 ### Data
