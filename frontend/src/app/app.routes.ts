@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { Main } from './layout/main/main';
+import { Public } from './layout/public/public';
 import { SignIn } from './pages/sign-in/sign-in';
 import { ResetPassword } from './pages/reset-password/reset-password';
 import { PasswordUpdated } from './pages/password-updated/password-updated';
@@ -33,6 +34,17 @@ export const routes: Routes = [
     component: Main,
     children: [
       {
+        path: ROUTE_PATHS.admin,
+        canActivate: [authenticationGuard, adminGuard],
+        component: Admin,
+      },
+    ],
+  },
+  {
+    path: '',
+    component: Public,
+    children: [
+      {
         path: ROUTE_PATHS.home,
         canActivate: [guestGuard],
         children: [
@@ -53,11 +65,6 @@ export const routes: Routes = [
             component: EnableAccount,
           },
         ],
-      },
-      {
-        path: ROUTE_PATHS.admin,
-        canActivate: [authenticationGuard, adminGuard],
-        component: Admin,
       },
       {
         path: ROUTE_PATHS.accessDenied,
