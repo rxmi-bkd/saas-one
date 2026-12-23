@@ -1,4 +1,4 @@
-import { router } from "expo-router";
+import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -6,7 +6,6 @@ import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
-import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
@@ -43,12 +42,13 @@ function backToSignIn() {
   router.dismissTo("/sign-in");
 }
 
-// The "Check your email" state, once the reset link is sent.
+// The "Check your email" state, once the reset link is sent. Its title replaces the one of the header.
 function Sent() {
   const { t } = useTranslation();
 
   return (
     <>
+      <Stack.Screen options={{ title: "" }} />
       <RoundBadge variant="success">
         <Icon name="envelope" size={BADGE_ICON_SIZE} color={palette.gold300} />
       </RoundBadge>
@@ -76,14 +76,11 @@ export function ForgotPasswordScreen() {
     }
   }
 
-  const header = <BackButton surface="light" />;
   const content =
     status.kind === "sent" ? (
       <Sent />
     ) : (
       <>
-        <ScreenTitles align="center" title={t("auth.forgotPassword.title")} />
-
         <View style={styles.form}>
           <FormTextInput
             control={control}
@@ -108,7 +105,7 @@ export function ForgotPasswordScreen() {
       </>
     );
 
-  return <CreamLayout header={header}>{content}</CreamLayout>;
+  return <CreamLayout>{content}</CreamLayout>;
 }
 
 const styles = StyleSheet.create({

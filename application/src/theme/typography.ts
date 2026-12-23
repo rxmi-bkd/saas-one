@@ -47,11 +47,13 @@ const fontWeights = {
   bold: "700",
 } as const;
 
-// The named text styles, for the Text component. A Link or a text input takes one through its style prop instead.
+// The named text styles, for the Text component. A Link, a text input or a native header takes one through its style
+// prop instead.
 // A style sets a line height only where the design needs one: without it, the font decides.
 export const textStyles = {
   display: { fontFamily: fonts.serif, fontSize: fontSizes["6xl"], lineHeight: lineHeights["6xl"] },
   title: { fontFamily: fonts.serif, fontSize: fontSizes["4xl"], lineHeight: lineHeights["4xl"] },
+  headerTitle: { fontFamily: fonts.serif, fontSize: fontSizes.lg, fontWeight: fontWeights.semibold },
   heading: { fontFamily: fonts.serif, fontSize: fontSizes["3xl"] },
   quote: { fontFamily: fonts.serif, fontSize: fontSizes["2xl"], lineHeight: lineHeights["2xl"] },
 

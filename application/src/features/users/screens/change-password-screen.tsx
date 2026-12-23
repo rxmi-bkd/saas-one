@@ -1,11 +1,10 @@
-import { router } from "expo-router";
+import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
-import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
@@ -50,12 +49,13 @@ function backToProfile() {
   router.dismissTo("/profile");
 }
 
-// The "Password updated" state, once the new password is set.
+// The "Password updated" state, once the new password is set. Its title replaces the one of the header.
 function Updated() {
   const { t } = useTranslation();
 
   return (
     <>
+      <Stack.Screen options={{ title: "" }} />
       <RoundBadge variant="success">
         <Icon name="check" size={BADGE_ICON_SIZE} color={palette.gold300} />
       </RoundBadge>
@@ -84,14 +84,11 @@ export function ChangePasswordScreen() {
     }
   }
 
-  const header = <BackButton surface="light" />;
   const content =
     status.kind === "updated" ? (
       <Updated />
     ) : (
       <>
-        <ScreenTitles title={t("changePassword.title")} />
-
         <View style={styles.form}>
           <FormTextInput
             control={control}
@@ -139,11 +136,7 @@ export function ChangePasswordScreen() {
       </>
     );
 
-  return (
-    <CreamLayout header={header} align="top">
-      {content}
-    </CreamLayout>
-  );
+  return <CreamLayout align="top">{content}</CreamLayout>;
 }
 
 const styles = StyleSheet.create({
