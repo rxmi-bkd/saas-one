@@ -96,7 +96,16 @@ export function SignInScreen() {
 
         <Link
           href={"/forgot-password"}
-          style={[textStyles.calloutMedium, { alignSelf: "flex-end", color: palette.gold500 }]}
+          // The padding enlarges the touch target to at least 48, and the negative margin keeps the layout as it was.
+          style={[
+            textStyles.calloutMedium,
+            {
+              alignSelf: "flex-end",
+              paddingVertical: spacing.md,
+              marginVertical: -spacing.md,
+              color: palette.gold500,
+            },
+          ]}
         >
           {t("auth.signIn.forgotPassword")}
         </Link>
