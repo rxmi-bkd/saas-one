@@ -79,6 +79,20 @@
     "submit": "Send reset email",
     "backToSignIn": "Back to sign in"
   },
+  "landing": {
+    "headline": "Learn the history of Islam",
+    "subheadline": "Interactive stories to read and answer.",
+    "appStore": {
+      "prefix": "Download on the",
+      "label": "App Store"
+    },
+    "googlePlay": {
+      "prefix": "Get it on",
+      "label": "Google Play"
+    },
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  },
   "passwordUpdated": {
     "heading": "Password updated",
     "description": "Your password has been reset. You can now sign in.",

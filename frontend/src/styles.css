@@ -10,6 +10,19 @@
   --color-ink: #000000;
 
   --font-sans: 'Space Grotesk';
+
+  /* Landing page */
+  --color-cream-50: #fdfaf4;
+  --color-forest-600: #3d6550;
+  --color-forest-700: #2f5241;
+  --color-forest-800: #234033;
+  --color-forest-900: #1a3026;
+  --color-gold-200: #f2e4c2;
+  --color-gold-300: #e6cf9c;
+  --color-gold-400: #d6b574;
+
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-system: ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {

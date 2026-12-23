@@ -1,4 +1,4 @@
-import { inject, Injectable, Signal } from '@angular/core';
+import { DOCUMENT, effect, inject, Injectable, Signal } from '@angular/core';
 import { TranslocoService } from '@jsverse/transloco';
 import { firstValueFrom } from 'rxjs';
 
@@ -10,6 +10,15 @@ const STORAGE_KEY = 'language';
 @Injectable({ providedIn: 'root' })
 export class LanguageService {
   private readonly translationService = inject(TranslocoService);
+  private readonly document = inject(DOCUMENT);
+
+  constructor() {
+    const language = this.getCurrentLanguageAsSignal();
+    // Declares the language of the page to browsers and screen readers.
+    effect(() => {
+      this.document.documentElement.lang = language();
+    });
+  }
 
   async initializeLanguage() {
     const stored = this.readStoredLanguage();

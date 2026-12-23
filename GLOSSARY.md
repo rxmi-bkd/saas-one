@@ -8,9 +8,17 @@ A SaaS platform where Users authenticate from a web frontend or a mobile applica
 A person with an account on the platform, holding a Role.
 _Avoid_: Account, member
 
+**Admin**:
+A User whose Role lets them manage the platform. Only Admins are meant to sign in on the Web Client.
+_Avoid_: Administrator, superuser
+
 **Web Client**:
 The browser frontend, which keeps a User signed in through a Session.
 _Avoid_: Frontend app, website
+
+**Landing Page**:
+The public page of the Web Client that presents the platform and invites visitors to download the Mobile Client.
+_Avoid_: Home page
 
 **Mobile Client**:
 The Expo application, which keeps a User signed in by presenting an Access Token on each request.

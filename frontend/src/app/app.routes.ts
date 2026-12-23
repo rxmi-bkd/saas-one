@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
 import { Main } from './layout/main/main';
-import { Home } from './pages/home/home';
 import { SignIn } from './pages/sign-in/sign-in';
 import { ForgotPassword } from './pages/forgot-password/forgot-password';
 import { ResetPassword } from './pages/reset-password/reset-password';
@@ -15,9 +14,16 @@ import { AccessDenied } from './pages/access-denied/access-denied';
 import { guestGuard } from './core/guard/guest.guard';
 import { authenticationGuard } from './core/guard/authentication.guard';
 import { adminGuard } from './core/guard/role.guard';
+import { landingGuard } from './core/guard/landing.guard';
 import { ROUTE_PATHS } from './core/constant/route.constant';
 
 export const routes: Routes = [
+  {
+    path: ROUTE_PATHS.home,
+    pathMatch: 'full',
+    canActivate: [landingGuard],
+    loadComponent: () => import('./pages/landing/landing').then((module) => module.Landing),
+  },
   {
     path: ROUTE_PATHS.terms,
     loadComponent: () => import('./pages/terms/terms').then((module) => module.Terms),
@@ -30,10 +36,6 @@ export const routes: Routes = [
     path: '',
     component: Main,
     children: [
-      {
-        path: ROUTE_PATHS.home,
-        component: Home,
-      },
       {
         path: ROUTE_PATHS.home,
         canActivate: [guestGuard],

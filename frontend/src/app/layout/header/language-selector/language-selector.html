@@ -1,5 +1,25 @@
-<select [formField]="languageForm.language">
-  @for (option of options; track option.value) {
-    <option [value]="option.value">{{ option.label }}</option>
-  }
-</select>
+<div class="relative">
+  <select
+    class="h-11 cursor-pointer appearance-none rounded-full border border-current/40 bg-transparent pr-11 pl-5 font-semibold transition-colors hover:bg-current/10 outline-none focus-visible:bg-current/10 [&_option]:bg-cream-50 [&_option]:text-forest-900"
+    [attr.aria-label]="'nav.language' | transloco"
+    [formField]="languageForm.language"
+  >
+    @for (option of options; track option.value) {
+      <option [value]="option.value">{{ option.label }}</option>
+    }
+  </select>
+
+  <!-- Replaces the browser's own chevron, which appearance-none hides -->
+  <svg
+    class="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="m6 9 6 6 6-6" />
+  </svg>
+</div>

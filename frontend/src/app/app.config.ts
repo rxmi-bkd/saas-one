@@ -38,7 +38,7 @@ export const appConfig: ApplicationConfig = {
     provideTransloco({
       config: {
         availableLangs: [...LANGUAGES],
-        defaultLang: 'en',
+        defaultLang: 'fr',
         fallbackLang: 'en',
         reRenderOnLangChange: true,
         prodMode: !isDevMode(),
