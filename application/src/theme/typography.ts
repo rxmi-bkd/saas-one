@@ -40,7 +40,7 @@ const lineHeights = {
   "9xl": 128,
 } as const;
 
-export const fontWeights = {
+const fontWeights = {
   normal: "400",
   medium: "500",
   semibold: "600",
