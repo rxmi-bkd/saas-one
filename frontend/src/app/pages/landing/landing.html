@@ -1,0 +1,34 @@
+<div class="flex min-h-dvh flex-col font-system">
+  <!-- Green top: the header and the hero share one background -->
+  <div class="flex flex-1 flex-col bg-gradient-to-b from-forest-600 via-forest-700 to-forest-800 text-cream-50">
+    <header class="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
+      <app-logo />
+
+      <app-language-selector />
+    </header>
+
+    <main
+      class="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-center px-5 py-20 text-center sm:px-8"
+    >
+      <h1 class="font-serif text-5xl leading-[1.05] text-balance sm:text-6xl lg:text-7xl">
+        {{ 'landing.headline' | transloco }}
+      </h1>
+      <p class="mt-6 text-xl leading-relaxed text-balance sm:text-2xl">{{ 'landing.subheadline' | transloco }}</p>
+      <app-store-buttons class="mt-10" />
+    </main>
+  </div>
+
+  <footer class="bg-forest-900 text-cream-50">
+    <div class="mx-auto flex max-w-6xl justify-center px-5 py-8 sm:px-8">
+      <nav class="flex flex-wrap justify-center gap-x-8 gap-y-3">
+        @for (document of legalDocuments; track document) {
+          <a
+            class="font-normal no-underline underline-offset-4 hover:underline focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-gold-300"
+            [routerLink]="ROUTE_URLS[document]"
+            >{{ 'landing.' + document | transloco }}</a
+          >
+        }
+      </nav>
+    </div>
+  </footer>
+</div>
