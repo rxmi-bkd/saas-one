@@ -16,13 +16,8 @@ export class ErrorMessageService {
   tooManyAttempts = () => this.translationService.translate('error.tooManyAttempts');
   serverError = () => this.translationService.translate('error.serverError');
   networkError = () => this.translationService.translate('error.networkError');
-  accountNotFound = () => this.translationService.translate('error.accountNotFound');
-  forgotPasswordFailed = () => this.translationService.translate('error.forgotPasswordFailed');
   invalidResetPasswordRequest = () => this.translationService.translate('error.invalidResetPasswordRequest');
   invalidResetToken = () => this.translationService.translate('error.invalidResetToken');
-  invalidSignUpRequest = () => this.translationService.translate('error.invalidSignUpRequest');
-  emailAlreadyUsed = () => this.translationService.translate('error.emailAlreadyUsed');
-  invalidUpdatePasswordRequest = () => this.translationService.translate('error.invalidUpdatePasswordRequest');
 
   private fieldError(key: string, field: string, length?: number): string {
     const params = { field: this.translationService.translate(`field.${field}`), length };

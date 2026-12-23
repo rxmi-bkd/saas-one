@@ -1,9 +1,6 @@
 {
   "nav": {
-    "profile": "Profile",
-    "admin": "Admin",
     "logout": "Logout",
-    "signIn": "Sign In",
     "language": "Language"
   },
   "field": {
@@ -13,8 +10,7 @@
   "label": {
     "email": "Email",
     "password": "Password",
-    "newPassword": "New password",
-    "oldPassword": "Current password"
+    "newPassword": "New password"
   },
   "error": {
     "required": "{{ field }} is required",
@@ -27,13 +23,8 @@
     "tooManyAttempts": "Too many failed attempts, please try again later",
     "serverError": "Something went wrong on our side, please try again later",
     "networkError": "Unable to reach the server, please check your connection",
-    "accountNotFound": "No account found for this email",
-    "forgotPasswordFailed": "Unable to send the reset email, please try again",
     "invalidResetPasswordRequest": "Please check your new password",
-    "invalidResetToken": "This reset link is invalid or has expired",
-    "invalidSignUpRequest": "Please check your email and password",
-    "emailAlreadyUsed": "An account with this email already exists",
-    "invalidUpdatePasswordRequest": "Please check your current and new passwords"
+    "invalidResetToken": "This reset link is invalid or has expired"
   },
   "errorPage": {
     "backToHome": "Back to home",
@@ -45,11 +36,6 @@
       "heading": "Page not found",
       "message": "The page you are looking for doesn't exist or has been moved."
     }
-  },
-  "emailSent": {
-    "heading": "Check your email",
-    "description": "If an account exists for this email, an email has been sent.",
-    "link": "Back to sign in"
   },
   "enableAccount": {
     "loading": "Enabling your account ...",
@@ -74,11 +60,6 @@
       "link": "Back to sign in"
     }
   },
-  "forgotPassword": {
-    "header": "Forgot password",
-    "submit": "Send reset email",
-    "backToSignIn": "Back to sign in"
-  },
   "landing": {
     "headline": "Learn the history of Islam",
     "subheadline": "Interactive stories to read and answer.",
@@ -95,13 +76,7 @@
   },
   "passwordUpdated": {
     "heading": "Password updated",
-    "description": "Your password has been reset. You can now sign in.",
-    "link": "Go to sign in"
-  },
-  "profile": {
-    "email": "Email",
-    "role": "Role",
-    "memberSince": "Member since"
+    "description": "Your password has been reset. You can now sign in from the app."
   },
   "resetPassword": {
     "header": "Reset password",
@@ -109,18 +84,6 @@
   },
   "signIn": {
     "header": "Sign in",
-    "submit": "Sign in",
-    "noAccount": "No account yet ? Sign up",
-    "forgotPassword": "Forgot your password ?"
-  },
-  "signUp": {
-    "header": "Sign up",
-    "submit": "Sign up",
-    "haveAccount": "Already have an account ? Sign in"
-  },
-  "updatePassword": {
-    "header": "Update password",
-    "submit": "Update password",
-    "success": "Your password has been updated."
+    "submit": "Sign in"
   }
 }

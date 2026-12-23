@@ -1,9 +1,6 @@
 {
   "nav": {
-    "profile": "Profil",
-    "admin": "Administration",
     "logout": "Déconnexion",
-    "signIn": "Se connecter",
     "language": "Langue"
   },
   "field": {
@@ -13,8 +10,7 @@
   "label": {
     "email": "E-mail",
     "password": "Mot de passe",
-    "newPassword": "Nouveau mot de passe",
-    "oldPassword": "Mot de passe actuel"
+    "newPassword": "Nouveau mot de passe"
   },
   "error": {
     "required": "{{ field }} est requis",
@@ -27,13 +23,8 @@
     "tooManyAttempts": "Trop de tentatives échouées, veuillez réessayer plus tard",
     "serverError": "Une erreur est survenue de notre côté, veuillez réessayer plus tard",
     "networkError": "Impossible de joindre le serveur, veuillez vérifier votre connexion",
-    "accountNotFound": "Aucun compte trouvé pour cet e-mail",
-    "forgotPasswordFailed": "Impossible d'envoyer l'e-mail de réinitialisation, veuillez réessayer",
     "invalidResetPasswordRequest": "Veuillez vérifier votre nouveau mot de passe",
-    "invalidResetToken": "Ce lien de réinitialisation est invalide ou a expiré",
-    "invalidSignUpRequest": "Veuillez vérifier votre e-mail et votre mot de passe",
-    "emailAlreadyUsed": "Un compte avec cet e-mail existe déjà",
-    "invalidUpdatePasswordRequest": "Veuillez vérifier votre mot de passe actuel et le nouveau"
+    "invalidResetToken": "Ce lien de réinitialisation est invalide ou a expiré"
   },
   "errorPage": {
     "backToHome": "Retour à l'accueil",
@@ -45,11 +36,6 @@
       "heading": "Page introuvable",
       "message": "La page que vous recherchez n'existe pas ou a été déplacée."
     }
-  },
-  "emailSent": {
-    "heading": "Vérifiez vos e-mails",
-    "description": "Si un compte existe pour cet e-mail, un e-mail a été envoyé.",
-    "link": "Retour à la connexion"
   },
   "enableAccount": {
     "loading": "Activation de votre compte ...",
@@ -74,11 +60,6 @@
       "link": "Retour à la connexion"
     }
   },
-  "forgotPassword": {
-    "header": "Mot de passe oublié",
-    "submit": "Envoyer l'e-mail de réinitialisation",
-    "backToSignIn": "Retour à la connexion"
-  },
   "landing": {
     "headline": "Apprends l'histoire de l'islam",
     "subheadline": "Des récits interactifs à lire et à vivre.",
@@ -95,13 +76,7 @@
   },
   "passwordUpdated": {
     "heading": "Mot de passe mis à jour",
-    "description": "Votre mot de passe a été réinitialisé. Vous pouvez maintenant vous connecter.",
-    "link": "Aller à la connexion"
-  },
-  "profile": {
-    "email": "E-mail",
-    "role": "Rôle",
-    "memberSince": "Membre depuis"
+    "description": "Votre mot de passe a été réinitialisé. Vous pouvez maintenant vous connecter depuis l'application."
   },
   "resetPassword": {
     "header": "Réinitialiser le mot de passe",
@@ -109,18 +84,6 @@
   },
   "signIn": {
     "header": "Connexion",
-    "submit": "Connexion",
-    "noAccount": "Pas encore de compte ? Inscrivez-vous",
-    "forgotPassword": "Mot de passe oublié ?"
-  },
-  "signUp": {
-    "header": "Inscription",
-    "submit": "Inscription",
-    "haveAccount": "Déjà un compte ? Connectez-vous"
-  },
-  "updatePassword": {
-    "header": "Modifier le mot de passe",
-    "submit": "Modifier le mot de passe",
-    "success": "Votre mot de passe a été modifié."
+    "submit": "Connexion"
   }
 }
