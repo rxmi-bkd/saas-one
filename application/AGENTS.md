@@ -23,14 +23,14 @@ These win over the Expo skills wherever they disagree.
 ### Structure
 
 - One folder per feature, in `src/features/<feature>/`: `screens/`, `components/` and `models/`, next to its API functions, queries, mutations, store and rules. A component used by a single feature lives there.
-- Code shared by features goes in `src/components`, `hooks`, `api`, `theme` or `utils`.
+- Code shared by features goes in `src/components`, `hooks`, `api`, `theme` or `utils`. `src/constants.ts` holds the configuration read from the environment, such as the server addresses.
 - `src/app/` holds only routes. A screen's route file just re-exports the screen of a feature; navigator options go in `_layout.tsx`.
 
 ### Styles
 
 - Write one-off styles inline, even long ones. Variants and styles used more than once are plain objects typed `ViewStyle` or `Record<Variant, ViewStyle>`, above the component. This replaces `StyleSheet.create`; `StyleSheet.absoluteFill` is fine.
 - The React Compiler memoizes: add no `useMemo` or `useCallback`.
-- Take colors, spacing, radii and gradients from `@/theme`. The brand palette replaces the system colors (`Color`, `PlatformColor`), and the app is light only.
+- Take colors, spacing, radii, gradients and the raised shadow from `@/theme`. The brand palette replaces the system colors (`Color`, `PlatformColor`), and the app is light only.
 - Write text with `Text` from `@/components/text` and a named `variant`. A text input or a native header takes `textStyles.<name>` through its style. Add a named style rather than setting a font size on a screen.
 
 ### Interface
@@ -46,7 +46,7 @@ These win over the Expo skills wherever they disagree.
 ### Data
 
 - Requests go through `backend` (`src/api/backend.ts`), built on `expo/fetch`. API functions return the data itself; failures are an `ApiError` or a `NetworkError`, which each screen maps to its own error keys with `mapApiError`.
-- React Query owns server data: the User lives in `currentUserQuery`. The auth store holds only the sign-in state and its actions. Forms submit through mutations.
+- React Query owns server data: the User lives in `currentUserQuery`. The auth store holds only the sign-in state and its actions. Forms submit through mutations built on `useSubmitMutation`, which sends one request however often the button is tapped.
 
 ### Tests
 
