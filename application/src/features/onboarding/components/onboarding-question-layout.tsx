@@ -12,6 +12,7 @@ type OnboardingQuestionAction = {
   label: string;
   onPress: () => void;
   disabled?: boolean;
+  loading?: boolean;
 };
 
 type OnboardingQuestionLayoutProps = {
@@ -40,7 +41,13 @@ export function OnboardingQuestionLayout({ title, action, notice, children }: On
 
       {notice}
 
-      <Button variant="gold" label={action.label} onPress={action.onPress} disabled={action.disabled} />
+      <Button
+        variant="gold"
+        label={action.label}
+        onPress={action.onPress}
+        disabled={action.disabled}
+        loading={action.loading}
+      />
     </OnboardingLayout>
   );
 }
