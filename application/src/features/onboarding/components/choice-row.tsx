@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import Svg, { Path } from "react-native-svg";
 
+import { Icon } from "@/components/icon";
 import { fontSizes, fontWeights, gradients, palette, radii, spacing } from "@/theme";
 
 type ChoiceRowProps = {
@@ -13,14 +13,7 @@ type ChoiceRowProps = {
 };
 
 const BOX_SIZE = 24;
-
-function Check() {
-  return (
-    <Svg width={14} height={14} viewBox="0 0 24 24" fill="none" stroke={palette.forest800} strokeWidth={3.5}>
-      <Path d="M5 12.5l4.5 4.5L19 7.5" strokeLinecap="round" strokeLinejoin="round" />
-    </Svg>
-  );
-}
+const CHECK_SIZE = 14;
 
 export function ChoiceRow({ label, detail, selected, onPress, icon }: ChoiceRowProps) {
   const rowStyle = [styles.row, selected && styles.rowSelected];
@@ -33,7 +26,7 @@ export function ChoiceRow({ label, detail, selected, onPress, icon }: ChoiceRowP
         <Text style={styles.label}>{label}</Text>
         {detail ? <Text style={styles.detail}>{detail}</Text> : null}
       </View>
-      <View style={boxStyle}>{selected && <Check />}</View>
+      <View style={boxStyle}>{selected && <Icon name="check" size={CHECK_SIZE} color={palette.forest800} />}</View>
     </Pressable>
   );
 }
