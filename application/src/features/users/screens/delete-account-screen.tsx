@@ -5,20 +5,20 @@ import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
+import { BackButton } from "@/components/back-button";
+import { Button } from "@/components/button";
+import { CreamLayout } from "@/components/cream-layout";
+import { ErrorMessage } from "@/components/error-message";
+import { FormTextInput } from "@/components/form-text-input";
+import { RoundBadge } from "@/components/round-badge";
+import { ScreenTitles } from "@/components/screen-titles";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { createRequiredPasswordRule } from "@/features/auth/credential-rules";
+import { TrashIcon } from "@/features/users/components/icons/trash-icon";
+import { TextButton } from "@/features/users/components/text-button";
 import { type PasswordError, toPasswordError } from "@/features/users/password-error";
-import { BackButton } from "@/shared/components/back-button";
-import { Button } from "@/shared/components/button";
-import { CreamLayout } from "@/shared/components/cream-layout";
-import { ErrorMessage } from "@/shared/components/error-message";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { TrashIcon } from "@/shared/components/icons/trash-icon";
-import { RoundBadge } from "@/shared/components/round-badge";
-import { ScreenTitles } from "@/shared/components/screen-titles";
-import { TextButton } from "@/shared/components/text-button";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { palette, spacing } from "@/shared/theme";
+import { useZodForm } from "@/hooks/use-zod-form";
+import { palette, spacing } from "@/theme";
 
 const BADGE_ICON_SIZE = 34;
 

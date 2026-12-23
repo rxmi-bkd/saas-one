@@ -2,12 +2,12 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, Text } from "react-native";
 
+import { mapApiError } from "@/api/errors/classify-api-error";
 import { useAuthStore } from "@/features/auth/auth-store";
+import { Card } from "@/features/onboarding/components/card";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { mapApiError } from "@/shared/api/errors/classify-api-error";
-import { Card } from "@/shared/components/card";
-import { fontSizes, fonts, lineHeights, palette } from "@/shared/theme";
+import { fontSizes, fonts, lineHeights, palette } from "@/theme";
 
 type CommitmentError = "emailAlreadyUsed" | "network" | "other";
 

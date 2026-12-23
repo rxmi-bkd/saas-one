@@ -1,6 +1,6 @@
 import type { AxiosResponse } from "axios";
 
-import { backend } from "@/shared/api/backend";
+import { backend } from "@/api/backend";
 
 import type { AccessToken } from "./models/access-token";
 import type { Credentials } from "./models/credentials";

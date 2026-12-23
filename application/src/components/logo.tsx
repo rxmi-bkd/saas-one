@@ -1,6 +1,6 @@
 import { StyleSheet, View } from "react-native";
 
-import { palette, withOpacity } from "@/shared/theme";
+import { palette, withOpacity } from "@/theme";
 
 import { Tasbih } from "./tasbih";
 

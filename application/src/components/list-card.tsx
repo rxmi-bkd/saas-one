@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { StyleSheet, View, type ViewProps } from "react-native";
 
-import { palette, radii, withOpacity } from "@/shared/theme";
+import { palette, radii, withOpacity } from "@/theme";
 
 type ListCardProps = Omit<ViewProps, "style"> & {
   children: ReactNode;

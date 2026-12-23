@@ -1,6 +1,6 @@
 @import 'tailwindcss';
 
-/* Same names and values as the palette of the Mobile Client (application/src/shared/theme/colors.ts). */
+/* Same names and values as the palette of the Mobile Client (application/src/theme/colors.ts). */
 @theme {
   --color-cream-50: #fdfaf4;
   --color-cream-100: #f8f1e5;

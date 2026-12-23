@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Pressable, type PressableProps, StyleSheet, Text } from "react-native";
 
-import { fontSizes, fontWeights, gradients, palette, radii, spacing, withOpacity } from "@/shared/theme";
+import { fontSizes, fontWeights, gradients, palette, radii, spacing, withOpacity } from "@/theme";
 
 type ButtonProps = Omit<PressableProps, "children" | "style"> & {
   label: string;

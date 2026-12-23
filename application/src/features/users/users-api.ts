@@ -1,6 +1,6 @@
 import type { AxiosResponse } from "axios";
 
-import { backend } from "@/shared/api/backend";
+import { backend } from "@/api/backend";
 
 import type { AccountDeletionRequest } from "./models/account-deletion-request";
 import type { ChangePasswordRequest } from "./models/change-password-request";

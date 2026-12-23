@@ -1,6 +1,6 @@
 import Svg, { Rect } from "react-native-svg";
 
-import { palette } from "@/shared/theme";
+import { palette } from "@/theme";
 
 type BarsProps = {
   // How many of the three bars are filled.

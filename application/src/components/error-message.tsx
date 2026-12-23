@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { AccessibilityInfo, Platform, StyleSheet, Text } from "react-native";
 
-import { fontSizes, palette } from "@/shared/theme";
+import { fontSizes, palette } from "@/theme";
 
 type ErrorMessageProps = {
   message: string;

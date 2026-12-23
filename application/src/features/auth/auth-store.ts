@@ -1,10 +1,10 @@
 import { create } from "zustand";
 
+import { setUnauthorizedHandler } from "@/api/backend";
+import { classifyApiError } from "@/api/errors/classify-api-error";
 import type { User } from "@/features/users/models/user";
 import { deleteCurrentUser, fetchCurrentUser } from "@/features/users/users-api";
-import { setUnauthorizedHandler } from "@/shared/api/backend";
-import { classifyApiError } from "@/shared/api/errors/classify-api-error";
-import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/shared/storage/token-storage";
+import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/utils/token-storage";
 
 import * as authApi from "./auth-api";
 

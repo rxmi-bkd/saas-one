@@ -2,7 +2,7 @@ import type { BottomTabBarProps } from "expo-router/js-tabs";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { fontWeights, palette, spacing, withOpacity } from "@/shared/theme";
+import { fontWeights, palette, spacing, withOpacity } from "@/theme";
 
 const TAB_HEIGHT = 50;
 const LABEL_FONT_SIZE = 10;

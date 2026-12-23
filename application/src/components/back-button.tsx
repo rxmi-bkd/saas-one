@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Pressable, type PressableProps, StyleSheet } from "react-native";
 import Svg, { Path } from "react-native-svg";
 
-import { palette, radii, withOpacity } from "@/shared/theme";
+import { palette, radii, withOpacity } from "@/theme";
 
 type BackButtonProps = Omit<PressableProps, "children" | "style"> & {
   // "dark" is for the deep green pages, "light" for the cream ones.

@@ -1,7 +1,7 @@
 import { type StyleProp, type ViewStyle } from "react-native";
 import Svg, { Circle, Path, Rect } from "react-native-svg";
 
-import { palette } from "@/shared/theme";
+import { palette } from "@/theme";
 
 type OrnamentProps = {
   size: number;

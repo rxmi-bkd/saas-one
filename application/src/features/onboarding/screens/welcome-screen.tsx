@@ -2,12 +2,12 @@ import { Link } from "expo-router";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, Text, View, useWindowDimensions } from "react-native";
 
+import { Button } from "@/components/button";
+import { Logo } from "@/components/logo";
+import { Ornament } from "@/components/ornament";
 import { OnboardingLayout } from "@/features/onboarding/components/onboarding-layout";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
-import { Button } from "@/shared/components/button";
-import { Logo } from "@/shared/components/logo";
-import { Ornament } from "@/shared/components/ornament";
-import { fontSizes, fontWeights, fonts, lineHeights, palette, spacing, withOpacity } from "@/shared/theme";
+import { fontSizes, fontWeights, fonts, lineHeights, palette, spacing, withOpacity } from "@/theme";
 
 // The emblem is a fraction of the screen width, capped by a fraction of its height so it shrinks on short screens.
 const EMBLEM_WIDTH_RATIO = 0.7;

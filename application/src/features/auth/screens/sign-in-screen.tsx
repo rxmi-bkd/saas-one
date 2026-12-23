@@ -5,17 +5,17 @@ import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
+import { mapApiError } from "@/api/errors/classify-api-error";
+import { Button } from "@/components/button";
+import { CreamLayout } from "@/components/cream-layout";
+import { ErrorMessage } from "@/components/error-message";
+import { FormTextInput } from "@/components/form-text-input";
+import { Logo } from "@/components/logo";
+import { ScreenTitles } from "@/components/screen-titles";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
-import { mapApiError } from "@/shared/api/errors/classify-api-error";
-import { Button } from "@/shared/components/button";
-import { CreamLayout } from "@/shared/components/cream-layout";
-import { ErrorMessage } from "@/shared/components/error-message";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { Logo } from "@/shared/components/logo";
-import { ScreenTitles } from "@/shared/components/screen-titles";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/shared/theme";
+import { useZodForm } from "@/hooks/use-zod-form";
+import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/theme";
 
 const LOGO_SIZE = 72;
 

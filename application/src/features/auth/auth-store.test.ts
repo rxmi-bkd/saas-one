@@ -1,5 +1,5 @@
+import { classifyApiError } from "@/api/errors/classify-api-error";
 import { changePassword } from "@/features/users/users-api";
-import { classifyApiError } from "@/shared/api/errors/classify-api-error";
 import { fakeNetwork } from "@/testing/fake-network";
 import { fakeSecureStore } from "@/testing/fake-secure-store";
 
