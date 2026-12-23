@@ -30,6 +30,12 @@ export class LanguageService {
     return this.translationService.getActiveLang() as Language;
   }
 
+  /** The requested language, or the current one when the request is missing or not supported. Saves nothing. */
+  resolveLanguage(requested: string | null): Language {
+    const current = this.getCurrentLanguageAsSignal();
+    return this.isLanguage(requested) ? requested : current();
+  }
+
   async use(language: Language) {
     this.translationService.setActiveLang(language);
     this.saveLanguage(language);
@@ -54,7 +60,7 @@ export class LanguageService {
     }
   }
 
-  private isLanguage(value: string | null) {
+  private isLanguage(value: string | null): value is Language {
     return this.getLanguages().some((language) => language === value);
   }
 }

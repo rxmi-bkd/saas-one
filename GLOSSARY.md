@@ -36,6 +36,14 @@ _Avoid_: Forgot password flow
 The act of a User permanently erasing themselves from the platform, confirmed with their password.
 _Avoid_: Deactivation, unsubscribe, account closure
 
+**Terms of Service**:
+The rules a User agrees to by creating an account. "Conditions d'utilisation" in French.
+_Avoid_: Terms and Conditions, Terms of Use, CGU
+
+**Privacy Policy**:
+The document that informs people which personal data the platform uses, why, and what rights they have. It is read, never accepted. "Politique de confidentialité" in French.
+_Avoid_: Privacy notice, data policy
+
 **Topic**:
 A theme of the history of Islam a User can learn about, such as Al-Andalus.
 _Avoid_: Subject, category

@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import { LANGUAGE_NAMES } from "@/features/internationalization/languages";
+import { openLegalDocument } from "@/features/legal/open-legal-document";
 import { IconTile } from "@/features/users/components/icon-tile";
 import { SettingsSection } from "@/features/users/components/settings-section";
 import { Button } from "@/shared/components/button";
@@ -24,7 +25,8 @@ const ICON_SIZE = 20;
 const CHEVRON_SIZE = 16;
 
 // The Profile tab: the User's email, their settings in sections, then Sign out and Delete account.
-// Contact support and the Legal rows have no destination yet, so they are given no onPress.
+// The Legal rows open their document in the in-app browser.
+// Contact support has no destination yet, so it is given no onPress.
 // The tab bar below already covers the bottom safe area.
 export function ProfileScreen() {
   const { t } = useTranslation();
@@ -94,8 +96,16 @@ export function ProfileScreen() {
         </SettingsSection>
 
         <SettingsSection title={t("profile.legal.title")}>
-          <ListRow label={t("profile.legal.terms")} trailing={chevron} />
-          <ListRow label={t("profile.legal.privacy")} trailing={chevron} />
+          <ListRow
+            label={t("profile.legal.terms")}
+            trailing={chevron}
+            onPress={() => void openLegalDocument("terms")}
+          />
+          <ListRow
+            label={t("profile.legal.privacy")}
+            trailing={chevron}
+            onPress={() => void openLegalDocument("privacy")}
+          />
         </SettingsSection>
 
         <View style={styles.actions}>
