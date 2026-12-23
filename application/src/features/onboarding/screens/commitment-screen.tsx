@@ -31,7 +31,8 @@ export function CommitmentScreen() {
     label: t("onboarding.commitment.submit"),
     onPress: () => signUp.mutate({ email, password }),
     // Still disabled once signed up: the password is gone, and the route guard is leaving this screen.
-    disabled: signUp.isPending || signUp.isSuccess,
+    disabled: signUp.isSuccess,
+    loading: signUp.isPending,
   };
 
   const pledgeParams = { firstName, minutes: dailyGoal };

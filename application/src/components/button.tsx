@@ -1,23 +1,36 @@
 import type { ReactNode } from "react";
-import { Pressable, type PressableProps, type TextStyle, type ViewStyle } from "react-native";
+import {
+  ActivityIndicator,
+  Pressable,
+  type PressableStateCallbackType,
+  StyleSheet,
+  View,
+  type ViewStyle,
+} from "react-native";
 
 import { Text } from "@/components/text";
-import { type TextVariant, gradients, palette, radii, spacing, withOpacity } from "@/theme";
+import { type TextVariant, gradients, palette, pressedOpacity, radii, spacing, withOpacity } from "@/theme";
 
-type ButtonProps = Omit<PressableProps, "children" | "style"> & {
+type ButtonProps = {
   label: string;
   // "gold" is for the deep green pages, "forest" for the cream ones, "danger" for actions that stand apart, like signing out.
   variant: "gold" | "forest" | "danger";
   // Drawn before the label.
   icon?: ReactNode;
+  // The action cannot be taken yet, for example because the form is invalid.
+  disabled?: boolean;
+  // The request behind the button is running: a spinner replaces the label, and presses are blocked.
+  loading?: boolean;
+  onPress: () => void;
 };
 
 type ButtonVariant = {
   button: ViewStyle;
   buttonDisabled?: ViewStyle;
   labelVariant: TextVariant;
-  label: TextStyle;
-  labelDisabled?: TextStyle;
+  // Also the color of the spinner.
+  labelColor: string;
+  labelColorDisabled?: string;
 };
 
 const variants: Record<ButtonProps["variant"], ButtonVariant> = {
@@ -29,8 +42,8 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
       outlineColor: withOpacity(palette.gold200, 0.7),
     },
     labelVariant: "bodyBold",
-    label: { color: palette.forest800 },
-    labelDisabled: { color: palette.inkMuted },
+    labelColor: palette.forest800,
+    labelColorDisabled: palette.inkMuted,
   },
   forest: {
     button: {
@@ -43,7 +56,7 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
       boxShadow: "none",
     },
     labelVariant: "bodySemibold",
-    label: { color: palette.cream50 },
+    labelColor: palette.cream50,
   },
   danger: {
     button: {
@@ -56,34 +69,50 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
       boxShadow: "none",
     },
     labelVariant: "bodySemibold",
-    label: { color: palette.cream50 },
+    labelColor: palette.cream50,
   },
 };
 
-const withIconStyle: ViewStyle = { flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg };
+const contentWithIconStyle: ViewStyle = { flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg };
 
-export function Button({ label, variant, icon, disabled, ...props }: ButtonProps) {
+// It takes no other Pressable props, so that a caller cannot undo the blocked state.
+export function Button({ label, variant, icon, disabled = false, loading = false, onPress }: ButtonProps) {
   const variantStyles = variants[variant];
   const hasIcon = icon !== undefined;
-  const buttonStyle = [
+  const blocked = disabled || loading;
+  // A loading button keeps its full colors, so that its spinner stays readable.
+  const looksDisabled = disabled && !loading;
+  const labelColor = (looksDisabled && variantStyles.labelColorDisabled) || variantStyles.labelColor;
+
+  const buttonStyle = ({ pressed }: PressableStateCallbackType) => [
     { paddingVertical: spacing.lg, alignItems: "center", justifyContent: "center" } as const,
-    hasIcon && withIconStyle,
     variantStyles.button,
-    disabled && variantStyles.buttonDisabled,
+    looksDisabled && variantStyles.buttonDisabled,
+    pressed && !blocked && { opacity: pressedOpacity },
   ];
-  const labelStyle = [
-    // Lets a long label wrap beside the icon instead of overflowing.
-    hasIcon && { flexShrink: 1 },
-    variantStyles.label,
-    disabled && variantStyles.labelDisabled,
+  // While loading, the content is hidden but still laid out, so the button keeps its size.
+  const contentStyle = [
+    { alignItems: "center", justifyContent: "center", opacity: loading ? 0 : 1 } as const,
+    hasIcon && contentWithIconStyle,
   ];
 
   return (
-    <Pressable accessibilityRole="button" disabled={disabled} style={buttonStyle} {...props}>
-      {icon}
-      <Text variant={variantStyles.labelVariant} style={labelStyle}>
-        {label}
-      </Text>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ busy: loading }}
+      disabled={blocked}
+      onPress={onPress}
+      style={buttonStyle}
+    >
+      <View style={contentStyle}>
+        {icon}
+        {/* flexShrink lets a long label wrap beside the icon instead of overflowing. */}
+        <Text variant={variantStyles.labelVariant} style={[hasIcon && { flexShrink: 1 }, { color: labelColor }]}>
+          {label}
+        </Text>
+      </View>
+      {loading ? <ActivityIndicator color={variantStyles.labelColor} style={StyleSheet.absoluteFill} /> : null}
     </Pressable>
   );
 }

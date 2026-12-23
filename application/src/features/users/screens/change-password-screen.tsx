@@ -121,7 +121,8 @@ export function ChangePasswordScreen() {
             variant="forest"
             label={t("changePassword.submit")}
             onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid || changePassword.isPending}
+            disabled={!isValid}
+            loading={changePassword.isPending}
           />
         </View>
       </>

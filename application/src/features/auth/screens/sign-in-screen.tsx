@@ -107,7 +107,8 @@ export function SignInScreen() {
           variant="forest"
           label={t("auth.signIn.submit")}
           onPress={() => void handleSubmit(submit)()}
-          disabled={!isValid || signIn.isPending}
+          disabled={!isValid}
+          loading={signIn.isPending}
         />
       </View>
     </CreamLayout>

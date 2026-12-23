@@ -1,11 +1,13 @@
 import type { ReactNode } from "react";
-import { Pressable, View, type ViewStyle } from "react-native";
+import { Pressable, type PressableStateCallbackType, View, type ViewStyle } from "react-native";
 
 import { Icon } from "@/components/icon";
 import { Text } from "@/components/text";
 import { gradients, palette, radii, spacing } from "@/theme";
 
 type ChoiceRowProps = {
+  // "radio" when the question takes one answer, inside a RadioGroup. "checkbox" when it takes several.
+  role: "radio" | "checkbox";
   label: string;
   detail?: string;
   selected: boolean;
@@ -16,8 +18,8 @@ type ChoiceRowProps = {
 const BOX_SIZE = 24;
 const CHECK_SIZE = 14;
 
-export function ChoiceRow({ label, detail, selected, onPress, icon }: ChoiceRowProps) {
-  const rowStyle: ViewStyle = {
+export function ChoiceRow({ role, label, detail, selected, onPress, icon }: ChoiceRowProps) {
+  const rowStyle = ({ pressed }: PressableStateCallbackType): ViewStyle => ({
     flexDirection: "row",
     alignItems: "center",
     gap: spacing.sm,
@@ -26,8 +28,8 @@ export function ChoiceRow({ label, detail, selected, onPress, icon }: ChoiceRowP
     borderRadius: radii["2xl"],
     borderWidth: 2,
     borderColor: selected ? palette.gold400 : "transparent",
-    backgroundColor: palette.cream50,
-  };
+    backgroundColor: pressed ? palette.cream100 : palette.cream50,
+  });
   const boxStyle: ViewStyle = {
     width: BOX_SIZE,
     height: BOX_SIZE,
@@ -40,7 +42,7 @@ export function ChoiceRow({ label, detail, selected, onPress, icon }: ChoiceRowP
   };
 
   return (
-    <Pressable onPress={onPress} style={rowStyle}>
+    <Pressable accessibilityRole={role} accessibilityState={{ checked: selected }} onPress={onPress} style={rowStyle}>
       {icon}
       <View style={{ flex: 1 }}>
         <Text variant="bodyMedium" style={{ color: palette.forest800 }}>

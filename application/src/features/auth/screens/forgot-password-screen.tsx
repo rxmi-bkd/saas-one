@@ -94,7 +94,8 @@ export function ForgotPasswordScreen() {
             variant="forest"
             label={t("auth.forgotPassword.submit")}
             onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid || sendEmail.isPending}
+            disabled={!isValid}
+            loading={sendEmail.isPending}
           />
         </View>
       </>
