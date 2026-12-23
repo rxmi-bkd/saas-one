@@ -1,6 +1,5 @@
 import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
@@ -13,17 +12,12 @@ import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
 import { createNewPasswordRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
-import { type PasswordError, toPasswordError } from "@/features/users/password-error";
-import { changePassword } from "@/features/users/users-api";
+import { toPasswordError } from "@/features/users/password-error";
+import { useChangePassword } from "@/features/users/user-mutations";
 import { useZodForm } from "@/hooks/use-zod-form";
 import { palette, spacing } from "@/theme";
 
 const BADGE_ICON_SIZE = 34;
-
-type Status = { kind: "idle" } | { kind: "failed"; error: PasswordError } | { kind: "updated" };
-
-const IDLE: Status = { kind: "idle" };
-const UPDATED: Status = { kind: "updated" };
 
 function createChangePasswordSchema(t: TFunction) {
   const newPasswordMessages = {
@@ -67,73 +61,65 @@ function Updated() {
 
 export function ChangePasswordScreen() {
   const { t } = useTranslation();
-  const [status, setStatus] = useState<Status>(IDLE);
+  const changePassword = useChangePassword();
+  const error = changePassword.isError ? toPasswordError(changePassword.error) : null;
 
   const defaultValues: ChangePasswordForm = { currentPassword: "", newPassword: "", confirmation: "" };
   const { control, handleSubmit, formState } = useZodForm(createChangePasswordSchema, defaultValues);
-  const { isValid, isSubmitting } = formState;
+  const { isValid } = formState;
 
-  async function submit(values: ChangePasswordForm) {
-    setStatus(IDLE);
-    try {
-      await changePassword(values.currentPassword, values.newPassword);
-      setStatus(UPDATED);
-    } catch (caught) {
-      const failed: Status = { kind: "failed", error: toPasswordError(caught) };
-      setStatus(failed);
-    }
+  function submit(values: ChangePasswordForm) {
+    changePassword.mutate({ oldPassword: values.currentPassword, newPassword: values.newPassword });
   }
 
   const content =
-    status.kind === "updated" ? (
+    changePassword.status === "success" ? (
       <Updated />
     ) : (
-      <>
-        <View style={styles.form}>
-          <FormTextInput
-            control={control}
-            name="currentPassword"
-            surface="light"
-            label={t("changePassword.currentPassword.label")}
-            autoCapitalize="none"
-            autoComplete="current-password"
-            secureTextEntry
-            textContentType="password"
-          />
-          <FormTextInput
-            control={control}
-            name="newPassword"
-            revalidates="confirmation"
-            surface="light"
-            label={t("changePassword.newPassword.label")}
-            placeholder={t("changePassword.newPassword.placeholder")}
-            placeholderTextColor={palette.inkMuted}
-            autoCapitalize="none"
-            autoComplete="new-password"
-            secureTextEntry
-            textContentType="newPassword"
-          />
-          <FormTextInput
-            control={control}
-            name="confirmation"
-            surface="light"
-            label={t("changePassword.confirmation.label")}
-            autoCapitalize="none"
-            autoComplete="new-password"
-            secureTextEntry
-            textContentType="newPassword"
-          />
+      <View style={styles.form}>
+        <FormTextInput
+          control={control}
+          name="currentPassword"
+          surface="light"
+          label={t("changePassword.currentPassword.label")}
+          autoCapitalize="none"
+          autoComplete="current-password"
+          secureTextEntry
+          textContentType="password"
+        />
+        <FormTextInput
+          control={control}
+          name="newPassword"
+          revalidates="confirmation"
+          surface="light"
+          label={t("changePassword.newPassword.label")}
+          placeholder={t("changePassword.newPassword.placeholder")}
+          placeholderTextColor={palette.inkMuted}
+          autoCapitalize="none"
+          autoComplete="new-password"
+          secureTextEntry
+          textContentType="newPassword"
+        />
+        <FormTextInput
+          control={control}
+          name="confirmation"
+          surface="light"
+          label={t("changePassword.confirmation.label")}
+          autoCapitalize="none"
+          autoComplete="new-password"
+          secureTextEntry
+          textContentType="newPassword"
+        />
 
-          {status.kind === "failed" ? <ErrorMessage message={t(`changePassword.errors.${status.error}`)} /> : null}
+        {error !== null ? <ErrorMessage message={t(`changePassword.errors.${error}`)} /> : null}
 
-          <Button
-            variant="forest"
-            label={t("changePassword.submit")}
-            onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid || isSubmitting}
-          />
-        </View>
-      </>
+        <Button
+          variant="forest"
+          label={t("changePassword.submit")}
+          onPress={() => void handleSubmit(submit)()}
+          disabled={!isValid || changePassword.isPending}
+        />
+      </View>
     );
 
   return <CreamLayout align="top">{content}</CreamLayout>;
