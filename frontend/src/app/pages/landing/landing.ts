@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslocoPipe } from '@jsverse/transloco';
 import { ROUTE_URLS } from '../../core/constant/route.constant';
@@ -14,7 +14,6 @@ import { StoreButtons } from './component/store-buttons/store-buttons';
   selector: 'app-landing',
   imports: [LanguageSelector, Logo, RouterLink, StoreButtons, TranslocoPipe],
   templateUrl: './landing.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Landing {
   protected readonly ROUTE_URLS = ROUTE_URLS;

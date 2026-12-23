@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 
 import { HttpErrorResponse } from '@angular/common/http';
 import { Router } from '@angular/router';
@@ -17,7 +17,6 @@ import { TranslocoPipe } from '@jsverse/transloco';
   selector: 'app-sign-in-form',
   imports: [FormContainer, FormField, TranslocoPipe],
   templateUrl: './sign-in-form.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class SignInForm {
   private readonly router = inject(Router);

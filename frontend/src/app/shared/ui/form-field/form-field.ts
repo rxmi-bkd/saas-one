@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { FieldTree, FormField as FormFieldDirective } from '@angular/forms/signals';
 
 /** A labelled input, for a green surface. */
@@ -6,7 +6,6 @@ import { FieldTree, FormField as FormFieldDirective } from '@angular/forms/signa
   selector: 'app-form-field',
   imports: [FormFieldDirective],
   templateUrl: './form-field.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FormField {
   readonly field = input.required<FieldTree<string>>();

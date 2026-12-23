@@ -1,5 +1,5 @@
 import { DatePipe } from '@angular/common';
-import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { Language } from '../../core/model/language.model';
 
 // Not in the translation files: those follow the language of the Web Client, not the language of the document.
@@ -12,7 +12,6 @@ const UPDATED_LABELS: Record<Language, string> = {
   selector: 'app-legal-document',
   imports: [DatePipe],
   templateUrl: './legal-document.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LegalDocument {
   readonly language = input.required<Language>();

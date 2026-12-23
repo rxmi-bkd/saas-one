@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, input, signal } from '@angular/core';
+import { Component, inject, input, signal } from '@angular/core';
 
 import { HttpErrorResponse } from '@angular/common/http';
 import { Router } from '@angular/router';
@@ -18,7 +18,6 @@ import { TranslocoPipe } from '@jsverse/transloco';
   selector: 'app-reset-password-form',
   imports: [FormContainer, FormField, TranslocoPipe],
   templateUrl: './reset-password-form.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ResetPasswordForm {
   readonly token = input.required<string>();

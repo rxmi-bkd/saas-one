@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, OnInit, signal } from '@angular/core';
+import { Component, inject, OnInit, signal } from '@angular/core';
 import { HttpErrorResponse } from '@angular/common/http';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 
@@ -12,7 +12,6 @@ type EnableAccountState = 'pending' | 'loading' | 'enabled' | 'invalid' | 'error
   selector: 'app-enable-account',
   imports: [RouterLink, TranslocoPipe],
   templateUrl: './enable-account.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class EnableAccount implements OnInit {
   protected readonly ROUTE_URLS = ROUTE_URLS;

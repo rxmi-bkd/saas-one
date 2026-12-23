@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, OnInit, signal } from '@angular/core';
+import { Component, inject, OnInit, signal } from '@angular/core';
 
 import { ActivatedRoute, Router } from '@angular/router';
 
@@ -8,7 +8,6 @@ import { ResetPasswordForm } from './component/reset-password-form/reset-passwor
   selector: 'app-reset-password',
   imports: [ResetPasswordForm],
   templateUrl: './reset-password.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ResetPassword implements OnInit {
   private readonly router = inject(Router);

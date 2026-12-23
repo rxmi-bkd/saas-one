@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { AuthenticationService } from '../../core/service/authentication.service';
 import { ROUTE_URLS } from '../../core/constant/route.constant';
@@ -11,7 +11,6 @@ import { LanguageSelector } from './language-selector/language-selector';
   selector: 'app-header',
   imports: [RouterLink, TranslocoPipe, LanguageSelector, Logo],
   templateUrl: './header.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Header {
   private readonly router = inject(Router);

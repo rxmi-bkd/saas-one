@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, effect, inject, signal } from '@angular/core';
+import { Component, effect, inject, signal } from '@angular/core';
 import { form, FormField } from '@angular/forms/signals';
 import { TranslocoPipe } from '@jsverse/transloco';
 import { LANGUAGE_LABELS } from '../../../core/constant/language.constant';
@@ -10,7 +10,6 @@ import { LanguageService } from '../../../core/service/language.service';
   selector: 'app-language-selector',
   imports: [FormField, TranslocoPipe],
   templateUrl: './language-selector.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LanguageSelector {
   private readonly languageService = inject(LanguageService);

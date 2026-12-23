@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ROUTE_URLS } from '../../core/constant/route.constant';
 import { TranslocoPipe } from '@jsverse/transloco';
@@ -7,7 +7,6 @@ import { TranslocoPipe } from '@jsverse/transloco';
   selector: 'app-error',
   templateUrl: './error.html',
   imports: [RouterLink, TranslocoPipe],
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Error {
   readonly code = input.required<string>();

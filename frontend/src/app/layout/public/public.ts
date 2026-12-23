@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Header } from '../header/header';
 
@@ -7,6 +7,5 @@ import { Header } from '../header/header';
   selector: 'app-public',
   imports: [RouterOutlet, Header],
   templateUrl: './public.html',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Public {}

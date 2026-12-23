@@ -32,12 +32,6 @@ export class SecurityHttp {
     return this.http.post<void>(url, body);
   }
 
-  sendActivationEmail(email: string): Observable<void> {
-    const url = `${SECURITY_API}/send-activation-email`;
-    const body = { email };
-    return this.http.post<void>(url, body);
-  }
-
   resetPassword(jwt: string, newPassword: string): Observable<void> {
     const url = `${SECURITY_API}/reset-password`;
     const body = { jwt, newPassword };
