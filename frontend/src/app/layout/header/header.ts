@@ -1,19 +1,23 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { AuthenticationService } from '../../core/service/authentication.service';
 import { ROUTE_URLS } from '../../core/constant/route.constant';
 import { TranslocoPipe } from '@jsverse/transloco';
+import { Logo } from '../../shared/ui/logo/logo';
 import { LanguageSelector } from './language-selector/language-selector';
 
+/** The site header. It has no background of its own: it goes on a green surface. */
 @Component({
   selector: 'app-header',
-  imports: [RouterLink, TranslocoPipe, LanguageSelector],
+  imports: [RouterLink, TranslocoPipe, LanguageSelector, Logo],
   templateUrl: './header.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Header {
   private readonly router = inject(Router);
   private readonly authenticationService = inject(AuthenticationService);
+
+  readonly showSignOut = input(false);
 
   protected readonly ROUTE_URLS = ROUTE_URLS;
 

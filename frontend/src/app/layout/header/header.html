@@ -1,15 +1,19 @@
-<header class="flex items-center justify-between p-2 border-b-2 border-ink">
-  <a [routerLink]="ROUTE_URLS.home">SaaS</a>
+<header class="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
+  <a class="rounded-full" [routerLink]="ROUTE_URLS.home" [attr.aria-label]="'errorPage.backToHome' | transloco">
+    <app-logo />
+  </a>
 
-  <nav>
-    <ul class="flex items-center gap-6">
-      <li>
-        <button type="button" (click)="logout()">{{ 'nav.logout' | transloco }}</button>
-      </li>
+  <div class="flex flex-wrap items-center justify-end gap-x-6 gap-y-2">
+    @if (showSignOut()) {
+      <button
+        type="button"
+        class="cursor-pointer rounded-sm font-semibold underline-offset-4 hover:underline"
+        (click)="logout()"
+      >
+        {{ 'nav.logout' | transloco }}
+      </button>
+    }
 
-      <li>
-        <app-language-selector />
-      </li>
-    </ul>
-  </nav>
+    <app-language-selector />
+  </div>
 </header>

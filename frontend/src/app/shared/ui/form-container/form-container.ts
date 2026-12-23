@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { FieldTree, FormRoot } from '@angular/forms/signals';
 
+/** A form with its title and submit button, for a green surface. */
 @Component({
   selector: 'app-form-container',
   imports: [FormRoot],

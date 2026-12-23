@@ -1,11 +1,17 @@
-<section>
-  <p>{{ heading() }}</p>
-  <form [formRoot]="form()">
+<section class="flex flex-col gap-8">
+  <h1 class="ui-title text-center">{{ heading() }}</h1>
+  <form class="flex flex-col gap-5" [formRoot]="form()">
     <ng-content />
-    <button type="submit" [disabled]="submitDisabled()">{{ submitLabel() }}</button>
+    <button
+      type="submit"
+      class="mt-3 cursor-pointer rounded-2xl bg-linear-to-b from-gold-300 via-gold-400 to-gold-500 px-5 py-4 text-lg font-bold text-forest-800 ring-4 ring-gold-200/70 transition hover:brightness-105 focus-visible:outline-offset-6 active:translate-y-0.5 disabled:pointer-events-none disabled:text-ink-muted"
+      [disabled]="submitDisabled()"
+    >
+      {{ submitLabel() }}
+    </button>
     <ng-content select="[formSubmitAside]" />
     @for (error of form()().errors(); track error.kind) {
-      <p>{{ error.message }}</p>
+      <p class="text-center text-sm text-danger-300">{{ error.message }}</p>
     }
   </form>
 </section>
