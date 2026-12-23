@@ -10,11 +10,11 @@ import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
+import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { createRequiredPasswordRule } from "@/features/auth/credential-rules";
-import { TrashIcon } from "@/features/users/components/icons/trash-icon";
 import { TextButton } from "@/features/users/components/text-button";
 import { type PasswordError, toPasswordError } from "@/features/users/password-error";
 import { useZodForm } from "@/hooks/use-zod-form";
@@ -61,7 +61,7 @@ export function DeleteAccountScreen() {
   return (
     <CreamLayout header={header} align="top">
       <RoundBadge variant="danger">
-        <TrashIcon size={BADGE_ICON_SIZE} color={palette.cream50} />
+        <Icon name="trash" size={BADGE_ICON_SIZE} color={palette.cream50} />
       </RoundBadge>
 
       <ScreenTitles align="center" title={t("deleteAccount.title")} />

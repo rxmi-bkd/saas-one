@@ -4,6 +4,7 @@ import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Button } from "@/components/button";
+import { Icon } from "@/components/icon";
 import { ListRow } from "@/components/list-row";
 import { Ornament } from "@/components/ornament";
 import { useAuthStore } from "@/features/auth/auth-store";
@@ -11,10 +12,6 @@ import { useLanguageStore } from "@/features/internationalization/language-store
 import { LANGUAGE_NAMES } from "@/features/internationalization/languages";
 import { openLegalDocument } from "@/features/legal/open-legal-document";
 import { IconTile } from "@/features/users/components/icon-tile";
-import { ChevronRightIcon } from "@/features/users/components/icons/chevron-right-icon";
-import { GlobeIcon } from "@/features/users/components/icons/globe-icon";
-import { PadlockIcon } from "@/features/users/components/icons/padlock-icon";
-import { SignOutIcon } from "@/features/users/components/icons/sign-out-icon";
 import { SettingsSection } from "@/features/users/components/settings-section";
 import { TextButton } from "@/features/users/components/text-button";
 import { fontSizes, fonts, gradients, lineHeights, palette, spacing } from "@/theme";
@@ -34,11 +31,11 @@ export function ProfileScreen() {
   const signOut = useAuthStore((state) => state.signOut);
 
   const containerStyle = [styles.container, { paddingTop: insets.top }];
-  const signOutIcon = <SignOutIcon size={ICON_SIZE} color={palette.cream50} />;
-  const chevron = <ChevronRightIcon size={CHEVRON_SIZE} color={palette.inkMuted} />;
+  const signOutIcon = <Icon name="signOut" size={ICON_SIZE} color={palette.cream50} />;
+  const chevron = <Icon name="chevronRight" size={CHEVRON_SIZE} color={palette.inkMuted} />;
   const languageIcon = (
     <IconTile>
-      <GlobeIcon size={ICON_SIZE} color={palette.forest600} />
+      <Icon name="globe" size={ICON_SIZE} color={palette.forest600} />
     </IconTile>
   );
   const languageTrailing = (
@@ -49,7 +46,7 @@ export function ProfileScreen() {
   );
   const passwordIcon = (
     <IconTile>
-      <PadlockIcon size={ICON_SIZE} color={palette.forest600} />
+      <Icon name="padlock" size={ICON_SIZE} color={palette.forest600} />
     </IconTile>
   );
 

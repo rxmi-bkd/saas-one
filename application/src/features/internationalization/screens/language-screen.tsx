@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 
 import { BackButton } from "@/components/back-button";
 import { CreamLayout } from "@/components/cream-layout";
-import { CheckIcon } from "@/components/icons/check-icon";
+import { Icon } from "@/components/icon";
 import { ListCard } from "@/components/list-card";
 import { ListRow } from "@/components/list-row";
 import { ScreenTitles } from "@/components/screen-titles";
@@ -21,7 +21,7 @@ type LanguageRowProps = {
 function LanguageRow({ language, picked, onPick }: LanguageRowProps) {
   const name = LANGUAGE_NAMES[language];
   const accessibilityState = { checked: picked };
-  const check = picked ? <CheckIcon size={CHECK_SIZE} color={palette.forest600} /> : null;
+  const check = picked ? <Icon name="check" size={CHECK_SIZE} color={palette.forest600} /> : null;
 
   return (
     <ListRow
