@@ -60,6 +60,11 @@ async function failureOf(action: Promise<unknown>) {
   throw new Error("The action was expected to fail");
 }
 
+// The fake server answers at once, so nothing is left to wait for after one turn of the event loop.
+function letRequestsFinish() {
+  return new Promise((resolve) => setTimeout(resolve, 0));
+}
+
 beforeEach(() => {
   useAuthStore.setState(useAuthStore.getInitialState(), true);
 });
@@ -72,11 +77,12 @@ describe("at startup", () => {
     expect(fakeNetwork.receivedRequests()).toEqual([]);
   });
 
-  test("with a valid Access Token, the User is signed in", async () => {
+  test("with a valid Access Token, the User is signed in and their details are loaded", async () => {
     fakeSecureStore.holdAccessToken("stored-token");
     fakeNetwork.respond("GET", CURRENT_USER, { status: 200, json: amina });
 
     await auth().restore();
+    await letRequestsFinish();
 
     expectSignedIn();
     expect(fakeSecureStore.heldAccessToken()).toBe("stored-token");
@@ -87,19 +93,57 @@ describe("at startup", () => {
     fakeNetwork.respond("GET", CURRENT_USER, { status: 401 });
 
     await auth().restore();
+    await letRequestsFinish();
 
     expectSignedOut();
     expect(fakeSecureStore.heldAccessToken()).toBeNull();
   });
 
-  test("without network, the User is shown as signed out but their Access Token is kept", async () => {
-    fakeSecureStore.holdAccessToken("stored-token");
-    fakeNetwork.disconnect();
+  test("the app does not wait for the server, whose late rejection still signs the User out", async () => {
+    fakeSecureStore.holdAccessToken("expired-token");
+    fakeNetwork.respond("GET", CURRENT_USER, { status: 401 });
+    const releaseAnswers = fakeNetwork.holdAnswers();
 
     await auth().restore();
+    expect(auth().isAuthenticated).toBe(true);
 
+    releaseAnswers();
+    await letRequestsFinish();
     expectSignedOut();
-    expect(fakeSecureStore.heldAccessToken()).toBe("stored-token");
+    expect(fakeSecureStore.heldAccessToken()).toBeNull();
+  });
+
+  describe("when the server gives no valid answer, even after the retries", () => {
+    beforeEach(() => {
+      jest.useFakeTimers();
+    });
+
+    afterEach(() => {
+      jest.useRealTimers();
+    });
+
+    test("without network, the User stays signed in without their details", async () => {
+      fakeSecureStore.holdAccessToken("stored-token");
+      fakeNetwork.disconnect();
+
+      await auth().restore();
+      await jest.runAllTimersAsync();
+
+      expect(auth().isAuthenticated).toBe(true);
+      expect(cachedUser()).toBeUndefined();
+      expect(fakeSecureStore.heldAccessToken()).toBe("stored-token");
+    });
+
+    test("with a failing server, the User stays signed in", async () => {
+      fakeSecureStore.holdAccessToken("stored-token");
+      fakeNetwork.respond("GET", CURRENT_USER, { status: 500 });
+
+      await auth().restore();
+      await jest.runAllTimersAsync();
+
+      expect(auth().isAuthenticated).toBe(true);
+      expect(fakeSecureStore.heldAccessToken()).toBe("stored-token");
+    });
   });
 });
 
@@ -173,6 +217,20 @@ describe("sign up", () => {
 
     expectSignedIn();
     expect(countRequests(SIGN_UP)).toBe(2);
+  });
+});
+
+describe("signed up, then signed out", () => {
+  test("signing up with the same email asks the server again", async () => {
+    acceptSignIn();
+    fakeNetwork.respond("POST", SIGN_UP, { status: 201 });
+    await auth().signUp("same@example.com", "a-password");
+    await auth().signOut();
+
+    fakeNetwork.respond("POST", SIGN_UP, { status: 409 });
+    expect(await failureOf(auth().signUp("same@example.com", "a-password"))).toBe("conflict");
+
+    expectSignedOut();
   });
 });
 

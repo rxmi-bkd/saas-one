@@ -28,6 +28,7 @@ let responses = new Map<string, FakeResponse>();
 let sentRequests: SentRequest[] = [];
 let unexpectedRequests: string[] = [];
 let isReachable = true;
+let heldUntil: Promise<void> | null = null;
 
 export const fakeNetwork = {
   /** Answers every matching request this way, until told otherwise. */
@@ -40,6 +41,15 @@ export const fakeNetwork = {
     isReachable = false;
   },
 
+  /** Makes the server slow: no request gets its answer until the returned function is called. */
+  holdAnswers(): () => void {
+    let release = () => {};
+    heldUntil = new Promise((resolve) => {
+      release = resolve;
+    });
+    return release;
+  },
+
   /** The requests the server received, oldest first. */
   receivedRequests(): SentRequest[] {
     return sentRequests;
@@ -50,6 +60,7 @@ export const fakeNetwork = {
     sentRequests = [];
     unexpectedRequests = [];
     isReachable = true;
+    heldUntil = null;
   },
 
   /** Without this check, the app would take a request the test forgot to answer for a network failure. */
@@ -83,6 +94,7 @@ async function fakeFetch(url: string, init: SentInit) {
   const headers = Object.fromEntries(Object.entries(init.headers).map(([name, value]) => [name.toLowerCase(), value]));
   const response = answer(init.method, url, headers, init.body ?? null);
 
+  if (heldUntil !== null) await heldUntil;
   if (response === null) throw new Error("fetch failed: the server cannot be reached");
 
   return {
