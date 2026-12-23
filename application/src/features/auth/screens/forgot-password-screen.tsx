@@ -36,13 +36,13 @@ function backToSignIn() {
   router.dismissTo("/sign-in");
 }
 
-// The "Check your email" state, once the reset link is sent. Its title replaces the one of the header.
+// The "Check your email" state, once the reset link is sent. It has no header: its button is the way back.
 function Sent() {
   const { t } = useTranslation();
 
   return (
     <>
-      <Stack.Screen options={{ title: "" }} />
+      <Stack.Screen options={{ headerShown: false }} />
       <RoundBadge variant="success" icon="envelope" />
       <ScreenTitles align="center" title={t("auth.forgotPassword.sent.title")} />
       <Button variant="forest" label={t("auth.forgotPassword.sent.backToSignIn")} onPress={backToSignIn} />
