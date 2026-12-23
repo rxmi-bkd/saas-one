@@ -76,44 +76,20 @@ function answer(method: string, url: string, headers: Record<string, string>, bo
   return { status: response.status, body: response.json === undefined ? "" : JSON.stringify(response.json) };
 }
 
-// The app's HTTP library sends its requests through XMLHttpRequest, as it does on a device.
-class FakeXMLHttpRequest {
-  status = 0;
-  statusText = "";
-  responseText = "";
-  onloadend: (() => void) | null = null;
-  onerror: (() => void) | null = null;
+type SentInit = { method: string; headers: Record<string, string>; body?: string };
 
-  private method = "";
-  private url = "";
-  private headers: Record<string, string> = {};
+// The app sends its requests through `expo/fetch`, whose native part does not exist in tests.
+async function fakeFetch(url: string, init: SentInit) {
+  const headers = Object.fromEntries(Object.entries(init.headers).map(([name, value]) => [name.toLowerCase(), value]));
+  const response = answer(init.method, url, headers, init.body ?? null);
 
-  open(method: string, url: string) {
-    this.method = method;
-    this.url = url;
-  }
+  if (response === null) throw new TypeError("fetch failed: the server cannot be reached");
 
-  setRequestHeader(name: string, value: string) {
-    this.headers[name.toLowerCase()] = value;
-  }
-
-  getAllResponseHeaders() {
-    return "";
-  }
-
-  send(body: string | null) {
-    const response = answer(this.method, this.url, this.headers, body);
-
-    setTimeout(() => {
-      if (response === null) {
-        this.onerror?.();
-        return;
-      }
-      this.status = response.status;
-      this.responseText = response.body;
-      this.onloadend?.();
-    });
-  }
+  return {
+    ok: response.status >= 200 && response.status < 300,
+    status: response.status,
+    text: async () => response.body,
+  };
 }
 
-Object.defineProperty(globalThis, "XMLHttpRequest", { value: FakeXMLHttpRequest, configurable: true });
+jest.doMock("expo/fetch", () => ({ fetch: fakeFetch }));
