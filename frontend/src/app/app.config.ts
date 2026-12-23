@@ -15,10 +15,10 @@ import { InMemoryScrollingOptions, provideRouter, withInMemoryScrolling } from '
 import { provideTransloco } from '@jsverse/transloco';
 
 import { routes } from './app.routes';
-import { AuthenticationService } from './core/service/authentication.service';
-import { LANGUAGES } from './core/constant/language.constant';
-import { LanguageService } from './core/service/language.service';
-import { TranslocoHttpLoader } from './core/service/transloco-loader';
+import { AuthStore } from './features/auth/auth-store';
+import { LANGUAGES } from './features/internationalization/languages';
+import { LanguageStore } from './features/internationalization/language-store';
+import { TranslationLoader } from './features/internationalization/translation-loader';
 
 registerLocaleData(localeFr);
 
@@ -43,9 +43,9 @@ export const appConfig: ApplicationConfig = {
         reRenderOnLangChange: true,
         prodMode: !isDevMode(),
       },
-      loader: TranslocoHttpLoader,
+      loader: TranslationLoader,
     }),
-    provideAppInitializer(() => inject(LanguageService).initializeLanguage()),
-    provideAppInitializer(() => inject(AuthenticationService).fetchCurrentUser()),
+    provideAppInitializer(() => inject(LanguageStore).initializeLanguage()),
+    provideAppInitializer(() => inject(AuthStore).fetchCurrentUser()),
   ],
 };

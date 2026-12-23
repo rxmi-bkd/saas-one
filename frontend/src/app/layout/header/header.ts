@@ -1,10 +1,10 @@
 import { Component, inject, input } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
-import { AuthenticationService } from '../../core/service/authentication.service';
-import { ROUTE_URLS } from '../../core/constant/route.constant';
+import { AuthStore } from '../../features/auth/auth-store';
+import { ROUTE_URLS } from '../../route-paths';
 import { TranslocoPipe } from '@jsverse/transloco';
-import { Logo } from '../../shared/ui/logo/logo';
-import { LanguageSelector } from './language-selector/language-selector';
+import { Logo } from '../../components/logo/logo';
+import { LanguageSelector } from '../../features/internationalization/language-selector/language-selector';
 
 /** The site header. It has no background of its own: it goes on a green surface. */
 @Component({
@@ -14,7 +14,7 @@ import { LanguageSelector } from './language-selector/language-selector';
 })
 export class Header {
   private readonly router = inject(Router);
-  private readonly authenticationService = inject(AuthenticationService);
+  private readonly authStore = inject(AuthStore);
 
   readonly showSignOut = input(false);
 
@@ -22,7 +22,7 @@ export class Header {
 
   protected async logout(): Promise<void> {
     try {
-      await this.authenticationService.logout();
+      await this.authStore.logout();
     } finally {
       // The guards only run on navigation: without it, the page meant for signed-in Users stays on screen.
       await this.router.navigateByUrl(ROUTE_URLS.signIn);
