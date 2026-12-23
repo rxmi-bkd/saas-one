@@ -8,7 +8,6 @@ import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
-import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
 import { createNewPasswordRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
@@ -16,8 +15,6 @@ import { toPasswordError } from "@/features/users/password-error";
 import { useChangePassword } from "@/features/users/user-mutations";
 import { useZodForm } from "@/hooks/use-zod-form";
 import { palette, spacing } from "@/theme";
-
-const BADGE_ICON_SIZE = 34;
 
 function createChangePasswordSchema(t: TFunction) {
   const newPasswordMessages = {
@@ -50,9 +47,7 @@ function Updated() {
   return (
     <>
       <Stack.Screen options={{ title: "" }} />
-      <RoundBadge variant="success">
-        <Icon name="check" size={BADGE_ICON_SIZE} color={palette.gold300} />
-      </RoundBadge>
+      <RoundBadge variant="success" icon="check" />
       <ScreenTitles align="center" title={t("changePassword.updated.title")} />
       <Button variant="forest" label={t("changePassword.updated.backToProfile")} onPress={backToProfile} />
     </>

@@ -7,7 +7,7 @@ import { fakeSecureStore } from "@/testing/fake-secure-store";
 
 import { useAuthStore } from "./auth-store";
 
-const LOGIN = "/api/v1/public/mobile/security/login";
+const SIGN_IN = "/api/v1/public/mobile/security/login";
 const SIGN_UP = "/api/v1/public/mobile/users";
 const CURRENT_USER = "/api/v1/mobile/users/me";
 const PASSWORD = "/api/v1/mobile/users/password";
@@ -23,10 +23,10 @@ const amina = {
 const auth = () => useAuthStore.getState();
 const cachedUser = () => queryClient.getQueryData(currentUserQuery.queryKey);
 
-function acceptSignIn() {
-  fakeNetwork.respond("POST", LOGIN, {
+function acceptSignIn(accessToken = "new-token") {
+  fakeNetwork.respond("POST", SIGN_IN, {
     status: 200,
-    json: { accessToken: "new-token", tokenType: "Bearer", expiresIn: 3600 },
+    json: { accessToken, tokenType: "Bearer", expiresIn: 3600 },
   });
   fakeNetwork.respond("GET", CURRENT_USER, { status: 200, json: amina });
 }
@@ -155,14 +155,14 @@ describe("Sign In", () => {
 
     expectSignedIn();
     expect(fakeSecureStore.heldAccessToken()).toBe("new-token");
-    const [login, currentUser] = fakeNetwork.receivedRequests();
-    expect(login.body).toEqual({ email: amina.email, password: "a-password" });
+    const [signIn, currentUser] = fakeNetwork.receivedRequests();
+    expect(signIn.body).toEqual({ email: amina.email, password: "a-password" });
     expect(currentUser.headers.authorization).toBe("Bearer new-token");
   });
 
   test("with wrong credentials, only fails: a 401 does not touch the stored Access Token", async () => {
     fakeSecureStore.holdAccessToken("stored-token");
-    fakeNetwork.respond("POST", LOGIN, { status: 401 });
+    fakeNetwork.respond("POST", SIGN_IN, { status: 401 });
 
     expect(await failureOf(auth().signIn(amina.email, "wrong-password"))).toBe("unauthorized");
 
@@ -195,7 +195,7 @@ describe("sign up", () => {
 
   test("does not create the account again when retried after a failed Sign In", async () => {
     fakeNetwork.respond("POST", SIGN_UP, { status: 201 });
-    fakeNetwork.respond("POST", LOGIN, { status: 500 });
+    fakeNetwork.respond("POST", SIGN_IN, { status: 500 });
     expect(await failureOf(auth().signUp("retry@example.com", "a-password"))).toBe("other");
     expectSignedOut();
 
@@ -291,6 +291,24 @@ describe("signed in", () => {
 
     expectSignedOut();
     expect(fakeSecureStore.heldAccessToken()).toBeNull();
+  });
+
+  test("a late rejection of an earlier User's Access Token does not sign out the next User", async () => {
+    fakeNetwork.respond("PUT", PASSWORD, { status: 401 });
+    const releaseRejection = fakeNetwork.holdAnswers();
+    const lateRequest = failureOf(changePassword("old-password", "new-password"));
+    await letRequestsFinish();
+    expect(countRequests(PASSWORD)).toBe(1);
+    fakeNetwork.stopHolding();
+
+    await auth().signOut();
+    acceptSignIn("next-token");
+    await auth().signIn(amina.email, "a-password");
+    releaseRejection();
+
+    expect(await lateRequest).toBe("unauthorized");
+    expectSignedIn();
+    expect(fakeSecureStore.heldAccessToken()).toBe("next-token");
   });
 
   test("another failure keeps the User signed in", async () => {

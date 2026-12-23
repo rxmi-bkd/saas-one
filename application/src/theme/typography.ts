@@ -1,6 +1,6 @@
 import { Platform, type TextStyle } from "react-native";
 
-export const fonts = {
+const fonts = {
   serif: Platform.select({
     ios: "Iowan Old Style",
     android: "serif",
@@ -47,7 +47,7 @@ const fontWeights = {
   bold: "700",
 } as const;
 
-// The named text styles, for the Text component. A Link, a text input or a native header takes one through its style
+// The named text styles, for the Text component. A text input or a native header takes one through its style
 // prop instead.
 // A style sets a line height only where the design needs one: without it, the font decides.
 export const textStyles = {

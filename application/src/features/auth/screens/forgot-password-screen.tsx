@@ -9,15 +9,12 @@ import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
-import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
 import { useSendForgottenPasswordEmail } from "@/features/auth/auth-mutations";
 import { createEmailRule } from "@/features/auth/credential-rules";
 import { useZodForm } from "@/hooks/use-zod-form";
-import { palette, spacing } from "@/theme";
-
-const BADGE_ICON_SIZE = 34;
+import { spacing } from "@/theme";
 
 type ForgotPasswordError = "network" | "tooManyRequests" | "other";
 
@@ -46,9 +43,7 @@ function Sent() {
   return (
     <>
       <Stack.Screen options={{ title: "" }} />
-      <RoundBadge variant="success">
-        <Icon name="envelope" size={BADGE_ICON_SIZE} color={palette.gold300} />
-      </RoundBadge>
+      <RoundBadge variant="success" icon="envelope" />
       <ScreenTitles align="center" title={t("auth.forgotPassword.sent.title")} />
       <Button variant="forest" label={t("auth.forgotPassword.sent.backToSignIn")} onPress={backToSignIn} />
     </>

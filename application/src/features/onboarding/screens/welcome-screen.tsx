@@ -1,4 +1,3 @@
-import { Link } from "expo-router";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View, useWindowDimensions } from "react-native";
 
@@ -6,9 +5,10 @@ import { Button } from "@/components/button";
 import { Logo } from "@/components/logo";
 import { Ornament } from "@/components/ornament";
 import { Text } from "@/components/text";
+import { TextLink } from "@/components/text-link";
 import { OnboardingLayout } from "@/features/onboarding/components/onboarding-layout";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
-import { palette, spacing, textStyles, withOpacity } from "@/theme";
+import { palette, spacing, withOpacity } from "@/theme";
 
 // The emblem is a fraction of the screen width, capped by a fraction of its height so it shrinks on short screens.
 const EMBLEM_WIDTH_RATIO = 0.7;
@@ -41,16 +41,19 @@ function Welcome() {
   );
 }
 
+// One link rather than a link inside a sentence: the whole line is easy to tap, and it still wraps with large text.
 function AlreadyHaveAnAccount() {
   const { t } = useTranslation();
 
   return (
-    <Text variant="callout" style={{ textAlign: "center", color: withOpacity(palette.cream50, 0.75) }}>
-      {t("onboarding.welcome.alreadyHaveAccount")}{" "}
-      <Link href={"/sign-in"} style={[textStyles.emphasis, { color: palette.gold300 }]}>
-        {t("onboarding.welcome.signIn")}
-      </Link>
-    </Text>
+    <TextLink href="/sign-in" align="center">
+      <Text variant="callout" style={{ textAlign: "center", color: withOpacity(palette.cream50, 0.75) }}>
+        {t("onboarding.welcome.alreadyHaveAccount")}{" "}
+        <Text variant="emphasis" style={{ color: palette.gold300 }}>
+          {t("onboarding.welcome.signIn")}
+        </Text>
+      </Text>
+    </TextLink>
   );
 }
 

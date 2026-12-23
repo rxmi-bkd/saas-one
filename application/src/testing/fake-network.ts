@@ -50,6 +50,11 @@ export const fakeNetwork = {
     return release;
   },
 
+  /** Answers at once again. The requests already waiting still wait for `holdAnswers` to be released. */
+  stopHolding() {
+    heldUntil = null;
+  },
+
   /** The requests the server received, oldest first. */
   receivedRequests(): SentRequest[] {
     return sentRequests;

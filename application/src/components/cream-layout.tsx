@@ -3,11 +3,9 @@ import type { ReactNode } from "react";
 import { View, type ViewStyle } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { CreamOrnament } from "@/components/cream-ornament";
 import { FormScrollView } from "@/components/form-scroll-view";
-import { Ornament } from "@/components/ornament";
 import { palette, spacing } from "@/theme";
-
-const ORNAMENT_SIZE = 256;
 
 type CreamLayoutProps = {
   children: ReactNode;
@@ -42,7 +40,7 @@ export function CreamLayout({ children, align = "center" }: CreamLayoutProps) {
         backgroundColor: palette.cream100,
       }}
     >
-      <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={{ position: "absolute", top: -80, right: -96 }} />
+      <CreamOrnament />
       <FormScrollView contentStyle={contentStyle}>{children}</FormScrollView>
     </View>
   );

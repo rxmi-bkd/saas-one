@@ -12,8 +12,10 @@ const SYMBOLS = {
   trash: { ios: "trash", android: "delete" },
 } satisfies Record<string, Required<Omit<Exclude<SymbolViewProps["name"], string>, "web">>>;
 
+export type IconName = keyof typeof SYMBOLS;
+
 type IconProps = {
-  name: keyof typeof SYMBOLS;
+  name: IconName;
   size: number;
   color: ColorValue;
 };

@@ -4,7 +4,7 @@ import { fakeNetwork } from "@/testing/fake-network";
 
 import { useOnboardingStore } from "./onboarding-store";
 
-const LOGIN = "/api/v1/public/mobile/security/login";
+const SIGN_IN = "/api/v1/public/mobile/security/login";
 const SIGN_UP = "/api/v1/public/mobile/users";
 const CURRENT_USER = "/api/v1/mobile/users/me";
 const PASSWORD = "/api/v1/mobile/users/password";
@@ -41,7 +41,7 @@ beforeEach(() => {
   useAuthStore.setState(useAuthStore.getInitialState(), true);
   useOnboardingStore.setState(useOnboardingStore.getInitialState(), true);
   fakeNetwork.respond("POST", SIGN_UP, { status: 201 });
-  fakeNetwork.respond("POST", LOGIN, {
+  fakeNetwork.respond("POST", SIGN_IN, {
     status: 200,
     json: { accessToken: "new-token", tokenType: "Bearer", expiresIn: 3600 },
   });

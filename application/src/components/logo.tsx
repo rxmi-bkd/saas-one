@@ -1,6 +1,6 @@
 import { View, type ViewStyle } from "react-native";
 
-import { palette, withOpacity } from "@/theme";
+import { palette, raisedShadow, withOpacity } from "@/theme";
 
 import { Tasbih } from "./tasbih";
 
@@ -22,7 +22,7 @@ const surfaces: Record<NonNullable<LogoProps["surface"]>, { container: ViewStyle
     container: {
       backgroundColor: palette.cream50,
       borderColor: palette.gold300,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.gold500, 0.15)}`,
+      boxShadow: raisedShadow(palette.gold500, 0.15),
     },
     beadsColor: palette.gold500,
   },

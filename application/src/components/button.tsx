@@ -9,7 +9,16 @@ import {
 } from "react-native";
 
 import { Text } from "@/components/text";
-import { type TextVariant, gradients, palette, pressedOpacity, radii, spacing, withOpacity } from "@/theme";
+import {
+  type TextVariant,
+  gradients,
+  palette,
+  pressedOpacity,
+  radii,
+  raisedShadow,
+  spacing,
+  withOpacity,
+} from "@/theme";
 
 type ButtonProps = {
   label: string;
@@ -49,7 +58,7 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
     button: {
       borderRadius: radii.full,
       backgroundColor: palette.forest600,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.forest700, 0.25)}`,
+      boxShadow: raisedShadow(palette.forest700, 0.25),
     },
     buttonDisabled: {
       backgroundColor: withOpacity(palette.forest600, 0.4),
@@ -62,7 +71,7 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
     button: {
       borderRadius: radii.full,
       backgroundColor: palette.danger700,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.danger700, 0.25)}`,
+      boxShadow: raisedShadow(palette.danger700, 0.25),
     },
     buttonDisabled: {
       backgroundColor: withOpacity(palette.danger700, 0.4),
@@ -72,8 +81,6 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
     labelColor: palette.cream50,
   },
 };
-
-const contentWithIconStyle: ViewStyle = { flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg };
 
 // It takes no other Pressable props, so that a caller cannot undo the blocked state.
 export function Button({ label, variant, icon, disabled = false, loading = false, onPress }: ButtonProps) {
@@ -93,7 +100,7 @@ export function Button({ label, variant, icon, disabled = false, loading = false
   // While loading, the content is hidden but still laid out, so the button keeps its size.
   const contentStyle = [
     { alignItems: "center", justifyContent: "center", opacity: loading ? 0 : 1 } as const,
-    hasIcon && contentWithIconStyle,
+    hasIcon && ({ flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg } as const),
   ];
 
   return (
