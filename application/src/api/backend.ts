@@ -13,7 +13,7 @@ type UnauthorizedHandler = () => void;
 
 let onUnauthorized: UnauthorizedHandler | null = null;
 
-// Registers who to tell when the server rejects the stored Access Token, so that an expired one ends the Session wherever it is noticed.
+// Registers who to tell when the server rejects the stored Access Token, so that an expired one signs the User out wherever it is noticed.
 export function setUnauthorizedHandler(handler: UnauthorizedHandler) {
   onUnauthorized = handler;
 }

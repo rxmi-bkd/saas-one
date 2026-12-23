@@ -25,22 +25,22 @@ type AuthState = {
 export const useAuthStore = create<AuthState>()((set, get) => {
   // Loads the User before showing them as signed in, so that no screen appears without their details.
   // Someone is waiting for the answer, so a failure is reported at once instead of being retried.
-  async function startSession() {
+  async function completeSignIn() {
     await queryClient.query({ ...currentUserQuery, retry: false });
-    const session: Partial<AuthState> = { isAuthenticated: true };
-    set(session);
+    const signedIn: Partial<AuthState> = { isAuthenticated: true };
+    set(signedIn);
   }
 
   // The sign-in state goes first, so that no signed-in screen is left without its User.
   // Clearing the cache also drops the requests in flight: their answer cannot bring the User back.
-  function clearSession() {
-    const noSession: Partial<AuthState> = { isAuthenticated: false };
-    set(noSession);
+  function forgetUser() {
+    const signedOut: Partial<AuthState> = { isAuthenticated: false };
+    set(signedOut);
     queryClient.clear();
   }
 
   async function signOut() {
-    clearSession();
+    forgetUser();
     await deleteAccessToken();
   }
 
@@ -48,15 +48,15 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     const storedToken = await readAccessToken();
 
     if (!storedToken) {
-      clearSession();
+      forgetUser();
       return;
     }
 
     // Only a 401 proves the Access Token wrong, and the unauthorized handler deals with it whenever it arrives.
     // It is asked for here, so that it does not depend on which screen opens first. Any other failure is for the
     // screens that show the User to report.
-    const session: Partial<AuthState> = { isAuthenticated: true };
-    set(session);
+    const signedIn: Partial<AuthState> = { isAuthenticated: true };
+    set(signedIn);
     queryClient.query(currentUserQuery).catch(() => undefined);
   }
 
@@ -67,7 +67,7 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     const { accessToken } = await authApi.signIn(email, password);
     await saveAccessToken(accessToken);
     try {
-      await startSession();
+      await completeSignIn();
     } catch (error) {
       await signOut();
       throw error;
@@ -93,7 +93,7 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     await signOut();
   }
 
-  // An Access Token rejected on any later request ends the Session. While no User is signed in, a 401 is only a failed Sign In.
+  // An Access Token rejected on any later request signs the User out. While no User is signed in, a 401 is only a failed Sign In.
   setUnauthorizedHandler(() => {
     if (get().isAuthenticated) void signOut();
   });
