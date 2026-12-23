@@ -47,8 +47,7 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     }
 
     try {
-      const response = await fetchCurrentUser();
-      setSession(response.data);
+      setSession(await fetchCurrentUser());
     } catch (error) {
       if (classifyApiError(error) === "unauthorized") {
         await signOut();
@@ -60,11 +59,10 @@ export const useAuthStore = create<AuthState>()((set, get) => {
   }
 
   async function signIn(email: string, password: string) {
-    const signInResponse = await authApi.signIn(email, password);
-    await saveAccessToken(signInResponse.data.accessToken);
+    const { accessToken } = await authApi.signIn(email, password);
+    await saveAccessToken(accessToken);
     try {
-      const userResponse = await fetchCurrentUser();
-      setSession(userResponse.data);
+      setSession(await fetchCurrentUser());
     } catch (error) {
       await deleteAccessToken();
       throw error;
