@@ -1,11 +1,10 @@
-import { router } from "expo-router";
+import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
-import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
@@ -35,17 +34,18 @@ function createForgotPasswordSchema(t: TFunction) {
 
 type ForgotPasswordForm = z.infer<ReturnType<typeof createForgotPasswordSchema>>;
 
-// Not a plain "back": opened by a direct link, this screen may not have Sign in under it.
+// Names Sign in rather than going "back", so it does not depend on how this screen was opened.
 function backToSignIn() {
   router.dismissTo("/sign-in");
 }
 
-// The "Check your email" state, once the reset link is sent.
+// The "Check your email" state, once the reset link is sent. Its title replaces the one of the header.
 function Sent() {
   const { t } = useTranslation();
 
   return (
     <>
+      <Stack.Screen options={{ title: "" }} />
       <RoundBadge variant="success">
         <Icon name="envelope" size={BADGE_ICON_SIZE} color={palette.gold300} />
       </RoundBadge>
@@ -68,40 +68,35 @@ export function ForgotPasswordScreen() {
     sendEmail.mutate(values);
   }
 
-  const header = <BackButton surface="light" />;
   const content =
     sendEmail.status === "success" ? (
       <Sent />
     ) : (
-      <>
-        <ScreenTitles align="center" title={t("auth.forgotPassword.title")} />
+      <View style={styles.form}>
+        <FormTextInput
+          control={control}
+          name="email"
+          surface="light"
+          label={t("auth.forgotPassword.email.label")}
+          autoCapitalize="none"
+          autoComplete="email"
+          keyboardType="email-address"
+          textContentType="emailAddress"
+        />
 
-        <View style={styles.form}>
-          <FormTextInput
-            control={control}
-            name="email"
-            surface="light"
-            label={t("auth.forgotPassword.email.label")}
-            autoCapitalize="none"
-            autoComplete="email"
-            keyboardType="email-address"
-            textContentType="emailAddress"
-          />
+        {error !== null ? <ErrorMessage message={t(`auth.forgotPassword.errors.${error}`)} /> : null}
 
-          {error !== null ? <ErrorMessage message={t(`auth.forgotPassword.errors.${error}`)} /> : null}
-
-          <Button
-            variant="forest"
-            label={t("auth.forgotPassword.submit")}
-            onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid}
-            loading={sendEmail.isPending}
-          />
-        </View>
-      </>
+        <Button
+          variant="forest"
+          label={t("auth.forgotPassword.submit")}
+          onPress={() => void handleSubmit(submit)()}
+          disabled={!isValid}
+          loading={sendEmail.isPending}
+        />
+      </View>
     );
 
-  return <CreamLayout header={header}>{content}</CreamLayout>;
+  return <CreamLayout>{content}</CreamLayout>;
 }
 
 const styles = StyleSheet.create({

@@ -1,3 +1,4 @@
+import { useHeaderHeight } from "expo-router/react-navigation";
 import type { ReactNode } from "react";
 import { StyleSheet, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -44,7 +45,10 @@ function CornerOrnament({ size, top, right, bottom, left }: CornerOrnamentProps)
 
 export function OnboardingLayout({ children }: OnboardingLayoutProps) {
   const insets = useSafeAreaInsets();
-  const safeAreaPadding = { paddingTop: insets.top + spacing.xs, paddingBottom: insets.bottom + spacing.sm };
+  // The header is transparent and drawn over the page. Its height includes the status bar, and is 0 without a header.
+  const headerHeight = useHeaderHeight();
+  const paddingTop = Math.max(insets.top, headerHeight) + spacing.xs;
+  const safeAreaPadding = { paddingTop, paddingBottom: insets.bottom + spacing.sm };
   const bodyStyle = [styles.body, safeAreaPadding];
 
   return (

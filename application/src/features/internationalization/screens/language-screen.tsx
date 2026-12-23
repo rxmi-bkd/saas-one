@@ -1,11 +1,7 @@
-import { useTranslation } from "react-i18next";
-
-import { BackButton } from "@/components/back-button";
 import { CreamLayout } from "@/components/cream-layout";
 import { Icon } from "@/components/icon";
 import { ListCard } from "@/components/list-card";
 import { ListRow } from "@/components/list-row";
-import { ScreenTitles } from "@/components/screen-titles";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import { LANGUAGE_NAMES, type Language, SUPPORTED_LANGUAGES } from "@/features/internationalization/languages";
 import { palette } from "@/theme";
@@ -35,16 +31,11 @@ function LanguageRow({ language, picked, onPick }: LanguageRowProps) {
 }
 
 export function LanguageScreen() {
-  const { t } = useTranslation();
   const current = useLanguageStore((state) => state.language);
   const setLanguage = useLanguageStore((state) => state.setLanguage);
 
-  const header = <BackButton surface="light" />;
-
   return (
-    <CreamLayout header={header} align="top">
-      <ScreenTitles title={t("language.title")} />
-
+    <CreamLayout align="top">
       <ListCard accessibilityRole="radiogroup">
         {SUPPORTED_LANGUAGES.map((language) => (
           <LanguageRow

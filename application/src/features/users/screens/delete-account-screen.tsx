@@ -1,17 +1,15 @@
-import { router, usePreventRemove } from "expo-router";
+import { Stack, router, usePreventRemove } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
-import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
 import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
-import { ScreenTitles } from "@/components/screen-titles";
 import { TextButton } from "@/components/text-button";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { createRequiredPasswordRule } from "@/features/auth/credential-rules";
@@ -42,23 +40,25 @@ export function DeleteAccountScreen() {
   const { isValid } = formState;
 
   // Leaving while the request runs would not stop the deletion, so nothing leads out of the screen meanwhile: this
-  // stops Android back and the iOS swipe. Once signed out, it must not stop the route guard's redirect.
-  usePreventRemove(deleteAccount.isPending && isAuthenticated);
+  // stops the header, Android back and the iOS swipe. Once signed out, it must not stop the route guard's redirect.
+  const isLeavingBlocked = deleteAccount.isPending && isAuthenticated;
+  usePreventRemove(isLeavingBlocked);
+
+  // Shows the block: without this, the back button and the swipe would react and then do nothing.
+  const headerOptions = { headerBackVisible: isLeavingBlocked ? false : undefined, gestureEnabled: !isLeavingBlocked };
 
   // The route guard leaves this screen for the welcome screen once the account is deleted.
   function submit(values: DeleteAccountForm) {
     deleteAccount.mutate(values);
   }
 
-  const header = <BackButton surface="light" disabled={deleteAccount.isPending} />;
-
   return (
-    <CreamLayout header={header} align="top">
+    <CreamLayout align="top">
+      <Stack.Screen options={headerOptions} />
+
       <RoundBadge variant="danger">
         <Icon name="trash" size={BADGE_ICON_SIZE} color={palette.cream50} />
       </RoundBadge>
-
-      <ScreenTitles align="center" title={t("deleteAccount.title")} />
 
       <View style={styles.form}>
         <FormTextInput

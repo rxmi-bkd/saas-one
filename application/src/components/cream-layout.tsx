@@ -1,3 +1,4 @@
+import { useHeaderHeight } from "expo-router/react-navigation";
 import type { ReactNode } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -9,32 +10,40 @@ const ORNAMENT_SIZE = 256;
 
 type CreamLayoutProps = {
   children: ReactNode;
-  // Pinned above the scrollable content, top left (e.g. a back button).
-  header?: ReactNode;
   // Where the content rests when it is shorter than the screen.
   align?: "center" | "top";
 };
 
-// The layout of the cream pages: a corner ornament, an optional header and scrollable content.
-export function CreamLayout({ children, header, align = "center" }: CreamLayoutProps) {
+// The layout of the cream pages: a corner ornament and scrollable content, below the native header if there is one.
+export function CreamLayout({ children, align = "center" }: CreamLayoutProps) {
   const insets = useSafeAreaInsets();
-  const containerStyle = [styles.container, { paddingTop: insets.top }];
+  // The header is opaque, so the page starts below it and below the status bar. Its height is 0 without a header.
+  const headerHeight = useHeaderHeight();
+  const hasHeader = headerHeight > 0;
+  const containerStyle = [styles.container, { paddingTop: hasHeader ? 0 : insets.top }];
   const contentStyle = [styles.content, alignStyles[align], { paddingBottom: insets.bottom + spacing.xl }];
 
   return (
-    <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} style={containerStyle}>
+    <View style={containerStyle}>
       <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={styles.ornament} />
-      {header !== undefined ? <View style={styles.header}>{header}</View> : null}
-      <ScrollView contentContainerStyle={contentStyle} keyboardShouldPersistTaps="handled">
-        {children}
-      </ScrollView>
-    </KeyboardAvoidingView>
+      {/* It measures itself from its parent, which starts below the header, hence the offset. */}
+      <KeyboardAvoidingView
+        behavior={Platform.OS === "ios" ? "padding" : "height"}
+        keyboardVerticalOffset={headerHeight}
+        style={styles.keyboardAvoiding}
+      >
+        <ScrollView contentContainerStyle={contentStyle} keyboardShouldPersistTaps="handled">
+          {children}
+        </ScrollView>
+      </KeyboardAvoidingView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    overflow: "hidden",
     backgroundColor: palette.cream100,
   },
   ornament: {
@@ -42,10 +51,8 @@ const styles = StyleSheet.create({
     top: -80,
     right: -96,
   },
-  header: {
-    alignItems: "flex-start",
-    paddingHorizontal: spacing.lg,
-    paddingTop: spacing.md,
+  keyboardAvoiding: {
+    flex: 1,
   },
   content: {
     flexGrow: 1,
