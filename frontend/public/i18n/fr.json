@@ -79,6 +79,20 @@
     "submit": "Envoyer l'e-mail de réinitialisation",
     "backToSignIn": "Retour à la connexion"
   },
+  "landing": {
+    "headline": "Apprends l'histoire de l'islam",
+    "subheadline": "Des récits interactifs à lire et à vivre.",
+    "appStore": {
+      "prefix": "Télécharger dans",
+      "label": "l'App Store"
+    },
+    "googlePlay": {
+      "prefix": "Disponible sur",
+      "label": "Google Play"
+    },
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité"
+  },
   "passwordUpdated": {
     "heading": "Mot de passe mis à jour",
     "description": "Votre mot de passe a été réinitialisé. Vous pouvez maintenant vous connecter.",
