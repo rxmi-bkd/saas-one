@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
+import { RadioGroup } from "@/features/onboarding/components/radio-group";
 import { DAILY_GOALS } from "@/features/onboarding/models/daily-goal";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
@@ -19,15 +20,18 @@ export function DailyGoalScreen() {
 
   return (
     <OnboardingQuestionLayout title={t("onboarding.dailyGoal.title")} action={action}>
-      {DAILY_GOALS.map((option) => (
-        <ChoiceRow
-          key={option}
-          label={t("onboarding.dailyGoal.minutesADay", { minutes: option })}
-          detail={t(`onboarding.dailyGoal.names.${option}`)}
-          selected={dailyGoal === option}
-          onPress={() => setDailyGoal(option)}
-        />
-      ))}
+      <RadioGroup>
+        {DAILY_GOALS.map((option) => (
+          <ChoiceRow
+            key={option}
+            role="radio"
+            label={t("onboarding.dailyGoal.minutesADay", { minutes: option })}
+            detail={t(`onboarding.dailyGoal.names.${option}`)}
+            selected={dailyGoal === option}
+            onPress={() => setDailyGoal(option)}
+          />
+        ))}
+      </RadioGroup>
     </OnboardingQuestionLayout>
   );
 }

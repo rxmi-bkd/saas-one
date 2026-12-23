@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { GenderMedallion } from "@/features/onboarding/components/gender-medallion";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
+import { RadioGroup } from "@/features/onboarding/components/radio-group";
 import { GENDERS } from "@/features/onboarding/models/gender";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
@@ -20,19 +21,22 @@ export function GenderScreen() {
 
   return (
     <OnboardingQuestionLayout title={t("onboarding.gender.title")} action={action}>
-      {GENDERS.map((option) => {
-        const medallion = <GenderMedallion gender={option} />;
+      <RadioGroup>
+        {GENDERS.map((option) => {
+          const medallion = <GenderMedallion gender={option} />;
 
-        return (
-          <ChoiceRow
-            key={option}
-            label={t(`onboarding.gender.options.${option}`)}
-            selected={gender === option}
-            onPress={() => setGender(option)}
-            icon={medallion}
-          />
-        );
-      })}
+          return (
+            <ChoiceRow
+              key={option}
+              role="radio"
+              label={t(`onboarding.gender.options.${option}`)}
+              selected={gender === option}
+              onPress={() => setGender(option)}
+              icon={medallion}
+            />
+          );
+        })}
+      </RadioGroup>
     </OnboardingQuestionLayout>
   );
 }
