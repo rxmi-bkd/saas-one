@@ -1,4 +1,4 @@
-import { Platform } from "react-native";
+import { Platform, type TextStyle } from "react-native";
 
 export const fonts = {
   serif: Platform.select({
@@ -46,3 +46,36 @@ export const fontWeights = {
   semibold: "600",
   bold: "700",
 } as const;
+
+// The named text styles, for the Text component. A Link or a text input takes one through its style prop instead.
+// A style sets a line height only where the design needs one: without it, the font decides.
+export const textStyles = {
+  display: { fontFamily: fonts.serif, fontSize: fontSizes["6xl"], lineHeight: lineHeights["6xl"] },
+  title: { fontFamily: fonts.serif, fontSize: fontSizes["4xl"], lineHeight: lineHeights["4xl"] },
+  heading: { fontFamily: fonts.serif, fontSize: fontSizes["3xl"] },
+  quote: { fontFamily: fonts.serif, fontSize: fontSizes["2xl"], lineHeight: lineHeights["2xl"] },
+
+  body: { fontSize: fontSizes.lg },
+  bodyMedium: { fontSize: fontSizes.lg, fontWeight: fontWeights.medium },
+  bodySemibold: { fontSize: fontSizes.lg, fontWeight: fontWeights.semibold },
+  bodyBold: { fontSize: fontSizes.lg, fontWeight: fontWeights.bold },
+
+  callout: { fontSize: fontSizes.base },
+  calloutMedium: { fontSize: fontSizes.base, fontWeight: fontWeights.medium },
+  calloutSemibold: { fontSize: fontSizes.base, fontWeight: fontWeights.semibold },
+
+  caption: { fontSize: fontSizes.sm },
+  captionMedium: { fontSize: fontSizes.sm, fontWeight: fontWeights.medium },
+  finePrint: { fontSize: fontSizes.sm, lineHeight: lineHeights.base },
+  overline: {
+    fontSize: fontSizes.sm,
+    fontWeight: fontWeights.semibold,
+    letterSpacing: 0.35,
+    textTransform: "uppercase",
+  },
+
+  // Only for text nested in a sentence, which gives it its size and line height.
+  emphasis: { fontWeight: fontWeights.semibold },
+} as const satisfies Record<string, TextStyle>;
+
+export type TextVariant = keyof typeof textStyles;
