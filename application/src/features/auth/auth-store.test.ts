@@ -23,10 +23,10 @@ const amina = {
 const auth = () => useAuthStore.getState();
 const cachedUser = () => queryClient.getQueryData(currentUserQuery.queryKey);
 
-function acceptSignIn() {
+function acceptSignIn(accessToken = "new-token") {
   fakeNetwork.respond("POST", LOGIN, {
     status: 200,
-    json: { accessToken: "new-token", tokenType: "Bearer", expiresIn: 3600 },
+    json: { accessToken, tokenType: "Bearer", expiresIn: 3600 },
   });
   fakeNetwork.respond("GET", CURRENT_USER, { status: 200, json: amina });
 }
@@ -291,6 +291,24 @@ describe("signed in", () => {
 
     expectSignedOut();
     expect(fakeSecureStore.heldAccessToken()).toBeNull();
+  });
+
+  test("a late rejection of an earlier User's Access Token does not sign out the next User", async () => {
+    fakeNetwork.respond("PUT", PASSWORD, { status: 401 });
+    const releaseRejection = fakeNetwork.holdAnswers();
+    const lateRequest = failureOf(changePassword("old-password", "new-password"));
+    await letRequestsFinish();
+    expect(countRequests(PASSWORD)).toBe(1);
+    fakeNetwork.stopHolding();
+
+    await auth().signOut();
+    acceptSignIn("next-token");
+    await auth().signIn(amina.email, "a-password");
+    releaseRejection();
+
+    expect(await lateRequest).toBe("unauthorized");
+    expectSignedIn();
+    expect(fakeSecureStore.heldAccessToken()).toBe("next-token");
   });
 
   test("another failure keeps the User signed in", async () => {
