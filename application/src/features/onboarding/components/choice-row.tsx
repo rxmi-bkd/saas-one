@@ -30,16 +30,6 @@ export function ChoiceRow({ role, label, detail, selected, onPress, icon }: Choi
     borderColor: selected ? palette.gold400 : "transparent",
     backgroundColor: pressed ? palette.cream100 : palette.cream50,
   });
-  const boxStyle: ViewStyle = {
-    width: BOX_SIZE,
-    height: BOX_SIZE,
-    alignItems: "center",
-    justifyContent: "center",
-    borderRadius: radii.full,
-    borderWidth: 2,
-    borderColor: palette.gold400,
-    backgroundImage: selected ? gradients.gold : undefined,
-  };
 
   return (
     <Pressable accessibilityRole={role} accessibilityState={{ checked: selected }} onPress={onPress} style={rowStyle}>
@@ -54,7 +44,20 @@ export function ChoiceRow({ role, label, detail, selected, onPress, icon }: Choi
           </Text>
         ) : null}
       </View>
-      <View style={boxStyle}>{selected && <Icon name="check" size={CHECK_SIZE} color={palette.forest800} />}</View>
+      <View
+        style={{
+          width: BOX_SIZE,
+          height: BOX_SIZE,
+          alignItems: "center",
+          justifyContent: "center",
+          borderRadius: radii.full,
+          borderWidth: 2,
+          borderColor: palette.gold400,
+          backgroundImage: selected ? gradients.gold : undefined,
+        }}
+      >
+        {selected && <Icon name="check" size={CHECK_SIZE} color={palette.forest800} />}
+      </View>
     </Pressable>
   );
 }

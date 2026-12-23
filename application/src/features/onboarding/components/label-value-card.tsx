@@ -1,4 +1,4 @@
-import { View, type ViewStyle } from "react-native";
+import { View } from "react-native";
 
 import { Text } from "@/components/text";
 import { Card } from "@/features/onboarding/components/card";
@@ -13,14 +13,6 @@ type LabelValueCardProps = {
   rows: LabelValue[];
 };
 
-const rowStyle: ViewStyle = {
-  flexDirection: "row",
-  alignItems: "center",
-  gap: spacing.md,
-  paddingVertical: spacing.md,
-};
-const dividerStyle: ViewStyle = { borderBottomWidth: 1, borderBottomColor: palette.cream200 };
-
 export function LabelValueCard({ rows }: LabelValueCardProps) {
   return (
     <Card>
@@ -28,7 +20,13 @@ export function LabelValueCard({ rows }: LabelValueCardProps) {
         const isLast = index === rows.length - 1;
 
         return (
-          <View key={label} style={[rowStyle, !isLast && dividerStyle]}>
+          <View
+            key={label}
+            style={[
+              { flexDirection: "row", alignItems: "center", gap: spacing.md, paddingVertical: spacing.md },
+              !isLast && { borderBottomWidth: 1, borderBottomColor: palette.cream200 },
+            ]}
+          >
             <Text variant="callout" style={{ flex: 1, color: palette.inkMuted }}>
               {label}
             </Text>

@@ -73,8 +73,6 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
   },
 };
 
-const contentWithIconStyle: ViewStyle = { flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg };
-
 // It takes no other Pressable props, so that a caller cannot undo the blocked state.
 export function Button({ label, variant, icon, disabled = false, loading = false, onPress }: ButtonProps) {
   const variantStyles = variants[variant];
@@ -93,7 +91,7 @@ export function Button({ label, variant, icon, disabled = false, loading = false
   // While loading, the content is hidden but still laid out, so the button keeps its size.
   const contentStyle = [
     { alignItems: "center", justifyContent: "center", opacity: loading ? 0 : 1 } as const,
-    hasIcon && contentWithIconStyle,
+    hasIcon && ({ flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg } as const),
   ];
 
   return (

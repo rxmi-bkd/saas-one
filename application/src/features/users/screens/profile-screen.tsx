@@ -1,6 +1,6 @@
 import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
-import { ScrollView, View, type ViewStyle } from "react-native";
+import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Button } from "@/components/button";
@@ -32,12 +32,6 @@ export function ProfileScreen() {
   const language = useLanguageStore((state) => state.language);
   const signOut = useAuthStore((state) => state.signOut);
 
-  const containerStyle: ViewStyle = {
-    flex: 1,
-    overflow: "hidden",
-    paddingTop: insets.top,
-    backgroundImage: gradients.cream,
-  };
   const signOutIcon = <Icon name="signOut" size={ICON_SIZE} color={palette.cream50} />;
   const chevron = <Icon name="chevronRight" size={CHEVRON_SIZE} color={palette.inkMuted} />;
   const languageIcon = (
@@ -60,7 +54,7 @@ export function ProfileScreen() {
   );
 
   return (
-    <View style={containerStyle}>
+    <View style={{ flex: 1, overflow: "hidden", paddingTop: insets.top, backgroundImage: gradients.cream }}>
       <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={{ position: "absolute", top: -80, right: -96 }} />
       <ScrollView
         contentInsetAdjustmentBehavior="automatic"
