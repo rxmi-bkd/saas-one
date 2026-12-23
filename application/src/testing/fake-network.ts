@@ -83,7 +83,7 @@ async function fakeFetch(url: string, init: SentInit) {
   const headers = Object.fromEntries(Object.entries(init.headers).map(([name, value]) => [name.toLowerCase(), value]));
   const response = answer(init.method, url, headers, init.body ?? null);
 
-  if (response === null) throw new TypeError("fetch failed: the server cannot be reached");
+  if (response === null) throw new Error("fetch failed: the server cannot be reached");
 
   return {
     ok: response.status >= 200 && response.status < 300,
