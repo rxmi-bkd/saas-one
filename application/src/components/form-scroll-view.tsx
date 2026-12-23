@@ -12,7 +12,6 @@ type FormScrollViewProps = {
   children: ReactNode;
   // Must include the bottom safe area in its padding.
   contentStyle: ViewStyle;
-  style?: ViewStyle;
   // What the keyboard does to content that leaves free space: "stay" keeps it in place, "reflow" gives it only the
   // height left above the keyboard, so that what rests at the bottom moves up.
   onKeyboard?: "stay" | "reflow";
@@ -21,7 +20,7 @@ type FormScrollViewProps = {
 // The scroll view of the pages that hold fields. It must reach the bottom of the screen. It scrolls the focused field
 // above the keyboard and lets everything else be scrolled there. It works from window coordinates, so it needs no
 // offset for a header.
-export function FormScrollView({ children, contentStyle, style, onKeyboard = "stay" }: FormScrollViewProps) {
+export function FormScrollView({ children, contentStyle, onKeyboard = "stay" }: FormScrollViewProps) {
   const insets = useSafeAreaInsets();
 
   return (
@@ -32,7 +31,6 @@ export function FormScrollView({ children, contentStyle, style, onKeyboard = "st
       extraKeyboardSpace={-insets.bottom}
       // Without it, the first tap on a button would only close the keyboard.
       keyboardShouldPersistTaps="handled"
-      style={style}
       contentContainerStyle={[{ flexGrow: 1 }, contentStyle]}
     >
       {children}

@@ -1,6 +1,6 @@
 import { Platform, type TextStyle } from "react-native";
 
-export const fonts = {
+const fonts = {
   serif: Platform.select({
     ios: "Iowan Old Style",
     android: "serif",
