@@ -1,7 +1,7 @@
 import { Stack, router, usePreventRemove } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 import { z } from "zod";
 
 import { Button } from "@/components/button";
@@ -60,7 +60,7 @@ export function DeleteAccountScreen() {
         <Icon name="trash" size={BADGE_ICON_SIZE} color={palette.cream50} />
       </RoundBadge>
 
-      <View style={styles.form}>
+      <View style={{ gap: spacing.lg }}>
         <FormTextInput
           control={control}
           name="password"
@@ -91,9 +91,3 @@ export function DeleteAccountScreen() {
     </CreamLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  form: {
-    gap: spacing.lg,
-  },
-});

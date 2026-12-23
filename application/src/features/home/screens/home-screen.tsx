@@ -1,6 +1,6 @@
 import { useIsFocused } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 
 import { gradients } from "@/theme";
 
@@ -11,12 +11,8 @@ export function HomeScreen() {
   const isFocused = useIsFocused();
 
   return (
-    <View style={styles.container}>
+    <View style={{ flex: 1, backgroundImage: gradients.forest }}>
       <StatusBar style={isFocused ? "light" : "dark"} />
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, backgroundImage: gradients.forest },
-});
