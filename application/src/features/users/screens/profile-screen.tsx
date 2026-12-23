@@ -25,7 +25,8 @@ const CHEVRON_SIZE = 16;
 
 // The Profile tab: the User's email, their settings in sections, then Sign out and Delete account.
 // The Legal rows open their document in the in-app browser.
-// The tab bar below already covers the bottom safe area.
+// The ScrollView asks for the inset of the tab bar itself: iOS adds it alone only to a ScrollView that
+// is the first view of its tab, and here the ornament comes first.
 export function ProfileScreen() {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
@@ -56,7 +57,7 @@ export function ProfileScreen() {
   return (
     <View style={containerStyle}>
       <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={styles.ornament} />
-      <ScrollView contentContainerStyle={styles.content}>
+      <ScrollView contentInsetAdjustmentBehavior="automatic" contentContainerStyle={styles.content}>
         <View style={styles.header}>
           <Text accessibilityRole="header" style={styles.title}>
             {t("profile.title")}
