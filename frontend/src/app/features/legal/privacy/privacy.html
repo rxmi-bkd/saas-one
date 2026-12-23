@@ -1,8 +1,10 @@
-@switch (language()) {
-  @case ('fr') {
-    <app-privacy-fr />
+<app-legal-document [language]="language()" [heading]="title()" [updatedOn]="UPDATED_ON">
+  @switch (language()) {
+    @case ('fr') {
+      <app-privacy-fr />
+    }
+    @case ('en') {
+      <app-privacy-en />
+    }
   }
-  @case ('en') {
-    <app-privacy-en />
-  }
-}
+</app-legal-document>
