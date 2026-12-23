@@ -1,8 +1,6 @@
 {
   "nav": {
-    "admin": "Admin",
     "logout": "Logout",
-    "signIn": "Sign In",
     "language": "Language"
   },
   "field": {

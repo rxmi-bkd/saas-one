@@ -1,8 +1,6 @@
 {
   "nav": {
-    "admin": "Administration",
     "logout": "Déconnexion",
-    "signIn": "Se connecter",
     "language": "Langue"
   },
   "field": {

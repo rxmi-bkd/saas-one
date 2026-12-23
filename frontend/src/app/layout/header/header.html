@@ -3,23 +3,9 @@
 
   <nav>
     <ul class="flex items-center gap-6">
-      @if (isAuthenticated()) {
-        @if (isAdmin()) {
-          <li>
-            <a [routerLink]="ROUTE_URLS.admin">{{ 'nav.admin' | transloco }}</a>
-          </li>
-        }
-
-        <li>
-          <button type="button" (click)="logout()">{{ 'nav.logout' | transloco }}</button>
-        </li>
-      }
-
-      @if (!isAuthenticated()) {
-        <li>
-          <a [routerLink]="ROUTE_URLS.signIn">{{ 'nav.signIn' | transloco }}</a>
-        </li>
-      }
+      <li>
+        <button type="button" (click)="logout()">{{ 'nav.logout' | transloco }}</button>
+      </li>
 
       <li>
         <app-language-selector />

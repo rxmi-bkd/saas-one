@@ -15,9 +15,6 @@ export class Header {
   private readonly router = inject(Router);
   private readonly authenticationService = inject(AuthenticationService);
 
-  protected readonly isAdmin = this.authenticationService.isAdmin;
-  protected readonly isAuthenticated = this.authenticationService.isAuthenticated;
-
   protected readonly ROUTE_URLS = ROUTE_URLS;
 
   protected async logout(): Promise<void> {
