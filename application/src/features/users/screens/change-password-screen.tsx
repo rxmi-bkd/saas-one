@@ -40,13 +40,13 @@ function backToProfile() {
   router.dismissTo("/profile");
 }
 
-// The "Password updated" state, once the new password is set. Its title replaces the one of the header.
+// The "Password updated" state, once the new password is set. It has no header: its button is the way back.
 function Updated() {
   const { t } = useTranslation();
 
   return (
     <>
-      <Stack.Screen options={{ title: "" }} />
+      <Stack.Screen options={{ headerShown: false }} />
       <RoundBadge variant="success" icon="check" />
       <ScreenTitles align="center" title={t("changePassword.updated.title")} />
       <Button variant="forest" label={t("changePassword.updated.backToProfile")} onPress={backToProfile} />
