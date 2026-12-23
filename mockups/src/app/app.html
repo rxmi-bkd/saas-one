@@ -1,21 +1,24 @@
-<!-- Switch between the galleries, fixed at the top left while the page scrolls -->
-<div class="min-h-dvh bg-cream-300 pt-28">
-  <nav class="fixed top-4 left-4 z-10 flex gap-1 rounded-full bg-cream-100 p-1 shadow-md">
+<!-- Switch between the galleries, fixed at the top left while the page scrolls.
+     On the landing page it moves to the bottom, clear of the page's own header, in a strip left free under the page. -->
+<div class="group min-h-dvh bg-cream-300 pt-28 has-[app-landing]:pt-0 has-[app-landing]:pb-20">
+  <nav
+    class="fixed top-4 left-4 group-has-[app-landing]:top-auto group-has-[app-landing]:bottom-4 z-10 flex gap-1 rounded-full bg-cream-100 p-1 shadow-md"
+  >
     @for (gallery of galleries; track gallery.path) {
       <a
         [routerLink]="gallery.path"
         routerLinkActive
         ariaCurrentWhenActive="page"
-        class="rounded-full px-5 py-2 font-serif text-lg text-forest-700 transition-colors not-aria-[current=page]:hover:bg-cream-200 aria-[current=page]:bg-forest-700 aria-[current=page]:text-cream-50"
+        class="rounded-full px-3 py-2 font-serif text-base sm:px-5 sm:text-lg text-forest-700 transition-colors not-aria-[current=page]:hover:bg-cream-200 aria-[current=page]:bg-forest-700 aria-[current=page]:text-cream-50"
       >
         {{ gallery.label }}
       </a>
     }
   </nav>
 
-  <!-- App icons, fixed at the top right while the page scrolls -->
+  <!-- App icons, fixed at the top right while the page scrolls; hidden on the landing page -->
   <app-app-icons
-    class="fixed top-4 right-4 z-10 flex gap-4 rounded-2xl bg-cream-100 px-4 pt-3 pb-2 shadow-md"
+    class="fixed top-4 right-4 z-10 flex gap-4 rounded-2xl bg-cream-100 px-4 pt-3 pb-2 shadow-md group-has-[app-landing]:hidden"
   />
 
   <router-outlet />

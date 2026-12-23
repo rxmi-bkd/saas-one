@@ -8,9 +8,10 @@ import { AppIcons } from './app-icons/app-icons';
   templateUrl: './app.html',
 })
 export class App {
-  /** Galleries listed in the tab bar, in order. */
+  /** Galleries, and the landing page, listed in the tab bar, in order. */
   protected readonly galleries = [
     { path: '/onboarding', label: 'Onboarding' },
     { path: '/application', label: 'Application' },
+    { path: '/landing', label: 'Landing' },
   ];
 }
