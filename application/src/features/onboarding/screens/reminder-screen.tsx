@@ -1,13 +1,14 @@
 import { useTranslation } from "react-i18next";
-import { Pressable, StyleSheet, Text } from "react-native";
+import { Pressable } from "react-native";
 
+import { Text } from "@/components/text";
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { ReminderIcon } from "@/features/onboarding/components/reminder-icon";
 import { REMINDER_MOMENTS } from "@/features/onboarding/models/reminder";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { fontSizes, fontWeights, palette, spacing } from "@/theme";
+import { palette, spacing } from "@/theme";
 
 export function ReminderScreen() {
   const { t } = useTranslation();
@@ -42,21 +43,15 @@ export function ReminderScreen() {
         );
       })}
 
-      <Pressable accessibilityRole="button" onPress={skipReminder} style={styles.skip}>
-        <Text style={styles.skipLabel}>{t("onboarding.reminder.skip")}</Text>
+      <Pressable
+        accessibilityRole="button"
+        onPress={skipReminder}
+        style={{ alignSelf: "center", marginTop: spacing.md }}
+      >
+        <Text variant="calloutSemibold" style={{ color: palette.gold300 }}>
+          {t("onboarding.reminder.skip")}
+        </Text>
       </Pressable>
     </OnboardingQuestionLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  skip: {
-    alignSelf: "center",
-    marginTop: spacing.md,
-  },
-  skipLabel: {
-    fontSize: fontSizes.base,
-    fontWeight: fontWeights.semibold,
-    color: palette.gold300,
-  },
-});

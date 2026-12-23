@@ -1,12 +1,13 @@
 import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { ScrollView, View, type ViewStyle } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Button } from "@/components/button";
 import { Icon } from "@/components/icon";
 import { ListRow } from "@/components/list-row";
 import { Ornament } from "@/components/ornament";
+import { Text } from "@/components/text";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import { LANGUAGE_NAMES } from "@/features/internationalization/languages";
@@ -14,7 +15,7 @@ import { openLegalDocument } from "@/features/legal/open-legal-document";
 import { IconTile } from "@/features/users/components/icon-tile";
 import { SettingsSection } from "@/features/users/components/settings-section";
 import { TextButton } from "@/features/users/components/text-button";
-import { fontSizes, fonts, gradients, lineHeights, palette, spacing } from "@/theme";
+import { gradients, palette, spacing } from "@/theme";
 
 const ORNAMENT_SIZE = 256;
 const ICON_SIZE = 20;
@@ -31,7 +32,12 @@ export function ProfileScreen() {
   const language = useLanguageStore((state) => state.language);
   const signOut = useAuthStore((state) => state.signOut);
 
-  const containerStyle = [styles.container, { paddingTop: insets.top }];
+  const containerStyle: ViewStyle = {
+    flex: 1,
+    overflow: "hidden",
+    paddingTop: insets.top,
+    backgroundImage: gradients.cream,
+  };
   const signOutIcon = <Icon name="signOut" size={ICON_SIZE} color={palette.cream50} />;
   const chevron = <Icon name="chevronRight" size={CHEVRON_SIZE} color={palette.inkMuted} />;
   const languageIcon = (
@@ -41,7 +47,9 @@ export function ProfileScreen() {
   );
   const languageTrailing = (
     <>
-      <Text style={styles.value}>{LANGUAGE_NAMES[language]}</Text>
+      <Text variant="body" style={{ color: palette.inkMuted }}>
+        {LANGUAGE_NAMES[language]}
+      </Text>
       {chevron}
     </>
   );
@@ -53,13 +61,21 @@ export function ProfileScreen() {
 
   return (
     <View style={containerStyle}>
-      <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={styles.ornament} />
-      <ScrollView contentInsetAdjustmentBehavior="automatic" contentContainerStyle={styles.content}>
-        <View style={styles.header}>
-          <Text accessibilityRole="header" style={styles.title}>
+      <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={{ position: "absolute", top: -80, right: -96 }} />
+      <ScrollView
+        contentInsetAdjustmentBehavior="automatic"
+        contentContainerStyle={{
+          gap: spacing.xl,
+          paddingHorizontal: spacing.lg,
+          paddingTop: spacing.md,
+          paddingBottom: spacing.xl,
+        }}
+      >
+        <View style={{ gap: spacing["2xs"] }}>
+          <Text variant="title" accessibilityRole="header" style={{ color: palette.forest700 }}>
             {t("profile.title")}
           </Text>
-          <Text numberOfLines={1} style={styles.email}>
+          <Text variant="body" numberOfLines={1} style={{ color: palette.inkMuted }}>
             {user?.email}
           </Text>
         </View>
@@ -95,7 +111,7 @@ export function ProfileScreen() {
           />
         </SettingsSection>
 
-        <View style={styles.actions}>
+        <View style={{ gap: spacing.xs, paddingTop: spacing.xs }}>
           <Button variant="danger" label={t("profile.signOut")} icon={signOutIcon} onPress={() => void signOut()} />
           <TextButton
             variant="danger"
@@ -107,43 +123,3 @@ export function ProfileScreen() {
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    overflow: "hidden",
-    backgroundImage: gradients.cream,
-  },
-  ornament: {
-    position: "absolute",
-    top: -80,
-    right: -96,
-  },
-  content: {
-    gap: spacing.xl,
-    paddingHorizontal: spacing.lg,
-    paddingTop: spacing.md,
-    paddingBottom: spacing.xl,
-  },
-  header: {
-    gap: spacing["2xs"],
-  },
-  title: {
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["4xl"],
-    lineHeight: lineHeights["4xl"],
-    color: palette.forest700,
-  },
-  email: {
-    fontSize: fontSizes.lg,
-    color: palette.inkMuted,
-  },
-  value: {
-    fontSize: fontSizes.lg,
-    color: palette.inkMuted,
-  },
-  actions: {
-    gap: spacing.xs,
-    paddingTop: spacing.xs,
-  },
-});

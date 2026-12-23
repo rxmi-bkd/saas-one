@@ -1,12 +1,12 @@
 import {
   TextInput as NativeTextInput,
   type TextInputProps as NativeTextInputProps,
-  StyleSheet,
-  Text,
+  type TextStyle,
   View,
 } from "react-native";
 
-import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/theme";
+import { Text } from "@/components/text";
+import { palette, radii, spacing, textStyles, withOpacity } from "@/theme";
 
 export type TextInputProps = NativeTextInputProps & {
   label: string;
@@ -15,59 +15,46 @@ export type TextInputProps = NativeTextInputProps & {
   surface: "dark" | "light";
 };
 
+const surfaces: Record<TextInputProps["surface"], { label: TextStyle; input: TextStyle; error: TextStyle }> = {
+  dark: {
+    label: { color: withOpacity(palette.cream50, 0.85) },
+    input: { borderColor: "transparent", backgroundColor: palette.cream100 },
+    error: { color: palette.danger300 },
+  },
+  light: {
+    label: { color: palette.ink },
+    input: { borderColor: palette.cream200, backgroundColor: palette.white },
+    error: { color: palette.danger600 },
+  },
+};
+
 export function TextInput({ label, error, surface, style, ...props }: TextInputProps) {
   const surfaceStyles = surfaces[surface];
-  const labelStyle = [styles.label, surfaceStyles.label];
-  const inputStyle = [styles.input, surfaceStyles.input, error ? styles.inputError : null, style];
-  const errorStyle = [styles.error, surfaceStyles.error];
+  const inputStyle = [
+    textStyles.body,
+    {
+      paddingHorizontal: spacing.lg,
+      paddingVertical: spacing.md,
+      borderRadius: radii["2xl"],
+      borderWidth: 2,
+      color: palette.ink,
+    },
+    surfaceStyles.input,
+    error ? { borderColor: palette.danger400 } : null,
+    style,
+  ];
 
   return (
-    <View style={styles.field}>
-      <Text style={labelStyle}>{label}</Text>
+    <View style={{ gap: spacing["2xs"] }}>
+      <Text variant="captionMedium" style={[{ paddingLeft: spacing.xs }, surfaceStyles.label]}>
+        {label}
+      </Text>
       <NativeTextInput selectionColor={palette.gold500} accessibilityLabel={label} {...props} style={inputStyle} />
       {error ? (
-        <Text accessibilityRole="alert" style={errorStyle}>
+        <Text variant="caption" accessibilityRole="alert" style={surfaceStyles.error}>
           {error}
         </Text>
       ) : null}
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  field: {
-    gap: spacing["2xs"],
-  },
-  label: {
-    paddingLeft: spacing.xs,
-    fontSize: fontSizes.sm,
-    fontWeight: fontWeights.medium,
-  },
-  input: {
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.md,
-    borderRadius: radii["2xl"],
-    borderWidth: 2,
-    fontSize: fontSizes.lg,
-    color: palette.ink,
-  },
-  inputError: {
-    borderColor: palette.danger400,
-  },
-  error: {
-    fontSize: fontSizes.sm,
-  },
-});
-
-const surfaces = {
-  dark: StyleSheet.create({
-    label: { color: withOpacity(palette.cream50, 0.85) },
-    input: { borderColor: "transparent", backgroundColor: palette.cream100 },
-    error: { color: palette.danger300 },
-  }),
-  light: StyleSheet.create({
-    label: { color: palette.ink },
-    input: { borderColor: palette.cream200, backgroundColor: palette.white },
-    error: { color: palette.danger600 },
-  }),
-};

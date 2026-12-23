@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
-import { Pressable, type PressableProps, type PressableStateCallbackType, StyleSheet, Text, View } from "react-native";
+import { Pressable, type PressableProps, type PressableStateCallbackType, View, type ViewStyle } from "react-native";
 
-import { fontSizes, palette, spacing } from "@/theme";
+import { Text } from "@/components/text";
+import { palette, spacing } from "@/theme";
 
 type ListRowProps = Pick<PressableProps, "accessibilityRole" | "accessibilityState"> & {
   label: string;
@@ -17,8 +18,18 @@ type ListRowProps = Pick<PressableProps, "accessibilityRole" | "accessibilitySta
 
 const MIN_HEIGHT = 60;
 
+const rowStyle: ViewStyle = {
+  minHeight: MIN_HEIGHT,
+  flexDirection: "row",
+  alignItems: "center",
+  gap: spacing.md,
+  paddingHorizontal: spacing.lg,
+  paddingVertical: spacing.xs,
+  backgroundColor: palette.cream50,
+};
+
 function pressableStyle({ pressed }: PressableStateCallbackType) {
-  return [styles.row, pressed && styles.rowPressed];
+  return [rowStyle, pressed && { backgroundColor: palette.cream100 }];
 }
 
 // A row of a ListCard.
@@ -34,9 +45,15 @@ export function ListRow({
   const content = (
     <>
       {icon}
-      <View style={styles.text}>
-        <Text style={styles.label}>{label}</Text>
-        {detail !== undefined ? <Text style={styles.detail}>{detail}</Text> : null}
+      <View style={{ flex: 1 }}>
+        <Text variant="body" style={{ color: palette.ink }}>
+          {label}
+        </Text>
+        {detail !== undefined ? (
+          <Text variant="caption" style={{ color: palette.inkMuted }}>
+            {detail}
+          </Text>
+        ) : null}
       </View>
       {trailing}
     </>
@@ -44,7 +61,7 @@ export function ListRow({
 
   if (onPress === undefined) {
     return (
-      <View accessible style={styles.row}>
+      <View accessible style={rowStyle}>
         {content}
       </View>
     );
@@ -56,29 +73,3 @@ export function ListRow({
     </Pressable>
   );
 }
-
-const styles = StyleSheet.create({
-  row: {
-    minHeight: MIN_HEIGHT,
-    flexDirection: "row",
-    alignItems: "center",
-    gap: spacing.md,
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.xs,
-    backgroundColor: palette.cream50,
-  },
-  rowPressed: {
-    backgroundColor: palette.cream100,
-  },
-  text: {
-    flex: 1,
-  },
-  label: {
-    fontSize: fontSizes.lg,
-    color: palette.ink,
-  },
-  detail: {
-    fontSize: fontSizes.sm,
-    color: palette.inkMuted,
-  },
-});
