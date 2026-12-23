@@ -1,5 +1,7 @@
+import { QueryClientProvider } from "@tanstack/react-query";
 import { Stack } from "expo-router";
 
+import { queryClient } from "@/api/query-client";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { useAppStartup } from "@/features/startup/use-app-startup";
 
@@ -11,14 +13,16 @@ export default function RootLayout() {
   if (!isReady) return null;
 
   return (
-    <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Protected guard={isAuthenticated} redirectTo={"/welcome"}>
-        <Stack.Screen name="(app)" />
-      </Stack.Protected>
-      <Stack.Protected guard={!isAuthenticated}>
-        <Stack.Screen name="(onboarding)" />
-        <Stack.Screen name="(auth)" />
-      </Stack.Protected>
-    </Stack>
+    <QueryClientProvider client={queryClient}>
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Protected guard={isAuthenticated} redirectTo={"/welcome"}>
+          <Stack.Screen name="(app)" />
+        </Stack.Protected>
+        <Stack.Protected guard={!isAuthenticated}>
+          <Stack.Screen name="(onboarding)" />
+          <Stack.Screen name="(auth)" />
+        </Stack.Protected>
+      </Stack>
+    </QueryClientProvider>
   );
 }

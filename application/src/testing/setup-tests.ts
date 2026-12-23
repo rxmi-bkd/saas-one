@@ -1,3 +1,5 @@
+import { queryClient } from "@/api/query-client";
+
 import { fakeNetwork } from "./fake-network";
 import { fakeSecureStore } from "./fake-secure-store";
 
@@ -14,5 +16,6 @@ beforeEach(() => {
 });
 
 afterEach(() => {
+  queryClient.clear();
   fakeNetwork.assertNoUnexpectedRequest();
 });

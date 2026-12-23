@@ -1,6 +1,5 @@
 import { Link } from "expo-router";
 import type { TFunction } from "i18next";
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { View } from "react-native";
 import { z } from "zod";
@@ -12,7 +11,7 @@ import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
 import { Logo } from "@/components/logo";
 import { ScreenTitles } from "@/components/screen-titles";
-import { useAuthStore } from "@/features/auth/auth-store";
+import { useSignIn } from "@/features/auth/auth-mutations";
 import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
 import { useZodForm } from "@/hooks/use-zod-form";
 import { palette, radii, spacing, textStyles, withOpacity } from "@/theme";
@@ -48,20 +47,15 @@ function Header() {
 
 export function SignInScreen() {
   const { t } = useTranslation();
-  const signIn = useAuthStore((state) => state.signIn);
-  const [error, setError] = useState<SignInError | null>(null);
+  const signIn = useSignIn();
+  const error = signIn.isError ? toSignInError(signIn.error) : null;
 
   const defaultValues: SignInForm = { email: "", password: "" };
   const { control, handleSubmit, formState } = useZodForm(createSignInSchema, defaultValues);
-  const { isValid, isSubmitting } = formState;
+  const { isValid } = formState;
 
-  async function submit(values: SignInForm) {
-    setError(null);
-    try {
-      await signIn(values.email, values.password);
-    } catch (caught) {
-      setError(toSignInError(caught));
-    }
+  function submit(values: SignInForm) {
+    signIn.mutate(values);
   }
 
   return (
@@ -113,7 +107,7 @@ export function SignInScreen() {
           variant="forest"
           label={t("auth.signIn.submit")}
           onPress={() => void handleSubmit(submit)()}
-          disabled={!isValid || isSubmitting}
+          disabled={!isValid || signIn.isPending}
         />
       </View>
     </CreamLayout>

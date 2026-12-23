@@ -2,8 +2,9 @@ import { create } from "zustand";
 
 import { setUnauthorizedHandler } from "@/api/backend";
 import { classifyApiError } from "@/api/errors/classify-api-error";
-import type { User } from "@/features/users/models/user";
-import { deleteCurrentUser, fetchCurrentUser } from "@/features/users/users-api";
+import { queryClient } from "@/api/query-client";
+import { currentUserQuery } from "@/features/users/current-user-query";
+import { deleteCurrentUser } from "@/features/users/users-api";
 import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/utils/token-storage";
 
 import * as authApi from "./auth-api";
@@ -11,7 +12,6 @@ import * as authApi from "./auth-api";
 type AuthState = {
   /** True until the startup check of the stored Access Token has finished. */
   isAuthenticated: boolean;
-  user: User | null;
   /** Checks the stored Access Token at startup. */
   restore: () => Promise<void>;
   signIn: (email: string, password: string) => Promise<void>;
@@ -23,14 +23,20 @@ type AuthState = {
 };
 
 export const useAuthStore = create<AuthState>()((set, get) => {
-  function setSession(user: User) {
-    const session: Partial<AuthState> = { user, isAuthenticated: true };
+  // Loads the User before showing them as signed in, so that no screen appears without their details.
+  // Someone is waiting for the answer, so a failure is reported at once instead of being retried.
+  async function startSession() {
+    await queryClient.query({ ...currentUserQuery, retry: false });
+    const session: Partial<AuthState> = { isAuthenticated: true };
     set(session);
   }
 
+  // The sign-in state goes first, so that no signed-in screen is left without its User.
+  // Clearing the cache also drops the requests in flight: their answer cannot bring the User back.
   function clearSession() {
-    const noSession: Partial<AuthState> = { user: null, isAuthenticated: false };
+    const noSession: Partial<AuthState> = { isAuthenticated: false };
     set(noSession);
+    queryClient.clear();
   }
 
   async function signOut() {
@@ -47,7 +53,7 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     }
 
     try {
-      setSession(await fetchCurrentUser());
+      await startSession();
     } catch (error) {
       if (classifyApiError(error) === "unauthorized") {
         await signOut();
@@ -62,9 +68,9 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     const { accessToken } = await authApi.signIn(email, password);
     await saveAccessToken(accessToken);
     try {
-      setSession(await fetchCurrentUser());
+      await startSession();
     } catch (error) {
-      await deleteAccessToken();
+      await signOut();
       throw error;
     }
   }
@@ -99,7 +105,6 @@ export const useAuthStore = create<AuthState>()((set, get) => {
 
   const initialState: AuthState = {
     isAuthenticated: false,
-    user: null,
     restore,
     signIn,
     signUp,
