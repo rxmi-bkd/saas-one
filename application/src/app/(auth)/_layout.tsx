@@ -16,7 +16,12 @@ export default function AuthLayout() {
       <StatusBar style="dark" />
       <Stack screenOptions={screenOptions}>
         <Stack.Screen name="sign-in" options={{ headerShown: false }} />
-        <Stack.Screen name="forgot-password" options={{ title: t("auth.forgotPassword.title") }} />
+        {/* The anchor only covers a link that starts the app. This also covers one followed while the app is open. */}
+        <Stack.Screen
+          name="forgot-password"
+          options={{ title: t("auth.forgotPassword.title") }}
+          unstable_requiredScreensBelow={["sign-in"]}
+        />
       </Stack>
     </>
   );

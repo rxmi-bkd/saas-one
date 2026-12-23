@@ -34,7 +34,7 @@ function createForgotPasswordSchema(t: TFunction) {
 
 type ForgotPasswordForm = z.infer<ReturnType<typeof createForgotPasswordSchema>>;
 
-// Not a plain "back": opened by a direct link, this screen may not have Sign in under it.
+// Names Sign in rather than going "back", so it does not depend on how this screen was opened.
 function backToSignIn() {
   router.dismissTo("/sign-in");
 }
