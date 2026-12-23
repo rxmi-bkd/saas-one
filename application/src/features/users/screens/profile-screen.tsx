@@ -4,9 +4,9 @@ import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Button } from "@/components/button";
+import { CreamOrnament } from "@/components/cream-ornament";
 import { Icon } from "@/components/icon";
 import { ListRow } from "@/components/list-row";
-import { Ornament } from "@/components/ornament";
 import { Text } from "@/components/text";
 import { TextButton } from "@/components/text-button";
 import { useAuthStore } from "@/features/auth/auth-store";
@@ -18,7 +18,6 @@ import { SettingsSection } from "@/features/users/components/settings-section";
 import { UserDetails } from "@/features/users/components/user-details";
 import { gradients, palette, spacing } from "@/theme";
 
-const ORNAMENT_SIZE = 256;
 const ICON_SIZE = 20;
 const CHEVRON_SIZE = 16;
 
@@ -55,7 +54,7 @@ export function ProfileScreen() {
 
   return (
     <View style={{ flex: 1, overflow: "hidden", paddingTop: insets.top, backgroundImage: gradients.cream }}>
-      <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={{ position: "absolute", top: -80, right: -96 }} />
+      <CreamOrnament />
       <ScrollView
         contentInsetAdjustmentBehavior="automatic"
         contentContainerStyle={{

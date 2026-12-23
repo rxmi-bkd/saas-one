@@ -9,7 +9,16 @@ import {
 } from "react-native";
 
 import { Text } from "@/components/text";
-import { type TextVariant, gradients, palette, pressedOpacity, radii, spacing, withOpacity } from "@/theme";
+import {
+  type TextVariant,
+  gradients,
+  palette,
+  pressedOpacity,
+  radii,
+  raisedShadow,
+  spacing,
+  withOpacity,
+} from "@/theme";
 
 type ButtonProps = {
   label: string;
@@ -49,7 +58,7 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
     button: {
       borderRadius: radii.full,
       backgroundColor: palette.forest600,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.forest700, 0.25)}`,
+      boxShadow: raisedShadow(palette.forest700, 0.25),
     },
     buttonDisabled: {
       backgroundColor: withOpacity(palette.forest600, 0.4),
@@ -62,7 +71,7 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
     button: {
       borderRadius: radii.full,
       backgroundColor: palette.danger700,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.danger700, 0.25)}`,
+      boxShadow: raisedShadow(palette.danger700, 0.25),
     },
     buttonDisabled: {
       backgroundColor: withOpacity(palette.danger700, 0.4),

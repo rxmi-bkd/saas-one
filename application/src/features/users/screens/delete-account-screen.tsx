@@ -8,7 +8,6 @@ import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
-import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { TextButton } from "@/components/text-button";
 import { useAuthStore } from "@/features/auth/auth-store";
@@ -16,9 +15,7 @@ import { createRequiredPasswordRule } from "@/features/auth/credential-rules";
 import { toPasswordError } from "@/features/users/password-error";
 import { useDeleteAccount } from "@/features/users/user-mutations";
 import { useZodForm } from "@/hooks/use-zod-form";
-import { palette, spacing } from "@/theme";
-
-const BADGE_ICON_SIZE = 34;
+import { spacing } from "@/theme";
 
 function createDeleteAccountSchema(t: TFunction) {
   const password = createRequiredPasswordRule(t("deleteAccount.password.required"));
@@ -56,9 +53,7 @@ export function DeleteAccountScreen() {
     <CreamLayout align="top">
       <Stack.Screen options={headerOptions} />
 
-      <RoundBadge variant="danger">
-        <Icon name="trash" size={BADGE_ICON_SIZE} color={palette.cream50} />
-      </RoundBadge>
+      <RoundBadge variant="danger" icon="trash" />
 
       <View style={{ gap: spacing.lg }}>
         <FormTextInput

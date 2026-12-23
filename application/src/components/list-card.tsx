@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { View, type ViewProps } from "react-native";
 
-import { palette, radii, withOpacity } from "@/theme";
+import { palette, radii, raisedShadow } from "@/theme";
 
 type ListCardProps = Omit<ViewProps, "style"> & {
   children: ReactNode;
@@ -19,7 +19,7 @@ export function ListCard({ children, ...props }: ListCardProps) {
         borderWidth: 1,
         borderColor: palette.cream200,
         backgroundColor: palette.cream200,
-        boxShadow: `0 10px 15px -3px ${withOpacity(palette.forest800, 0.05)}`,
+        boxShadow: raisedShadow(palette.forest800, 0.05),
       }}
       {...props}
     >

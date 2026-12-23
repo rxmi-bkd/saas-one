@@ -1,37 +1,39 @@
-import type { ReactNode } from "react";
 import { View, type ViewStyle } from "react-native";
 
-import { gradients, palette, radii, withOpacity } from "@/theme";
+import { Icon, type IconName } from "@/components/icon";
+import { gradients, palette, radii, raisedShadow, withOpacity } from "@/theme";
 
 type RoundBadgeProps = {
   variant: "success" | "danger";
-  // The icon in the middle.
-  children: ReactNode;
+  icon: IconName;
 };
 
 const HALO_SIZE = 104;
 const DISC_SIZE = 72;
+const ICON_SIZE = 34;
 
-const variants: Record<RoundBadgeProps["variant"], { halo: ViewStyle; disc: ViewStyle }> = {
+const variants: Record<RoundBadgeProps["variant"], { halo: ViewStyle; disc: ViewStyle; iconColor: string }> = {
   success: {
     halo: { backgroundColor: withOpacity(palette.gold300, 0.3) },
     disc: {
       backgroundImage: gradients.forest,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.forest800, 0.2)}`,
+      boxShadow: raisedShadow(palette.forest800, 0.2),
     },
+    iconColor: palette.gold300,
   },
   danger: {
     halo: { backgroundColor: withOpacity(palette.danger700, 0.1) },
     disc: {
       backgroundImage: gradients.danger,
-      boxShadow: `0 10px 15px -3px ${withOpacity(palette.danger800, 0.2)}`,
+      boxShadow: raisedShadow(palette.danger800, 0.2),
     },
+    iconColor: palette.cream50,
   },
 };
 
 // A large icon on a disc with a soft halo, at the top of a screen.
-export function RoundBadge({ variant, children }: RoundBadgeProps) {
-  const { halo, disc } = variants[variant];
+export function RoundBadge({ variant, icon }: RoundBadgeProps) {
+  const { halo, disc, iconColor } = variants[variant];
   const haloStyle: ViewStyle = {
     width: HALO_SIZE,
     height: HALO_SIZE,
@@ -52,7 +54,9 @@ export function RoundBadge({ variant, children }: RoundBadgeProps) {
 
   return (
     <View style={haloStyle}>
-      <View style={discStyle}>{children}</View>
+      <View style={discStyle}>
+        <Icon name={icon} size={ICON_SIZE} color={iconColor} />
+      </View>
     </View>
   );
 }
