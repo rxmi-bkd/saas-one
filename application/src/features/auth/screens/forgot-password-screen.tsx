@@ -11,10 +11,10 @@ import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
+import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
 import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
-import { EnvelopeIcon } from "@/features/auth/components/icons/envelope-icon";
 import { createEmailRule } from "@/features/auth/credential-rules";
 import { useZodForm } from "@/hooks/use-zod-form";
 import { palette, spacing } from "@/theme";
@@ -50,7 +50,7 @@ function Sent() {
   return (
     <>
       <RoundBadge variant="success">
-        <EnvelopeIcon size={BADGE_ICON_SIZE} color={palette.gold300} />
+        <Icon name="envelope" size={BADGE_ICON_SIZE} color={palette.gold300} />
       </RoundBadge>
       <ScreenTitles align="center" title={t("auth.forgotPassword.sent.title")} />
       <Button variant="forest" label={t("auth.forgotPassword.sent.backToSignIn")} onPress={backToSignIn} />

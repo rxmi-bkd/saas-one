@@ -10,7 +10,7 @@ import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
 import { FormTextInput } from "@/components/form-text-input";
-import { CheckIcon } from "@/components/icons/check-icon";
+import { Icon } from "@/components/icon";
 import { RoundBadge } from "@/components/round-badge";
 import { ScreenTitles } from "@/components/screen-titles";
 import { createNewPasswordRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
@@ -57,7 +57,7 @@ function Updated() {
   return (
     <>
       <RoundBadge variant="success">
-        <CheckIcon size={BADGE_ICON_SIZE} color={palette.gold300} />
+        <Icon name="check" size={BADGE_ICON_SIZE} color={palette.gold300} />
       </RoundBadge>
       <ScreenTitles align="center" title={t("changePassword.updated.title")} />
       <Button variant="forest" label={t("changePassword.updated.backToProfile")} onPress={backToProfile} />
