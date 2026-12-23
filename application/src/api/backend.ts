@@ -1,7 +1,7 @@
 import axios, { type InternalAxiosRequestConfig } from "axios";
 
-import { API_BASE_URL } from "../config";
-import { readAccessToken } from "../storage/token-storage";
+import { API_BASE_URL } from "../constants";
+import { readAccessToken } from "../utils/token-storage";
 import { ApiError } from "./errors/api-error";
 import { NetworkError } from "./errors/network-error";
 

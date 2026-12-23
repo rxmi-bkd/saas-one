@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Pressable, type PressableProps, type PressableStateCallbackType, StyleSheet, Text, View } from "react-native";
 
-import { fontSizes, palette, spacing } from "@/shared/theme";
+import { fontSizes, palette, spacing } from "@/theme";
 
 type ListRowProps = Pick<PressableProps, "accessibilityRole" | "accessibilityState"> & {
   label: string;

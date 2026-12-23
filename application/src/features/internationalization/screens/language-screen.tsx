@@ -1,14 +1,14 @@
 import { useTranslation } from "react-i18next";
 
+import { BackButton } from "@/components/back-button";
+import { CreamLayout } from "@/components/cream-layout";
+import { CheckIcon } from "@/components/icons/check-icon";
+import { ListCard } from "@/components/list-card";
+import { ListRow } from "@/components/list-row";
+import { ScreenTitles } from "@/components/screen-titles";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import { LANGUAGE_NAMES, type Language, SUPPORTED_LANGUAGES } from "@/features/internationalization/languages";
-import { BackButton } from "@/shared/components/back-button";
-import { CreamLayout } from "@/shared/components/cream-layout";
-import { CheckIcon } from "@/shared/components/icons/check-icon";
-import { ListCard } from "@/shared/components/list-card";
-import { ListRow } from "@/shared/components/list-row";
-import { ScreenTitles } from "@/shared/components/screen-titles";
-import { palette } from "@/shared/theme";
+import { palette } from "@/theme";
 
 const CHECK_SIZE = 20;
 

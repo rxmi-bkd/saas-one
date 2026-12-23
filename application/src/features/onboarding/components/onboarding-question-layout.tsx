@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { ScrollView, StyleSheet, Text } from "react-native";
 
-import { BackButton } from "@/shared/components/back-button";
-import { Button } from "@/shared/components/button";
-import { fontSizes, fonts, palette, spacing } from "@/shared/theme";
+import { BackButton } from "@/components/back-button";
+import { Button } from "@/components/button";
+import { fontSizes, fonts, palette, spacing } from "@/theme";
 
 import { OnboardingLayout } from "./onboarding-layout";
 

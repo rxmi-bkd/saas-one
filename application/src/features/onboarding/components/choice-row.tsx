@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import Svg, { Path } from "react-native-svg";
 
-import { fontSizes, fontWeights, gradients, palette, radii, spacing } from "@/shared/theme";
+import { fontSizes, fontWeights, gradients, palette, radii, spacing } from "@/theme";
 
 type ChoiceRowProps = {
   label: string;

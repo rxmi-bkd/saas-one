@@ -2,9 +2,9 @@ import { Tabs } from "expo-router/js-tabs";
 import { useTranslation } from "react-i18next";
 import type { ColorValue } from "react-native";
 
-import { HomeIcon } from "@/shared/components/icons/home-icon";
-import { ProfileIcon } from "@/shared/components/icons/profile-icon";
-import { TabBar } from "@/shared/components/tab-bar";
+import { HomeIcon } from "@/components/icons/home-icon";
+import { ProfileIcon } from "@/components/icons/profile-icon";
+import { TabBar } from "@/components/tab-bar";
 
 const screenOptions = { headerShown: false };
 

@@ -3,13 +3,13 @@ import { useTranslation } from "react-i18next";
 import { KeyboardAvoidingView, StyleSheet } from "react-native";
 import { z } from "zod";
 
+import { FormTextInput } from "@/components/form-text-input";
 import { createEmailRule, createMinPasswordRule } from "@/features/auth/credential-rules";
 import { LegalNotice } from "@/features/onboarding/components/legal-notice";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
+import { useZodForm } from "@/hooks/use-zod-form";
 
 function createSignUpSchema(t: TFunction) {
   const schema = z.object({

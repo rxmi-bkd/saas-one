@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View } from "react-native";
 
-import { Card } from "@/shared/components/card";
-import { fontSizes, fontWeights, palette, spacing } from "@/shared/theme";
+import { Card } from "@/features/onboarding/components/card";
+import { fontSizes, fontWeights, palette, spacing } from "@/theme";
 
 export type LabelValue = {
   label: string;

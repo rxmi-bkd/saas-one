@@ -2,7 +2,7 @@ import { Trans, useTranslation } from "react-i18next";
 import { StyleSheet, Text } from "react-native";
 
 import { openLegalDocument } from "@/features/legal/open-legal-document";
-import { fontSizes, fontWeights, lineHeights, palette, spacing, withOpacity } from "@/shared/theme";
+import { fontSizes, fontWeights, lineHeights, palette, spacing, withOpacity } from "@/theme";
 
 // What creating an account means, with a link to each legal document. The translation holds the whole sentence and
 // marks where each link goes.

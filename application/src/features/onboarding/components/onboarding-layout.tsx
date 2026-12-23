@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { StyleSheet, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { Ornament } from "@/shared/components/ornament";
-import { gradients, palette, spacing } from "@/shared/theme";
+import { Ornament } from "@/components/ornament";
+import { gradients, palette, spacing } from "@/theme";
 
 type CornerOrnamentProps = {
   // Size of the ornament, as a fraction of the smaller window dimension.

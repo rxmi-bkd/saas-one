@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 
-import { palette, radii, spacing, withOpacity } from "@/shared/theme";
+import { palette, radii, spacing, withOpacity } from "@/theme";
 
 type CardProps = {
   children: ReactNode;

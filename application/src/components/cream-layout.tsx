@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { Ornament } from "@/shared/components/ornament";
-import { palette, spacing } from "@/shared/theme";
+import { Ornament } from "@/components/ornament";
+import { palette, spacing } from "@/theme";
 
 const ORNAMENT_SIZE = 256;
 

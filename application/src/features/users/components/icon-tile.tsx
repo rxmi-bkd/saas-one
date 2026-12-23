@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 
-import { palette, radii, withOpacity } from "@/shared/theme";
+import { palette, radii, withOpacity } from "@/theme";
 
 type IconTileProps = {
   // The icon in the middle.

@@ -2,7 +2,7 @@ import { StyleSheet, View } from "react-native";
 import Svg, { Circle, Path } from "react-native-svg";
 
 import type { Gender } from "@/features/onboarding/models/gender";
-import { gradients, palette, radii } from "@/shared/theme";
+import { gradients, palette, radii } from "@/theme";
 
 type GenderMedallionProps = {
   gender: Gender;
