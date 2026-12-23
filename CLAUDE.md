@@ -1,11 +1,5 @@
 # Project rules
 
-## `docs/`
-
-- `docs/` is for humans: write every file there to be read by a person, in plain, clear language.
-- Never add or edit a file in `docs/` on your own initiative. Do it only when the user asks.
-- When a change makes a doc inaccurate, tell the user instead of updating it.
-
 ## Branch names
 
 - Format: `<type>/<short-kebab-case-description>`
