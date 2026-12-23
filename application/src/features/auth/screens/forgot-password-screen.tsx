@@ -1,7 +1,7 @@
 import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 import { z } from "zod";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
@@ -72,7 +72,7 @@ export function ForgotPasswordScreen() {
     sendEmail.status === "success" ? (
       <Sent />
     ) : (
-      <View style={styles.form}>
+      <View style={{ gap: spacing.lg }}>
         <FormTextInput
           control={control}
           name="email"
@@ -98,9 +98,3 @@ export function ForgotPasswordScreen() {
 
   return <CreamLayout>{content}</CreamLayout>;
 }
-
-const styles = StyleSheet.create({
-  form: {
-    gap: spacing.lg,
-  },
-});
