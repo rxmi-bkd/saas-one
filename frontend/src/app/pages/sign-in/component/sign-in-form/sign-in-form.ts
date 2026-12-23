@@ -47,7 +47,7 @@ export class SignInForm {
           const { email, password } = this.model();
           try {
             await this.authenticationService.login(email, password);
-            await this.router.navigateByUrl(ROUTE_URLS.home);
+            await this.router.navigateByUrl(ROUTE_URLS.admin);
             return undefined;
           } catch (error) {
             return {

@@ -14,12 +14,14 @@ import { AccessDenied } from './pages/access-denied/access-denied';
 import { guestGuard } from './core/guard/guest.guard';
 import { authenticationGuard } from './core/guard/authentication.guard';
 import { adminGuard } from './core/guard/role.guard';
+import { landingGuard } from './core/guard/landing.guard';
 import { ROUTE_PATHS } from './core/constant/route.constant';
 
 export const routes: Routes = [
   {
     path: ROUTE_PATHS.home,
     pathMatch: 'full',
+    canActivate: [landingGuard],
     loadComponent: () => import('./pages/landing/landing').then((module) => module.Landing),
   },
   {
