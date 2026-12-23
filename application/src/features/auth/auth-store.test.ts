@@ -1,4 +1,6 @@
 import { classifyApiError } from "@/api/errors/classify-api-error";
+import { queryClient } from "@/api/query-client";
+import { currentUserQuery } from "@/features/users/current-user-query";
 import { changePassword } from "@/features/users/users-api";
 import { fakeNetwork } from "@/testing/fake-network";
 import { fakeSecureStore } from "@/testing/fake-secure-store";
@@ -19,6 +21,7 @@ const amina = {
 };
 
 const auth = () => useAuthStore.getState();
+const cachedUser = () => queryClient.getQueryData(currentUserQuery.queryKey);
 
 function acceptSignIn() {
   fakeNetwork.respond("POST", LOGIN, {
@@ -33,16 +36,18 @@ async function startSignedIn() {
   await auth().signIn(amina.email, "a-password");
 }
 
-function countSignUps() {
-  return fakeNetwork.receivedRequests().filter((request) => request.path === SIGN_UP).length;
+function countRequests(path: string) {
+  return fakeNetwork.receivedRequests().filter((request) => request.path === path).length;
 }
 
 function expectSignedIn() {
-  expect(auth()).toMatchObject({ isAuthenticated: true, user: amina });
+  expect(auth().isAuthenticated).toBe(true);
+  expect(cachedUser()).toEqual(amina);
 }
 
 function expectSignedOut() {
-  expect(auth()).toMatchObject({ isAuthenticated: false, user: null });
+  expect(auth().isAuthenticated).toBe(false);
+  expect(queryClient.getQueryCache().getAll()).toEqual([]);
 }
 
 // Resolves to how the app classifies the failure, which is what the screens show.
@@ -128,6 +133,7 @@ describe("Sign In", () => {
     expect(await failureOf(auth().signIn(amina.email, "a-password"))).toBe("other");
 
     expectSignedOut();
+    expect(countRequests(CURRENT_USER)).toBe(1);
     expect(fakeSecureStore.heldAccessToken()).toBeNull();
   });
 });
@@ -140,7 +146,7 @@ describe("sign up", () => {
     await auth().signUp("new@example.com", "a-password");
 
     expectSignedIn();
-    expect(countSignUps()).toBe(1);
+    expect(countRequests(SIGN_UP)).toBe(1);
   });
 
   test("does not create the account again when retried after a failed Sign In", async () => {
@@ -153,7 +159,7 @@ describe("sign up", () => {
     await auth().signUp("retry@example.com", "a-password");
 
     expectSignedIn();
-    expect(countSignUps()).toBe(1);
+    expect(countRequests(SIGN_UP)).toBe(1);
   });
 
   test("does not Sign In when the account cannot be created, and a retry creates it", async () => {
@@ -166,12 +172,52 @@ describe("sign up", () => {
     await auth().signUp("taken@example.com", "a-password");
 
     expectSignedIn();
-    expect(countSignUps()).toBe(2);
+    expect(countRequests(SIGN_UP)).toBe(2);
   });
 });
 
 describe("signed in", () => {
   beforeEach(startSignedIn);
+
+  test("signing out never shows the User as signed in without their details", async () => {
+    let wasSignedInWithoutUser = false;
+    const check = () => {
+      if (auth().isAuthenticated && cachedUser() === undefined) wasSignedInWithoutUser = true;
+    };
+    const unsubscribes = [useAuthStore.subscribe(check), queryClient.getQueryCache().subscribe(check)];
+
+    await auth().signOut();
+    await startSignedIn();
+
+    unsubscribes.forEach((unsubscribe) => unsubscribe());
+    expect(wasSignedInWithoutUser).toBe(false);
+  });
+
+  test("a refresh still running when the User signs out does not bring them back", async () => {
+    const refresh = queryClient.query(currentUserQuery).catch(() => undefined);
+
+    await auth().signOut();
+    await refresh;
+
+    expectSignedOut();
+  });
+
+  test("a refresh rejected by the server signs the User out", async () => {
+    fakeNetwork.respond("GET", CURRENT_USER, { status: 401 });
+
+    await failureOf(queryClient.query(currentUserQuery));
+
+    expectSignedOut();
+    expect(fakeSecureStore.heldAccessToken()).toBeNull();
+  });
+
+  test("a refresh that fails keeps the User's details", async () => {
+    fakeNetwork.disconnect();
+
+    await failureOf(queryClient.query({ ...currentUserQuery, retry: false }));
+
+    expectSignedIn();
+  });
 
   test("signing out forgets the User and their Access Token", async () => {
     await auth().signOut();
@@ -238,6 +284,6 @@ describe("Account Deletion", () => {
     await auth().signUp("again@example.com", "a-password");
 
     expectSignedIn();
-    expect(countSignUps()).toBe(2);
+    expect(countRequests(SIGN_UP)).toBe(2);
   });
 });
