@@ -1,31 +1,31 @@
 @switch (state()) {
   @case ('loading') {
-    <p>{{ 'enableAccount.loading' | transloco }}</p>
+    <p class="text-center text-lg">{{ 'enableAccount.loading' | transloco }}</p>
   }
   @case ('enabled') {
-    <section>
-      <p>{{ 'enableAccount.enabled.heading' | transloco }}</p>
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'enableAccount.enabled.heading' | transloco }}</h1>
       <p>{{ 'enableAccount.enabled.description' | transloco }}</p>
       <a [routerLink]="ROUTE_URLS.signIn">{{ 'enableAccount.enabled.link' | transloco }}</a>
     </section>
   }
   @case ('invalid') {
-    <section>
-      <p>{{ 'enableAccount.invalid.heading' | transloco }}</p>
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'enableAccount.invalid.heading' | transloco }}</h1>
       <p>{{ 'enableAccount.invalid.description' | transloco }}</p>
       <a [routerLink]="ROUTE_URLS.signIn">{{ 'enableAccount.invalid.link' | transloco }}</a>
     </section>
   }
   @case ('error') {
-    <section>
-      <p>{{ 'enableAccount.error.heading' | transloco }}</p>
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'enableAccount.error.heading' | transloco }}</h1>
       <p>{{ 'enableAccount.error.description' | transloco }}</p>
       <a [routerLink]="ROUTE_URLS.signIn">{{ 'enableAccount.error.link' | transloco }}</a>
     </section>
   }
   @case ('pending') {
-    <section>
-      <p>{{ 'enableAccount.pending.heading' | transloco }}</p>
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'enableAccount.pending.heading' | transloco }}</h1>
       <p>{{ 'enableAccount.pending.description' | transloco }}</p>
       <a [routerLink]="ROUTE_URLS.signIn">{{ 'enableAccount.pending.link' | transloco }}</a>
     </section>

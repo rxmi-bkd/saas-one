@@ -1,6 +1,6 @@
-<section>
-  <p>{{ code() }}</p>
-  <p>{{ heading() }}</p>
-  <ng-content />
+<section class="ui-message">
+  <p class="font-semibold text-gold-300">{{ code() }}</p>
+  <h1 class="ui-title">{{ heading() }}</h1>
+  <p><ng-content /></p>
   <a [routerLink]="ROUTE_URLS.home">{{ 'errorPage.backToHome' | transloco }}</a>
 </section>

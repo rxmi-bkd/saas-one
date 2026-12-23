@@ -3,7 +3,7 @@ import { RouterLink } from '@angular/router';
 import { TranslocoPipe } from '@jsverse/transloco';
 import { ROUTE_URLS } from '../../core/constant/route.constant';
 import { LanguageSelector } from '../../layout/header/language-selector/language-selector';
-import { Logo } from './component/logo/logo';
+import { Logo } from '../../shared/ui/logo/logo';
 import { StoreButtons } from './component/store-buttons/store-buttons';
 
 /**

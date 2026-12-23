@@ -1,18 +1,9 @@
 @import 'tailwindcss';
 
+/* Same names and values as the palette of the Mobile Client (application/src/shared/theme/colors.ts). */
 @theme {
-  --color-main: #ffdc58;
-  --color-accent: #ff6b9d;
-  --color-info: #7dd3fc;
-  --color-success: #86efac;
-  --color-danger: #ff5c5c;
-  --color-paper: #fff8e7;
-  --color-ink: #000000;
-
-  --font-sans: 'Space Grotesk';
-
-  /* Landing page */
   --color-cream-50: #fdfaf4;
+  --color-cream-100: #f8f1e5;
   --color-forest-600: #3d6550;
   --color-forest-700: #2f5241;
   --color-forest-800: #234033;
@@ -20,35 +11,67 @@
   --color-gold-200: #f2e4c2;
   --color-gold-300: #e6cf9c;
   --color-gold-400: #d6b574;
+  --color-gold-500: #c19a52;
+  --color-ink: #2d3a31;
+  --color-ink-muted: #8a7f6c;
+  --color-danger-300: #fca5a5;
+  --color-danger-400: #f87171;
 
   --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
-  --font-system: ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
+  :root {
+    /* One look for everyone: browsers must not darken the pages on their own. */
+    color-scheme: only light;
+  }
+
+  body {
+    @apply bg-cream-50 text-ink;
+  }
+
   a {
-    @apply underline font-bold;
+    @apply underline underline-offset-4 font-medium text-forest-600;
   }
 }
 
 @layer components {
-  .ui-input {
-    @apply bg-red-500;
+  /* The deep green background. Without it, a page is cream. */
+  .ui-green-surface {
+    @apply bg-linear-to-b from-forest-600 via-forest-700 to-forest-800 text-cream-50;
+
+    a {
+      @apply text-gold-300;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      @apply outline-3 outline-offset-3 outline-gold-300;
+    }
+  }
+
+  .ui-title {
+    @apply font-serif text-4xl leading-tight text-balance;
+  }
+
+  /* A short centred text with a title, for the green pages. */
+  .ui-message {
+    @apply flex flex-col items-center gap-5 text-center text-lg;
   }
 
   .ui-legal-document {
     @apply leading-relaxed wrap-break-word;
 
     h1 {
-      @apply text-3xl font-bold leading-tight mb-2;
+      @apply font-serif text-4xl leading-tight text-forest-700 mb-2;
     }
 
     h2 {
-      @apply text-xl font-bold leading-snug mt-10 mb-3;
+      @apply font-serif text-2xl leading-snug text-forest-700 mt-10 mb-3;
     }
 
     h3 {
-      @apply font-bold mt-6 mb-2;
+      @apply font-serif text-lg text-forest-700 mt-6 mb-2;
     }
 
     p {
