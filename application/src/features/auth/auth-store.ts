@@ -10,9 +10,9 @@ import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/utils/tok
 import * as authApi from "./auth-api";
 
 type AuthState = {
-  /** True until the startup check of the stored Access Token has finished. */
+  /** Whether a User is signed in. False until `restore` has found a stored Access Token. */
   isAuthenticated: boolean;
-  /** Checks the stored Access Token at startup. */
+  /** Signs the User back in at startup when an Access Token is stored, without waiting for the server to confirm it. */
   restore: () => Promise<void>;
   signIn: (email: string, password: string) => Promise<void>;
   /** Creates the account, then signs the User in. Calling it again after a failed Sign In does not sign up twice. */
@@ -52,17 +52,16 @@ export const useAuthStore = create<AuthState>()((set, get) => {
       return;
     }
 
-    try {
-      await startSession();
-    } catch (error) {
-      if (classifyApiError(error) === "unauthorized") {
-        await signOut();
-        return;
-      }
-      // Keep the stored token: the server may simply be unreachable.
-      clearSession();
-    }
+    // Only a 401 proves the Access Token wrong, and the unauthorized handler deals with it whenever it arrives.
+    // It is asked for here, so that it does not depend on which screen opens first. Any other failure is for the
+    // screens that show the User to report.
+    const session: Partial<AuthState> = { isAuthenticated: true };
+    set(session);
+    queryClient.query(currentUserQuery).catch(() => undefined);
   }
+
+  // The email whose account was created but never signed in, so a retry after a failed Sign In skips the sign up.
+  let signedUpEmail: string | null = null;
 
   async function signIn(email: string, password: string) {
     const { accessToken } = await authApi.signIn(email, password);
@@ -73,10 +72,8 @@ export const useAuthStore = create<AuthState>()((set, get) => {
       await signOut();
       throw error;
     }
+    signedUpEmail = null;
   }
-
-  // The email whose account was created, so a retry after a failed Sign In skips the sign up.
-  let signedUpEmail: string | null = null;
 
   async function signUp(email: string, password: string) {
     if (signedUpEmail !== email) {
@@ -93,8 +90,6 @@ export const useAuthStore = create<AuthState>()((set, get) => {
       // The User is already gone: an earlier request deleted them, but its response was lost.
       if (classifyApiError(error) !== "notFound") throw error;
     }
-    // The email is free again, so signing up with it must create a new account.
-    signedUpEmail = null;
     await signOut();
   }
 

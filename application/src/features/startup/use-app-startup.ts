@@ -5,7 +5,7 @@ import { useAuthStore } from "@/features/auth/auth-store";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 
 // The splash screen stays visible until the stored Access Token
-// has been checked and the stored language has been applied.
+// has been read and the stored language has been applied. It never waits for the server.
 void SplashScreen.preventAutoHideAsync();
 
 // Restores what the app remembers between launches, then reports when it can be shown.

@@ -137,6 +137,14 @@ export const en = {
   },
   profile: {
     title: "Profile",
+    details: {
+      loading: "Loading your details…",
+      retry: "Try again",
+      errors: {
+        network: "We couldn't load your details. Check your connection.",
+        other: "We couldn't load your details. Try again.",
+      },
+    },
     language: {
       title: "Language",
       appLanguage: "App language",

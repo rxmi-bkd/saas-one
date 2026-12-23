@@ -1,5 +1,7 @@
 import { create } from "zustand";
 
+import { useAuthStore } from "@/features/auth/auth-store";
+
 import type { AgeRange } from "./models/age-range";
 import type { DailyGoal } from "./models/daily-goal";
 import type { Gender } from "./models/gender";
@@ -104,4 +106,12 @@ export const useOnboardingStore = create<OnboardingState>()((set, get) => {
   };
 
   return initialState;
+});
+
+// The end of a User's time in the app also ends what onboarding knows about them, so that the next person on the phone
+// never sees it. A failed Sign In is not such an end: retrying the sign up still needs the answers.
+useAuthStore.subscribe((auth, previousAuth) => {
+  if (previousAuth.isAuthenticated && !auth.isAuthenticated) {
+    useOnboardingStore.setState(useOnboardingStore.getInitialState(), true);
+  }
 });
