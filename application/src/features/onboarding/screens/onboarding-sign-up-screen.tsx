@@ -1,15 +1,14 @@
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
-import { KeyboardAvoidingView, StyleSheet } from "react-native";
 import { z } from "zod";
 
+import { FormTextInput } from "@/components/form-text-input";
 import { createEmailRule, createMinPasswordRule } from "@/features/auth/credential-rules";
 import { LegalNotice } from "@/features/onboarding/components/legal-notice";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
+import { useZodForm } from "@/hooks/use-zod-form";
 
 function createSignUpSchema(t: TFunction) {
   const schema = z.object({
@@ -51,42 +50,36 @@ export function OnboardingSignUpScreen() {
   const notice = <LegalNotice />;
 
   return (
-    <KeyboardAvoidingView behavior="padding" style={styles.container}>
-      <OnboardingQuestionLayout title={t("onboarding.onboardingSignUp.title")} action={action} notice={notice}>
-        <FormTextInput
-          control={control}
-          name="firstName"
-          surface="dark"
-          label={t("onboarding.onboardingSignUp.firstName.label")}
-          autoCapitalize="words"
-          autoComplete="given-name"
-          textContentType="givenName"
-        />
-        <FormTextInput
-          control={control}
-          name="email"
-          surface="dark"
-          label={t("onboarding.onboardingSignUp.email.label")}
-          autoCapitalize="none"
-          autoComplete="email"
-          keyboardType="email-address"
-          textContentType="emailAddress"
-        />
-        <FormTextInput
-          control={control}
-          name="password"
-          surface="dark"
-          label={t("onboarding.onboardingSignUp.password.label")}
-          autoCapitalize="none"
-          autoComplete="new-password"
-          secureTextEntry
-          textContentType="newPassword"
-        />
-      </OnboardingQuestionLayout>
-    </KeyboardAvoidingView>
+    <OnboardingQuestionLayout title={t("onboarding.onboardingSignUp.title")} action={action} notice={notice} isForm>
+      <FormTextInput
+        control={control}
+        name="firstName"
+        surface="dark"
+        label={t("onboarding.onboardingSignUp.firstName.label")}
+        autoCapitalize="words"
+        autoComplete="given-name"
+        textContentType="givenName"
+      />
+      <FormTextInput
+        control={control}
+        name="email"
+        surface="dark"
+        label={t("onboarding.onboardingSignUp.email.label")}
+        autoCapitalize="none"
+        autoComplete="email"
+        keyboardType="email-address"
+        textContentType="emailAddress"
+      />
+      <FormTextInput
+        control={control}
+        name="password"
+        surface="dark"
+        label={t("onboarding.onboardingSignUp.password.label")}
+        autoCapitalize="none"
+        autoComplete="new-password"
+        secureTextEntry
+        textContentType="newPassword"
+      />
+    </OnboardingQuestionLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1 },
-});

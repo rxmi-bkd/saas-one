@@ -1,10 +1,13 @@
 import type { ReactNode } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
-import Svg, { Path } from "react-native-svg";
+import { Pressable, type PressableStateCallbackType, View, type ViewStyle } from "react-native";
 
-import { fontSizes, fontWeights, gradients, palette, radii, spacing } from "@/shared/theme";
+import { Icon } from "@/components/icon";
+import { Text } from "@/components/text";
+import { gradients, palette, radii, spacing } from "@/theme";
 
 type ChoiceRowProps = {
+  // "radio" when the question takes one answer, inside a RadioGroup. "checkbox" when it takes several.
+  role: "radio" | "checkbox";
   label: string;
   detail?: string;
   selected: boolean;
@@ -13,33 +16,10 @@ type ChoiceRowProps = {
 };
 
 const BOX_SIZE = 24;
+const CHECK_SIZE = 14;
 
-function Check() {
-  return (
-    <Svg width={14} height={14} viewBox="0 0 24 24" fill="none" stroke={palette.forest800} strokeWidth={3.5}>
-      <Path d="M5 12.5l4.5 4.5L19 7.5" strokeLinecap="round" strokeLinejoin="round" />
-    </Svg>
-  );
-}
-
-export function ChoiceRow({ label, detail, selected, onPress, icon }: ChoiceRowProps) {
-  const rowStyle = [styles.row, selected && styles.rowSelected];
-  const boxStyle = [styles.box, selected && styles.boxSelected];
-
-  return (
-    <Pressable onPress={onPress} style={rowStyle}>
-      {icon}
-      <View style={styles.text}>
-        <Text style={styles.label}>{label}</Text>
-        {detail ? <Text style={styles.detail}>{detail}</Text> : null}
-      </View>
-      <View style={boxStyle}>{selected && <Check />}</View>
-    </Pressable>
-  );
-}
-
-const styles = StyleSheet.create({
-  row: {
+export function ChoiceRow({ role, label, detail, selected, onPress, icon }: ChoiceRowProps) {
+  const rowStyle = ({ pressed }: PressableStateCallbackType): ViewStyle => ({
     flexDirection: "row",
     alignItems: "center",
     gap: spacing.sm,
@@ -47,34 +27,37 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.sm,
     borderRadius: radii["2xl"],
     borderWidth: 2,
-    borderColor: "transparent",
-    backgroundColor: palette.cream50,
-  },
-  rowSelected: {
-    borderColor: palette.gold400,
-  },
-  text: {
-    flex: 1,
-  },
-  label: {
-    fontSize: fontSizes.lg,
-    fontWeight: fontWeights.medium,
-    color: palette.forest800,
-  },
-  detail: {
-    fontSize: fontSizes.sm,
-    color: palette.inkMuted,
-  },
-  box: {
-    width: BOX_SIZE,
-    height: BOX_SIZE,
-    alignItems: "center",
-    justifyContent: "center",
-    borderRadius: radii.full,
-    borderWidth: 2,
-    borderColor: palette.gold400,
-  },
-  boxSelected: {
-    backgroundImage: gradients.gold,
-  },
-});
+    borderColor: selected ? palette.gold400 : "transparent",
+    backgroundColor: pressed ? palette.cream100 : palette.cream50,
+  });
+
+  return (
+    <Pressable accessibilityRole={role} accessibilityState={{ checked: selected }} onPress={onPress} style={rowStyle}>
+      {icon}
+      <View style={{ flex: 1 }}>
+        <Text variant="bodyMedium" style={{ color: palette.forest800 }}>
+          {label}
+        </Text>
+        {detail ? (
+          <Text variant="caption" style={{ color: palette.inkMuted }}>
+            {detail}
+          </Text>
+        ) : null}
+      </View>
+      <View
+        style={{
+          width: BOX_SIZE,
+          height: BOX_SIZE,
+          alignItems: "center",
+          justifyContent: "center",
+          borderRadius: radii.full,
+          borderWidth: 2,
+          borderColor: palette.gold400,
+          backgroundImage: selected ? gradients.gold : undefined,
+        }}
+      >
+        {selected && <Icon name="check" size={CHECK_SIZE} color={palette.forest800} />}
+      </View>
+    </Pressable>
+  );
+}

@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
-import { ScrollView, StyleSheet, Text } from "react-native";
+import { ScrollView, View, type ViewStyle } from "react-native";
 
-import { BackButton } from "@/shared/components/back-button";
-import { Button } from "@/shared/components/button";
-import { fontSizes, fonts, palette, spacing } from "@/shared/theme";
+import { Button } from "@/components/button";
+import { Text } from "@/components/text";
+import { palette, spacing } from "@/theme";
 
 import { OnboardingLayout } from "./onboarding-layout";
 
@@ -11,48 +11,55 @@ type OnboardingQuestionAction = {
   label: string;
   onPress: () => void;
   disabled?: boolean;
+  loading?: boolean;
 };
+
+const answersStyle: ViewStyle = { paddingVertical: spacing.xl, gap: spacing.sm };
 
 type OnboardingQuestionLayoutProps = {
   title: string;
   action: OnboardingQuestionAction;
   // Drawn just above the action, and stays in place while the answers scroll.
   notice?: ReactNode;
+  // The answers are fields. The title, notice and action then scroll with them, because on a small phone or with large
+  // text they would leave no room for the fields above the keyboard.
+  isForm?: boolean;
   children: ReactNode;
 };
 
-export function OnboardingQuestionLayout({ title, action, notice, children }: OnboardingQuestionLayoutProps) {
-  return (
-    <OnboardingLayout>
-      <BackButton />
+export function OnboardingQuestionLayout({
+  title,
+  action,
+  notice,
+  isForm = false,
+  children,
+}: OnboardingQuestionLayoutProps) {
+  // Either way, the answers take the free height, so the action rests at the bottom of the page.
+  const answers = isForm ? (
+    <View style={{ flexGrow: 1, marginTop: spacing.md, ...answersStyle }}>{children}</View>
+  ) : (
+    <ScrollView style={{ marginTop: spacing.md }} contentContainerStyle={answersStyle}>
+      {children}
+    </ScrollView>
+  );
 
-      <Text accessibilityRole="header" style={styles.title}>
+  return (
+    <OnboardingLayout isForm={isForm}>
+      <Text variant="heading" accessibilityRole="header" style={{ marginTop: spacing.xl, color: palette.cream50 }}>
         {title}
       </Text>
 
-      <ScrollView style={styles.answers} contentContainerStyle={styles.answersContent}>
-        {children}
-      </ScrollView>
+      {answers}
 
       {notice}
 
-      <Button variant="gold" label={action.label} onPress={action.onPress} disabled={action.disabled} />
+      <Button
+        variant="gold"
+        label={action.label}
+        onPress={action.onPress}
+        disabled={action.disabled}
+        loading={action.loading}
+      />
     </OnboardingLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  title: {
-    marginTop: spacing.xl,
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["3xl"],
-    color: palette.cream50,
-  },
-  answers: {
-    marginTop: spacing.md,
-  },
-  answersContent: {
-    paddingVertical: spacing.xl,
-    gap: spacing.sm,
-  },
-});

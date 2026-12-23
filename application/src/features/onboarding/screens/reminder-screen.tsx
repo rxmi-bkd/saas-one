@@ -1,13 +1,13 @@
 import { useTranslation } from "react-i18next";
-import { Pressable, StyleSheet, Text } from "react-native";
 
+import { TextButton } from "@/components/text-button";
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
+import { RadioGroup } from "@/features/onboarding/components/radio-group";
 import { ReminderIcon } from "@/features/onboarding/components/reminder-icon";
 import { REMINDER_MOMENTS } from "@/features/onboarding/models/reminder";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { fontSizes, fontWeights, palette, spacing } from "@/shared/theme";
 
 export function ReminderScreen() {
   const { t } = useTranslation();
@@ -27,36 +27,25 @@ export function ReminderScreen() {
 
   return (
     <OnboardingQuestionLayout title={t("onboarding.reminder.title")} action={action}>
-      {REMINDER_MOMENTS.map((option) => {
-        const icon = <ReminderIcon moment={option} />;
+      <RadioGroup>
+        {REMINDER_MOMENTS.map((option) => {
+          const icon = <ReminderIcon moment={option} />;
 
-        return (
-          <ChoiceRow
-            key={option}
-            label={t(`onboarding.reminder.options.${option}.name`)}
-            detail={t(`onboarding.reminder.options.${option}.time`)}
-            selected={reminder === option}
-            onPress={() => setReminder(option)}
-            icon={icon}
-          />
-        );
-      })}
+          return (
+            <ChoiceRow
+              key={option}
+              role="radio"
+              label={t(`onboarding.reminder.options.${option}.name`)}
+              detail={t(`onboarding.reminder.options.${option}.time`)}
+              selected={reminder === option}
+              onPress={() => setReminder(option)}
+              icon={icon}
+            />
+          );
+        })}
+      </RadioGroup>
 
-      <Pressable accessibilityRole="button" onPress={skipReminder} style={styles.skip}>
-        <Text style={styles.skipLabel}>{t("onboarding.reminder.skip")}</Text>
-      </Pressable>
+      <TextButton variant="gold" label={t("onboarding.reminder.skip")} onPress={skipReminder} />
     </OnboardingQuestionLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  skip: {
-    alignSelf: "center",
-    marginTop: spacing.md,
-  },
-  skipLabel: {
-    fontSize: fontSizes.base,
-    fontWeight: fontWeights.semibold,
-    color: palette.gold300,
-  },
-});

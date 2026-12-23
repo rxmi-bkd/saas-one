@@ -1,29 +1,22 @@
-import { router } from "expo-router";
+import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 import { z } from "zod";
 
-import { sendForgottenPasswordEmail } from "@/features/auth/auth-api";
+import { mapApiError } from "@/api/errors/classify-api-error";
+import { Button } from "@/components/button";
+import { CreamLayout } from "@/components/cream-layout";
+import { ErrorMessage } from "@/components/error-message";
+import { FormTextInput } from "@/components/form-text-input";
+import { RoundBadge } from "@/components/round-badge";
+import { ScreenTitles } from "@/components/screen-titles";
+import { useSendForgottenPasswordEmail } from "@/features/auth/auth-mutations";
 import { createEmailRule } from "@/features/auth/credential-rules";
-import { mapApiError } from "@/shared/api/errors/classify-api-error";
-import { BackButton } from "@/shared/components/back-button";
-import { Button } from "@/shared/components/button";
-import { CreamLayout } from "@/shared/components/cream-layout";
-import { ErrorMessage } from "@/shared/components/error-message";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { EnvelopeIcon } from "@/shared/components/icons/envelope-icon";
-import { RoundBadge } from "@/shared/components/round-badge";
-import { ScreenTitles } from "@/shared/components/screen-titles";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { palette, spacing } from "@/shared/theme";
-
-const BADGE_ICON_SIZE = 34;
+import { useZodForm } from "@/hooks/use-zod-form";
+import { spacing } from "@/theme";
 
 type ForgotPasswordError = "network" | "tooManyRequests" | "other";
-
-type Status = { kind: "idle" } | { kind: "failed"; error: ForgotPasswordError } | { kind: "sent" };
 
 function toForgotPasswordError(error: unknown): ForgotPasswordError {
   return mapApiError<ForgotPasswordError>(error, { network: "network", tooManyRequests: "tooManyRequests" }, "other");
@@ -38,20 +31,19 @@ function createForgotPasswordSchema(t: TFunction) {
 
 type ForgotPasswordForm = z.infer<ReturnType<typeof createForgotPasswordSchema>>;
 
-// Not a plain "back": opened by a direct link, this screen may not have Sign in under it.
+// Names Sign in rather than going "back", so it does not depend on how this screen was opened.
 function backToSignIn() {
   router.dismissTo("/sign-in");
 }
 
-// The "Check your email" state, once the reset link is sent.
+// The "Check your email" state, once the reset link is sent. It has no header: its button is the way back.
 function Sent() {
   const { t } = useTranslation();
 
   return (
     <>
-      <RoundBadge variant="success">
-        <EnvelopeIcon size={BADGE_ICON_SIZE} color={palette.gold300} />
-      </RoundBadge>
+      <Stack.Screen options={{ headerShown: false }} />
+      <RoundBadge variant="success" icon="envelope" />
       <ScreenTitles align="center" title={t("auth.forgotPassword.sent.title")} />
       <Button variant="forest" label={t("auth.forgotPassword.sent.backToSignIn")} onPress={backToSignIn} />
     </>
@@ -60,59 +52,44 @@ function Sent() {
 
 export function ForgotPasswordScreen() {
   const { t } = useTranslation();
-  const [status, setStatus] = useState<Status>({ kind: "idle" });
+  const sendEmail = useSendForgottenPasswordEmail();
+  const error = sendEmail.isError ? toForgotPasswordError(sendEmail.error) : null;
 
   const defaultValues: ForgotPasswordForm = { email: "" };
   const { control, handleSubmit, formState } = useZodForm(createForgotPasswordSchema, defaultValues);
-  const { isValid, isSubmitting } = formState;
+  const { isValid } = formState;
 
-  async function submit(values: ForgotPasswordForm) {
-    setStatus({ kind: "idle" });
-    try {
-      await sendForgottenPasswordEmail(values.email);
-      setStatus({ kind: "sent" });
-    } catch (caught) {
-      setStatus({ kind: "failed", error: toForgotPasswordError(caught) });
-    }
+  function submit(values: ForgotPasswordForm) {
+    sendEmail.mutate(values);
   }
 
-  const header = <BackButton surface="light" />;
   const content =
-    status.kind === "sent" ? (
+    sendEmail.status === "success" ? (
       <Sent />
     ) : (
-      <>
-        <ScreenTitles align="center" title={t("auth.forgotPassword.title")} />
+      <View style={{ gap: spacing.lg }}>
+        <FormTextInput
+          control={control}
+          name="email"
+          surface="light"
+          label={t("auth.forgotPassword.email.label")}
+          autoCapitalize="none"
+          autoComplete="email"
+          keyboardType="email-address"
+          textContentType="emailAddress"
+        />
 
-        <View style={styles.form}>
-          <FormTextInput
-            control={control}
-            name="email"
-            surface="light"
-            label={t("auth.forgotPassword.email.label")}
-            autoCapitalize="none"
-            autoComplete="email"
-            keyboardType="email-address"
-            textContentType="emailAddress"
-          />
+        {error !== null ? <ErrorMessage message={t(`auth.forgotPassword.errors.${error}`)} /> : null}
 
-          {status.kind === "failed" ? <ErrorMessage message={t(`auth.forgotPassword.errors.${status.error}`)} /> : null}
-
-          <Button
-            variant="forest"
-            label={t("auth.forgotPassword.submit")}
-            onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid || isSubmitting}
-          />
-        </View>
-      </>
+        <Button
+          variant="forest"
+          label={t("auth.forgotPassword.submit")}
+          onPress={() => void handleSubmit(submit)()}
+          disabled={!isValid}
+          loading={sendEmail.isPending}
+        />
+      </View>
     );
 
-  return <CreamLayout header={header}>{content}</CreamLayout>;
+  return <CreamLayout>{content}</CreamLayout>;
 }
-
-const styles = StyleSheet.create({
-  form: {
-    gap: spacing.lg,
-  },
-});

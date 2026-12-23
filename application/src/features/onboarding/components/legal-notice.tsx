@@ -1,8 +1,10 @@
 import { Trans, useTranslation } from "react-i18next";
-import { StyleSheet, Text } from "react-native";
 
+import { Text } from "@/components/text";
 import { openLegalDocument } from "@/features/legal/open-legal-document";
-import { fontSizes, fontWeights, lineHeights, palette, spacing, withOpacity } from "@/shared/theme";
+import { palette, spacing, withOpacity } from "@/theme";
+
+const linkStyle = { color: palette.gold300 };
 
 // What creating an account means, with a link to each legal document. The translation holds the whole sentence and
 // marks where each link goes.
@@ -13,27 +15,30 @@ export function LegalNotice() {
   const { t } = useTranslation();
 
   const links = {
-    terms: <Text accessibilityRole="link" style={styles.link} onPress={() => void openLegalDocument("terms")} />,
-    privacy: <Text accessibilityRole="link" style={styles.link} onPress={() => void openLegalDocument("privacy")} />,
+    terms: (
+      <Text
+        variant="emphasis"
+        accessibilityRole="link"
+        style={linkStyle}
+        onPress={() => void openLegalDocument("terms")}
+      />
+    ),
+    privacy: (
+      <Text
+        variant="emphasis"
+        accessibilityRole="link"
+        style={linkStyle}
+        onPress={() => void openLegalDocument("privacy")}
+      />
+    ),
   };
 
   return (
-    <Text style={styles.notice}>
+    <Text
+      variant="finePrint"
+      style={{ marginVertical: spacing.md, textAlign: "center", color: withOpacity(palette.cream50, 0.85) }}
+    >
       <Trans t={t} i18nKey="onboarding.onboardingSignUp.legalNotice" components={links} />
     </Text>
   );
 }
-
-const styles = StyleSheet.create({
-  notice: {
-    marginVertical: spacing.md,
-    textAlign: "center",
-    fontSize: fontSizes.sm,
-    lineHeight: lineHeights.base,
-    color: withOpacity(palette.cream50, 0.85),
-  },
-  link: {
-    fontWeight: fontWeights.semibold,
-    color: palette.gold300,
-  },
-});

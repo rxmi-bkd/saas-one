@@ -1,9 +1,9 @@
 {
-  "id": 28428776,
+  "id": 30049560,
   "name": "master",
   "target": "branch",
   "source_type": "Repository",
-  "source": "rxmi-bkd-organization/saas",
+  "source": "rxmi-bkd/saas-one",
   "enforcement": "active",
   "conditions": {
     "ref_name": {
@@ -42,6 +42,10 @@
           {
             "context": "format-and-lint / frontend",
             "integration_id": 15368
+          },
+          {
+            "context": "test / application",
+            "integration_id": 15368
           }
         ]
       }
@@ -56,10 +60,6 @@
         "dismiss_stale_reviews_on_push": false,
         "required_reviewers": [],
         "require_code_owner_review": false,
-        "dismissal_restriction": {
-          "enabled": false,
-          "allowed_actors": []
-        },
         "require_last_push_approval": false,
         "required_review_thread_resolution": false,
         "require_extra_approval_for_unattributed_changes": false,

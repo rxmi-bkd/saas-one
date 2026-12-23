@@ -1,21 +1,21 @@
-import { Link } from "expo-router";
 import type { TFunction } from "i18next";
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 import { z } from "zod";
 
-import { useAuthStore } from "@/features/auth/auth-store";
+import { mapApiError } from "@/api/errors/classify-api-error";
+import { Button } from "@/components/button";
+import { CreamLayout } from "@/components/cream-layout";
+import { ErrorMessage } from "@/components/error-message";
+import { FormTextInput } from "@/components/form-text-input";
+import { Logo } from "@/components/logo";
+import { ScreenTitles } from "@/components/screen-titles";
+import { Text } from "@/components/text";
+import { TextLink } from "@/components/text-link";
+import { useSignIn } from "@/features/auth/auth-mutations";
 import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
-import { mapApiError } from "@/shared/api/errors/classify-api-error";
-import { Button } from "@/shared/components/button";
-import { CreamLayout } from "@/shared/components/cream-layout";
-import { ErrorMessage } from "@/shared/components/error-message";
-import { FormTextInput } from "@/shared/components/form-text-input";
-import { Logo } from "@/shared/components/logo";
-import { ScreenTitles } from "@/shared/components/screen-titles";
-import { useZodForm } from "@/shared/hooks/use-zod-form";
-import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/shared/theme";
+import { useZodForm } from "@/hooks/use-zod-form";
+import { palette, radii, spacing, withOpacity } from "@/theme";
 
 const LOGO_SIZE = 72;
 
@@ -39,7 +39,7 @@ function Header() {
   const { t } = useTranslation();
 
   return (
-    <View style={styles.header}>
+    <View style={{ alignItems: "center", gap: spacing.xl }}>
       <Logo size={LOGO_SIZE} surface="light" />
       <ScreenTitles align="center" title={t("auth.signIn.title")} />
     </View>
@@ -48,27 +48,32 @@ function Header() {
 
 export function SignInScreen() {
   const { t } = useTranslation();
-  const signIn = useAuthStore((state) => state.signIn);
-  const [error, setError] = useState<SignInError | null>(null);
+  const signIn = useSignIn();
+  const error = signIn.isError ? toSignInError(signIn.error) : null;
 
   const defaultValues: SignInForm = { email: "", password: "" };
   const { control, handleSubmit, formState } = useZodForm(createSignInSchema, defaultValues);
-  const { isValid, isSubmitting } = formState;
+  const { isValid } = formState;
 
-  async function submit(values: SignInForm) {
-    setError(null);
-    try {
-      await signIn(values.email, values.password);
-    } catch (caught) {
-      setError(toSignInError(caught));
-    }
+  function submit(values: SignInForm) {
+    signIn.mutate(values);
   }
 
   return (
     <CreamLayout>
       <Header />
 
-      <View style={styles.card}>
+      <View
+        style={{
+          gap: spacing.lg,
+          padding: spacing.xl,
+          borderRadius: radii["4xl"],
+          borderWidth: 1,
+          borderColor: palette.cream200,
+          backgroundColor: palette.cream50,
+          boxShadow: `0 20px 25px -5px ${withOpacity(palette.forest800, 0.1)}`,
+        }}
+      >
         <FormTextInput
           control={control}
           name="email"
@@ -90,9 +95,11 @@ export function SignInScreen() {
           textContentType="password"
         />
 
-        <Link href={"/forgot-password"} style={styles.forgotPassword}>
-          {t("auth.signIn.forgotPassword")}
-        </Link>
+        <TextLink href="/forgot-password" align="end">
+          <Text variant="calloutMedium" style={{ color: palette.gold500 }}>
+            {t("auth.signIn.forgotPassword")}
+          </Text>
+        </TextLink>
 
         {error !== null ? <ErrorMessage message={t(`auth.signIn.errors.${error}`)} /> : null}
 
@@ -100,31 +107,10 @@ export function SignInScreen() {
           variant="forest"
           label={t("auth.signIn.submit")}
           onPress={() => void handleSubmit(submit)()}
-          disabled={!isValid || isSubmitting}
+          disabled={!isValid}
+          loading={signIn.isPending}
         />
       </View>
     </CreamLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  header: {
-    alignItems: "center",
-    gap: spacing.xl,
-  },
-  card: {
-    gap: spacing.lg,
-    padding: spacing.xl,
-    borderRadius: radii["4xl"],
-    borderWidth: 1,
-    borderColor: palette.cream200,
-    backgroundColor: palette.cream50,
-    boxShadow: `0 20px 25px -5px ${withOpacity(palette.forest800, 0.1)}`,
-  },
-  forgotPassword: {
-    alignSelf: "flex-end",
-    fontSize: fontSizes.base,
-    fontWeight: fontWeights.medium,
-    color: palette.gold500,
-  },
-});

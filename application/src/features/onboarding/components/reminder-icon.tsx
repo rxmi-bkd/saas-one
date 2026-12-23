@@ -1,7 +1,7 @@
 import Svg, { Circle, Path } from "react-native-svg";
 
 import type { ReminderMoment } from "@/features/onboarding/models/reminder";
-import { palette } from "@/shared/theme";
+import { palette } from "@/theme";
 
 type ReminderIconProps = {
   moment: ReminderMoment;

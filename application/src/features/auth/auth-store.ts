@@ -1,18 +1,18 @@
 import { create } from "zustand";
 
-import type { User } from "@/features/users/models/user";
-import { deleteCurrentUser, fetchCurrentUser } from "@/features/users/users-api";
-import { setUnauthorizedHandler } from "@/shared/api/backend";
-import { classifyApiError } from "@/shared/api/errors/classify-api-error";
-import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/shared/storage/token-storage";
+import { setUnauthorizedHandler } from "@/api/backend";
+import { classifyApiError } from "@/api/errors/classify-api-error";
+import { queryClient } from "@/api/query-client";
+import { currentUserQuery } from "@/features/users/current-user-query";
+import { deleteCurrentUser } from "@/features/users/users-api";
+import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/utils/token-storage";
 
 import * as authApi from "./auth-api";
 
 type AuthState = {
-  /** True until the startup check of the stored Access Token has finished. */
+  /** Whether a User is signed in. False until `restore` has found a stored Access Token. */
   isAuthenticated: boolean;
-  user: User | null;
-  /** Checks the stored Access Token at startup. */
+  /** Signs the User back in at startup when an Access Token is stored, without waiting for the server to confirm it. */
   restore: () => Promise<void>;
   signIn: (email: string, password: string) => Promise<void>;
   /** Creates the account, then signs the User in. Calling it again after a failed Sign In does not sign up twice. */
@@ -23,18 +23,24 @@ type AuthState = {
 };
 
 export const useAuthStore = create<AuthState>()((set, get) => {
-  function setSession(user: User) {
-    const session: Partial<AuthState> = { user, isAuthenticated: true };
-    set(session);
+  // Loads the User before showing them as signed in, so that no screen appears without their details.
+  // Someone is waiting for the answer, so a failure is reported at once instead of being retried.
+  async function completeSignIn() {
+    await queryClient.query({ ...currentUserQuery, retry: false });
+    const signedIn: Partial<AuthState> = { isAuthenticated: true };
+    set(signedIn);
   }
 
-  function clearSession() {
-    const noSession: Partial<AuthState> = { user: null, isAuthenticated: false };
-    set(noSession);
+  // The sign-in state goes first, so that no signed-in screen is left without its User.
+  // Clearing the cache also drops the requests in flight: their answer cannot bring the User back.
+  function forgetUser() {
+    const signedOut: Partial<AuthState> = { isAuthenticated: false };
+    set(signedOut);
+    queryClient.clear();
   }
 
   async function signOut() {
-    clearSession();
+    forgetUser();
     await deleteAccessToken();
   }
 
@@ -42,37 +48,32 @@ export const useAuthStore = create<AuthState>()((set, get) => {
     const storedToken = await readAccessToken();
 
     if (!storedToken) {
-      clearSession();
+      forgetUser();
       return;
     }
 
-    try {
-      const response = await fetchCurrentUser();
-      setSession(response.data);
-    } catch (error) {
-      if (classifyApiError(error) === "unauthorized") {
-        await signOut();
-        return;
-      }
-      // Keep the stored token: the server may simply be unreachable.
-      clearSession();
-    }
+    // Only a 401 proves the Access Token wrong, and the unauthorized handler deals with it whenever it arrives.
+    // It is asked for here, so that it does not depend on which screen opens first. Any other failure is for the
+    // screens that show the User to report.
+    const signedIn: Partial<AuthState> = { isAuthenticated: true };
+    set(signedIn);
+    queryClient.query(currentUserQuery).catch(() => undefined);
   }
+
+  // The email whose account was created but never signed in, so a retry after a failed Sign In skips the sign up.
+  let signedUpEmail: string | null = null;
 
   async function signIn(email: string, password: string) {
-    const signInResponse = await authApi.signIn(email, password);
-    await saveAccessToken(signInResponse.data.accessToken);
+    const { accessToken } = await authApi.signIn(email, password);
+    await saveAccessToken(accessToken);
     try {
-      const userResponse = await fetchCurrentUser();
-      setSession(userResponse.data);
+      await completeSignIn();
     } catch (error) {
-      await deleteAccessToken();
+      await signOut();
       throw error;
     }
+    signedUpEmail = null;
   }
-
-  // The email whose account was created, so a retry after a failed Sign In skips the sign up.
-  let signedUpEmail: string | null = null;
 
   async function signUp(email: string, password: string) {
     if (signedUpEmail !== email) {
@@ -89,19 +90,16 @@ export const useAuthStore = create<AuthState>()((set, get) => {
       // The User is already gone: an earlier request deleted them, but its response was lost.
       if (classifyApiError(error) !== "notFound") throw error;
     }
-    // The email is free again, so signing up with it must create a new account.
-    signedUpEmail = null;
     await signOut();
   }
 
-  // An Access Token rejected on any later request ends the Session. While no User is signed in, a 401 is only a failed Sign In.
+  // An Access Token rejected on any later request signs the User out. While no User is signed in, a 401 is only a failed Sign In.
   setUnauthorizedHandler(() => {
     if (get().isAuthenticated) void signOut();
   });
 
   const initialState: AuthState = {
     isAuthenticated: false,
-    user: null,
     restore,
     signIn,
     signUp,

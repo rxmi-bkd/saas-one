@@ -1,8 +1,8 @@
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 import Svg, { Circle, Path } from "react-native-svg";
 
 import type { Gender } from "@/features/onboarding/models/gender";
-import { gradients, palette, radii } from "@/shared/theme";
+import { gradients, palette, radii } from "@/theme";
 
 type GenderMedallionProps = {
   gender: Gender;
@@ -31,7 +31,16 @@ function WomanFigure() {
 
 export function GenderMedallion({ gender }: GenderMedallionProps) {
   return (
-    <View style={styles.medallion}>
+    <View
+      style={{
+        width: MEDALLION_SIZE,
+        height: MEDALLION_SIZE,
+        alignItems: "center",
+        justifyContent: "center",
+        borderRadius: radii.full,
+        backgroundImage: gradients.gold,
+      }}
+    >
       <Svg
         width={FIGURE_SIZE}
         height={FIGURE_SIZE}
@@ -48,14 +57,3 @@ export function GenderMedallion({ gender }: GenderMedallionProps) {
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  medallion: {
-    width: MEDALLION_SIZE,
-    height: MEDALLION_SIZE,
-    alignItems: "center",
-    justifyContent: "center",
-    borderRadius: radii.full,
-    backgroundImage: gradients.gold,
-  },
-});

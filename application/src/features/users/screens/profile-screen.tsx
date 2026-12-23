@@ -1,69 +1,74 @@
 import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { Button } from "@/components/button";
+import { CreamOrnament } from "@/components/cream-ornament";
+import { Icon } from "@/components/icon";
+import { ListRow } from "@/components/list-row";
+import { Text } from "@/components/text";
+import { TextButton } from "@/components/text-button";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import { LANGUAGE_NAMES } from "@/features/internationalization/languages";
 import { openLegalDocument } from "@/features/legal/open-legal-document";
 import { IconTile } from "@/features/users/components/icon-tile";
 import { SettingsSection } from "@/features/users/components/settings-section";
-import { Button } from "@/shared/components/button";
-import { ChevronRightIcon } from "@/shared/components/icons/chevron-right-icon";
-import { GlobeIcon } from "@/shared/components/icons/globe-icon";
-import { PadlockIcon } from "@/shared/components/icons/padlock-icon";
-import { SignOutIcon } from "@/shared/components/icons/sign-out-icon";
-import { ListRow } from "@/shared/components/list-row";
-import { Ornament } from "@/shared/components/ornament";
-import { TextButton } from "@/shared/components/text-button";
-import { fontSizes, fonts, gradients, lineHeights, palette, spacing } from "@/shared/theme";
+import { UserDetails } from "@/features/users/components/user-details";
+import { gradients, palette, spacing } from "@/theme";
 
-const ORNAMENT_SIZE = 256;
 const ICON_SIZE = 20;
 const CHEVRON_SIZE = 16;
 
-// The Profile tab: the User's email, their settings in sections, then Sign out and Delete account.
+// The Profile tab: the User's details, their settings in sections, then Sign out and Delete account.
 // The Legal rows open their document in the in-app browser.
-// The tab bar below already covers the bottom safe area.
+// The ScrollView asks for the inset of the tab bar itself: iOS adds it alone only to a ScrollView that
+// is the first view of its tab, and here the ornament comes first.
 export function ProfileScreen() {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
-  const user = useAuthStore((state) => state.user);
   const language = useLanguageStore((state) => state.language);
   const signOut = useAuthStore((state) => state.signOut);
 
-  const containerStyle = [styles.container, { paddingTop: insets.top }];
-  const signOutIcon = <SignOutIcon size={ICON_SIZE} color={palette.cream50} />;
-  const chevron = <ChevronRightIcon size={CHEVRON_SIZE} color={palette.inkMuted} />;
+  const signOutIcon = <Icon name="signOut" size={ICON_SIZE} color={palette.cream50} />;
+  const chevron = <Icon name="chevronRight" size={CHEVRON_SIZE} color={palette.inkMuted} />;
   const languageIcon = (
     <IconTile>
-      <GlobeIcon size={ICON_SIZE} color={palette.forest600} />
+      <Icon name="globe" size={ICON_SIZE} color={palette.forest600} />
     </IconTile>
   );
   const languageTrailing = (
     <>
-      <Text style={styles.value}>{LANGUAGE_NAMES[language]}</Text>
+      <Text variant="body" style={{ color: palette.inkMuted }}>
+        {LANGUAGE_NAMES[language]}
+      </Text>
       {chevron}
     </>
   );
   const passwordIcon = (
     <IconTile>
-      <PadlockIcon size={ICON_SIZE} color={palette.forest600} />
+      <Icon name="padlock" size={ICON_SIZE} color={palette.forest600} />
     </IconTile>
   );
 
   return (
-    <View style={containerStyle}>
-      <Ornament size={ORNAMENT_SIZE} opacity={0.3} style={styles.ornament} />
-      <ScrollView contentContainerStyle={styles.content}>
-        <View style={styles.header}>
-          <Text accessibilityRole="header" style={styles.title}>
+    <View style={{ flex: 1, overflow: "hidden", paddingTop: insets.top, backgroundImage: gradients.cream }}>
+      <CreamOrnament />
+      <ScrollView
+        contentInsetAdjustmentBehavior="automatic"
+        contentContainerStyle={{
+          gap: spacing.xl,
+          paddingHorizontal: spacing.lg,
+          paddingTop: spacing.md,
+          paddingBottom: spacing.xl,
+        }}
+      >
+        <View style={{ gap: spacing["2xs"] }}>
+          <Text variant="title" accessibilityRole="header" style={{ color: palette.forest700 }}>
             {t("profile.title")}
           </Text>
-          <Text numberOfLines={1} style={styles.email}>
-            {user?.email}
-          </Text>
+          <UserDetails />
         </View>
 
         <SettingsSection title={t("profile.language.title")}>
@@ -97,7 +102,7 @@ export function ProfileScreen() {
           />
         </SettingsSection>
 
-        <View style={styles.actions}>
+        <View style={{ gap: spacing.xs, paddingTop: spacing.xs }}>
           <Button variant="danger" label={t("profile.signOut")} icon={signOutIcon} onPress={() => void signOut()} />
           <TextButton
             variant="danger"
@@ -109,43 +114,3 @@ export function ProfileScreen() {
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    overflow: "hidden",
-    backgroundImage: gradients.cream,
-  },
-  ornament: {
-    position: "absolute",
-    top: -80,
-    right: -96,
-  },
-  content: {
-    gap: spacing.xl,
-    paddingHorizontal: spacing.lg,
-    paddingTop: spacing.md,
-    paddingBottom: spacing.xl,
-  },
-  header: {
-    gap: spacing["2xs"],
-  },
-  title: {
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["4xl"],
-    lineHeight: lineHeights["4xl"],
-    color: palette.forest700,
-  },
-  email: {
-    fontSize: fontSizes.lg,
-    color: palette.inkMuted,
-  },
-  value: {
-    fontSize: fontSizes.lg,
-    color: palette.inkMuted,
-  },
-  actions: {
-    gap: spacing.xs,
-    paddingTop: spacing.xs,
-  },
-});

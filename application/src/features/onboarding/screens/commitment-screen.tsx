@@ -1,13 +1,12 @@
-import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, Text } from "react-native";
 
-import { useAuthStore } from "@/features/auth/auth-store";
+import { mapApiError } from "@/api/errors/classify-api-error";
+import { Text } from "@/components/text";
+import { useSignUp } from "@/features/auth/auth-mutations";
+import { Card } from "@/features/onboarding/components/card";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { mapApiError } from "@/shared/api/errors/classify-api-error";
-import { Card } from "@/shared/components/card";
-import { fontSizes, fonts, lineHeights, palette } from "@/shared/theme";
+import { palette } from "@/theme";
 
 type CommitmentError = "emailAlreadyUsed" | "network" | "other";
 
@@ -22,30 +21,18 @@ export function CommitmentScreen() {
   const email = useOnboardingStore((state) => state.email);
   const password = useOnboardingStore((state) => state.password);
   const setPassword = useOnboardingStore((state) => state.setPassword);
-  const signUp = useAuthStore((state) => state.signUp);
 
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [error, setError] = useState<CommitmentError | null>(null);
+  const signUp = useSignUp({ onSuccess: () => setPassword("") });
+  const error = signUp.isError ? toCommitmentError(signUp.error) : null;
 
   if (dailyGoal === null) return null;
 
-  async function commit() {
-    setIsSubmitting(true);
-    setError(null);
-
-    try {
-      await signUp(email, password);
-      setPassword("");
-    } catch (caught) {
-      setError(toCommitmentError(caught));
-      setIsSubmitting(false);
-    }
-  }
-
   const action = {
     label: t("onboarding.commitment.submit"),
-    onPress: () => void commit(),
-    disabled: isSubmitting,
+    onPress: () => signUp.mutate({ email, password }),
+    // Still disabled once signed up: the password is gone, and the route guard is leaving this screen.
+    disabled: signUp.isSuccess,
+    loading: signUp.isPending,
   };
 
   const pledgeParams = { firstName, minutes: dailyGoal };
@@ -53,24 +40,15 @@ export function CommitmentScreen() {
   return (
     <OnboardingQuestionLayout title={t("onboarding.commitment.title")} action={action}>
       <Card>
-        <Text style={styles.pledge}>{t("onboarding.commitment.pledge", pledgeParams)}</Text>
+        <Text variant="quote" style={{ textAlign: "center", color: palette.forest800 }}>
+          {t("onboarding.commitment.pledge", pledgeParams)}
+        </Text>
       </Card>
-      {error !== null ? <Text style={styles.error}>{t(`onboarding.commitment.errors.${error}`)}</Text> : null}
+      {error !== null ? (
+        <Text variant="caption" style={{ textAlign: "center", color: palette.danger300 }}>
+          {t(`onboarding.commitment.errors.${error}`)}
+        </Text>
+      ) : null}
     </OnboardingQuestionLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  pledge: {
-    textAlign: "center",
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["2xl"],
-    lineHeight: lineHeights["2xl"],
-    color: palette.forest800,
-  },
-  error: {
-    textAlign: "center",
-    fontSize: fontSizes.sm,
-    color: palette.danger300,
-  },
-});

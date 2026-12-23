@@ -1,4 +1,4 @@
-import { type ApiErrorKind, mapApiError } from "@/shared/api/errors/classify-api-error";
+import { type ApiErrorKind, mapApiError } from "@/api/errors/classify-api-error";
 
 // Why a request confirmed with the User's password failed.
 export type PasswordError = "wrongPassword" | "tooManyRequests" | "network" | "other";

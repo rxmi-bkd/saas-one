@@ -1,9 +1,11 @@
+import { useHeaderHeight } from "expo-router/react-navigation";
 import type { ReactNode } from "react";
-import { StyleSheet, View, useWindowDimensions } from "react-native";
+import { View, type ViewStyle, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { Ornament } from "@/shared/components/ornament";
-import { gradients, palette, spacing } from "@/shared/theme";
+import { FormScrollView } from "@/components/form-scroll-view";
+import { Ornament } from "@/components/ornament";
+import { gradients, palette, spacing } from "@/theme";
 
 type CornerOrnamentProps = {
   // Size of the ornament, as a fraction of the smaller window dimension.
@@ -18,6 +20,8 @@ type CornerOrnamentProps = {
 
 type OnboardingLayoutProps = {
   children: ReactNode;
+  // The page holds fields: the whole of it scrolls, and what rests at its bottom moves up with the keyboard.
+  isForm?: boolean;
 };
 
 const TOP_RIGHT_SIZE_RATIO = 0.65;
@@ -38,34 +42,33 @@ function CornerOrnament({ size, top, right, bottom, left }: CornerOrnamentProps)
     left: toOffset(left),
   };
 
-  const style = [styles.ornament, positionStyle];
+  const style: ViewStyle = { position: "absolute", ...positionStyle };
   return <Ornament size={ornamentSize} color={palette.gold300} opacity={0.15} style={style} />;
 }
 
-export function OnboardingLayout({ children }: OnboardingLayoutProps) {
+export function OnboardingLayout({ children, isForm = false }: OnboardingLayoutProps) {
   const insets = useSafeAreaInsets();
-  const safeAreaPadding = { paddingTop: insets.top + spacing.xs, paddingBottom: insets.bottom + spacing.sm };
-  const bodyStyle = [styles.body, safeAreaPadding];
+  // The header is transparent and drawn over the page. Its height includes the status bar, and is 0 without a header.
+  const headerHeight = useHeaderHeight();
+  const paddingTop = Math.max(insets.top, headerHeight) + spacing.xs;
+  const contentPadding = { paddingHorizontal: spacing.xl, paddingBottom: insets.bottom + spacing.sm };
+
+  // The padding at the top stays outside the scroll view, so that nothing scrolls under the back button.
+  const body = isForm ? (
+    <View style={{ flex: 1, paddingTop }}>
+      <FormScrollView onKeyboard="reflow" contentStyle={contentPadding}>
+        {children}
+      </FormScrollView>
+    </View>
+  ) : (
+    <View style={{ flex: 1, paddingTop, ...contentPadding }}>{children}</View>
+  );
 
   return (
-    <View style={styles.screen}>
+    <View style={{ flex: 1, backgroundImage: gradients.forest }}>
       <CornerOrnament size={TOP_RIGHT_SIZE_RATIO} {...TOP_RIGHT_OFFSET_RATIOS} />
       <CornerOrnament size={BOTTOM_LEFT_SIZE_RATIO} {...BOTTOM_LEFT_OFFSET_RATIOS} />
-      <View style={bodyStyle}>{children}</View>
+      {body}
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-    backgroundImage: gradients.forest,
-  },
-  ornament: {
-    position: "absolute",
-  },
-  body: {
-    flex: 1,
-    paddingHorizontal: spacing.xl,
-  },
-});
