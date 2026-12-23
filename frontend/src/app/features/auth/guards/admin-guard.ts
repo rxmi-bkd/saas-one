@@ -5,6 +5,6 @@ import { ROUTE_URLS } from '../../../route-paths';
 
 export function adminGuard() {
   const router = inject(Router);
-  const authenticationService = inject(AuthStore);
-  return authenticationService.isAdmin() ? true : router.createUrlTree([ROUTE_URLS.accessDenied]);
+  const authStore = inject(AuthStore);
+  return authStore.isAdmin() ? true : router.createUrlTree([ROUTE_URLS.accessDenied]);
 }

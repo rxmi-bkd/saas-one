@@ -20,9 +20,9 @@ export class Header {
 
   protected readonly ROUTE_URLS = ROUTE_URLS;
 
-  protected async logout(): Promise<void> {
+  protected async signOut(): Promise<void> {
     try {
-      await this.authStore.logout();
+      await this.authStore.signOut();
     } finally {
       // The guards only run on navigation: without it, the page meant for signed-in Users stays on screen.
       await this.router.navigateByUrl(ROUTE_URLS.signIn);

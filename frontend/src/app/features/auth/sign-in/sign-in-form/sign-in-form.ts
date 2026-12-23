@@ -8,7 +8,7 @@ import { email, form, required } from '@angular/forms/signals';
 import { AuthStore } from '../../auth-store';
 import { ROUTE_URLS } from '../../../../route-paths';
 import { ErrorMessages } from '../../error-messages';
-import { SignInForm as SignInFormValue } from './sign-in-form.model';
+import { SignInFormValue } from './sign-in-form.model';
 import { FormContainer } from '../../../../components/form-container/form-container';
 import { FormField } from '../../../../components/form-field/form-field';
 import { TranslocoPipe } from '@jsverse/transloco';
@@ -43,7 +43,7 @@ export class SignInForm {
         action: async () => {
           const { email, password } = this.model();
           try {
-            await this.authStore.login(email, password);
+            await this.authStore.signIn(email, password);
             await this.router.navigateByUrl(ROUTE_URLS.admin);
             return undefined;
           } catch (error) {

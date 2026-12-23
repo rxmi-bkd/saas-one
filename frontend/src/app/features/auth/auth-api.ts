@@ -15,13 +15,13 @@ export class AuthApi {
     return this.http.get<void>(url);
   }
 
-  login(email: string, password: string): Observable<User> {
+  signIn(email: string, password: string): Observable<User> {
     const url = `${SECURITY_API}/login`;
     const body = { email, password };
     return this.http.post<User>(url, body);
   }
 
-  logout(): Observable<void> {
+  signOut(): Observable<void> {
     const url = `${SECURITY_API}/logout`;
     return this.http.post<void>(url, null);
   }

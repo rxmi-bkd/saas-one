@@ -1,3 +1,3 @@
-export interface ResetPasswordForm {
+export interface ResetPasswordFormValue {
   newPassword: string;
 }

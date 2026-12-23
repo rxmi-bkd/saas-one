@@ -9,7 +9,7 @@ import { AuthStore } from '../../auth-store';
 import { PASSWORD_MAX_LENGTH, PASSWORD_MIN_LENGTH } from '../../password-rules';
 import { ROUTE_URLS } from '../../../../route-paths';
 import { ErrorMessages } from '../../error-messages';
-import { ResetPasswordForm as ResetPasswordFormValue } from './reset-password-form.model';
+import { ResetPasswordFormValue } from './reset-password-form.model';
 import { FormContainer } from '../../../../components/form-container/form-container';
 import { FormField } from '../../../../components/form-field/form-field';
 import { TranslocoPipe } from '@jsverse/transloco';

@@ -9,7 +9,7 @@ import { ROUTE_URLS } from '../../../route-paths';
  */
 export function landingGuard() {
   const router = inject(Router);
-  const authenticationService = inject(AuthStore);
+  const authStore = inject(AuthStore);
   const adminPage = router.createUrlTree([ROUTE_URLS.admin]);
-  return authenticationService.isAdmin() ? adminPage : true;
+  return authStore.isAdmin() ? adminPage : true;
 }

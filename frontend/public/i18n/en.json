@@ -1,6 +1,6 @@
 {
   "nav": {
-    "logout": "Logout",
+    "signOut": "Logout",
     "language": "Language"
   },
   "field": {

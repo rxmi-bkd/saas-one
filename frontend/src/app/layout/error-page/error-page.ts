@@ -4,7 +4,7 @@ import { ROUTE_URLS } from '../../route-paths';
 import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
-  selector: 'app-error',
+  selector: 'app-error-page',
   templateUrl: './error-page.html',
   imports: [RouterLink, TranslocoPipe],
 })

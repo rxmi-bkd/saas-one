@@ -1,6 +1,6 @@
 {
   "nav": {
-    "logout": "Déconnexion",
+    "signOut": "Déconnexion",
     "language": "Langue"
   },
   "field": {

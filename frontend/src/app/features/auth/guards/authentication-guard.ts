@@ -5,6 +5,6 @@ import { ROUTE_URLS } from '../../../route-paths';
 
 export function authenticationGuard() {
   const router = inject(Router);
-  const authenticationService = inject(AuthStore);
-  return authenticationService.isAuthenticated() ? true : router.createUrlTree([ROUTE_URLS.signIn]);
+  const authStore = inject(AuthStore);
+  return authStore.isAuthenticated() ? true : router.createUrlTree([ROUTE_URLS.signIn]);
 }

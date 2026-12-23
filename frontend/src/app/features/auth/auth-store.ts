@@ -23,8 +23,8 @@ export class AuthStore {
     }
   }
 
-  async login(email: string, password: string): Promise<void> {
-    const user = await firstValueFrom(this.authApi.login(email, password));
+  async signIn(email: string, password: string): Promise<void> {
+    const user = await firstValueFrom(this.authApi.signIn(email, password));
     await firstValueFrom(this.authApi.csrf());
     this._user.set(user);
   }
@@ -37,9 +37,9 @@ export class AuthStore {
     await firstValueFrom(this.authApi.resetPassword(jwt, newPassword));
   }
 
-  async logout(): Promise<void> {
+  async signOut(): Promise<void> {
     try {
-      await firstValueFrom(this.authApi.logout());
+      await firstValueFrom(this.authApi.signOut());
       await firstValueFrom(this.authApi.csrf());
     } finally {
       this._user.set(null);
