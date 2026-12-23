@@ -1,7 +1,8 @@
 import { useEffect } from "react";
-import { AccessibilityInfo, Platform, StyleSheet, Text } from "react-native";
+import { AccessibilityInfo, Platform } from "react-native";
 
-import { fontSizes, palette } from "@/theme";
+import { Text } from "@/components/text";
+import { palette } from "@/theme";
 
 type ErrorMessageProps = {
   message: string;
@@ -18,16 +19,13 @@ export function ErrorMessage({ message }: ErrorMessageProps) {
   }, [message]);
 
   return (
-    <Text accessibilityRole="alert" accessibilityLiveRegion="polite" style={styles.message}>
+    <Text
+      variant="caption"
+      accessibilityRole="alert"
+      accessibilityLiveRegion="polite"
+      style={{ textAlign: "center", color: palette.danger600 }}
+    >
       {message}
     </Text>
   );
 }
-
-const styles = StyleSheet.create({
-  message: {
-    textAlign: "center",
-    fontSize: fontSizes.sm,
-    color: palette.danger600,
-  },
-});

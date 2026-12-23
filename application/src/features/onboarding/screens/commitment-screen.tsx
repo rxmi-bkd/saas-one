@@ -1,12 +1,12 @@
 import { useTranslation } from "react-i18next";
-import { StyleSheet, Text } from "react-native";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
+import { Text } from "@/components/text";
 import { useSignUp } from "@/features/auth/auth-mutations";
 import { Card } from "@/features/onboarding/components/card";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
-import { fontSizes, fonts, lineHeights, palette } from "@/theme";
+import { palette } from "@/theme";
 
 type CommitmentError = "emailAlreadyUsed" | "network" | "other";
 
@@ -39,24 +39,15 @@ export function CommitmentScreen() {
   return (
     <OnboardingQuestionLayout title={t("onboarding.commitment.title")} action={action}>
       <Card>
-        <Text style={styles.pledge}>{t("onboarding.commitment.pledge", pledgeParams)}</Text>
+        <Text variant="quote" style={{ textAlign: "center", color: palette.forest800 }}>
+          {t("onboarding.commitment.pledge", pledgeParams)}
+        </Text>
       </Card>
-      {error !== null ? <Text style={styles.error}>{t(`onboarding.commitment.errors.${error}`)}</Text> : null}
+      {error !== null ? (
+        <Text variant="caption" style={{ textAlign: "center", color: palette.danger300 }}>
+          {t(`onboarding.commitment.errors.${error}`)}
+        </Text>
+      ) : null}
     </OnboardingQuestionLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  pledge: {
-    textAlign: "center",
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["2xl"],
-    lineHeight: lineHeights["2xl"],
-    color: palette.forest800,
-  },
-  error: {
-    textAlign: "center",
-    fontSize: fontSizes.sm,
-    color: palette.danger300,
-  },
-});

@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
-import { ScrollView, StyleSheet, Text } from "react-native";
+import { ScrollView } from "react-native";
 
 import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
-import { fontSizes, fonts, palette, spacing } from "@/theme";
+import { Text } from "@/components/text";
+import { palette, spacing } from "@/theme";
 
 import { OnboardingLayout } from "./onboarding-layout";
 
@@ -26,11 +27,14 @@ export function OnboardingQuestionLayout({ title, action, notice, children }: On
     <OnboardingLayout>
       <BackButton />
 
-      <Text accessibilityRole="header" style={styles.title}>
+      <Text variant="heading" accessibilityRole="header" style={{ marginTop: spacing.xl, color: palette.cream50 }}>
         {title}
       </Text>
 
-      <ScrollView style={styles.answers} contentContainerStyle={styles.answersContent}>
+      <ScrollView
+        style={{ marginTop: spacing.md }}
+        contentContainerStyle={{ paddingVertical: spacing.xl, gap: spacing.sm }}
+      >
         {children}
       </ScrollView>
 
@@ -40,19 +44,3 @@ export function OnboardingQuestionLayout({ title, action, notice, children }: On
     </OnboardingLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  title: {
-    marginTop: spacing.xl,
-    fontFamily: fonts.serif,
-    fontSize: fontSizes["3xl"],
-    color: palette.cream50,
-  },
-  answers: {
-    marginTop: spacing.md,
-  },
-  answersContent: {
-    paddingVertical: spacing.xl,
-    gap: spacing.sm,
-  },
-});

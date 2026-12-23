@@ -1,7 +1,7 @@
 import { Link } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
-import { StyleSheet, View } from "react-native";
+import { View } from "react-native";
 import { z } from "zod";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
@@ -14,7 +14,7 @@ import { ScreenTitles } from "@/components/screen-titles";
 import { useSignIn } from "@/features/auth/auth-mutations";
 import { createEmailRule, createRequiredPasswordRule } from "@/features/auth/credential-rules";
 import { useZodForm } from "@/hooks/use-zod-form";
-import { fontSizes, fontWeights, palette, radii, spacing, withOpacity } from "@/theme";
+import { palette, radii, spacing, textStyles, withOpacity } from "@/theme";
 
 const LOGO_SIZE = 72;
 
@@ -38,7 +38,7 @@ function Header() {
   const { t } = useTranslation();
 
   return (
-    <View style={styles.header}>
+    <View style={{ alignItems: "center", gap: spacing.xl }}>
       <Logo size={LOGO_SIZE} surface="light" />
       <ScreenTitles align="center" title={t("auth.signIn.title")} />
     </View>
@@ -62,7 +62,17 @@ export function SignInScreen() {
     <CreamLayout>
       <Header />
 
-      <View style={styles.card}>
+      <View
+        style={{
+          gap: spacing.lg,
+          padding: spacing.xl,
+          borderRadius: radii["4xl"],
+          borderWidth: 1,
+          borderColor: palette.cream200,
+          backgroundColor: palette.cream50,
+          boxShadow: `0 20px 25px -5px ${withOpacity(palette.forest800, 0.1)}`,
+        }}
+      >
         <FormTextInput
           control={control}
           name="email"
@@ -84,7 +94,10 @@ export function SignInScreen() {
           textContentType="password"
         />
 
-        <Link href={"/forgot-password"} style={styles.forgotPassword}>
+        <Link
+          href={"/forgot-password"}
+          style={[textStyles.calloutMedium, { alignSelf: "flex-end", color: palette.gold500 }]}
+        >
           {t("auth.signIn.forgotPassword")}
         </Link>
 
@@ -100,25 +113,3 @@ export function SignInScreen() {
     </CreamLayout>
   );
 }
-
-const styles = StyleSheet.create({
-  header: {
-    alignItems: "center",
-    gap: spacing.xl,
-  },
-  card: {
-    gap: spacing.lg,
-    padding: spacing.xl,
-    borderRadius: radii["4xl"],
-    borderWidth: 1,
-    borderColor: palette.cream200,
-    backgroundColor: palette.cream50,
-    boxShadow: `0 20px 25px -5px ${withOpacity(palette.forest800, 0.1)}`,
-  },
-  forgotPassword: {
-    alignSelf: "flex-end",
-    fontSize: fontSizes.base,
-    fontWeight: fontWeights.medium,
-    color: palette.gold500,
-  },
-});
