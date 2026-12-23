@@ -22,6 +22,7 @@ export function InterestsScreen() {
       {TOPIC_IDS.map((topicId) => (
         <ChoiceRow
           key={topicId}
+          role="checkbox"
           label={t(`onboarding.interests.topics.${topicId}`)}
           selected={interests.includes(topicId)}
           onPress={() => toggleInterest(topicId)}

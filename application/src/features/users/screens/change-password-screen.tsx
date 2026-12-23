@@ -1,10 +1,9 @@
-import { router } from "expo-router";
+import { Stack, router } from "expo-router";
 import type { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { z } from "zod";
 
-import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
 import { CreamLayout } from "@/components/cream-layout";
 import { ErrorMessage } from "@/components/error-message";
@@ -44,12 +43,13 @@ function backToProfile() {
   router.dismissTo("/profile");
 }
 
-// The "Password updated" state, once the new password is set.
+// The "Password updated" state, once the new password is set. Its title replaces the one of the header.
 function Updated() {
   const { t } = useTranslation();
 
   return (
     <>
+      <Stack.Screen options={{ title: "" }} />
       <RoundBadge variant="success">
         <Icon name="check" size={BADGE_ICON_SIZE} color={palette.gold300} />
       </RoundBadge>
@@ -72,66 +72,58 @@ export function ChangePasswordScreen() {
     changePassword.mutate({ oldPassword: values.currentPassword, newPassword: values.newPassword });
   }
 
-  const header = <BackButton surface="light" />;
   const content =
     changePassword.status === "success" ? (
       <Updated />
     ) : (
-      <>
-        <ScreenTitles title={t("changePassword.title")} />
+      <View style={styles.form}>
+        <FormTextInput
+          control={control}
+          name="currentPassword"
+          surface="light"
+          label={t("changePassword.currentPassword.label")}
+          autoCapitalize="none"
+          autoComplete="current-password"
+          secureTextEntry
+          textContentType="password"
+        />
+        <FormTextInput
+          control={control}
+          name="newPassword"
+          revalidates="confirmation"
+          surface="light"
+          label={t("changePassword.newPassword.label")}
+          placeholder={t("changePassword.newPassword.placeholder")}
+          placeholderTextColor={palette.inkMuted}
+          autoCapitalize="none"
+          autoComplete="new-password"
+          secureTextEntry
+          textContentType="newPassword"
+        />
+        <FormTextInput
+          control={control}
+          name="confirmation"
+          surface="light"
+          label={t("changePassword.confirmation.label")}
+          autoCapitalize="none"
+          autoComplete="new-password"
+          secureTextEntry
+          textContentType="newPassword"
+        />
 
-        <View style={styles.form}>
-          <FormTextInput
-            control={control}
-            name="currentPassword"
-            surface="light"
-            label={t("changePassword.currentPassword.label")}
-            autoCapitalize="none"
-            autoComplete="current-password"
-            secureTextEntry
-            textContentType="password"
-          />
-          <FormTextInput
-            control={control}
-            name="newPassword"
-            revalidates="confirmation"
-            surface="light"
-            label={t("changePassword.newPassword.label")}
-            placeholder={t("changePassword.newPassword.placeholder")}
-            placeholderTextColor={palette.inkMuted}
-            autoCapitalize="none"
-            autoComplete="new-password"
-            secureTextEntry
-            textContentType="newPassword"
-          />
-          <FormTextInput
-            control={control}
-            name="confirmation"
-            surface="light"
-            label={t("changePassword.confirmation.label")}
-            autoCapitalize="none"
-            autoComplete="new-password"
-            secureTextEntry
-            textContentType="newPassword"
-          />
+        {error !== null ? <ErrorMessage message={t(`changePassword.errors.${error}`)} /> : null}
 
-          {error !== null ? <ErrorMessage message={t(`changePassword.errors.${error}`)} /> : null}
-
-          <Button
-            variant="forest"
-            label={t("changePassword.submit")}
-            onPress={() => void handleSubmit(submit)()}
-            disabled={!isValid || changePassword.isPending}
-          />
-        </View>
-      </>
+        <Button
+          variant="forest"
+          label={t("changePassword.submit")}
+          onPress={() => void handleSubmit(submit)()}
+          disabled={!isValid}
+          loading={changePassword.isPending}
+        />
+      </View>
     );
 
-  return (
-    <CreamLayout header={header} align="top">
-      {content}
-    </CreamLayout>
-  );
+  return <CreamLayout align="top">{content}</CreamLayout>;
 }
 
 const styles = StyleSheet.create({

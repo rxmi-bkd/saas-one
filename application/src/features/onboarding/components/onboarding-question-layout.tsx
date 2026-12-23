@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { ScrollView } from "react-native";
 
-import { BackButton } from "@/components/back-button";
 import { Button } from "@/components/button";
 import { Text } from "@/components/text";
 import { palette, spacing } from "@/theme";
@@ -12,6 +11,7 @@ type OnboardingQuestionAction = {
   label: string;
   onPress: () => void;
   disabled?: boolean;
+  loading?: boolean;
 };
 
 type OnboardingQuestionLayoutProps = {
@@ -25,8 +25,6 @@ type OnboardingQuestionLayoutProps = {
 export function OnboardingQuestionLayout({ title, action, notice, children }: OnboardingQuestionLayoutProps) {
   return (
     <OnboardingLayout>
-      <BackButton />
-
       <Text variant="heading" accessibilityRole="header" style={{ marginTop: spacing.xl, color: palette.cream50 }}>
         {title}
       </Text>
@@ -40,7 +38,13 @@ export function OnboardingQuestionLayout({ title, action, notice, children }: On
 
       {notice}
 
-      <Button variant="gold" label={action.label} onPress={action.onPress} disabled={action.disabled} />
+      <Button
+        variant="gold"
+        label={action.label}
+        onPress={action.onPress}
+        disabled={action.disabled}
+        loading={action.loading}
+      />
     </OnboardingLayout>
   );
 }

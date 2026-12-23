@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Bars } from "@/features/onboarding/components/bars";
 import { ChoiceRow } from "@/features/onboarding/components/choice-row";
 import { OnboardingQuestionLayout } from "@/features/onboarding/components/onboarding-question-layout";
+import { RadioGroup } from "@/features/onboarding/components/radio-group";
 import { KNOWLEDGE_LEVELS, type KnowledgeLevel } from "@/features/onboarding/models/knowledge-level";
 import { goToNextStep } from "@/features/onboarding/onboarding-journey";
 import { useOnboardingStore } from "@/features/onboarding/onboarding-store";
@@ -26,20 +27,23 @@ export function KnowledgeLevelScreen() {
 
   return (
     <OnboardingQuestionLayout title={t("onboarding.knowledgeLevel.title")} action={action}>
-      {KNOWLEDGE_LEVELS.map((option) => {
-        const bars = <Bars filled={BARS[option]} />;
+      <RadioGroup>
+        {KNOWLEDGE_LEVELS.map((option) => {
+          const bars = <Bars filled={BARS[option]} />;
 
-        return (
-          <ChoiceRow
-            key={option}
-            label={t(`onboarding.knowledgeLevel.options.${option}.name`)}
-            detail={t(`onboarding.knowledgeLevel.options.${option}.description`)}
-            selected={knowledgeLevel === option}
-            onPress={() => setKnowledgeLevel(option)}
-            icon={bars}
-          />
-        );
-      })}
+          return (
+            <ChoiceRow
+              key={option}
+              role="radio"
+              label={t(`onboarding.knowledgeLevel.options.${option}.name`)}
+              detail={t(`onboarding.knowledgeLevel.options.${option}.description`)}
+              selected={knowledgeLevel === option}
+              onPress={() => setKnowledgeLevel(option)}
+              icon={bars}
+            />
+          );
+        })}
+      </RadioGroup>
     </OnboardingQuestionLayout>
   );
 }

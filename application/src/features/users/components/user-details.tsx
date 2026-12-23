@@ -3,9 +3,9 @@ import { useTranslation } from "react-i18next";
 import { ActivityIndicator, View } from "react-native";
 
 import { mapApiError } from "@/api/errors/classify-api-error";
+import { Button } from "@/components/button";
 import { ErrorMessage } from "@/components/error-message";
 import { Text } from "@/components/text";
-import { TextButton } from "@/features/users/components/text-button";
 import { useCurrentUser } from "@/features/users/use-current-user";
 import { palette, spacing } from "@/theme";
 
@@ -44,24 +44,17 @@ export function UserDetails() {
     );
   }
 
-  // The error itself is gone while a retry runs. The button stays, so that a screen reader does not lose its place.
   const hasFailed = errorUpdateCount > 0;
+  if (!hasFailed) return <Loading />;
 
+  // While a retry runs, the error is gone but the button stays: it shows the progress, and a screen reader does not
+  // lose its place. A new failure brings the message back, so it is announced again.
   return (
-    <View>
-      {isPending ? <Loading /> : null}
+    <View style={{ gap: spacing.md, paddingTop: spacing.xs }}>
       {error !== null && isFocused ? (
         <ErrorMessage message={t(`profile.details.errors.${toUserDetailsError(error)}`)} />
       ) : null}
-      {hasFailed ? (
-        <TextButton
-          variant="forest"
-          label={t("profile.details.retry")}
-          accessibilityState={{ busy: isPending }}
-          disabled={isPending}
-          onPress={() => void refetch()}
-        />
-      ) : null}
+      <Button variant="forest" label={t("profile.details.retry")} loading={isPending} onPress={() => void refetch()} />
     </View>
   );
 }

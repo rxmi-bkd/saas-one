@@ -8,13 +8,13 @@ import { Icon } from "@/components/icon";
 import { ListRow } from "@/components/list-row";
 import { Ornament } from "@/components/ornament";
 import { Text } from "@/components/text";
+import { TextButton } from "@/components/text-button";
 import { useAuthStore } from "@/features/auth/auth-store";
 import { useLanguageStore } from "@/features/internationalization/language-store";
 import { LANGUAGE_NAMES } from "@/features/internationalization/languages";
 import { openLegalDocument } from "@/features/legal/open-legal-document";
 import { IconTile } from "@/features/users/components/icon-tile";
 import { SettingsSection } from "@/features/users/components/settings-section";
-import { TextButton } from "@/features/users/components/text-button";
 import { UserDetails } from "@/features/users/components/user-details";
 import { gradients, palette, spacing } from "@/theme";
 
