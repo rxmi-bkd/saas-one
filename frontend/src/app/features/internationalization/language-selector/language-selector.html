@@ -1,11 +1,12 @@
 <div class="relative">
   <select
+    #select
     class="h-11 cursor-pointer appearance-none rounded-full border border-current/40 bg-transparent pr-11 pl-5 font-semibold transition-colors hover:bg-current/10 outline-none focus-visible:bg-current/10 [&_option]:bg-cream-50 [&_option]:text-forest-900"
     [attr.aria-label]="'nav.language' | transloco"
-    [formField]="languageForm.language"
+    (change)="choose(select.value)"
   >
     @for (option of options; track option.value) {
-      <option [value]="option.value">{{ option.label }}</option>
+      <option [value]="option.value" [selected]="option.value === currentLanguage()">{{ option.label }}</option>
     }
   </select>
 
