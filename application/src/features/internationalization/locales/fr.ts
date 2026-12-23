@@ -142,6 +142,14 @@ export const fr: typeof en = {
   },
   profile: {
     title: "Profil",
+    details: {
+      loading: "Chargement de tes informations…",
+      retry: "Réessayer",
+      errors: {
+        network: "Impossible de charger tes informations. Vérifie ta connexion.",
+        other: "Impossible de charger tes informations. Réessaie.",
+      },
+    },
     language: {
       title: "Langue",
       appLanguage: "Langue de l'app",
