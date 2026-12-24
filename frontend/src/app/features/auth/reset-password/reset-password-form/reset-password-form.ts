@@ -50,14 +50,14 @@ export class ResetPasswordForm {
         action: async () => {
           try {
             await this.authStore.resetPassword(this.token(), this.model().newPassword);
-            await this.router.navigateByUrl(ROUTE_URLS.passwordUpdated);
-            return undefined;
           } catch (error) {
             return {
               kind: 'reset-password',
               message: requestErrorMessage(error, RESET_PASSWORD_ERROR_KEYS),
             };
           }
+          await this.router.navigateByUrl(ROUTE_URLS.passwordUpdated);
+          return undefined;
         },
       },
     },

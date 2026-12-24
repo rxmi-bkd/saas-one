@@ -49,14 +49,14 @@ export class SignInForm {
           const { email, password } = this.model();
           try {
             await this.authStore.signIn(email, password);
-            await this.router.navigateByUrl(ROUTE_URLS.admin);
-            return undefined;
           } catch (error) {
             return {
               kind: 'sign-in',
               message: requestErrorMessage(error, SIGN_IN_ERROR_KEYS),
             };
           }
+          await this.router.navigateByUrl(ROUTE_URLS.admin);
+          return undefined;
         },
       },
     },

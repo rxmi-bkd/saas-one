@@ -3,6 +3,7 @@ import { guestGuard } from './features/auth/guards/guest-guard';
 import { authenticationGuard } from './features/auth/guards/authentication-guard';
 import { adminGuard } from './features/auth/guards/admin-guard';
 import { landingGuard } from './features/auth/guards/landing-guard';
+import { downloadPage } from './page-download';
 import { ROUTE_PATHS } from './route-paths';
 
 export const routes: Routes = [
@@ -10,30 +11,30 @@ export const routes: Routes = [
     path: ROUTE_PATHS.home,
     pathMatch: 'full',
     canActivate: [landingGuard],
-    loadComponent: () => import('./features/landing/landing').then((module) => module.Landing),
+    loadComponent: downloadPage(() => import('./features/landing/landing').then((module) => module.Landing)),
   },
   {
     path: ROUTE_PATHS.terms,
-    loadComponent: () => import('./features/legal/terms/terms').then((module) => module.Terms),
+    loadComponent: downloadPage(() => import('./features/legal/terms/terms').then((module) => module.Terms)),
   },
   {
     path: ROUTE_PATHS.privacy,
-    loadComponent: () => import('./features/legal/privacy/privacy').then((module) => module.Privacy),
+    loadComponent: downloadPage(() => import('./features/legal/privacy/privacy').then((module) => module.Privacy)),
   },
   {
     path: '',
-    loadComponent: () => import('./layout/main/main').then((module) => module.Main),
+    loadComponent: downloadPage(() => import('./layout/main/main').then((module) => module.Main)),
     children: [
       {
         path: ROUTE_PATHS.admin,
         canActivate: [authenticationGuard, adminGuard],
-        loadComponent: () => import('./features/admin/admin').then((module) => module.Admin),
+        loadComponent: downloadPage(() => import('./features/admin/admin').then((module) => module.Admin)),
       },
     ],
   },
   {
     path: '',
-    loadComponent: () => import('./layout/public/public').then((module) => module.Public),
+    loadComponent: downloadPage(() => import('./layout/public/public').then((module) => module.Public)),
     children: [
       {
         path: ROUTE_PATHS.home,
@@ -41,32 +42,39 @@ export const routes: Routes = [
         children: [
           {
             path: ROUTE_PATHS.signIn,
-            loadComponent: () => import('./features/auth/sign-in/sign-in').then((module) => module.SignIn),
+            loadComponent: downloadPage(() =>
+              import('./features/auth/sign-in/sign-in').then((module) => module.SignIn),
+            ),
           },
           {
             path: ROUTE_PATHS.resetPassword,
-            loadComponent: () =>
+            loadComponent: downloadPage(() =>
               import('./features/auth/reset-password/reset-password').then((module) => module.ResetPassword),
+            ),
           },
           {
             path: ROUTE_PATHS.passwordUpdated,
-            loadComponent: () =>
+            loadComponent: downloadPage(() =>
               import('./features/auth/password-updated/password-updated').then((module) => module.PasswordUpdated),
+            ),
           },
           {
             path: ROUTE_PATHS.enableAccount,
-            loadComponent: () =>
+            loadComponent: downloadPage(() =>
               import('./features/auth/enable-account/enable-account').then((module) => module.EnableAccount),
+            ),
           },
         ],
       },
       {
         path: ROUTE_PATHS.accessDenied,
-        loadComponent: () => import('./layout/access-denied/access-denied').then((module) => module.AccessDenied),
+        loadComponent: downloadPage(() =>
+          import('./layout/access-denied/access-denied').then((module) => module.AccessDenied),
+        ),
       },
       {
         path: '**',
-        loadComponent: () => import('./layout/not-found/not-found').then((module) => module.NotFound),
+        loadComponent: downloadPage(() => import('./layout/not-found/not-found').then((module) => module.NotFound)),
       },
     ],
   },
