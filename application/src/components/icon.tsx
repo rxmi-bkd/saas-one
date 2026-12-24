@@ -5,6 +5,7 @@ import { type ColorValue, Platform, useWindowDimensions } from "react-native";
 const SYMBOLS = {
   check: { ios: "checkmark", android: "check" },
   chevronRight: { ios: "chevron.right", android: "chevron_right" },
+  cross: { ios: "xmark", android: "close" },
   envelope: { ios: "envelope", android: "mail" },
   globe: { ios: "globe", android: "language" },
   padlock: { ios: "lock", android: "lock" },

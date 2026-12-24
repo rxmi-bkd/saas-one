@@ -140,6 +140,28 @@ export const fr: typeof en = {
     home: "Accueil",
     profile: "Profil",
   },
+  home: {
+    loading: "Chargement des histoires des prophètes…",
+    empty: "Aucune histoire pour le moment. Reviens bientôt.",
+    retry: "Réessayer",
+    errors: {
+      network: "Impossible de charger les histoires. Vérifie ta connexion.",
+      other: "Impossible de charger les histoires. Réessaie.",
+    },
+    // Read by screen readers only.
+    episode: {
+      done: "Épisode {{number}} : {{title}}. Terminé.",
+      current: "Épisode {{number}} : {{title}}. À suivre.",
+      locked: "Épisode {{number}} : {{title}}. Verrouillé.",
+    },
+    episodeCard: {
+      close: "Fermer",
+      locked: {
+        explanation: "Termine les épisodes précédents pour débloquer celui-ci.",
+        action: "Verrouillé",
+      },
+    },
+  },
   profile: {
     title: "Profil",
     details: {

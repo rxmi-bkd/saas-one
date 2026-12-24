@@ -135,6 +135,28 @@ export const en = {
     home: "Home",
     profile: "Profile",
   },
+  home: {
+    loading: "Loading the Prophet Stories…",
+    empty: "No stories yet. Come back soon.",
+    retry: "Try again",
+    errors: {
+      network: "Can't load the stories. Check your connection.",
+      other: "Can't load the stories. Try again.",
+    },
+    // Read by screen readers only.
+    episode: {
+      done: "Episode {{number}}: {{title}}. Done.",
+      current: "Episode {{number}}: {{title}}. Up next.",
+      locked: "Episode {{number}}: {{title}}. Locked.",
+    },
+    episodeCard: {
+      close: "Close",
+      locked: {
+        explanation: "Finish the previous episodes to unlock this one.",
+        action: "Locked",
+      },
+    },
+  },
   profile: {
     title: "Profile",
     details: {

@@ -56,11 +56,16 @@ export const textStyles = {
   headerTitle: { fontFamily: fonts.serif, fontSize: fontSizes.lg, fontWeight: fontWeights.semibold },
   heading: { fontFamily: fonts.serif, fontSize: fontSizes["3xl"] },
   quote: { fontFamily: fonts.serif, fontSize: fontSizes["2xl"], lineHeight: lineHeights["2xl"] },
+  cardTitle: { fontFamily: fonts.serif, fontSize: 26, lineHeight: 32 },
+  bannerTitle: { fontFamily: fonts.serif, fontSize: 22, lineHeight: 28 },
 
   body: { fontSize: fontSizes.lg },
   bodyMedium: { fontSize: fontSizes.lg, fontWeight: fontWeights.medium },
   bodySemibold: { fontSize: fontSizes.lg, fontWeight: fontWeights.semibold },
   bodyBold: { fontSize: fontSizes.lg, fontWeight: fontWeights.bold },
+  // For a few lines of text on a card.
+  cardBody: { fontSize: 17, lineHeight: 24 },
+  cardNote: { fontSize: 15, lineHeight: 21 },
 
   callout: { fontSize: fontSizes.base },
   calloutMedium: { fontSize: fontSizes.base, fontWeight: fontWeights.medium },
