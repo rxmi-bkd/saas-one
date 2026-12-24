@@ -6,6 +6,7 @@ import { prophetStoriesQuery } from "@/features/prophet-stories/prophet-stories-
 import { currentUserQuery } from "@/features/users/current-user-query";
 import { fakeAsyncStorage } from "@/testing/fake-async-storage";
 import { fakeNetwork } from "@/testing/fake-network";
+import { fakeSecureStore } from "@/testing/fake-secure-store";
 
 import { progressQuery } from "./progress-query";
 import { getStreakDays } from "./streak";
@@ -187,6 +188,14 @@ describe("Account Deletion", () => {
     fakeNetwork.respond("DELETE", CURRENT_USER, { status: 204 });
   });
 
+  // The server deletes the account, but the app never learns it.
+  async function loseDeletionAnswer() {
+    fakeNetwork.respond("DELETE", CURRENT_USER, { status: 504 });
+    await expect(auth().deleteAccount("a-password")).rejects.toThrow();
+    fakeNetwork.respond("GET", CURRENT_USER, { status: 404 });
+    fakeNetwork.respond("DELETE", CURRENT_USER, { status: 404 });
+  }
+
   test("erases the User's progress and leaves the other User's", async () => {
     finish(await startAdam(0));
     await auth().signOut();
@@ -228,6 +237,27 @@ describe("Account Deletion", () => {
     await restartApp();
     await letThePhoneAnswer();
     fakeNetwork.respond("GET", CURRENT_USER, { status: 200, json: amina });
+
+    await auth().deleteAccount("a-password");
+
+    expect(fakeAsyncStorage.holdsProgress(amina.id)).toBe(false);
+  });
+
+  test("erases the progress when the answer was lost and the app restarted before the retry", async () => {
+    finish(await startAdam(0));
+    await loseDeletionAnswer();
+    await restartApp();
+
+    await auth().deleteAccount("a-password");
+
+    expect(fakeAsyncStorage.holdsProgress(amina.id)).toBe(false);
+  });
+
+  test("erases it the same way for a User who signed in before the app stored their id", async () => {
+    finish(await startAdam(0));
+    fakeSecureStore.forgetUserId();
+    await loseDeletionAnswer();
+    await restartApp();
 
     await auth().deleteAccount("a-password");
 

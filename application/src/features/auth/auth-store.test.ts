@@ -277,11 +277,14 @@ describe("signed in", () => {
     expectSignedIn();
   });
 
-  test("signing out forgets the User and their Access Token", async () => {
+  test("signing out forgets the User, their Access Token and their id", async () => {
+    expect(fakeSecureStore.heldUserId()).toBe(amina.id);
+
     await auth().signOut();
 
     expectSignedOut();
     expect(fakeSecureStore.heldAccessToken()).toBeNull();
+    expect(fakeSecureStore.heldUserId()).toBeNull();
   });
 
   test("a rejected Access Token on any request signs the User out", async () => {
