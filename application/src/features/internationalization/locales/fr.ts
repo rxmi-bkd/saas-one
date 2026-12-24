@@ -169,6 +169,12 @@ export const fr: typeof en = {
   },
   episode: {
     quit: "Quitter l'épisode",
+    quitCard: {
+      title: "Quitter cet épisode ?",
+      explanation: "Ta progression dans cet épisode sera perdue, et tu devras le recommencer depuis le début.",
+      continue: "Continuer l'épisode",
+      quit: "Quitter",
+    },
     // Read by screen readers only.
     progress: {
       label: "Progression",
@@ -178,6 +184,14 @@ export const fr: typeof en = {
     option: {
       right: "{{option}} Bonne réponse.",
       wrong: "{{option}} Ta réponse, incorrecte.",
+    },
+    // Read by screen readers only, after the text of an event.
+    event: {
+      none: "Pas encore de numéro.",
+      picked: "Numéro {{place}}.",
+      right: "Numéro {{place}}, bonne place.",
+      wrong: "Numéro {{place}}, mauvaise place. Bonne place : {{rightPlace}}.",
+      removed: "Numéro retiré.",
     },
     lesson: "Leçon",
     continue: "Continuer",
