@@ -24,7 +24,8 @@
     "serverError": "Une erreur est survenue de notre côté, veuillez réessayer plus tard",
     "networkError": "Impossible de joindre le serveur, veuillez vérifier votre connexion",
     "invalidResetPasswordRequest": "Veuillez vérifier votre nouveau mot de passe",
-    "invalidResetToken": "Ce lien de réinitialisation est invalide ou a expiré"
+    "invalidResetToken": "Ce lien de réinitialisation est invalide ou a expiré",
+    "invalidLink": "Lien invalide ou expiré"
   },
   "errorPage": {
     "backToHome": "Retour à l'accueil",
@@ -44,7 +45,6 @@
       "description": "Votre compte est activé. Vous pouvez maintenant vous connecter depuis l'application."
     },
     "invalid": {
-      "heading": "Lien invalide ou expiré",
       "description": "Ce lien d'activation est invalide ou a expiré."
     },
     "error": {

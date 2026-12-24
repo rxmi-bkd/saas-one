@@ -26,15 +26,15 @@ export class AuthApi {
     return this.http.post<void>(url, null);
   }
 
-  enableUser(jwt: string): Observable<void> {
+  enableUser(token: string): Observable<void> {
     const url = `${SECURITY_API}/enable-user`;
-    const body = { jwt };
+    const body = { jwt: token };
     return this.http.post<void>(url, body);
   }
 
-  resetPassword(jwt: string, newPassword: string): Observable<void> {
+  resetPassword(token: string, newPassword: string): Observable<void> {
     const url = `${SECURITY_API}/reset-password`;
-    const body = { jwt, newPassword };
+    const body = { jwt: token, newPassword };
     return this.http.post<void>(url, body);
   }
 }

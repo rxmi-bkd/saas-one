@@ -29,12 +29,12 @@ export class AuthStore {
     this._user.set(user);
   }
 
-  async enableUser(jwt: string): Promise<void> {
-    await firstValueFrom(this.authApi.enableUser(jwt));
+  async enableUser(token: string): Promise<void> {
+    await firstValueFrom(this.authApi.enableUser(token));
   }
 
-  async resetPassword(jwt: string, newPassword: string): Promise<void> {
-    await firstValueFrom(this.authApi.resetPassword(jwt, newPassword));
+  async resetPassword(token: string, newPassword: string): Promise<void> {
+    await firstValueFrom(this.authApi.resetPassword(token, newPassword));
   }
 
   async signOut(): Promise<void> {

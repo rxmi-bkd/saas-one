@@ -24,7 +24,8 @@
     "serverError": "Something went wrong on our side, please try again later",
     "networkError": "Unable to reach the server, please check your connection",
     "invalidResetPasswordRequest": "Please check your new password",
-    "invalidResetToken": "This reset link is invalid or has expired"
+    "invalidResetToken": "This reset link is invalid or has expired",
+    "invalidLink": "Invalid or expired link"
   },
   "errorPage": {
     "backToHome": "Back to home",
@@ -44,7 +45,6 @@
       "description": "Your account is enabled. You can now sign in from the app."
     },
     "invalid": {
-      "heading": "Invalid or expired link",
       "description": "This activation link is invalid or has expired."
     },
     "error": {
