@@ -1,18 +1,11 @@
-import { AxiosHeaders, type AxiosResponse } from "axios";
-
 import adamFr from "@/assets/prophet-stories/adam.fr.json";
 
-import type { RawProphetStory } from "./models/raw-prophet-story";
+import type { ProphetStory } from "./models/prophet-story";
+import type { ProphetStoryResponse } from "./models/raw-prophet-story";
+import { parseProphetStory } from "./parse-prophet-story";
 
-export function fetchProphetStories(): Promise<AxiosResponse<RawProphetStory[]>> {
-  const headers = new AxiosHeaders();
-  const config = { headers };
-  const response: AxiosResponse<RawProphetStory[]> = {
-    data: [adamFr] as RawProphetStory[],
-    status: 200,
-    statusText: "OK",
-    headers: {},
-    config,
-  };
-  return Promise.resolve(response);
+// Simulates the backend, which does not serve Prophet Stories yet.
+export async function fetchProphetStories(): Promise<ProphetStory[]> {
+  const responses = [{ id: "adam", ...adamFr }] as ProphetStoryResponse[];
+  return responses.map(parseProphetStory);
 }

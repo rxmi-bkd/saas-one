@@ -1,18 +1,19 @@
 import type { Episode } from "./models/episode";
 import type { ProphetStory } from "./models/prophet-story";
 import type {
+  ProphetStoryResponse,
   RawChoiceInteraction,
   RawChronologyInteraction,
   RawEpisode,
   RawLesson,
   RawNarration,
-  RawProphetStory,
   RawStep,
 } from "./models/raw-prophet-story";
 import type { ChoiceInteraction, ChronologyInteraction, Lesson, Narration, Step } from "./models/step";
 
-export function parseProphetStory(raw: RawProphetStory): ProphetStory {
+export function parseProphetStory(raw: ProphetStoryResponse): ProphetStory {
   const prophetStory: ProphetStory = {
+    id: raw.id,
     title: raw.storyTitle,
     episodes: raw.episodes.map(toEpisode),
   };

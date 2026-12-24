@@ -7,6 +7,11 @@ export type RawProphetStory = {
   episodes: RawEpisode[];
 };
 
+/** A Prophet Story as the backend will serve it: its file, and the identifier the backend gives it. */
+export type ProphetStoryResponse = RawProphetStory & {
+  id: string;
+};
+
 export type RawEpisode = {
   episodeId: number;
   title: string;

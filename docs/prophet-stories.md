@@ -7,8 +7,10 @@ The Mobile Client gets Prophet Stories from the backend. Until the backend serve
 | What | Where |
 |---|---|
 | HTTP call (simulated for now) | `application/src/features/prophet-stories/prophet-stories-api.ts` |
+| React Query options that load and cache them | `application/src/features/prophet-stories/prophet-stories-query.ts` |
 | Prophet Story served by the simulation | `application/assets/prophet-stories/adam.fr.json` |
 | Conversion into the domain model | `application/src/features/prophet-stories/parse-prophet-story.ts` |
+| Which Episodes are done, current or locked | `application/src/features/prophet-stories/episode-states.ts` |
 | Checking a User's answer | `application/src/features/prophet-stories/is-correct-answer.ts` |
 | Domain types and the raw JSON format | `application/src/features/prophet-stories/models/` |
 | Prompts that generate Prophet Story files | `prompts/storyteller.md`, `prompts/narrative_architect.md` |
@@ -16,20 +18,22 @@ The Mobile Client gets Prophet Stories from the backend. Until the backend serve
 ## Fetching Prophet Stories
 
 ```ts
-const response = await fetchProphetStories();
-const prophetStories = response.data.map(parseProphetStory);
+const { data: prophetStories } = useQuery(prophetStoriesQuery);
 ```
 
-- `fetchProphetStories()` returns an `AxiosResponse<RawProphetStory[]>`. Each item is a Prophet Story exactly as `narrative_architect.md` produces it (`RawProphetStory` in `models/raw-prophet-story.ts`).
-- **Simulation:** for now it always resolves with `[adam.fr.json]`. When the backend serves Prophet Stories, replace its body with a `backend.get` call, then delete `application/assets/prophet-stories/`.
+- Screens load Prophet Stories through React Query, with `prophetStoriesQuery`. It calls `fetchProphetStories()`, which returns a `ProphetStory[]`, already converted into the domain model.
+- **Response:** each item is a Prophet Story exactly as `narrative_architect.md` produces it (`RawProphetStory` in `models/raw-prophet-story.ts`), plus an `id` (`ProphetStoryResponse`).
+- **Identifier:** the `id` does not come from the file. It never changes, even when the title does, because the User's progress is kept under it.
+- **Simulation:** for now the only response is `adam.fr.json` with the id `adam`. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
 - Check a User's answer with `isCorrectAnswer(interaction, answer)`.
 
 ## JSON format and domain model
 
-`parseProphetStory` converts a `RawProphetStory` into the domain model:
+`parseProphetStory` converts a `ProphetStoryResponse` into the domain model:
 
 | JSON | Domain model |
 |---|---|
+| `id` | `ProphetStory.id` |
 | `storyTitle` | `ProphetStory.title` |
 | `numberOfEpisodes`, `episodeId`, step `index` | dropped (array position gives the order) |
 | step `type` | `Step.kind` |
@@ -41,4 +45,4 @@ const prophetStories = response.data.map(parseProphetStory);
 
 ## No validation
 
-Responses are trusted to follow the `RawProphetStory` format. `parseProphetStory` only converts them and checks nothing, so a response that breaks the format fails in an unpredictable way at runtime.
+Responses are trusted to follow the `ProphetStoryResponse` format. `parseProphetStory` only converts them and checks nothing, so a response that breaks the format fails in an unpredictable way at runtime.
