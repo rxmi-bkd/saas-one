@@ -1,4 +1,12 @@
-import { Component, input } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
+import { AppLanguage } from '../../app-language';
+
+type Tab = 'home' | 'profile';
+
+const LABELS: Record<AppLanguage, Record<Tab, string>> = {
+  en: { home: 'Home', profile: 'Profile' },
+  fr: { home: 'Accueil', profile: 'Profil' },
+};
 
 /** Bottom tab bar with Home and Profile tabs. Place it at the bottom of the screen. */
 @Component({
@@ -10,5 +18,9 @@ import { Component, input } from '@angular/core';
 })
 export class TabBar {
   /** Tab drawn as selected. */
-  readonly active = input<'home' | 'profile'>('home');
+  readonly active = input<Tab>('home');
+  /** Language of the labels. */
+  readonly language = input<AppLanguage>('en');
+
+  protected readonly labels = computed(() => LABELS[this.language()]);
 }

@@ -8,6 +8,7 @@ export const palette = {
   forest700: "#2f5241",
   forest800: "#234033",
   forest900: "#1a3026",
+  forestMuted: "#6a776e",
   gold200: "#f2e4c2",
   gold300: "#e6cf9c",
   gold400: "#d6b574",

@@ -1,0 +1,35 @@
+import Animated, { useReducedMotion } from "react-native-reanimated";
+
+import { palette, radii } from "@/theme";
+
+const swell = {
+  from: { transform: [{ scale: 1 }], opacity: 0.7 },
+  to: { transform: [{ scale: 1.35 }], opacity: 0 },
+};
+
+// A ring that swells and fades around its parent. With reduced motion, there is none.
+export function Halo() {
+  const isMotionReduced = useReducedMotion();
+
+  if (isMotionReduced) return null;
+
+  return (
+    <Animated.View
+      style={{
+        position: "absolute",
+        top: -6,
+        right: -6,
+        bottom: -6,
+        left: -6,
+        borderWidth: 2,
+        borderColor: palette.gold300,
+        borderRadius: radii.full,
+        pointerEvents: "none",
+        animationName: swell,
+        animationDuration: "2.4s",
+        animationTimingFunction: "ease-out",
+        animationIterationCount: "infinite",
+      }}
+    />
+  );
+}

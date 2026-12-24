@@ -1,4 +1,5 @@
 import { Component, input } from '@angular/core';
+import { GoldButton } from '../gold-button/gold-button';
 import { Ornament } from '../ornament/ornament';
 
 /**
@@ -7,7 +8,7 @@ import { Ornament } from '../ornament/ornament';
  * button pinned to the bottom. Wrap it in an iPhone frame with a light status bar and home indicator.
  */
 @Component({
-  imports: [Ornament],
+  imports: [GoldButton, Ornament],
   selector: 'app-onboarding-page',
   host: {
     class:

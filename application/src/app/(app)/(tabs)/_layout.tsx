@@ -2,6 +2,7 @@ import { NativeTabs } from "expo-router/native-tabs";
 import { useTranslation } from "react-i18next";
 
 import { palette } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 const iconColor = { default: palette.inkMuted, selected: palette.forest600 };
 const labelStyle = { default: { color: palette.inkMuted }, selected: { color: palette.forest600 } };
@@ -11,9 +12,11 @@ const labelStyle = { default: { color: palette.inkMuted }, selected: { color: pa
 // transparent over Home and Profile, because iOS finds no ScrollView as their first view.
 export default function TabsLayout() {
   const { t } = useTranslation();
+  const screenListeners = { tabPress: vibrateForButton };
 
   return (
     <NativeTabs
+      screenListeners={screenListeners}
       tintColor={palette.forest600}
       iconColor={iconColor}
       labelStyle={labelStyle}

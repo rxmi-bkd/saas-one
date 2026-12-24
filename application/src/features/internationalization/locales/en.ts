@@ -135,6 +135,105 @@ export const en = {
     home: "Home",
     profile: "Profile",
   },
+  // Shared by Home and an Episode.
+  lives: {
+    // Read by screen readers only.
+    held: "Lives: {{held}} of {{max}}",
+    // Above the time left.
+    next: "Next life in",
+    // The spaces do not break, so that the time stays on one line.
+    timeLeft: {
+      minutes: "{{minutes}}\u00a0min",
+      hours: "{{hours}}\u00a0h",
+      hoursAndMinutes: "{{hours}}\u00a0h\u00a0{{minutes}}\u00a0min",
+    },
+  },
+  // Shared by the pages that need the Prophet Stories: Home and an Episode.
+  prophetStories: {
+    loading: "Loading the Prophet Stories…",
+    retry: "Try again",
+    errors: {
+      network: "Can't load the Prophet Stories. Check your connection.",
+      other: "Can't load the Prophet Stories. Try again.",
+    },
+  },
+  // Shared by Home and Episode complete.
+  streak: {
+    label: "Streak",
+    days: { none: "0 days", one: "1 day", many: "{{count}} days" },
+    // Read by screen readers only.
+    description: "Streak: {{days}}",
+  },
+  home: {
+    empty: "No Prophet Stories yet. Come back soon.",
+    // Read by screen readers only.
+    episode: {
+      done: "Episode {{number}}: {{title}}. Done.",
+      current: "Episode {{number}}: {{title}}. Up next.",
+      locked: "Episode {{number}}: {{title}}. Locked.",
+    },
+    episodeCard: {
+      close: "Close",
+      start: "Start",
+      review: "Review",
+      locked: {
+        explanation: "Finish the previous episodes to unlock this one.",
+        action: "Locked",
+      },
+      outOfLives: {
+        // The tags mark the time: keep them around it.
+        explanation: "You're out of lives. Next life in <time>{{timeLeft}}</time>.",
+        action: "Out of lives",
+      },
+    },
+  },
+  episode: {
+    quit: "Quit the episode",
+    quitCard: {
+      title: "Quit this episode?",
+      explanation:
+        "Your progress in this episode will be lost, and you will have to start it again from the beginning.",
+      continue: "Continue the episode",
+      quit: "Quit",
+    },
+    // Read by screen readers only.
+    progress: {
+      label: "Progress",
+      value: "Step {{number}} of {{total}}",
+    },
+    // Read by screen readers only.
+    option: {
+      right: "{{option}} Right answer.",
+      wrong: "{{option}} Your answer, incorrect.",
+    },
+    // Read by screen readers only, after the text of an event.
+    event: {
+      none: "No number yet.",
+      picked: "Number {{place}}.",
+      right: "Number {{place}}, right place.",
+      wrong: "Number {{place}}, wrong place. Right place: {{rightPlace}}.",
+      removed: "Number removed.",
+    },
+    lesson: "Lesson",
+    continue: "Continue",
+    finish: "Finish",
+    result: {
+      right: "Well done!",
+      wrong: "Not quite",
+    },
+    complete: {
+      title: "Episode complete!",
+      livesLeft: "Lives left",
+      rightAnswers: "Right answers",
+      // Read by screen readers only.
+      rightAnswersCount: "Right answers: {{right}} of {{total}}",
+    },
+    outOfLives: {
+      title: "Out of lives",
+      explanation: "That was your last life. Your progress in this episode is lost.",
+      backToHome: "Back to home",
+    },
+  },
   profile: {
     title: "Profile",
     details: {

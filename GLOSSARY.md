@@ -1,6 +1,6 @@
 # SaaS
 
-A SaaS platform where Users authenticate from a web frontend or a mobile application.
+A SaaS platform where Users authenticate from a web frontend or a mobile application, and follow interactive Prophet Stories on the mobile application.
 
 ## Language
 
@@ -79,3 +79,43 @@ _Avoid_: Target, objective, streak
 **Reminder**:
 The moment of the day the User wants a daily notification to come back and learn, picked during onboarding: morning, lunchtime or evening. The User can also choose to get none.
 _Avoid_: Notification, alarm, schedule
+
+**Prophet Story**:
+The interactive retelling of one prophet's life, divided into ordered Episodes. It exists in every language of the app and stays the same Prophet Story in each: only the words change, never the Episodes, their Steps or the right answers, so a User who changes language keeps their progress.
+_Avoid_: Story, tale, course, lesson (a Lesson is a Step)
+
+**Episode**:
+One chapter of a Prophet Story, opened by a Hook and made of ordered Steps.
+_Avoid_: Chapter, part
+
+**Hook**:
+The single sentence that sets the scene before an Episode begins.
+_Avoid_: Intro, teaser
+
+**Step**:
+One screen of an Episode that the User goes through in order. A Step is a Narration, an Interaction or a Lesson.
+_Avoid_: Card, screen, slide
+
+**Narration**:
+A Step that tells a short passage of the Prophet Story.
+_Avoid_: Text, paragraph
+
+**Interaction**:
+A Step that asks the User a question about the Prophet Story and then gives an explanation. Its Mechanism determines what kind of answer is expected.
+_Avoid_: Quiz, question, exercise
+
+**Mechanism**:
+The kind of thinking an Interaction asks for: anticipation (guess what happens next), motivation (why a character acts), contrast (compare two attitudes or moments) or chronology (put events back in order).
+_Avoid_: Interaction type, question type
+
+**Lesson**:
+A Step that states the moral the User should take away from an Episode.
+_Avoid_: Moral, takeaway, conclusion
+
+**Life**:
+One of the up to five a User holds, lost with each wrong answer to an Interaction and with each Episode finished. One Life comes back every 5 hours. No Episode starts without a Life. Losing the last one to a wrong answer ends the Episode, whose progress is lost; losing it by finishing the Episode does not.
+_Avoid_: Heart, energy
+
+**Streak**:
+The number of days in a row on which the User finished at least one Episode. A full day missed brings it back to 0. Reaching the Daily Goal is not required.
+_Avoid_: Series, chain

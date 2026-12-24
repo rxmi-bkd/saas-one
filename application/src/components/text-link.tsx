@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { Pressable, type PressableStateCallbackType, type ViewStyle } from "react-native";
 
 import { pressedOpacity, spacing } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 type TextLinkProps = {
   href: Href;
@@ -27,8 +28,13 @@ export function TextLink({ href, align, children }: TextLinkProps) {
     ...alignStyles[align],
   });
 
+  function press() {
+    vibrateForButton();
+    router.navigate(href);
+  }
+
   return (
-    <Pressable accessibilityRole="link" onPress={() => router.navigate(href)} style={linkStyle}>
+    <Pressable accessibilityRole="link" onPress={press} style={linkStyle}>
       {children}
     </Pressable>
   );

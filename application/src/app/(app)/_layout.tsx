@@ -14,6 +14,7 @@ export default function AppLayout() {
   return (
     <Stack screenOptions={screenOptions}>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack.Screen name="episodes/[prophetStoryId]/[episodeNumber]" options={{ headerShown: false }} />
       <Stack.Screen name="language" options={{ title: t("language.title") }} />
       <Stack.Screen name="change-password" options={{ title: t("changePassword.title") }} />
       <Stack.Screen name="delete-account" options={{ title: t("deleteAccount.title") }} />

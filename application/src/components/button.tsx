@@ -19,6 +19,7 @@ import {
   spacing,
   withOpacity,
 } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 type ButtonProps = {
   label: string;
@@ -40,6 +41,8 @@ type ButtonVariant = {
   // Also the color of the spinner.
   labelColor: string;
   labelColorDisabled?: string;
+  // Darkens while pressed instead of fading, so that the page never shows through.
+  staysOpaque?: boolean;
 };
 
 const variants: Record<ButtonProps["variant"], ButtonVariant> = {
@@ -53,6 +56,7 @@ const variants: Record<ButtonProps["variant"], ButtonVariant> = {
     labelVariant: "bodyBold",
     labelColor: palette.forest800,
     labelColorDisabled: palette.inkMuted,
+    staysOpaque: true,
   },
   forest: {
     button: {
@@ -95,7 +99,7 @@ export function Button({ label, variant, icon, disabled = false, loading = false
     { paddingVertical: spacing.lg, alignItems: "center", justifyContent: "center" } as const,
     variantStyles.button,
     looksDisabled && variantStyles.buttonDisabled,
-    pressed && !blocked && { opacity: pressedOpacity },
+    pressed && !blocked && !variantStyles.staysOpaque && { opacity: pressedOpacity },
   ];
   // While loading, the content is hidden but still laid out, so the button keeps its size.
   const contentStyle = [
@@ -103,23 +107,40 @@ export function Button({ label, variant, icon, disabled = false, loading = false
     hasIcon && ({ flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg } as const),
   ];
 
+  function press() {
+    vibrateForButton();
+    onPress();
+  }
+
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
       accessibilityState={{ busy: loading }}
       disabled={blocked}
-      onPress={onPress}
+      onPress={press}
       style={buttonStyle}
     >
-      <View style={contentStyle}>
-        {icon}
-        {/* flexShrink lets a long label wrap beside the icon instead of overflowing. */}
-        <Text variant={variantStyles.labelVariant} style={[hasIcon && { flexShrink: 1 }, { color: labelColor }]}>
-          {label}
-        </Text>
-      </View>
-      {loading ? <ActivityIndicator color={variantStyles.labelColor} style={StyleSheet.absoluteFill} /> : null}
+      {({ pressed }) => (
+        <>
+          {pressed && !blocked && variantStyles.staysOpaque ? (
+            <View
+              style={[
+                StyleSheet.absoluteFill,
+                { borderRadius: variantStyles.button.borderRadius, backgroundColor: withOpacity(palette.black, 0.2) },
+              ]}
+            />
+          ) : null}
+          <View style={contentStyle}>
+            {icon}
+            {/* flexShrink lets a long label wrap beside the icon instead of overflowing. */}
+            <Text variant={variantStyles.labelVariant} style={[hasIcon && { flexShrink: 1 }, { color: labelColor }]}>
+              {label}
+            </Text>
+          </View>
+          {loading ? <ActivityIndicator color={variantStyles.labelColor} style={StyleSheet.absoluteFill} /> : null}
+        </>
+      )}
     </Pressable>
   );
 }

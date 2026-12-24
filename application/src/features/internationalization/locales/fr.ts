@@ -140,6 +140,104 @@ export const fr: typeof en = {
     home: "Accueil",
     profile: "Profil",
   },
+  // Shared by Home and an Episode.
+  lives: {
+    // Read by screen readers only.
+    held: "Vies : {{held}} sur {{max}}",
+    // Above the time left.
+    next: "Prochaine vie dans",
+    // The spaces do not break, so that the time stays on one line.
+    timeLeft: {
+      minutes: "{{minutes}}\u00a0min",
+      hours: "{{hours}}\u00a0h",
+      hoursAndMinutes: "{{hours}}\u00a0h\u00a0{{minutes}}\u00a0min",
+    },
+  },
+  // Shared by the pages that need the Prophet Stories: Home and an Episode.
+  prophetStories: {
+    loading: "Chargement des histoires des prophètes…",
+    retry: "Réessayer",
+    errors: {
+      network: "Impossible de charger les histoires des prophètes. Vérifie ta connexion.",
+      other: "Impossible de charger les histoires des prophètes. Réessaie.",
+    },
+  },
+  // Shared by Home and Episode complete.
+  streak: {
+    label: "Série",
+    days: { none: "0 jour", one: "1 jour", many: "{{count}} jours" },
+    // Read by screen readers only.
+    description: "Série : {{days}}",
+  },
+  home: {
+    empty: "Aucune histoire des prophètes pour le moment. Reviens bientôt.",
+    // Read by screen readers only.
+    episode: {
+      done: "Épisode {{number}} : {{title}}. Terminé.",
+      current: "Épisode {{number}} : {{title}}. À suivre.",
+      locked: "Épisode {{number}} : {{title}}. Verrouillé.",
+    },
+    episodeCard: {
+      close: "Fermer",
+      start: "Commencer",
+      review: "Revoir",
+      locked: {
+        explanation: "Termine les épisodes précédents pour débloquer celui-ci.",
+        action: "Verrouillé",
+      },
+      outOfLives: {
+        // The tags mark the time: keep them around it.
+        explanation: "Tu n'as plus de vies. Prochaine vie dans <time>{{timeLeft}}</time>.",
+        action: "Plus de vies",
+      },
+    },
+  },
+  episode: {
+    quit: "Quitter l'épisode",
+    quitCard: {
+      title: "Quitter cet épisode ?",
+      explanation: "Ta progression dans cet épisode sera perdue, et tu devras le recommencer depuis le début.",
+      continue: "Continuer l'épisode",
+      quit: "Quitter",
+    },
+    // Read by screen readers only.
+    progress: {
+      label: "Progression",
+      value: "Étape {{number}} sur {{total}}",
+    },
+    // Read by screen readers only.
+    option: {
+      right: "{{option}} Bonne réponse.",
+      wrong: "{{option}} Ta réponse, incorrecte.",
+    },
+    // Read by screen readers only, after the text of an event.
+    event: {
+      none: "Pas encore de numéro.",
+      picked: "Numéro {{place}}.",
+      right: "Numéro {{place}}, bonne place.",
+      wrong: "Numéro {{place}}, mauvaise place. Bonne place : {{rightPlace}}.",
+      removed: "Numéro retiré.",
+    },
+    lesson: "Leçon",
+    continue: "Continuer",
+    finish: "Terminer",
+    result: {
+      right: "Bien joué !",
+      wrong: "Pas tout à fait",
+    },
+    complete: {
+      title: "Épisode terminé !",
+      livesLeft: "Vies restantes",
+      rightAnswers: "Bonnes réponses",
+      // Read by screen readers only.
+      rightAnswersCount: "Bonnes réponses : {{right}} sur {{total}}",
+    },
+    outOfLives: {
+      title: "Plus de vies",
+      explanation: "C'était ta dernière vie. Ta progression dans cet épisode est perdue.",
+      backToHome: "Retour à l'accueil",
+    },
+  },
   profile: {
     title: "Profil",
     details: {

@@ -3,6 +3,7 @@ import { Pressable, type PressableProps, type PressableStateCallbackType, type V
 
 import { Text } from "@/components/text";
 import { palette, spacing } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 type ListRowProps = Pick<PressableProps, "accessibilityRole" | "accessibilityState"> & {
   label: string;
@@ -31,8 +32,13 @@ function pressableStyle({ pressed }: PressableStateCallbackType) {
 
 // A row of a ListCard.
 export function ListRow({ label, icon, trailing, onPress, accessibilityRole = "button", ...props }: ListRowProps) {
+  function press() {
+    vibrateForButton();
+    onPress();
+  }
+
   return (
-    <Pressable accessibilityRole={accessibilityRole} onPress={onPress} style={pressableStyle} {...props}>
+    <Pressable accessibilityRole={accessibilityRole} onPress={press} style={pressableStyle} {...props}>
       {icon}
       <Text variant="body" style={{ flex: 1, color: palette.ink }}>
         {label}

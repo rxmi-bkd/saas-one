@@ -1,0 +1,203 @@
+{
+  "storyTitle": "Adam, the first human and the first prophet",
+  "numberOfEpisodes": 4,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The creation of Adam and the refusal of Iblis",
+      "hook": "Before humanity appears, a divine announcement upsets the established order among the creatures of the universe.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Long before the first human being appeared, only the angels, made of light, and the jinn, created from a smokeless fire, lived in the universe. One day, Allah announced to the angels that He was going to place a khalifa on Earth, a representative entrusted with making good prevail there. Surprised, the angels asked why He would create beings capable of doing evil, but Allah simply answered that He knew things they did not know."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah then shaped the first man from different kinds of earth taken from the four corners of the world, and breathed life into him: Adam opened his eyes. To show why Adam deserved his place, Allah taught him the name and the use of all things. The angels humbly acknowledged that they knew nothing but what Allah had taught them, while Adam named each thing precisely. Humanity had just revealed its unique gift: the ability to learn and to understand the world."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "What is the fundamental difference between the attitude of the angels and that of Adam toward the knowledge of creation?",
+          "options": [
+            "The angels humbly acknowledge the limits of their knowledge, while Adam shows his unique ability to learn and name all things.",
+            "The angels refuse to answer out of pride, while Adam tries to prove his superiority over them.",
+            "The angels know the use of every creature, but only Adam knows how to lead them on Earth."
+          ],
+          "correctAnswer": 0,
+          "explanation": "This contrast highlights the special calling of human beings: gifted with intelligence and the ability to reflect, they are prepared to live on Earth and make good prevail there."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah then commanded the angels to prostrate before Adam as a sign of deep respect, and they all did so at once. Yet a jinn who was among them, named Iblis or Shaytan, remained standing out of pure arrogance, claiming that the fire he was made of was worth more than Adam's earth. Cast away from divine mercy by this misplaced pride, he refused to ask for forgiveness. Instead, he was granted a delay until the end of time and swore to lead Adam and his descendants away from the right path."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What drives Iblis to disobey the divine command and swear to bring about humanity's downfall?",
+          "options": [
+            "The fear of losing his place among the angels in the universe.",
+            "Misplaced pride and arrogance about being made of fire, while Adam was made of earth.",
+            "A failure to understand the role of representative entrusted to human beings."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Pride blinds Iblis so much that he considers himself superior to what Allah has created, turning his refusal to obey into a lasting hostility toward Adam and his future children."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "The trap of pride versus humility",
+          "moral": "True greatness lies in humility and the ability to learn, while pride and a sense of superiority drive us away from mercy and lead us astray."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Paradise, the test of the tree and repentance",
+      "hook": "Settled in a wonderful garden without hunger or sadness, Adam and Hawwa are about to face the cunning of their sworn enemy.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "So that Adam would not live alone, Allah created for him a companion from himself, Hawwa, so that they would find peace and comfort in each other. Allah settled them in Paradise, a magnificent garden where tiredness and sadness did not exist. He allowed them to enjoy everything freely, on one condition: never to approach one particular tree or eat its fruit."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Knowing that Iblis is watching for any chance to take revenge, how will he try to trap Adam and Hawwa in Paradise?",
+          "options": [
+            "By directly threatening to drive them out of the garden if they refuse to obey him.",
+            "By using sweet and deceptive words to sow doubt about the reason for the prohibition.",
+            "By picking the forbidden fruit himself so that they are then accused before Allah."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Iblis works through cunning and temptation: posing as a caring adviser, he exploits their desire for eternity to make them forget the divine warning."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Iblis did indeed approach them with sweet words, swearing to them that this tree was forbidden only to keep them from becoming angels or living forever. Doubt settled in their minds and, forgetting Allah's warning, Adam and Hawwa tasted the forbidden fruit. At once, they became aware of their fault as they discovered their nakedness, and they covered themselves with leaves from the garden. This event marked the moment of their descent from Paradise to Earth, where Allah had already planned for humanity to live."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "On Earth, deeply sad and ashamed, Adam sincerely regretted his disobedience but could not find the right words to return to Allah. Out of pure kindness, Allah Himself inspired in him the words of tawba, sincere repentance, to acknowledge his fault with humility and beg for forgiveness. Allah accepted their repentance, forgave them entirely and made Adam the very first prophet, entrusted with guiding humankind. He promised him that those who followed the guides sent to Earth would live in peace."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "What fundamentally sets Adam's reaction after his mistake apart from that of Iblis after his disobedience?",
+          "options": [
+            "Adam tries to hide his act from Allah, while Iblis openly stands by his choice.",
+            "Adam humbly acknowledges his fault and asks for forgiveness, while Iblis looks for excuses and persists in his pride.",
+            "Adam puts the blame on Hawwa, while Iblis asks for time to make up for his fault."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Where arrogance locks Iblis into his downfall, sincere regret and humility allow Adam to obtain divine forgiveness and be raised to the rank of first prophet."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "The strength of sincere repentance",
+          "moral": "Making mistakes is part of human nature: what matters in the eyes of Allah is not being perfect, but knowing how to admit our wrongs and sincerely ask for forgiveness."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The tragedy of Qabil and Habil",
+      "hook": "As the first human family builds its life on Earth, a disagreement between two brothers will lead to the very first tragedy in history.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "On Earth, Adam and Hawwa had to learn to farm the land, harvest their food and build a shelter. Their family grew quickly, and Adam taught his children how to thank Allah, live honestly and beware of the traps of Iblis. Yet the most terrible ordeal was soon to strike his own home through his two sons, Qabil and Habil."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "One day, Qabil and Habil had a disagreement, and Adam asked each of them to present a qurban, an offering to Allah, to settle their dispute fairly. Habil, who was a shepherd, joyfully offered the finest and healthiest of his sheep, and his offering was accepted. Qabil, a farmer, reluctantly chose a few poor ears of wheat, and so his offering was refused."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why did Allah accept Habil's offering but not Qabil's?",
+          "options": [
+            "Because Allah preferred the offerings of shepherds to those of farmers.",
+            "Because Habil offered his best with joy and sincerity, while Qabil reluctantly gave poor ears of wheat.",
+            "Because Habil was Adam and Hawwa's favorite son."
+          ],
+          "correctAnswer": 1,
+          "explanation": "The qurban expresses sincerity and respect toward Allah: Habil's joyful generosity contrasts with Qabil's lack of commitment and sincerity."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Instead of questioning himself, Qabil let jealousy and anger fill his heart. Despite the soothing words of Habil, who assured him that he would never raise a hand against him out of respect for Allah, Qabil listened to the evil ideas whispered by Iblis and killed his own brother. At a loss before the lifeless body, he understood how to bury it by watching a crow scratch the earth to bury another crow, and he was filled with bitter regret. Despite their immense pain, Adam and Hawwa remained patient and carried on with their mission of teaching, especially with their son Shith."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the tragic events that followed the refusal of Qabil's offering back in chronological order:",
+          "options": [
+            "A crow shows Qabil how to bury his brother's lifeless body.",
+            "Habil calmly states that he will never raise a hand against his brother out of respect for Allah.",
+            "Driven by jealousy and the whispers of Iblis, Qabil commits the very first murder on Earth."
+          ],
+          "correctAnswer": [
+            1,
+            2,
+            0
+          ],
+          "explanation": "Faced with Habil's peaceful and brotherly attitude, Qabil gives in to the anger inside him and does what can never be undone, before discovering burial and the weight of remorse."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Protecting ourselves from the poison of jealousy",
+          "moral": "Jealousy and the refusal to question ourselves destroy the bonds between brothers, while patience, calm and being happy for the good that comes to others protect the heart."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Adam's legacy and the human family",
+      "hook": "After nearly a thousand years on Earth, the first prophet gathers his family to pass on his final message.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "According to the prophetic tradition, Adam lived for nearly a thousand years on Earth. Feeling his end approaching, he gathered his many children and grandchildren to leave them one last piece of advice: to stay united, keep their trust in Allah and never let jealousy or pride break their bonds. When he passed away, the angels themselves came down to wash his body and bury him, showing humans how to honor their dead with respect."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "In light of Adam's whole story, what fundamental teaching does his journey leave about the bond that unites all human beings?",
+          "options": [
+            "That each people must defend the superiority of its homeland over the others.",
+            "That all humans form one single family sharing the same origin, the same dignity and the responsibility for the Earth.",
+            "That only a chosen few are responsible for preserving good on Earth."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Descended from the same father and the same mother, shaped from earth from all over the world, all human beings share a common origin and the duty to take care of the Earth."
+        },
+        {
+          "index": 3,
+          "type": "lesson",
+          "lessonTitle": "One human family on an Earth entrusted to us",
+          "moral": "All human beings descend from the same origin and share the same dignity: their common duty is to stay united, to cast aside pride and jealousy, and to take care of the Earth entrusted to them."
+        }
+      ]
+    }
+  ]
+}
