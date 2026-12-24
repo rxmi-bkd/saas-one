@@ -90,7 +90,7 @@ export function EpisodeComplete({ run, lives, onContinue }: EpisodeCompleteProps
       actionLabel={t("episode.continue")}
       onAction={onContinue}
     >
-      <View style={{ alignSelf: "stretch", flexDirection: "row", flexWrap: "wrap", gap: spacing.xs }}>
+      <View style={{ alignSelf: "stretch", flexDirection: "row", flexWrap: "wrap", gap: spacing.sm }}>
         <RightAnswersTile {...run} />
         <StreakTile />
         <LivesLeftTile count={lives.count} />

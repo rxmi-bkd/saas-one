@@ -15,7 +15,7 @@ type StatTileProps = {
 
 // The width that holds the longest word of a label, "restantes", at the standard text size. Three tiles with small gaps
 // still fit in a row on a phone 320 wide.
-const MIN_WIDTH = 84;
+const MIN_WIDTH = 82;
 
 // One result of a finished Episode. Tiles share the width of their row, which must wrap: the width they need grows with
 // the system text, so that they go below each other rather than cut a word.
