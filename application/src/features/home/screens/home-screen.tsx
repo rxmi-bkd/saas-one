@@ -121,16 +121,17 @@ export function HomeScreen() {
   const { data, status } = useProphetStoriesWithProgress();
 
   return (
-    <View style={{ flex: 1, paddingTop: insets.top, backgroundImage: gradients.forest }}>
+    <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: palette.forest600 }}>
       <StatusBar style={isFocused ? "light" : "dark"} />
-      {data !== undefined ? (
-        <>
-          <StatsBar progress={data.progress} />
+      {data !== undefined ? <StatsBar progress={data.progress} /> : null}
+      {/* The gradient starts below the bar, on the color of the fade over the path, so that no edge shows there. */}
+      <View style={{ flex: 1, backgroundImage: gradients.forest }}>
+        {data !== undefined ? (
           <Path prophetStories={data.prophetStories} progress={data.progress} />
-        </>
-      ) : (
-        <ProphetStoriesStatus {...status} />
-      )}
+        ) : (
+          <ProphetStoriesStatus {...status} />
+        )}
+      </View>
     </View>
   );
 }
