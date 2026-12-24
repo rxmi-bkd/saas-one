@@ -20,9 +20,6 @@ type OngoingEpisodeProps = {
   onQuit: () => void;
 };
 
-// How far the Step runs behind the rounded top of the result sheet.
-const SHEET_OVERLAP = spacing.xl;
-
 // An Episode the User is going through: its header, the current Step, which scrolls when it is too tall, and at the
 // bottom what lets them go on. An Interaction has no button: it is answered first, then its result has one.
 // The cross and Android's back button ask to confirm before quitting. This does not use `usePreventRemove`, which would
@@ -31,11 +28,18 @@ export function OngoingEpisode({ run, lives, onQuit }: OngoingEpisodeProps) {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   const [isQuitCardVisible, setIsQuitCardVisible] = useState(false);
+  const [sheetHeight, setSheetHeight] = useState(0);
   const { episode, stepIndex, answer, result, pressOption, continueFrom } = run;
   const step = episode.steps[stepIndex];
   const isChecked = result !== null;
-  // An Interaction not answered yet has nothing below it: it scrolls clear of the bottom of the screen by itself.
-  const scrollsToEdge = step.kind === "interaction" && !isChecked;
+
+  // What covers the bottom of the Step, which the User must be able to scroll clear of: the result sheet, or the edge
+  // of the screen before the answer. The button of the other Steps stands below the Step instead.
+  function getCoveredHeight() {
+    if (step.kind !== "interaction") return 0;
+    // The sheet only tells its height once it is laid out.
+    return isChecked ? Math.max(sheetHeight, insets.bottom) : insets.bottom;
+  }
 
   // Once the card is open, the back button goes to its Modal, which closes it.
   useFocusEffect(() => {
@@ -68,11 +72,11 @@ export function OngoingEpisode({ run, lives, onQuit }: OngoingEpisodeProps) {
         key={stepIndex}
         alwaysBounceVertical={false}
         showsVerticalScrollIndicator={false}
-        style={{ flex: 1, marginTop: spacing.xs, marginBottom: isChecked ? -SHEET_OVERLAP : 0 }}
+        style={{ flex: 1, marginTop: spacing.xs }}
         contentContainerStyle={{
           paddingTop: spacing.sm,
           paddingHorizontal: spacing.lg,
-          paddingBottom: spacing.xl + (isChecked ? SHEET_OVERLAP : 0) + (scrollsToEdge ? insets.bottom : 0),
+          paddingBottom: spacing.xl + getCoveredHeight(),
         }}
       >
         <StepCard step={step} answer={answer} result={result} onOptionPress={pressOption} />
@@ -80,7 +84,12 @@ export function OngoingEpisode({ run, lives, onQuit }: OngoingEpisodeProps) {
 
       {step.kind === "interaction" ? (
         isChecked && (
-          <ResultSheet result={result} explanation={step.explanation} onContinue={() => continueFrom(stepIndex)} />
+          <ResultSheet
+            result={result}
+            explanation={step.explanation}
+            onHeightChange={setSheetHeight}
+            onContinue={() => continueFrom(stepIndex)}
+          />
         )
       ) : (
         <View

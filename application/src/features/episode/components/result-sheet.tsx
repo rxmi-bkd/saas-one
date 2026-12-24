@@ -15,6 +15,8 @@ import { palette, radii, shadows, spacing } from "@/theme";
 type ResultSheetProps = {
   result: AnswerResult;
   explanation: string;
+  // Called with the height the sheet takes over the page, once laid out.
+  onHeightChange: (height: number) => void;
   onContinue: () => void;
 };
 
@@ -46,9 +48,9 @@ function rise({ targetHeight }: EntryAnimationsValues) {
   };
 }
 
-// Pinned to the bottom once an answer is checked: how it turned out and why, with the button to go on.
+// Laid over the bottom of the page once an answer is checked: how it turned out and why, with the button to go on.
 // It takes at most half of the page, so that the marked options stay within reach: a longer explanation scrolls.
-export function ResultSheet({ result, explanation, onContinue }: ResultSheetProps) {
+export function ResultSheet({ result, explanation, onHeightChange, onContinue }: ResultSheetProps) {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   const isMotionReduced = useReducedMotion();
@@ -65,7 +67,12 @@ export function ResultSheet({ result, explanation, onContinue }: ResultSheetProp
   return (
     <Animated.View
       entering={isMotionReduced ? undefined : rise}
+      onLayout={({ nativeEvent }) => onHeightChange(nativeEvent.layout.height)}
       style={{
+        position: "absolute",
+        right: 0,
+        bottom: 0,
+        left: 0,
         maxHeight: "50%",
         gap: spacing.lg,
         paddingTop: spacing.lg,
