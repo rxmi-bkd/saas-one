@@ -32,7 +32,7 @@ function RightAnswersTile({ rightAnswerCount, interactionCount }: EpisodeRun) {
             backgroundColor: palette.forest500,
           }}
         >
-          <Icon name="check" size={16} color={palette.cream50} />
+          <Icon name="check" weight="bold" size={16} color={palette.cream50} />
         </View>
       }
       value={`${rightAnswerCount} / ${interactionCount}`}

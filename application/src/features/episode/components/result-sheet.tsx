@@ -97,7 +97,7 @@ export function ResultSheet({ result, explanation, onHeightChange, onContinue }:
                 backgroundColor: badgeColor,
               }}
             >
-              <Icon name={icon} size={24} color={iconColor} />
+              <Icon name={icon} weight="bold" size={24} color={iconColor} />
             </View>
             <Text variant="quote" style={{ flex: 1, color: titleColor }}>
               {title}

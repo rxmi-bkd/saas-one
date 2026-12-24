@@ -10,22 +10,24 @@ export function edgeShadow(color: string): string {
   return `0 2px 0 ${color}`;
 }
 
-// The relief of a gold medallion or banner: lit from above, with a thick lower edge and a soft shadow.
-const goldRelief = [
+const softShadow = `0 10px 24px ${withOpacity(palette.black, 0.35)}`;
+
+// The thickness of a gold medallion or banner: lit from above, with a thick lower edge.
+const goldEdge = [
   `inset 0 2px 0 ${withOpacity(palette.white, 0.55)}`,
   `inset 0 -3px 0 ${withOpacity(palette.black, 0.12)}`,
   `0 3px 0 ${palette.gold600}`,
-  `0 10px 24px ${withOpacity(palette.black, 0.35)}`,
 ].join(", ");
 
 export const shadows = {
-  goldRelief,
-  goldReliefGlowing: `${goldRelief}, 0 0 24px ${withOpacity(palette.gold400, 0.55)}`,
+  goldRelief: `${goldEdge}, ${softShadow}`,
+  // The glow lies above the soft shadow, which would dull it.
+  goldReliefGlowing: `${goldEdge}, 0 0 36px 8px ${withOpacity(palette.gold400, 0.55)}, ${softShadow}`,
   dangerRelief: [
     `inset 0 2px 0 ${withOpacity(palette.white, 0.35)}`,
     `inset 0 -3px 0 ${withOpacity(palette.black, 0.15)}`,
     `0 3px 0 ${palette.danger800}`,
-    `0 10px 24px ${withOpacity(palette.black, 0.35)}`,
+    softShadow,
   ].join(", "),
   forestRelief: [
     `inset 0 1px 0 ${withOpacity(palette.white, 0.08)}`,
@@ -35,7 +37,7 @@ export const shadows = {
   // Lights a thin gold bar from above.
   shine: `inset 0 1px 0 ${withOpacity(palette.white, 0.55)}`,
   // Under a cream card laid on a forest page.
-  card: `0 10px 24px ${withOpacity(palette.black, 0.35)}`,
+  card: softShadow,
   // Above a sheet pinned to the bottom of the page.
   sheet: `0 -10px 30px ${withOpacity(palette.black, 0.35)}`,
   // Under a card that opens over the page.

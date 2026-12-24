@@ -48,7 +48,7 @@ const markStyles: Record<OptionMark, { row: ViewStyle; textColor: string; icon: 
       boxShadow: edgeShadow(palette.forest500),
     },
     textColor: palette.forest800,
-    icon: <Icon name="check" size={ICON_SIZE} color={palette.forest500} />,
+    icon: <Icon name="check" weight="bold" size={ICON_SIZE} color={palette.forest500} />,
   },
   wrong: {
     row: {
@@ -57,7 +57,7 @@ const markStyles: Record<OptionMark, { row: ViewStyle; textColor: string; icon: 
       boxShadow: edgeShadow(palette.danger400),
     },
     textColor: palette.danger800,
-    icon: <Icon name="cross" size={ICON_SIZE} color={palette.danger400} />,
+    icon: <Icon name="cross" weight="bold" size={ICON_SIZE} color={palette.danger400} />,
   },
 };
 

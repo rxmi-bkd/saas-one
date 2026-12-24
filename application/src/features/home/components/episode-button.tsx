@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, View, type ViewStyle } from "react-native";
 
 import { Icon } from "@/components/icon";
 import { Halo } from "@/features/home/components/halo";
+import { PadlockIcon } from "@/features/home/components/padlock-icon";
 import { PlayIcon } from "@/features/home/components/play-icon";
 import type { EpisodeState } from "@/features/prophet-stories/episode-states";
 import { gradients, palette, radii, rings, shadows, withOpacity } from "@/theme";
@@ -44,9 +45,9 @@ const stateStyles: Record<EpisodeState, ViewStyle> = {
 };
 
 const stateIcons: Record<EpisodeState, ReactNode> = {
-  done: <Icon name="check" size={ICON_SIZE} color={palette.forest800} />,
+  done: <Icon name="check" weight="bold" size={ICON_SIZE} color={palette.forest800} />,
   current: <PlayIcon size={ICON_SIZE} color={palette.forest800} />,
-  locked: <Icon name="padlock" size={ICON_SIZE} color={palette.forestMuted} />,
+  locked: <PadlockIcon size={ICON_SIZE} color={palette.forestMuted} />,
 };
 
 // An Episode on the path: a gold medallion once it is open, dark green while it is locked. A locked one can be pressed
