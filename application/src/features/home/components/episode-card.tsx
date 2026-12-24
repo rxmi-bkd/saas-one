@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { View } from "react-native";
 
+import { Button } from "@/components/button";
 import { ModalCard } from "@/components/modal-card";
 import { Text } from "@/components/text";
 import { UnavailableButton } from "@/features/home/components/unavailable-button";
@@ -12,6 +13,8 @@ type EpisodeCardProps = {
   visible: boolean;
   episode: Episode;
   state: EpisodeState;
+  // Goes through the Episode, for the first time or again.
+  onStart: () => void;
   onClose: () => void;
 };
 
@@ -28,8 +31,8 @@ function LockedNotice() {
   );
 }
 
-// What an Episode pressed on Home is about, and how to unlock it when it is locked.
-export function EpisodeCard({ visible, episode, state, onClose }: EpisodeCardProps) {
+// What an Episode pressed on Home is about, with a button to go through it, or how to unlock it when it is locked.
+export function EpisodeCard({ visible, episode, state, onStart, onClose }: EpisodeCardProps) {
   const { t } = useTranslation();
 
   return (
@@ -48,7 +51,15 @@ export function EpisodeCard({ visible, episode, state, onClose }: EpisodeCardPro
             {episode.hook}
           </Text>
         </View>
-        {state === "locked" ? <LockedNotice /> : null}
+        {state === "locked" ? (
+          <LockedNotice />
+        ) : (
+          <Button
+            variant="gold"
+            label={t(state === "done" ? "home.episodeCard.review" : "home.episodeCard.start")}
+            onPress={onStart}
+          />
+        )}
       </View>
     </ModalCard>
   );

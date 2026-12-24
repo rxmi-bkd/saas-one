@@ -1,0 +1,88 @@
+import { useTranslation } from "react-i18next";
+import { ScrollView, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+
+import { Button } from "@/components/button";
+import { Icon, type IconName } from "@/components/icon";
+import { Text } from "@/components/text";
+import type { AnswerResult } from "@/features/episode/episode-run";
+import { useAnnouncement } from "@/hooks/use-announcement";
+import { palette, radii, shadows, spacing } from "@/theme";
+
+type ResultSheetProps = {
+  result: AnswerResult;
+  explanation: string;
+  onContinue: () => void;
+};
+
+const BADGE_SIZE = 40;
+
+const badges: Record<AnswerResult, { icon: IconName; iconColor: string; badgeColor: string; titleColor: string }> = {
+  right: {
+    icon: "check",
+    iconColor: palette.cream50,
+    badgeColor: palette.forest500,
+    titleColor: palette.forest700,
+  },
+  wrong: {
+    icon: "cross",
+    iconColor: palette.white,
+    badgeColor: palette.danger400,
+    titleColor: palette.danger800,
+  },
+};
+
+// Pinned to the bottom once an answer is checked: how it turned out and why, with the button to go on.
+// It takes at most half of the page, so that the marked options stay within reach: a longer explanation scrolls.
+export function ResultSheet({ result, explanation, onContinue }: ResultSheetProps) {
+  const { t } = useTranslation();
+  const insets = useSafeAreaInsets();
+  const { icon, iconColor, badgeColor, titleColor } = badges[result];
+
+  const title = t(`episode.result.${result}`);
+  // The line break makes screen readers pause between the two.
+  const announcement = `${title}\n${explanation}`;
+  useAnnouncement(announcement);
+
+  return (
+    <View
+      style={{
+        maxHeight: "50%",
+        gap: spacing.lg,
+        paddingTop: spacing.lg,
+        paddingHorizontal: spacing.lg,
+        paddingBottom: insets.bottom + spacing.sm,
+        borderTopLeftRadius: radii["3xl"],
+        borderTopRightRadius: radii["3xl"],
+        backgroundColor: palette.cream50,
+        boxShadow: shadows.sheet,
+      }}
+    >
+      <ScrollView alwaysBounceVertical={false} style={{ flexGrow: 0, flexShrink: 1 }}>
+        <View accessible accessibilityLabel={announcement} accessibilityLiveRegion="polite" style={{ gap: spacing.sm }}>
+          <View style={{ flexDirection: "row", alignItems: "center", gap: spacing.sm }}>
+            <View
+              style={{
+                width: BADGE_SIZE,
+                height: BADGE_SIZE,
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: radii.full,
+                backgroundColor: badgeColor,
+              }}
+            >
+              <Icon name={icon} size={24} color={iconColor} />
+            </View>
+            <Text variant="quote" style={{ flex: 1, color: titleColor }}>
+              {title}
+            </Text>
+          </View>
+          <Text variant="cardBody" style={{ color: palette.ink }}>
+            {explanation}
+          </Text>
+        </View>
+      </ScrollView>
+      <Button variant="gold" label={t("episode.continue")} onPress={onContinue} />
+    </View>
+  );
+}

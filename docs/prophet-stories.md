@@ -11,6 +11,8 @@ The Mobile Client gets Prophet Stories from the backend. Until the backend serve
 | Prophet Story served by the simulation | `application/assets/prophet-stories/adam.fr.json` |
 | Conversion into the domain model | `application/src/features/prophet-stories/parse-prophet-story.ts` |
 | Which Episodes are done, current or locked | `application/src/features/prophet-stories/episode-states.ts` |
+| Going through an Episode, from its first Step to its end | `application/src/features/episode/episode-run.ts` |
+| What the User has finished | `application/src/features/progress/` |
 | Checking a User's answer | `application/src/features/prophet-stories/is-correct-answer.ts` |
 | Domain types and the raw JSON format | `application/src/features/prophet-stories/models/` |
 | Prompts that generate Prophet Story files | `prompts/storyteller.md`, `prompts/narrative_architect.md` |
@@ -26,6 +28,18 @@ const { data: prophetStories } = useQuery(prophetStoriesQuery);
 - **Identifier:** the `id` does not come from the file. It never changes, even when the title does, because the User's progress is kept under it.
 - **Simulation:** for now the only response is `adam.fr.json` with the id `adam`. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
 - Check a User's answer with `isCorrectAnswer(interaction, answer)`.
+
+## Going through an Episode
+
+```ts
+const { data } = useProphetStoriesWithProgress();
+const episodeRun = startEpisode({ ...data, prophetStoryId, episodeIndex }); // null when the Episode cannot start
+```
+
+- `startEpisode` returns a store holding the current Step, the answer and the number of right answers, with the two actions of the screen: `pressOption(optionIndex)` and `continueFrom(stepIndex)`. It stays in memory only, so an Episode left midway starts again from its first Step.
+- Finishing the last Step completes the run and calls `finishEpisode`, which opens the next Episode. For now, progress is in memory and a chronology cannot be answered.
+- The Episode and its end are states of one route, `/episodes/[prophetStoryId]/[episodeNumber]`, with Episodes numbered from 1. An Episode that cannot start leads to Home.
+- Tests go through these same actions, then read the run and the progress: see `episode-run.test.ts`.
 
 ## JSON format and domain model
 

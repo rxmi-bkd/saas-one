@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
-import { Modal, Pressable, ScrollView, View } from "react-native";
+import { Modal, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { Icon } from "@/components/icon";
-import { palette, pressedOpacity, radii, shadows, spacing, withOpacity } from "@/theme";
+import { CrossButton } from "@/components/cross-button";
+import { palette, radii, shadows, spacing, withOpacity } from "@/theme";
 
 type ModalCardProps = {
   visible: boolean;
@@ -14,7 +14,6 @@ type ModalCardProps = {
   children: ReactNode;
 };
 
-const CLOSE_BUTTON_SIZE = 48;
 const MAX_WIDTH = 480;
 
 // A cream card over the dimmed page, with a cross to close it. Its content scrolls when it is taller than the screen.
@@ -69,26 +68,9 @@ export function ModalCard({ visible, closeLabel, onClose, children }: ModalCardP
             {children}
           </ScrollView>
 
-          {/* Its background hides the text that scrolls under it. */}
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={closeLabel}
-            onPress={onClose}
-            style={({ pressed }) => ({
-              position: "absolute",
-              top: spacing["2xs"],
-              right: spacing["2xs"],
-              width: CLOSE_BUTTON_SIZE,
-              height: CLOSE_BUTTON_SIZE,
-              alignItems: "center",
-              justifyContent: "center",
-              borderRadius: radii.full,
-              backgroundColor: palette.cream50,
-              opacity: pressed ? pressedOpacity : 1,
-            })}
-          >
-            <Icon name="cross" size={20} color={palette.inkMuted} />
-          </Pressable>
+          <View style={{ position: "absolute", top: spacing["2xs"], right: spacing["2xs"] }}>
+            <CrossButton label={closeLabel} onPress={onClose} />
+          </View>
         </View>
       </View>
     </Modal>

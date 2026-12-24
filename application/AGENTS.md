@@ -40,6 +40,7 @@ These win over the Expo skills wherever they disagree.
 - Rows are `ListCard` and `ListRow`, and form fields are `FormTextInput`. `@expo/ui` is not installed: its rows cannot take the brand colors on iOS.
 - Generic icons go through `Icon`, which pairs an SF Symbol with a Material Symbol. Brand drawings (logo, ornament, onboarding figures) are SVG components.
 - Pages with fields scroll through `FormScrollView`, which `CreamLayout` and `OnboardingLayout` with `isForm` already use.
+- `useAnnouncement` and a live region make screen readers say what appears without taking the focus, as `ErrorMessage` does.
 - A card that opens over the page is a `ModalCard`, which handles the cross and Android's back button.
 - Text that opens another screen is a `TextLink`: the `Link` of Expo Router cannot show that it is pressed.
 - Every `Pressable` shows that it is pressed and has an accessibility role. Touch targets are at least 48, except for links inside a sentence.
@@ -48,6 +49,8 @@ These win over the Expo skills wherever they disagree.
 
 - Requests go through `backend` (`src/api/backend.ts`), built on `expo/fetch`. API functions return the data itself; failures are an `ApiError` or a `NetworkError`, which each screen maps to its own error keys with `mapApiError`.
 - React Query owns server data: the User lives in `currentUserQuery`. The auth store holds only the sign-in state and its actions. Forms submit through mutations built on `useSubmitMutation`, which sends one request however often the button is tapped.
+
+- The User's progress lives in `progressQuery`, and changes only through the actions of `src/features/progress/progress-actions.ts`. An Episode being gone through is a store of its own, made by `startEpisode` each time its screen opens and gone with it.
 
 ### Tests
 

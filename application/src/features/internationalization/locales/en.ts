@@ -135,14 +135,17 @@ export const en = {
     home: "Home",
     profile: "Profile",
   },
-  home: {
+  // Shared by the pages that need the Prophet Stories: Home and an Episode.
+  prophetStories: {
     loading: "Loading the Prophet Stories…",
-    empty: "No stories yet. Come back soon.",
     retry: "Try again",
     errors: {
       network: "Can't load the stories. Check your connection.",
       other: "Can't load the stories. Try again.",
     },
+  },
+  home: {
+    empty: "No stories yet. Come back soon.",
     // Read by screen readers only.
     episode: {
       done: "Episode {{number}}: {{title}}. Done.",
@@ -151,10 +154,38 @@ export const en = {
     },
     episodeCard: {
       close: "Close",
+      start: "Start",
+      review: "Review",
       locked: {
         explanation: "Finish the previous episodes to unlock this one.",
         action: "Locked",
       },
+    },
+  },
+  episode: {
+    quit: "Quit the episode",
+    // Read by screen readers only.
+    progress: {
+      label: "Progress",
+      value: "Step {{number}} of {{total}}",
+    },
+    // Read by screen readers only.
+    option: {
+      right: "{{option}} Right answer.",
+      wrong: "{{option}} Your answer, incorrect.",
+    },
+    lesson: "Lesson",
+    continue: "Continue",
+    finish: "Finish",
+    result: {
+      right: "Well done!",
+      wrong: "Not quite",
+    },
+    complete: {
+      title: "Episode complete!",
+      rightAnswers: "Right answers",
+      // Read by screen readers only.
+      rightAnswersCount: "Right answers: {{right}} of {{total}}",
     },
   },
   profile: {

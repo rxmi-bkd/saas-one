@@ -1,5 +1,4 @@
-import { useQuery } from "@tanstack/react-query";
-import { useIsFocused } from "expo-router";
+import { router, useIsFocused } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -8,11 +7,12 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Text } from "@/components/text";
 import { EpisodeCard } from "@/features/home/components/episode-card";
-import { ProphetStoriesStatus } from "@/features/home/components/prophet-stories-status";
 import { ProphetStoryPath } from "@/features/home/components/prophet-story-path";
-import { type FinishedEpisodes, getEpisodeStates } from "@/features/prophet-stories/episode-states";
+import type { Progress } from "@/features/progress/models/progress";
+import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
+import { getEpisodeStates } from "@/features/prophet-stories/episode-states";
 import type { ProphetStory } from "@/features/prophet-stories/models/prophet-story";
-import { prophetStoriesQuery } from "@/features/prophet-stories/prophet-stories-query";
+import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
 import { gradients, palette, spacing } from "@/theme";
 
 type PressedEpisode = {
@@ -20,25 +20,36 @@ type PressedEpisode = {
   episodeIndex: number;
 };
 
-const FADE_HEIGHT = 24;
+type PathProps = {
+  prophetStories: ProphetStory[];
+  progress: Progress;
+};
 
-// No Episode can be finished yet.
-const finishedEpisodes: FinishedEpisodes = {};
+const FADE_HEIGHT = 24;
 
 // The Prophet Stories one after the other. Pressing an Episode opens its card.
 // The ScrollView asks for the inset of the tab bar itself: iOS adds it alone only to a ScrollView that is the first
 // view of its tab.
-function Path({ prophetStories }: { prophetStories: ProphetStory[] }) {
+function Path({ prophetStories, progress }: PathProps) {
   const { t } = useTranslation();
   // Kept once the card is closed, so that its content does not vanish while it fades out.
   const [pressedEpisode, setPressedEpisode] = useState<PressedEpisode | null>(null);
   const [isCardVisible, setIsCardVisible] = useState(false);
 
-  const episodeStates = getEpisodeStates(prophetStories, finishedEpisodes);
+  const episodeStates = getEpisodeStates(prophetStories, progress.finishedEpisodes);
 
   function openCard(episode: PressedEpisode) {
     setPressedEpisode(episode);
     setIsCardVisible(true);
+  }
+
+  // `navigate` opens the Episode once, even when the button is pressed twice.
+  function start({ prophetStoryId, episodeIndex }: PressedEpisode) {
+    setIsCardVisible(false);
+    router.navigate({
+      pathname: "/episodes/[prophetStoryId]/[episodeNumber]",
+      params: { prophetStoryId, episodeNumber: episodeIndex + 1 },
+    });
   }
 
   function renderCard({ prophetStoryId, episodeIndex }: PressedEpisode) {
@@ -51,6 +62,7 @@ function Path({ prophetStories }: { prophetStories: ProphetStory[] }) {
         visible={isCardVisible}
         episode={episode}
         state={episodeStates[prophetStoryId][episodeIndex]}
+        onStart={() => start({ prophetStoryId, episodeIndex })}
         onClose={() => setIsCardVisible(false)}
       />
     );
@@ -105,20 +117,15 @@ function Path({ prophetStories }: { prophetStories: ProphetStory[] }) {
 export function HomeScreen() {
   const isFocused = useIsFocused();
   const insets = useSafeAreaInsets();
-  const { data: prophetStories, error, errorUpdateCount, isFetching, refetch } = useQuery(prophetStoriesQuery);
+  const { data, status } = useProphetStoriesWithProgress();
 
   return (
     <View style={{ flex: 1, paddingTop: insets.top, backgroundImage: gradients.forest }}>
       <StatusBar style={isFocused ? "light" : "dark"} />
-      {prophetStories !== undefined ? (
-        <Path prophetStories={prophetStories} />
+      {data !== undefined ? (
+        <Path prophetStories={data.prophetStories} progress={data.progress} />
       ) : (
-        <ProphetStoriesStatus
-          error={error}
-          hasFailed={errorUpdateCount > 0}
-          isLoading={isFetching}
-          onRetry={() => void refetch()}
-        />
+        <ProphetStoriesStatus {...status} />
       )}
     </View>
   );

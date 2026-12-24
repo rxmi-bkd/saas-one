@@ -5,6 +5,11 @@ export function raisedShadow(color: string, opacity: number): string {
   return `0 10px 15px -3px ${withOpacity(color, opacity)}`;
 }
 
+// The thick lower edge of a row that can be pressed.
+export function edgeShadow(color: string): string {
+  return `0 2px 0 ${color}`;
+}
+
 // The relief of a gold medallion or banner: lit from above, with a thick lower edge and a soft shadow.
 const goldRelief = [
   `inset 0 2px 0 ${withOpacity(palette.white, 0.55)}`,
@@ -21,6 +26,10 @@ export const shadows = {
     `0 3px 0 ${withOpacity(palette.black, 0.25)}`,
     `0 8px 18px ${withOpacity(palette.black, 0.25)}`,
   ].join(", "),
+  // Under a cream card laid on a forest page.
+  card: `0 10px 24px ${withOpacity(palette.black, 0.35)}`,
+  // Above a sheet pinned to the bottom of the page.
+  sheet: `0 -10px 30px ${withOpacity(palette.black, 0.35)}`,
   // Under a card that opens over the page.
   overlay: `0 20px 50px ${withOpacity(palette.black, 0.45)}`,
 } as const;

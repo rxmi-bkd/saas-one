@@ -140,14 +140,17 @@ export const fr: typeof en = {
     home: "Accueil",
     profile: "Profil",
   },
-  home: {
+  // Shared by the pages that need the Prophet Stories: Home and an Episode.
+  prophetStories: {
     loading: "Chargement des histoires des prophètes…",
-    empty: "Aucune histoire pour le moment. Reviens bientôt.",
     retry: "Réessayer",
     errors: {
       network: "Impossible de charger les histoires. Vérifie ta connexion.",
       other: "Impossible de charger les histoires. Réessaie.",
     },
+  },
+  home: {
+    empty: "Aucune histoire pour le moment. Reviens bientôt.",
     // Read by screen readers only.
     episode: {
       done: "Épisode {{number}} : {{title}}. Terminé.",
@@ -156,10 +159,38 @@ export const fr: typeof en = {
     },
     episodeCard: {
       close: "Fermer",
+      start: "Commencer",
+      review: "Revoir",
       locked: {
         explanation: "Termine les épisodes précédents pour débloquer celui-ci.",
         action: "Verrouillé",
       },
+    },
+  },
+  episode: {
+    quit: "Quitter l'épisode",
+    // Read by screen readers only.
+    progress: {
+      label: "Progression",
+      value: "Étape {{number}} sur {{total}}",
+    },
+    // Read by screen readers only.
+    option: {
+      right: "{{option}} Bonne réponse.",
+      wrong: "{{option}} Ta réponse, incorrecte.",
+    },
+    lesson: "Leçon",
+    continue: "Continuer",
+    finish: "Terminer",
+    result: {
+      right: "Bien joué !",
+      wrong: "Pas tout à fait",
+    },
+    complete: {
+      title: "Épisode terminé !",
+      rightAnswers: "Bonnes réponses",
+      // Read by screen readers only.
+      rightAnswersCount: "Bonnes réponses : {{right}} sur {{total}}",
     },
   },
   profile: {

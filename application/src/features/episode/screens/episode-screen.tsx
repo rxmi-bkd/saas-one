@@ -1,0 +1,64 @@
+import { router, useFocusEffect, useLocalSearchParams } from "expo-router";
+import { StatusBar } from "expo-status-bar";
+import { useState } from "react";
+import { View } from "react-native";
+import { useStore } from "zustand";
+
+import { EpisodeComplete } from "@/features/episode/components/episode-complete";
+import { OngoingEpisode } from "@/features/episode/components/ongoing-episode";
+import { type EpisodeRunStore, type EpisodeToStart, startEpisode } from "@/features/episode/episode-run";
+import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
+import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
+import { gradients } from "@/theme";
+
+// Closes the Episode, back to the Home already open below it.
+function goHome() {
+  router.dismissTo("/");
+}
+
+function GoHome() {
+  useFocusEffect(goHome);
+  return null;
+}
+
+function EpisodeRunPages({ episodeRun }: { episodeRun: EpisodeRunStore }) {
+  const run = useStore(episodeRun);
+
+  switch (run.status) {
+    case "ongoing":
+      return <OngoingEpisode run={run} onQuit={goHome} />;
+    case "complete":
+      return <EpisodeComplete run={run} onContinue={goHome} />;
+  }
+}
+
+// Starts the Episode when it opens, and keeps that run until it closes: what changes meanwhile, such as the progress
+// that finishing the Episode makes, does not start it again.
+function StartedEpisode(episodeToStart: EpisodeToStart) {
+  const [episodeRun] = useState(() => startEpisode(episodeToStart));
+
+  return episodeRun === null ? <GoHome /> : <EpisodeRunPages episodeRun={episodeRun} />;
+}
+
+// An Episode from its first Step to its end. All of it is one route, so going back never returns into a finished Episode.
+export function EpisodeScreen() {
+  const { prophetStoryId, episodeNumber } = useLocalSearchParams<"/episodes/[prophetStoryId]/[episodeNumber]">();
+  const { data, status } = useProphetStoriesWithProgress();
+
+  return (
+    <View style={{ flex: 1, backgroundImage: gradients.forest }}>
+      <StatusBar style="light" />
+      {data !== undefined ? (
+        <StartedEpisode
+          // A link to another Episode followed from this one opens in the same screen.
+          key={`${prophetStoryId}/${episodeNumber}`}
+          {...data}
+          prophetStoryId={prophetStoryId}
+          episodeIndex={Number(episodeNumber) - 1}
+        />
+      ) : (
+        <ProphetStoriesStatus {...status} />
+      )}
+    </View>
+  );
+}

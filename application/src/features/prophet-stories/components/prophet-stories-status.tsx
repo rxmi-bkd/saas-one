@@ -21,22 +21,27 @@ function toProphetStoriesError(error: unknown): ProphetStoriesError {
   return mapApiError<ProphetStoriesError>(error, { network: "network" }, "other");
 }
 
-// Takes the place of the path until the Prophet Stories are loaded: a spinner, then what went wrong if they are not.
+// Takes the place of a page until the Prophet Stories and the progress are loaded: a spinner, then what went wrong.
 export function ProphetStoriesStatus({ error, hasFailed, isLoading, onRetry }: ProphetStoriesStatusProps) {
   const { t } = useTranslation();
-  // Another tab may be open: the failure waits for Home, or screen readers would announce it over that tab.
+  // Another tab may be open: the failure waits for its page, or screen readers would announce it over that tab.
   const isFocused = useIsFocused();
 
   // While a retry runs, the button stays and shows the progress, so that a screen reader does not lose its place.
   const content = hasFailed ? (
     <>
       {error !== null && isFocused ? (
-        <ErrorMessage background="forest" message={t(`home.errors.${toProphetStoriesError(error)}`)} />
+        <ErrorMessage background="forest" message={t(`prophetStories.errors.${toProphetStoriesError(error)}`)} />
       ) : null}
-      <Button variant="gold" label={t("home.retry")} loading={isLoading} onPress={onRetry} />
+      <Button variant="gold" label={t("prophetStories.retry")} loading={isLoading} onPress={onRetry} />
     </>
   ) : (
-    <ActivityIndicator size="large" color={palette.gold300} accessible accessibilityLabel={t("home.loading")} />
+    <ActivityIndicator
+      size="large"
+      color={palette.gold300}
+      accessible
+      accessibilityLabel={t("prophetStories.loading")}
+    />
   );
 
   return (
