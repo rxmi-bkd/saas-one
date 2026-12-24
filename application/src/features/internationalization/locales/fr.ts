@@ -169,6 +169,12 @@ export const fr: typeof en = {
   },
   episode: {
     quit: "Quitter l'épisode",
+    quitCard: {
+      title: "Quitter cet épisode ?",
+      explanation: "Ta progression dans cet épisode sera perdue, et tu devras le recommencer depuis le début.",
+      continue: "Continuer l'épisode",
+      quit: "Quitter",
+    },
     // Read by screen readers only.
     progress: {
       label: "Progression",
