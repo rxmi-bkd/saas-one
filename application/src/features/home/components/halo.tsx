@@ -20,11 +20,11 @@ const ringStyle: ViewStyle = {
   pointerEvents: "none",
 };
 
-// A ring that swells and fades around its parent. With reduced motion, it stays still, slightly larger.
+// A ring that swells and fades around its parent. With reduced motion, there is none.
 export function Halo() {
   const isMotionReduced = useReducedMotion();
 
-  if (isMotionReduced) return <Animated.View style={[ringStyle, { transform: [{ scale: 1.12 }], opacity: 0.4 }]} />;
+  if (isMotionReduced) return null;
 
   return (
     <Animated.View
