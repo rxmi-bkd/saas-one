@@ -1,10 +1,16 @@
 import { Trans, useTranslation } from "react-i18next";
 
 import { Text } from "@/components/text";
-import { openLegalDocument } from "@/features/legal/open-legal-document";
+import { type LegalDocument, openLegalDocument } from "@/features/legal/open-legal-document";
 import { palette, spacing, withOpacity } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 const linkStyle = { color: palette.gold300 };
+
+function openWithVibration(legalDocument: LegalDocument) {
+  vibrateForButton();
+  void openLegalDocument(legalDocument);
+}
 
 // What creating an account means, with a link to each legal document. The translation holds the whole sentence and
 // marks where each link goes.
@@ -16,19 +22,14 @@ export function LegalNotice() {
 
   const links = {
     terms: (
-      <Text
-        variant="emphasis"
-        accessibilityRole="link"
-        style={linkStyle}
-        onPress={() => void openLegalDocument("terms")}
-      />
+      <Text variant="emphasis" accessibilityRole="link" style={linkStyle} onPress={() => openWithVibration("terms")} />
     ),
     privacy: (
       <Text
         variant="emphasis"
         accessibilityRole="link"
         style={linkStyle}
-        onPress={() => void openLegalDocument("privacy")}
+        onPress={() => openWithVibration("privacy")}
       />
     ),
   };

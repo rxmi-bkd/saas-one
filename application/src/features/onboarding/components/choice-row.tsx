@@ -4,6 +4,7 @@ import { Pressable, type PressableStateCallbackType, View, type ViewStyle } from
 import { Icon } from "@/components/icon";
 import { Text } from "@/components/text";
 import { gradients, palette, radii, spacing } from "@/theme";
+import { vibrateForChoice } from "@/utils/vibrate";
 
 type ChoiceRowProps = {
   // "radio" when the question takes one answer, inside a RadioGroup. "checkbox" when it takes several.
@@ -31,8 +32,13 @@ export function ChoiceRow({ role, label, detail, selected, onPress, icon }: Choi
     backgroundColor: pressed ? palette.cream100 : palette.cream50,
   });
 
+  function press() {
+    vibrateForChoice();
+    onPress();
+  }
+
   return (
-    <Pressable accessibilityRole={role} accessibilityState={{ checked: selected }} onPress={onPress} style={rowStyle}>
+    <Pressable accessibilityRole={role} accessibilityState={{ checked: selected }} onPress={press} style={rowStyle}>
       {icon}
       <View style={{ flex: 1 }}>
         <Text variant="bodyMedium" style={{ color: palette.forest800 }}>

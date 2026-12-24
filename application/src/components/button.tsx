@@ -19,6 +19,7 @@ import {
   spacing,
   withOpacity,
 } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 type ButtonProps = {
   label: string;
@@ -103,13 +104,18 @@ export function Button({ label, variant, icon, disabled = false, loading = false
     hasIcon && ({ flexDirection: "row", gap: spacing.xs, paddingHorizontal: spacing.lg } as const),
   ];
 
+  function press() {
+    vibrateForButton();
+    onPress();
+  }
+
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={label}
       accessibilityState={{ busy: loading }}
       disabled={blocked}
-      onPress={onPress}
+      onPress={press}
       style={buttonStyle}
     >
       <View style={contentStyle}>

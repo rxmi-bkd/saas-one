@@ -8,6 +8,7 @@ import { PadlockIcon } from "@/features/home/components/padlock-icon";
 import { PlayIcon } from "@/features/home/components/play-icon";
 import type { EpisodeState } from "@/features/prophet-stories/episode-states";
 import { gradients, palette, radii, rings, shadows, withOpacity } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 type EpisodeButtonProps = {
   // The place of the Episode in its Prophet Story, from 1.
@@ -54,11 +55,16 @@ const stateIcons: Record<EpisodeState, ReactNode> = {
 export function EpisodeButton({ number, title, state, onPress }: EpisodeButtonProps) {
   const { t } = useTranslation();
 
+  function press() {
+    vibrateForButton();
+    onPress();
+  }
+
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={t(`home.episode.${state}`, { number, title })}
-      onPress={onPress}
+      onPress={press}
       style={({ pressed }) => [
         { alignItems: "center", justifyContent: "center", borderRadius: radii.full },
         stateStyles[state],

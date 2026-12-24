@@ -2,6 +2,7 @@ import { Pressable, type PressableStateCallbackType, type ViewStyle } from "reac
 
 import { Text } from "@/components/text";
 import { type TextVariant, palette, pressedOpacity, spacing } from "@/theme";
+import { vibrateForButton } from "@/utils/vibrate";
 
 type TextButtonProps = {
   label: string;
@@ -34,8 +35,13 @@ export function TextButton({ label, variant, disabled = false, onPress }: TextBu
     opacity: pressed && !disabled ? pressedOpacity : 1,
   });
 
+  function press() {
+    vibrateForButton();
+    onPress();
+  }
+
   return (
-    <Pressable accessibilityRole="button" disabled={disabled} onPress={onPress} style={buttonStyle}>
+    <Pressable accessibilityRole="button" disabled={disabled} onPress={press} style={buttonStyle}>
       <Text variant={labelVariant} style={{ textAlign: "center", color }}>
         {label}
       </Text>

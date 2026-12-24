@@ -8,6 +8,7 @@ import { getEventPlaces } from "@/features/episode/event-places";
 import { getOptionMarks } from "@/features/episode/option-marks";
 import type { Answer } from "@/features/prophet-stories/models/answer";
 import type { ChronologyInteraction } from "@/features/prophet-stories/models/step";
+import { vibrateForChoice } from "@/utils/vibrate";
 
 type ChronologyOptionsProps = {
   interaction: ChronologyInteraction;
@@ -49,6 +50,8 @@ export function ChronologyOptions({ interaction, answer, result, onOptionPress }
         spokenStatus={t(`episode.event.${mark}`, { place, rightPlace })}
         disabled={result !== null}
         onPress={() => {
+          // The last event vibrates for the result instead.
+          if (place !== null || nextPlace < places.length) vibrateForChoice();
           announcePress(place);
           onOptionPress(optionIndex);
         }}
