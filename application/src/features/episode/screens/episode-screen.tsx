@@ -20,6 +20,12 @@ import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-pr
 import { useNow } from "@/hooks/use-now";
 import { gradients } from "@/theme";
 
+// Spelled out rather than taken from the route: the types of the routes are generated, and git ignores them.
+type EpisodeParams = {
+  prophetStoryId: string;
+  episodeNumber: string;
+};
+
 // Closes the Episode, back to the Home already open below it.
 function goHome() {
   router.dismissTo("/");
@@ -73,7 +79,7 @@ function StartedEpisode(episodeToStart: EpisodeToStart) {
 
 // An Episode from its first Step to its end. All of it is one route, so going back never returns into a finished Episode.
 export function EpisodeScreen() {
-  const { prophetStoryId, episodeNumber } = useLocalSearchParams<"/episodes/[prophetStoryId]/[episodeNumber]">();
+  const { prophetStoryId, episodeNumber } = useLocalSearchParams<EpisodeParams>();
   const { data, status } = useProphetStoriesWithProgress();
 
   return (
