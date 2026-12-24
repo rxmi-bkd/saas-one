@@ -12,7 +12,7 @@ export function edgeShadow(color: string): string {
 
 const softShadow = `0 10px 24px ${withOpacity(palette.black, 0.35)}`;
 
-// The thickness of a gold medallion or banner: lit from above, with a thick lower edge.
+// The thickness of a gold medallion: lit from above, with a thick lower edge.
 const goldEdge = [
   `inset 0 2px 0 ${withOpacity(palette.white, 0.55)}`,
   `inset 0 -3px 0 ${withOpacity(palette.black, 0.12)}`,
@@ -21,8 +21,8 @@ const goldEdge = [
 
 export const shadows = {
   goldRelief: `${goldEdge}, ${softShadow}`,
-  // The glow lies above the soft shadow, which would dull it.
-  goldReliefGlowing: `${goldEdge}, 0 0 36px 8px ${withOpacity(palette.gold400, 0.55)}, ${softShadow}`,
+  // Around what stands out on a forest page. It is light, not a shadow: nothing looks raised.
+  goldGlow: `0 0 36px 8px ${withOpacity(palette.gold400, 0.55)}`,
   dangerRelief: [
     `inset 0 2px 0 ${withOpacity(palette.white, 0.35)}`,
     `inset 0 -3px 0 ${withOpacity(palette.black, 0.15)}`,

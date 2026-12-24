@@ -24,14 +24,13 @@ const stateStyles: Record<EpisodeState, ViewStyle> = {
     width: 70,
     height: 70,
     backgroundImage: gradients.goldDeep,
-    boxShadow: shadows.goldRelief,
     ...rings.gold,
   },
   current: {
     width: 80,
     height: 80,
     backgroundImage: gradients.goldBright,
-    boxShadow: shadows.goldReliefGlowing,
+    boxShadow: shadows.goldGlow,
     ...rings.gold,
   },
   locked: {
