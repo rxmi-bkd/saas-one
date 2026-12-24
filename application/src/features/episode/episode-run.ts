@@ -24,13 +24,13 @@ export type EpisodeRun = {
   /** How the answer turned out, null until it is checked. */
   result: AnswerResult | null;
   rightAnswerCount: number;
-  /** Whether the last Life was lost here. Decided when the answer is checked, even if a Life comes back since. */
+  /** Whether a wrong answer took the last Life here. Decided when the answer is checked, even if a Life comes back since. */
   hasLostLastLife: boolean;
   /** Presses an option of the current Interaction. A complete answer is checked at once, and cannot change any more. */
   pressOption: (optionIndex: number) => void;
   /**
-   * Goes on to the next Step, or ends the Episode: complete after the last Step, or out of Lives once the last one is
-   * lost. An Interaction must be answered first.
+   * Goes on to the next Step, or ends the Episode: complete after the last Step, whatever Lives are left, or out of
+   * Lives once a wrong answer took the last one. An Interaction must be answered first.
    * It takes the Step the User sees, so that a second press before the next one shows does not skip it.
    */
   continueFrom: (stepIndex: number) => void;

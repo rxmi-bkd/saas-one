@@ -144,6 +144,8 @@ export const fr: typeof en = {
   lives: {
     // Read by screen readers only.
     held: "Vies : {{held}} sur {{max}}",
+    // Above the time left.
+    next: "Prochaine vie dans",
     // The spaces do not break, so that the time stays on one line.
     timeLeft: {
       minutes: "{{minutes}}\u00a0min",
@@ -225,6 +227,7 @@ export const fr: typeof en = {
     },
     complete: {
       title: "Épisode terminé !",
+      livesLeft: "Vies restantes",
       rightAnswers: "Bonnes réponses",
       // Read by screen readers only.
       rightAnswersCount: "Bonnes réponses : {{right}} sur {{total}}",
@@ -232,7 +235,6 @@ export const fr: typeof en = {
     outOfLives: {
       title: "Plus de vies",
       explanation: "C'était ta dernière vie. Ta progression dans cet épisode est perdue.",
-      nextLife: "Prochaine vie dans",
       backToHome: "Retour à l'accueil",
     },
   },

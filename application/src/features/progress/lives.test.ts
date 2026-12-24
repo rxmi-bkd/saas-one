@@ -1,5 +1,6 @@
 import { queryClient } from "@/api/query-client";
 import { type EpisodeRunStore, startEpisode } from "@/features/episode/episode-run";
+import { getEpisodeStates } from "@/features/prophet-stories/episode-states";
 import { prophetStoriesQuery } from "@/features/prophet-stories/prophet-stories-query";
 import { fakeAsyncStorage } from "@/testing/fake-async-storage";
 import { fakeNetwork } from "@/testing/fake-network";
@@ -7,6 +8,7 @@ import { fakeNetwork } from "@/testing/fake-network";
 import { getHeldLives } from "./lives";
 import { settleLives } from "./progress-actions";
 import { progressQuery } from "./progress-query";
+import { getStreakDays } from "./streak";
 
 const CURRENT_USER = "/api/v1/mobile/users/me";
 
@@ -63,12 +65,29 @@ async function loseLives(count: number): Promise<EpisodeRunStore> {
   return episodeRun;
 }
 
-async function finishFirstEpisode() {
+// Answers both Interactions of the first Episode of Adam, then goes on to its Lesson, the last Step.
+async function goToLesson(first: "right" | "wrong" = "right", second: "right" | "wrong" = "right") {
   const episodeRun = await startAdam(0);
-  answerNext(episodeRun, "right");
-  answerNext(episodeRun, "right");
+  answerNext(episodeRun, first);
+  answerNext(episodeRun, second);
   goOn(episodeRun);
+  return episodeRun;
+}
+
+async function finishFirstEpisode(first?: "right" | "wrong", second?: "right" | "wrong") {
+  const episodeRun = await goToLesson(first, second);
   goOn(episodeRun);
+  return episodeRun;
+}
+
+// The states of the Episodes of Adam and the Streak, as Home shows them.
+async function home() {
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
+  const { finishedEpisodes, streak } = await queryClient.query(progressQuery);
+  return {
+    episodes: getEpisodeStates(prophetStories, finishedEpisodes).adam,
+    streakDays: getStreakDays(streak, Date.now()),
+  };
 }
 
 // The Lives shown at the top of Home and of the Episode, and the time left before the next one.
@@ -290,14 +309,99 @@ describe("a lost Life", () => {
 
   test("is lost the same way in a done Episode gone through again", async () => {
     await finishFirstEpisode();
+    expect(await shownLives()).toMatchObject({ count: 4 });
 
     await loseLives(1);
 
-    expect(await shownLives()).toMatchObject({ count: 4 });
+    expect(await shownLives()).toMatchObject({ count: 3 });
   });
 });
 
-describe("the last Life", () => {
+describe("finishing an Episode", () => {
+  test("costs one Life when every answer was right", async () => {
+    await finishFirstEpisode();
+
+    expect(await shownLives()).toEqual({ count: 4, nextLifeIn: 5 * HOUR });
+  });
+
+  test.each([
+    ["one wrong answer", "wrong", "right", 3],
+    ["two wrong answers", "wrong", "wrong", 2],
+  ] as const)("costs one Life more than %s", async (_, first, second, count) => {
+    const episodeRun = await finishFirstEpisode(first, second);
+
+    expect(episodeRun.getState()).toMatchObject({ status: "complete" });
+    expect(await shownLives()).toMatchObject({ count });
+  });
+
+  test("costs one Life again in a done Episode", async () => {
+    await finishFirstEpisode();
+
+    await finishFirstEpisode();
+
+    expect(await shownLives()).toMatchObject({ count: 3 });
+  });
+
+  test("costs one Life when the last button is pressed twice", async () => {
+    const episodeRun = await goToLesson();
+    const { stepIndex, continueFrom } = episodeRun.getState();
+
+    continueFrom(stepIndex);
+    continueFrom(stepIndex);
+
+    expect(await shownLives()).toMatchObject({ count: 4 });
+  });
+
+  test("costs nothing until then: an Episode quit on its Lesson takes only its wrong answers", async () => {
+    await goToLesson("right", "right");
+    expect(await shownLives()).toMatchObject({ count: 5 });
+
+    await goToLesson("wrong", "right");
+    expect(await shownLives()).toMatchObject({ count: 4 });
+  });
+
+  test("lets a wait already running go on", async () => {
+    await loseLives(1);
+    wait(2 * HOUR);
+
+    await finishFirstEpisode();
+
+    expect(await shownLives()).toEqual({ count: 3, nextLifeIn: 3 * HOUR });
+  });
+
+  test("takes a Life that stays lost after the app restarts", async () => {
+    await finishFirstEpisode();
+
+    await restartApp();
+
+    expect(await shownLives()).toEqual({ count: 4, nextLifeIn: 5 * HOUR });
+    expect(await home()).toMatchObject({ episodes: ["done", "current", "locked", "locked"], streakDays: 1 });
+  });
+
+  test("with the last Life completes it, unlocks the next one and counts for the Streak", async () => {
+    await loseLives(4);
+
+    const episodeRun = await finishFirstEpisode();
+
+    expect(episodeRun.getState()).toMatchObject({ status: "complete" });
+    expect(await home()).toEqual({ episodes: ["done", "current", "locked", "locked"], streakDays: 1 });
+    expect(await shownLives()).toEqual({ count: 0, nextLifeIn: 5 * HOUR });
+  });
+
+  test("with the last Life lets no Episode start until one comes back", async () => {
+    await loseLives(4);
+    await finishFirstEpisode();
+
+    wait(5 * HOUR - 1);
+    expect(await openAdam(0)).toBeNull();
+    expect(await openAdam(1)).toBeNull();
+
+    wait(1);
+    expect(await openAdam(1)).not.toBeNull();
+  });
+});
+
+describe("the last Life lost to a wrong answer", () => {
   test("ends the Episode once the User has read the explanation", async () => {
     const episodeRun = await loseLives(5);
     expect(episodeRun.getState()).toMatchObject({ status: "ongoing", result: "wrong" });
@@ -333,7 +437,7 @@ describe("the last Life", () => {
 describe("without any Life", () => {
   test("neither the current Episode nor a done one starts", async () => {
     await finishFirstEpisode();
-    await loseLives(5);
+    await loseLives(4);
 
     expect(await openAdam(0)).toBeNull();
     expect(await openAdam(1)).toBeNull();

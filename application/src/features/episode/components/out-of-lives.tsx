@@ -2,11 +2,9 @@ import { useTranslation } from "react-i18next";
 import { View } from "react-native";
 
 import { HeartIcon } from "@/components/heart-icon";
-import { Text } from "@/components/text";
 import { EpisodeEnd } from "@/features/episode/components/episode-end";
-import { FramedCard } from "@/features/episode/components/framed-card";
 import { MEDALLION_EMBLEM_SIZE, Medallion } from "@/features/episode/components/medallion";
-import { formatTimeLeft } from "@/features/progress/format-time-left";
+import { NextLifeCard } from "@/features/episode/components/next-life-card";
 import type { HeldLives } from "@/features/progress/lives";
 import { MAX_LIVES } from "@/features/progress/models/progress";
 import { palette, spacing, withOpacity } from "@/theme";
@@ -37,21 +35,6 @@ function LivesRow({ count }: { count: number }) {
         />
       ))}
     </View>
-  );
-}
-
-function NextLifeCard({ nextLifeIn }: { nextLifeIn: number }) {
-  const { t } = useTranslation();
-
-  return (
-    <FramedCard accessible style={{ alignSelf: "stretch", alignItems: "center", paddingVertical: spacing.md }}>
-      <Text variant="cardNote" style={{ textAlign: "center", color: palette.inkMuted }}>
-        {t("episode.outOfLives.nextLife")}
-      </Text>
-      <Text variant="bodyBold" style={{ textAlign: "center", color: palette.forest800 }}>
-        {formatTimeLeft(t, nextLifeIn)}
-      </Text>
-    </FramedCard>
   );
 }
 
