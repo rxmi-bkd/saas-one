@@ -1,13 +1,4 @@
 import { Routes } from '@angular/router';
-import { Main } from './layout/main/main';
-import { Public } from './layout/public/public';
-import { SignIn } from './features/auth/sign-in/sign-in';
-import { ResetPassword } from './features/auth/reset-password/reset-password';
-import { PasswordUpdated } from './features/auth/password-updated/password-updated';
-import { EnableAccount } from './features/auth/enable-account/enable-account';
-import { Admin } from './features/admin/admin';
-import { NotFound } from './layout/not-found/not-found';
-import { AccessDenied } from './layout/access-denied/access-denied';
 import { guestGuard } from './features/auth/guards/guest-guard';
 import { authenticationGuard } from './features/auth/guards/authentication-guard';
 import { adminGuard } from './features/auth/guards/admin-guard';
@@ -31,18 +22,18 @@ export const routes: Routes = [
   },
   {
     path: '',
-    component: Main,
+    loadComponent: () => import('./layout/main/main').then((module) => module.Main),
     children: [
       {
         path: ROUTE_PATHS.admin,
         canActivate: [authenticationGuard, adminGuard],
-        component: Admin,
+        loadComponent: () => import('./features/admin/admin').then((module) => module.Admin),
       },
     ],
   },
   {
     path: '',
-    component: Public,
+    loadComponent: () => import('./layout/public/public').then((module) => module.Public),
     children: [
       {
         path: ROUTE_PATHS.home,
@@ -50,29 +41,32 @@ export const routes: Routes = [
         children: [
           {
             path: ROUTE_PATHS.signIn,
-            component: SignIn,
+            loadComponent: () => import('./features/auth/sign-in/sign-in').then((module) => module.SignIn),
           },
           {
             path: ROUTE_PATHS.resetPassword,
-            component: ResetPassword,
+            loadComponent: () =>
+              import('./features/auth/reset-password/reset-password').then((module) => module.ResetPassword),
           },
           {
             path: ROUTE_PATHS.passwordUpdated,
-            component: PasswordUpdated,
+            loadComponent: () =>
+              import('./features/auth/password-updated/password-updated').then((module) => module.PasswordUpdated),
           },
           {
             path: ROUTE_PATHS.enableAccount,
-            component: EnableAccount,
+            loadComponent: () =>
+              import('./features/auth/enable-account/enable-account').then((module) => module.EnableAccount),
           },
         ],
       },
       {
         path: ROUTE_PATHS.accessDenied,
-        component: AccessDenied,
+        loadComponent: () => import('./layout/access-denied/access-denied').then((module) => module.AccessDenied),
       },
       {
         path: '**',
-        component: NotFound,
+        loadComponent: () => import('./layout/not-found/not-found').then((module) => module.NotFound),
       },
     ],
   },
