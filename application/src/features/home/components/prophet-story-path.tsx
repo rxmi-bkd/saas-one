@@ -7,7 +7,7 @@ import { EpisodeButton } from "@/features/home/components/episode-button";
 import { MAX_OFFSET, ROW_HEIGHT, getEpisodeOffsets, getFirstBend, getPathLine } from "@/features/home/episode-path";
 import type { EpisodeState } from "@/features/prophet-stories/episode-states";
 import type { ProphetStory } from "@/features/prophet-stories/models/prophet-story";
-import { gradients, palette, radii, shadows, spacing, withOpacity } from "@/theme";
+import { gradients, palette, radii, rings, shadows, spacing } from "@/theme";
 
 type ProphetStoryPathProps = {
   prophetStory: ProphetStory;
@@ -30,9 +30,7 @@ function Banner({ title }: { title: string }) {
         paddingHorizontal: spacing.lg,
         borderRadius: radii["3xl"],
         backgroundImage: gradients.gold,
-        outlineWidth: 2,
-        outlineOffset: 3,
-        outlineColor: withOpacity(palette.gold200, 0.7),
+        ...rings.gold,
         boxShadow: shadows.goldRelief,
       }}
     >

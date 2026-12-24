@@ -32,6 +32,8 @@ export const shadows = {
     `0 3px 0 ${withOpacity(palette.black, 0.25)}`,
     `0 8px 18px ${withOpacity(palette.black, 0.25)}`,
   ].join(", "),
+  // Lights a thin gold bar from above.
+  shine: `inset 0 1px 0 ${withOpacity(palette.white, 0.55)}`,
   // Under a cream card laid on a forest page.
   card: `0 10px 24px ${withOpacity(palette.black, 0.35)}`,
   // Above a sheet pinned to the bottom of the page.

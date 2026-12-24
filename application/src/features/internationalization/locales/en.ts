@@ -151,8 +151,8 @@ export const en = {
     loading: "Loading the Prophet Stories…",
     retry: "Try again",
     errors: {
-      network: "Can't load the stories. Check your connection.",
-      other: "Can't load the stories. Try again.",
+      network: "Can't load the Prophet Stories. Check your connection.",
+      other: "Can't load the Prophet Stories. Try again.",
     },
   },
   // Shared by Home and Episode complete.
@@ -163,7 +163,7 @@ export const en = {
     description: "Streak: {{days}}",
   },
   home: {
-    empty: "No stories yet. Come back soon.",
+    empty: "No Prophet Stories yet. Come back soon.",
     // Read by screen readers only.
     episode: {
       done: "Episode {{number}}: {{title}}. Done.",

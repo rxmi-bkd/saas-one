@@ -30,7 +30,7 @@ These win over the Expo skills wherever they disagree.
 
 - Write one-off styles inline, even long ones. Variants and styles used more than once are plain objects typed `ViewStyle` or `Record<Variant, ViewStyle>`, above the component. This replaces `StyleSheet.create`; `StyleSheet.absoluteFill` is fine.
 - The React Compiler memoizes: add no `useMemo` or `useCallback`.
-- Take colors, spacing, radii, gradients and shadows from `@/theme`. The brand palette replaces the system colors (`Color`, `PlatformColor`), and the app is light only.
+- Take colors, spacing, radii, rings, gradients and shadows from `@/theme`. The brand palette replaces the system colors (`Color`, `PlatformColor`), and the app is light only.
 - Write text with `Text` from `@/components/text` and a named `variant`. A text input or a native header takes `textStyles.<name>` through its style. Add a named style rather than setting a font size on a screen.
 
 ### Interface
@@ -49,8 +49,8 @@ These win over the Expo skills wherever they disagree.
 ### Data
 
 - Requests go through `backend` (`src/api/backend.ts`), built on `expo/fetch`. API functions return the data itself; failures are an `ApiError` or a `NetworkError`, which each screen maps to its own error keys with `mapApiError`.
-- React Query owns server data: the User lives in `currentUserQuery`. The auth store holds only the sign-in state and its actions. Forms submit through mutations built on `useSubmitMutation`, which sends one request however often the button is tapped.
-- The User's progress lives in `progressQuery`, and changes only through the actions of `src/features/progress/progress-actions.ts`. `progress-storage.ts` is the only file that knows it is kept on the phone, with AsyncStorage, under the User's id: signing out leaves it there, and Account Deletion erases it. A new kind of progress is one more field of `progressSchema`, whose `catch` gives its value for a new User and for progress stored before it existed. An Episode being gone through is a store of its own, made by `startEpisode` each time its screen opens and gone with it.
+- React Query owns server data: the User lives in `currentUserQuery`. The auth store holds only the sign-in state and its actions. The User's id is kept on the phone beside the Access Token, only for Account Deletion to know whose progress to erase. Forms submit through mutations built on `useSubmitMutation`, which sends one request however often the button is tapped.
+- The User's progress lives in `progressQuery`, and changes only through the actions of `src/features/progress/progress-actions.ts`, which also erases it. `progress-storage.ts` is the only file that knows it is kept on the phone, with AsyncStorage, under the User's id: signing out leaves it there, and Account Deletion erases it. A new kind of progress is one more field of `progressSchema`, whose `catch` gives its value for a new User and for progress stored before it existed. An Episode being gone through is a store of its own, made by `startEpisode` each time its screen opens and gone with it.
 
 ### Tests
 

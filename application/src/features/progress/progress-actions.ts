@@ -4,7 +4,7 @@ import { currentUserQuery } from "@/features/users/current-user-query";
 import { withReturnedLives, withoutOneLife } from "./lives";
 import type { Progress } from "./models/progress";
 import { progressQuery } from "./progress-query";
-import { saveProgress } from "./progress-storage";
+import { eraseProgress, saveProgress } from "./progress-storage";
 import { extendStreak } from "./streak";
 
 // Every change of the User's progress goes through here: it shows at once, and is stored behind it. Without loaded
@@ -58,4 +58,12 @@ export function settleLives() {
     const lives = withReturnedLives(progress.lives, Date.now());
     return lives === progress.lives ? progress : { ...progress, lives };
   });
+}
+
+/**
+ * Erases what the phone keeps for a User whose account is deleted. Sign them out first, so that no change is stored
+ * after it. Never fails.
+ */
+export function forgetProgress(userId: string): Promise<void> {
+  return eraseProgress(userId);
 }

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { View, type ViewStyle } from "react-native";
 
-import { gradients, palette, radii, shadows, withOpacity } from "@/theme";
+import { gradients, palette, radii, rings, shadows, withOpacity } from "@/theme";
 
 type MedallionProps = {
   variant: "gold" | "danger";
@@ -18,7 +18,7 @@ const variants: Record<MedallionProps["variant"], { halo: ViewStyle; medallion: 
     halo: { backgroundColor: withOpacity(palette.gold300, 0.15) },
     medallion: {
       backgroundImage: gradients.goldBright,
-      outlineColor: withOpacity(palette.gold200, 0.7),
+      ...rings.gold,
       boxShadow: shadows.goldRelief,
     },
   },
@@ -26,7 +26,7 @@ const variants: Record<MedallionProps["variant"], { halo: ViewStyle; medallion: 
     halo: { backgroundColor: withOpacity(palette.danger400, 0.15) },
     medallion: {
       backgroundImage: gradients.dangerBright,
-      outlineColor: withOpacity(palette.danger300, 0.6),
+      ...rings.danger,
       boxShadow: shadows.dangerRelief,
     },
   },
@@ -49,8 +49,6 @@ export function Medallion({ variant, children }: MedallionProps) {
     alignItems: "center",
     justifyContent: "center",
     borderRadius: radii.full,
-    outlineWidth: 2,
-    outlineOffset: 3,
     ...medallion,
   };
 

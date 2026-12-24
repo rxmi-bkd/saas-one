@@ -1,12 +1,12 @@
 import { queryClient } from "@/api/query-client";
-import { getHeldLives } from "@/features/progress/lives";
-import { settleLives } from "@/features/progress/progress-actions";
-import { progressQuery } from "@/features/progress/progress-query";
+import { type EpisodeRunStore, startEpisode } from "@/features/episode/episode-run";
 import { prophetStoriesQuery } from "@/features/prophet-stories/prophet-stories-query";
 import { fakeAsyncStorage } from "@/testing/fake-async-storage";
 import { fakeNetwork } from "@/testing/fake-network";
 
-import { type EpisodeRunStore, startEpisode } from "./episode-run";
+import { getHeldLives } from "./lives";
+import { settleLives } from "./progress-actions";
+import { progressQuery } from "./progress-query";
 
 const CURRENT_USER = "/api/v1/mobile/users/me";
 

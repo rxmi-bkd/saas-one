@@ -1,12 +1,9 @@
 import { useTranslation } from "react-i18next";
-import { ScrollView, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { View } from "react-native";
 
-import { Button } from "@/components/button";
 import { HeartIcon } from "@/components/heart-icon";
-import { Ornament } from "@/components/ornament";
 import { Text } from "@/components/text";
-import { FirstRead } from "@/features/episode/components/first-read";
+import { EpisodeEnd } from "@/features/episode/components/episode-end";
 import { FramedCard } from "@/features/episode/components/framed-card";
 import { MEDALLION_EMBLEM_SIZE, Medallion } from "@/features/episode/components/medallion";
 import { formatTimeLeft } from "@/features/progress/format-time-left";
@@ -20,9 +17,8 @@ type OutOfLivesProps = {
   onLeave: () => void;
 };
 
-const MAX_TEXT_WIDTH = 300;
-
-function Hearts({ count }: { count: number }) {
+// Every Life the User can hold, the ones they hold now filled in.
+function LivesRow({ count }: { count: number }) {
   const { t } = useTranslation();
 
   return (
@@ -62,54 +58,21 @@ function NextLifeCard({ nextLifeIn }: { nextLifeIn: number }) {
 // The end of an Episode when a wrong answer took the last Life: what it means and when the next Life comes back.
 export function OutOfLives({ lives, onLeave }: OutOfLivesProps) {
   const { t } = useTranslation();
-  const insets = useSafeAreaInsets();
 
   return (
-    <View style={{ flex: 1, overflow: "hidden", paddingTop: insets.top }}>
-      <Ornament
-        size={256}
-        color={palette.gold300}
-        opacity={0.15}
-        style={{ position: "absolute", top: -64, left: -80 }}
-      />
-      <Ornament
-        size={288}
-        color={palette.gold300}
-        opacity={0.15}
-        style={{ position: "absolute", right: -96, bottom: 160 }}
-      />
-      <ScrollView
-        alwaysBounceVertical={false}
-        contentContainerStyle={{
-          flexGrow: 1,
-          alignItems: "center",
-          justifyContent: "center",
-          gap: spacing["2xl"],
-          padding: spacing.xl,
-        }}
-      >
+    <EpisodeEnd
+      medallion={
         <Medallion variant="danger">
           <HeartIcon variant="broken" size={MEDALLION_EMBLEM_SIZE} color={palette.cream50} strokeWidth={1.6} />
         </Medallion>
-        <View style={{ alignItems: "center", gap: spacing.sm }}>
-          <FirstRead isHeader>
-            <Text variant="title" style={{ textAlign: "center", color: palette.cream50 }}>
-              {t("episode.outOfLives.title")}
-            </Text>
-          </FirstRead>
-          <Text
-            variant="cardBody"
-            style={{ maxWidth: MAX_TEXT_WIDTH, textAlign: "center", color: withOpacity(palette.cream50, 0.75) }}
-          >
-            {t("episode.outOfLives.explanation")}
-          </Text>
-        </View>
-        <Hearts count={lives.count} />
-        {lives.nextLifeIn !== null ? <NextLifeCard nextLifeIn={lives.nextLifeIn} /> : null}
-      </ScrollView>
-      <View style={{ paddingHorizontal: spacing.xl, paddingBottom: insets.bottom + spacing.sm }}>
-        <Button variant="gold" label={t("episode.outOfLives.backToHome")} onPress={onLeave} />
-      </View>
-    </View>
+      }
+      title={t("episode.outOfLives.title")}
+      text={t("episode.outOfLives.explanation")}
+      actionLabel={t("episode.outOfLives.backToHome")}
+      onAction={onLeave}
+    >
+      <LivesRow count={lives.count} />
+      {lives.nextLifeIn !== null ? <NextLifeCard nextLifeIn={lives.nextLifeIn} /> : null}
+    </EpisodeEnd>
   );
 }

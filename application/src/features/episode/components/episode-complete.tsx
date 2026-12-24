@@ -1,19 +1,15 @@
 import { useTranslation } from "react-i18next";
-import { ScrollView, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { View } from "react-native";
 
-import { Button } from "@/components/button";
 import { FlameIcon } from "@/components/flame-icon";
 import { Icon } from "@/components/icon";
-import { Ornament } from "@/components/ornament";
-import { Text } from "@/components/text";
-import { FirstRead } from "@/features/episode/components/first-read";
+import { EpisodeEnd } from "@/features/episode/components/episode-end";
 import { StatTile } from "@/features/episode/components/stat-tile";
 import { TrophyMedallion } from "@/features/episode/components/trophy-medallion";
 import type { EpisodeRun } from "@/features/episode/episode-run";
 import { useStreakTexts } from "@/features/progress/use-streak-texts";
 import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
-import { palette, radii, spacing, withOpacity } from "@/theme";
+import { palette, radii, spacing } from "@/theme";
 
 type EpisodeCompleteProps = {
   run: EpisodeRun;
@@ -65,51 +61,19 @@ function StreakTile() {
 // The end of an Episode: how well it went and the Streak, then back to Home.
 export function EpisodeComplete({ run, onContinue }: EpisodeCompleteProps) {
   const { t } = useTranslation();
-  const insets = useSafeAreaInsets();
 
   return (
-    <View style={{ flex: 1, overflow: "hidden", paddingTop: insets.top }}>
-      <Ornament
-        size={256}
-        color={palette.gold300}
-        opacity={0.15}
-        style={{ position: "absolute", top: -64, left: -80 }}
-      />
-      <Ornament
-        size={288}
-        color={palette.gold300}
-        opacity={0.15}
-        style={{ position: "absolute", right: -96, bottom: 160 }}
-      />
-      <ScrollView
-        alwaysBounceVertical={false}
-        contentContainerStyle={{
-          flexGrow: 1,
-          alignItems: "center",
-          justifyContent: "center",
-          gap: spacing["2xl"],
-          padding: spacing.xl,
-        }}
-      >
-        <TrophyMedallion />
-        <View style={{ gap: spacing.xs }}>
-          <FirstRead isHeader>
-            <Text variant="title" style={{ textAlign: "center", color: palette.cream50 }}>
-              {t("episode.complete.title")}
-            </Text>
-          </FirstRead>
-          <Text variant="cardBody" style={{ textAlign: "center", color: withOpacity(palette.cream50, 0.75) }}>
-            {run.episode.title}
-          </Text>
-        </View>
-        <View style={{ alignSelf: "stretch", flexDirection: "row", gap: spacing.md }}>
-          <RightAnswersTile {...run} />
-          <StreakTile />
-        </View>
-      </ScrollView>
-      <View style={{ paddingHorizontal: spacing.xl, paddingBottom: insets.bottom + spacing.sm }}>
-        <Button variant="gold" label={t("episode.continue")} onPress={onContinue} />
+    <EpisodeEnd
+      medallion={<TrophyMedallion />}
+      title={t("episode.complete.title")}
+      text={run.episode.title}
+      actionLabel={t("episode.continue")}
+      onAction={onContinue}
+    >
+      <View style={{ alignSelf: "stretch", flexDirection: "row", gap: spacing.md }}>
+        <RightAnswersTile {...run} />
+        <StreakTile />
       </View>
-    </View>
+    </EpisodeEnd>
   );
 }

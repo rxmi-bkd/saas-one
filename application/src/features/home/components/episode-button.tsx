@@ -6,7 +6,7 @@ import { Icon } from "@/components/icon";
 import { Halo } from "@/features/home/components/halo";
 import { PlayIcon } from "@/features/home/components/play-icon";
 import type { EpisodeState } from "@/features/prophet-stories/episode-states";
-import { gradients, palette, radii, shadows, withOpacity } from "@/theme";
+import { gradients, palette, radii, rings, shadows, withOpacity } from "@/theme";
 
 type EpisodeButtonProps = {
   // The place of the Episode in its Prophet Story, from 1.
@@ -18,26 +18,20 @@ type EpisodeButtonProps = {
 
 const ICON_SIZE = 36;
 
-const medallionRing: ViewStyle = {
-  outlineWidth: 2,
-  outlineOffset: 3,
-  outlineColor: withOpacity(palette.gold200, 0.7),
-};
-
 const stateStyles: Record<EpisodeState, ViewStyle> = {
   done: {
     width: 70,
     height: 70,
     backgroundImage: gradients.goldDeep,
     boxShadow: shadows.goldRelief,
-    ...medallionRing,
+    ...rings.gold,
   },
   current: {
     width: 80,
     height: 80,
     backgroundImage: gradients.goldBright,
     boxShadow: shadows.goldReliefGlowing,
-    ...medallionRing,
+    ...rings.gold,
   },
   locked: {
     width: 70,

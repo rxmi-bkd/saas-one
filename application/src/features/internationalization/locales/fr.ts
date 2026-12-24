@@ -156,8 +156,8 @@ export const fr: typeof en = {
     loading: "Chargement des histoires des prophètes…",
     retry: "Réessayer",
     errors: {
-      network: "Impossible de charger les histoires. Vérifie ta connexion.",
-      other: "Impossible de charger les histoires. Réessaie.",
+      network: "Impossible de charger les histoires des prophètes. Vérifie ta connexion.",
+      other: "Impossible de charger les histoires des prophètes. Réessaie.",
     },
   },
   // Shared by Home and Episode complete.
@@ -168,7 +168,7 @@ export const fr: typeof en = {
     description: "Série : {{days}}",
   },
   home: {
-    empty: "Aucune histoire pour le moment. Reviens bientôt.",
+    empty: "Aucune histoire des prophètes pour le moment. Reviens bientôt.",
     // Read by screen readers only.
     episode: {
       done: "Épisode {{number}} : {{title}}. Terminé.",

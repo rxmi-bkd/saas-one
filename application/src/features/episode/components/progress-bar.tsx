@@ -1,7 +1,7 @@
 import { View } from "react-native";
 import Animated, { cubicBezier, useReducedMotion } from "react-native-reanimated";
 
-import { gradients, palette, radii, withOpacity } from "@/theme";
+import { gradients, palette, radii, shadows } from "@/theme";
 
 type ProgressBarProps = {
   // From 0 to 1.
@@ -35,7 +35,7 @@ export function ProgressBar({ progress }: ProgressBarProps) {
           width: `${progress * 100}%`,
           borderRadius: radii.full,
           backgroundImage: gradients.gold,
-          boxShadow: `inset 0 1px 0 ${withOpacity(palette.white, 0.55)}`,
+          boxShadow: shadows.shine,
           transitionProperty: "width",
           transitionDuration: isMotionReduced ? 0 : 300,
           transitionTimingFunction: easeInOut,

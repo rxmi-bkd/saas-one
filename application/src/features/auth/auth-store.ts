@@ -3,7 +3,7 @@ import { create } from "zustand";
 import { setUnauthorizedHandler } from "@/api/backend";
 import { classifyApiError } from "@/api/errors/classify-api-error";
 import { queryClient } from "@/api/query-client";
-import { eraseProgress } from "@/features/progress/progress-storage";
+import { forgetProgress } from "@/features/progress/progress-actions";
 import { currentUserQuery } from "@/features/users/current-user-query";
 import { deleteCurrentUser } from "@/features/users/users-api";
 import {
@@ -108,7 +108,7 @@ export const useAuthStore = create<AuthState>()((set, get) => {
       if (classifyApiError(error) !== "notFound") throw error;
     }
     // Signing out comes first, so that no change can be stored after the progress is erased.
-    await Promise.all([signOut(), userId === null ? undefined : eraseProgress(userId)]);
+    await Promise.all([signOut(), userId === null ? undefined : forgetProgress(userId)]);
   }
 
   // An Access Token rejected on any later request signs the User out. While no User is signed in, a 401 is only a failed Sign In.

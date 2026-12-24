@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 import { Modal, ScrollView, View } from "react-native";
+import { useReducedMotion } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { CrossButton } from "@/components/cross-button";
-import { palette, radii, shadows, spacing, withOpacity } from "@/theme";
+import { palette, radii, rings, shadows, spacing, withOpacity } from "@/theme";
 
 type ModalCardProps = {
   visible: boolean;
@@ -20,12 +21,13 @@ const MAX_WIDTH = 480;
 export function ModalCard({ visible, closeLabel, onClose, children }: ModalCardProps) {
   // Read outside the Modal, which is a window of its own.
   const insets = useSafeAreaInsets();
+  const isMotionReduced = useReducedMotion();
 
   return (
     <Modal
       visible={visible}
       transparent
-      animationType="fade"
+      animationType={isMotionReduced ? "none" : "fade"}
       statusBarTranslucent
       navigationBarTranslucent
       onRequestClose={onClose}
@@ -50,9 +52,7 @@ export function ModalCard({ visible, closeLabel, onClose, children }: ModalCardP
             maxWidth: MAX_WIDTH,
             borderRadius: radii["3xl"],
             backgroundColor: palette.cream50,
-            outlineWidth: 2,
-            outlineOffset: 3,
-            outlineColor: withOpacity(palette.gold300, 0.7),
+            ...rings.cream,
             boxShadow: shadows.overlay,
           }}
         >

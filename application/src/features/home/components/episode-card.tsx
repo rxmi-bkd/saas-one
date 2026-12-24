@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Trans, useTranslation } from "react-i18next";
 import { View } from "react-native";
 
@@ -24,19 +25,35 @@ type EpisodeCardProps = {
   onClose: () => void;
 };
 
+type UnavailableNoticeProps = {
+  // Why the User cannot go through the Episode.
+  children: ReactNode;
+  label: string;
+  // Drawn before the label, in the color UNAVAILABLE_COLOR.
+  icon: ReactNode;
+};
+
+function UnavailableNotice({ children, label, icon }: UnavailableNoticeProps) {
+  return (
+    <View style={{ gap: spacing.lg }}>
+      <Text variant="cardNote" style={{ textAlign: "center", color: palette.inkMuted }}>
+        {children}
+      </Text>
+      <UnavailableButton icon={icon} label={label} />
+    </View>
+  );
+}
+
 function LockedNotice() {
   const { t } = useTranslation();
 
   return (
-    <View style={{ gap: spacing.lg }}>
-      <Text variant="cardNote" style={{ textAlign: "center", color: palette.inkMuted }}>
-        {t("home.episodeCard.locked.explanation")}
-      </Text>
-      <UnavailableButton
-        icon={<Icon name="padlock" size={20} color={UNAVAILABLE_COLOR} />}
-        label={t("home.episodeCard.locked.action")}
-      />
-    </View>
+    <UnavailableNotice
+      icon={<Icon name="padlock" size={20} color={UNAVAILABLE_COLOR} />}
+      label={t("home.episodeCard.locked.action")}
+    >
+      {t("home.episodeCard.locked.explanation")}
+    </UnavailableNotice>
   );
 }
 
@@ -45,20 +62,17 @@ function OutOfLivesNotice({ nextLifeIn }: { nextLifeIn: number }) {
   const timeLeft = formatTimeLeft(t, nextLifeIn);
 
   return (
-    <View style={{ gap: spacing.lg }}>
-      <Text variant="cardNote" style={{ textAlign: "center", color: palette.inkMuted }}>
-        <Trans
-          t={t}
-          i18nKey="home.episodeCard.outOfLives.explanation"
-          values={{ timeLeft }}
-          components={{ time: <Text variant="emphasis" /> }}
-        />
-      </Text>
-      <UnavailableButton
-        icon={<HeartIcon variant="outline" size={20} color={UNAVAILABLE_COLOR} />}
-        label={t("home.episodeCard.outOfLives.action")}
+    <UnavailableNotice
+      icon={<HeartIcon variant="outline" size={20} color={UNAVAILABLE_COLOR} />}
+      label={t("home.episodeCard.outOfLives.action")}
+    >
+      <Trans
+        t={t}
+        i18nKey="home.episodeCard.outOfLives.explanation"
+        values={{ timeLeft }}
+        components={{ time: <Text variant="emphasis" /> }}
       />
-    </View>
+    </UnavailableNotice>
   );
 }
 
