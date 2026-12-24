@@ -13,8 +13,9 @@ import {
   type EpisodeToStart,
   startEpisode,
 } from "@/features/episode/episode-run";
-import { type HeldLives, getHeldLives } from "@/features/progress/lives";
+import type { HeldLives } from "@/features/progress/lives";
 import type { Lives } from "@/features/progress/models/progress";
+import { useHeldLives } from "@/features/progress/use-held-lives";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
 import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
 import { useNow } from "@/hooks/use-now";
@@ -54,13 +55,13 @@ type EpisodeRunPagesProps = {
 
 function EpisodeRunPages({ episodeRun, lives }: EpisodeRunPagesProps) {
   const run = useStore(episodeRun);
-  const now = useNow();
+  const heldLives = useHeldLives(lives, useNow());
 
   return (
     <>
       {/* The iOS back swipe would leave the Episode without the confirmation that quitting asks for. */}
       <Stack.Screen options={{ gestureEnabled: run.status !== "ongoing" }} />
-      {renderPage(run, getHeldLives(lives, now))}
+      {renderPage(run, heldLives)}
     </>
   );
 }

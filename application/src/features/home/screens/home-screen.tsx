@@ -9,8 +9,8 @@ import { Text } from "@/components/text";
 import { EpisodeCard } from "@/features/home/components/episode-card";
 import { ProphetStoryPath } from "@/features/home/components/prophet-story-path";
 import { StatsBar } from "@/features/home/components/stats-bar";
-import { getHeldLives } from "@/features/progress/lives";
 import type { Progress } from "@/features/progress/models/progress";
+import { useHeldLives } from "@/features/progress/use-held-lives";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
 import { getEpisodeStates } from "@/features/prophet-stories/episode-states";
 import type { ProphetStory } from "@/features/prophet-stories/models/prophet-story";
@@ -39,7 +39,7 @@ function Path({ prophetStories, progress }: PathProps) {
   const [pressedEpisode, setPressedEpisode] = useState<PressedEpisode | null>(null);
   const [isCardVisible, setIsCardVisible] = useState(false);
 
-  const lives = getHeldLives(progress.lives, useNow());
+  const lives = useHeldLives(progress.lives, useNow());
   const episodeStates = getEpisodeStates(prophetStories, progress.finishedEpisodes);
 
   function openCard(episode: PressedEpisode) {

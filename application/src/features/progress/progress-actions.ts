@@ -1,7 +1,7 @@
 import { queryClient } from "@/api/query-client";
 import { currentUserQuery } from "@/features/users/current-user-query";
 
-import { withoutOneLife } from "./lives";
+import { withReturnedLives, withoutOneLife } from "./lives";
 import type { Progress } from "./models/progress";
 import { progressQuery } from "./progress-query";
 import { saveProgress } from "./progress-storage";
@@ -16,6 +16,8 @@ function updateProgress(change: (progress: Progress) => Progress) {
   if (user === undefined || progress === undefined) return;
 
   const changed = change(progress);
+  if (changed === progress) return;
+
   queryClient.setQueryData(progressQuery.queryKey, changed);
   void saveProgress(user.id, changed);
 }
@@ -44,4 +46,16 @@ export function loseLife(): boolean {
     return { ...progress, lives };
   });
   return wasLast;
+}
+
+/**
+ * Counts in the Lives that came back, and starts the wait again when the clock was set back. Called as soon as the app
+ * can see it: otherwise a clock set back would take those Lives away. It reads the clock itself, because the time of a
+ * page is a little late and would pass for a clock set back.
+ */
+export function settleLives() {
+  updateProgress((progress) => {
+    const lives = withReturnedLives(progress.lives, Date.now());
+    return lives === progress.lives ? progress : { ...progress, lives };
+  });
 }

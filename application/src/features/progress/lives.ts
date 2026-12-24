@@ -9,22 +9,28 @@ export type HeldLives = {
   nextLifeIn: number | null;
 };
 
-// No time has passed when the clock is behind the start of the wait: it was set back, or a page read it just before the
-// User lost a Life.
-function getElapsed({ waitStartedAt }: Lives, now: number): number {
-  return Math.max(0, now - waitStartedAt);
+/**
+ * The Lives with the ones that came back since the wait started, or the same object when nothing changed. A wait that
+ * starts after `now` starts again from it: the clock was set back, and the User would wait more than 5 hours.
+ */
+export function withReturnedLives(lives: Lives, now: number): Lives {
+  const { count, waitStartedAt } = lives;
+  if (count === MAX_LIVES) return lives;
+  if (now < waitStartedAt) return { count, waitStartedAt: now };
+
+  const returnedCount = Math.min(MAX_LIVES - count, Math.floor((now - waitStartedAt) / LIFE_WAIT));
+  if (returnedCount === 0) return lives;
+  return { count: count + returnedCount, waitStartedAt: waitStartedAt + returnedCount * LIFE_WAIT };
 }
 
-/** The Lives held now, with the ones that came back since the wait started, and the time left before the next one. */
+/** The Lives held now and the time left before the next one. */
 export function getHeldLives(lives: Lives, now: number): HeldLives {
-  const elapsed = getElapsed(lives, now);
-  const count = Math.min(MAX_LIVES, lives.count + Math.floor(elapsed / LIFE_WAIT));
-  return { count, nextLifeIn: count === MAX_LIVES ? null : LIFE_WAIT - (elapsed % LIFE_WAIT) };
+  const { count, waitStartedAt } = withReturnedLives(lives, now);
+  return { count, nextLifeIn: count === MAX_LIVES ? null : LIFE_WAIT - (now - waitStartedAt) };
 }
 
 /** The Lives once one is lost. A wait already running goes on, with what has passed of it. */
 export function withoutOneLife(lives: Lives, now: number): Lives {
-  const { count } = getHeldLives(lives, now);
-  const waitStartedAt = count === MAX_LIVES ? now : lives.waitStartedAt + (count - lives.count) * LIFE_WAIT;
-  return { count: Math.max(0, count - 1), waitStartedAt };
+  const { count, waitStartedAt } = withReturnedLives(lives, now);
+  return { count: Math.max(0, count - 1), waitStartedAt: count === MAX_LIVES ? now : waitStartedAt };
 }

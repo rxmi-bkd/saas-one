@@ -1,5 +1,6 @@
 import { queryClient } from "@/api/query-client";
 import { getHeldLives } from "@/features/progress/lives";
+import { settleLives } from "@/features/progress/progress-actions";
 import { progressQuery } from "@/features/progress/progress-query";
 import { prophetStoriesQuery } from "@/features/prophet-stories/prophet-stories-query";
 import { fakeAsyncStorage } from "@/testing/fake-async-storage";
@@ -80,10 +81,13 @@ function wait(duration: number) {
   jest.setSystemTime(Date.now() + duration);
 }
 
+function letThePhoneStore() {
+  return new Promise((resolve) => setImmediate(() => resolve(undefined)));
+}
+
 // Closes the app and opens it again: nothing in memory is left.
 async function restartApp() {
-  // What the phone is still storing lands first.
-  await new Promise((resolve) => setImmediate(() => resolve(undefined)));
+  await letThePhoneStore();
   queryClient.clear();
 }
 
@@ -213,6 +217,16 @@ describe("the wait for the next Life", () => {
 });
 
 describe("a clock set back", () => {
+  test("starts the wait again from then, so that it never exceeds 5 hours", async () => {
+    await loseLives(2);
+    wait(-48 * HOUR);
+    settleLives();
+
+    wait(5 * HOUR);
+
+    expect(await shownLives()).toEqual({ count: 4, nextLifeIn: 5 * HOUR });
+  });
+
   test("gives and takes no Life", async () => {
     await loseLives(2);
 
@@ -221,16 +235,37 @@ describe("a clock set back", () => {
     expect(await shownLives()).toEqual({ count: 3, nextLifeIn: 5 * HOUR });
   });
 
-  test("gives no Life when one is lost before the clock is right again", async () => {
+  test("starts the wait again when a Life is lost before the app has noticed", async () => {
     await loseLives(1);
     wait(-48 * HOUR);
+
     await loseLives(1);
-    expect(await shownLives()).toEqual({ count: 3, nextLifeIn: 5 * HOUR });
+    wait(5 * HOUR);
 
-    wait(48 * HOUR);
-
-    expect(await shownLives()).toEqual({ count: 3, nextLifeIn: 5 * HOUR });
+    expect(await shownLives()).toEqual({ count: 4, nextLifeIn: 5 * HOUR });
   });
+
+  test("does not take the Lives that had come back, even after the app restarts", async () => {
+    await loseLives(3);
+    wait(6 * HOUR);
+    await restartApp();
+    await queryClient.query(progressQuery);
+    settleLives();
+    await restartApp();
+
+    wait(-6 * HOUR);
+
+    expect(await shownLives()).toMatchObject({ count: 3 });
+  });
+});
+
+test("settling the Lives stores nothing when none came back", async () => {
+  await shownLives();
+
+  settleLives();
+  await letThePhoneStore();
+
+  expect(fakeAsyncStorage.holdsProgress(amina.id)).toBe(false);
 });
 
 describe("a lost Life", () => {
