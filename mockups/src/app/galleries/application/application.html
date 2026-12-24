@@ -54,6 +54,15 @@
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
+    <app-iphone-frame statusBar="light">
+      <app-home openEpisodeId="1-2" [lives]="0" />
+    </app-iphone-frame>
+    <figcaption class="font-serif text-xl text-forest-700">
+      Home, Episode pressed without Lives
+    </figcaption>
+  </figure>
+
+  <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light" homeIndicator="light">
       <app-step [episodeNumber]="2" [stepNumber]="1" />
     </app-iphone-frame>

@@ -3,6 +3,7 @@ import { ADAM } from '../../prophet-stories/prophet-story';
 import { GoldButton } from '../../ui/gold-button/gold-button';
 import { Ornament } from '../../ui/ornament/ornament';
 import { TabBar } from '../../ui/tab-bar/tab-bar';
+import { NEXT_LIFE_IN } from '../out-of-lives/out-of-lives';
 
 type EpisodeState = 'done' | 'current' | 'locked';
 
@@ -159,7 +160,8 @@ function placeProphetStory(
  * Home screen: a stats bar with the Streak and the Lives, then a winding path of Episodes grouped by Prophet Story
  * and linked by a dotted line, over gold ornaments, with the tab bar at the bottom.
  * Can be shown with an Episode's modal open, with its title and Hook; on a locked Episode, the modal says
- * how to unlock it and has a greyed-out button.
+ * how to unlock it and has a greyed-out button. Without any Life left, the modal of a reached Episode says when
+ * the next Life comes back, with a greyed-out button too.
  */
 @Component({
   imports: [GoldButton, Ornament, TabBar],
@@ -174,12 +176,16 @@ function placeProphetStory(
 export class Home {
   protected readonly pathWidth = PATH_WIDTH;
   protected readonly episodeClasses = EPISODE_CLASSES;
+  protected readonly nextLifeIn = NEXT_LIFE_IN;
   protected readonly prophetStories = [ADAM_PROPHET_STORY, NUH_PROPHET_STORY].map(
     placeProphetStory,
   );
 
   /** Id of the Episode whose modal is drawn open, or `null` for none. */
   readonly openEpisodeId = input<string | null>(null);
+
+  /** Lives the User has left. */
+  readonly lives = input(5);
 
   /** The Episode whose modal is drawn open, or `null` for none. */
   protected readonly openEpisode = computed(() => {

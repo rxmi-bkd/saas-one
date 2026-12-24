@@ -5,7 +5,7 @@ import { Ornament } from '../../ui/ornament/ornament';
 /** Number of Lives a User can hold. */
 const MAX_LIVES = 5;
 /** Time left until the next Life comes back. */
-const NEXT_LIFE_IN = '4 h 12 min';
+export const NEXT_LIFE_IN = '4 h 12 min';
 
 /**
  * Out of lives screen: shown when a wrong answer takes the User's last Life during an Episode.

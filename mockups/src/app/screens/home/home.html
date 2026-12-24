@@ -15,7 +15,7 @@
     <svg class="size-6" viewBox="0 0 24 24" fill="currentColor">
       <path d="M12 20.5s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3c0 5.8-8 10.5-8 10.5Z" />
     </svg>
-    5
+    {{ lives() }}
   </span>
 </header>
 
@@ -180,6 +180,30 @@
             <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke-linecap="round" />
           </svg>
           Verrouillé
+        </span>
+      } @else if (lives() === 0) {
+        <!-- No Lives left: says when the next one comes back, with a greyed-out button that does nothing -->
+        <p class="mt-5 text-[15px] leading-snug text-ink-muted">
+          Tu n'as plus de vies. Prochaine vie dans
+          <span class="font-bold whitespace-nowrap tabular-nums">{{ nextLifeIn }}</span>.
+        </p>
+        <span
+          class="mt-5 flex items-center justify-center gap-2 rounded-2xl bg-cream-200 py-5 text-lg font-bold text-ink-muted"
+          aria-disabled="true"
+        >
+          <svg
+            class="size-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M12 20.5s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3c0 5.8-8 10.5-8 10.5Z"
+            />
+          </svg>
+          Plus de vies
         </span>
       } @else {
         <!-- Action: start the current Episode, or go through a done one again -->
