@@ -39,100 +39,111 @@
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light">
-      <app-home openStepId="1-4" />
+      <app-home openEpisodeId="1-2" />
     </app-iphone-frame>
     <figcaption class="font-serif text-xl text-forest-700">
-      The Home screen when a button has been pressed
+      Home, current Episode pressed
     </figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light">
-      <app-home openStepId="1-5" />
+      <app-home openEpisodeId="1-3" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">
-      The Home screen when a locked step has been pressed
-    </figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Home, locked Episode pressed</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light" homeIndicator="light">
-      <app-step content="text" />
+      <app-step [episodeNumber]="2" [stepNumber]="1" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">Step with text</figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Narration</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light" homeIndicator="light">
-      <app-step content="text" [quitting]="true" />
+      <app-step [episodeNumber]="2" [stepNumber]="1" [quitting]="true" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">
-      Step when the cross has been pressed
-    </figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Narration, cross pressed</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light" homeIndicator="light">
-      <app-step content="question" />
+      <app-step [episodeNumber]="2" [stepNumber]="2" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">Step with a question</figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Anticipation</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light">
-      <app-step content="question" result="success" />
+      <app-step [episodeNumber]="2" [stepNumber]="2" answer="right" />
+    </app-iphone-frame>
+    <figcaption class="font-serif text-xl text-forest-700">Anticipation, right answer</figcaption>
+  </figure>
+
+  <figure class="flex flex-col items-center gap-4">
+    <app-iphone-frame statusBar="light">
+      <app-step [episodeNumber]="2" [stepNumber]="2" answer="wrong" />
+    </app-iphone-frame>
+    <figcaption class="font-serif text-xl text-forest-700">Anticipation, wrong answer</figcaption>
+  </figure>
+
+  <figure class="flex flex-col items-center gap-4">
+    <app-iphone-frame statusBar="light" homeIndicator="light">
+      <app-step [episodeNumber]="2" [stepNumber]="5" />
+    </app-iphone-frame>
+    <figcaption class="font-serif text-xl text-forest-700">Contrast</figcaption>
+  </figure>
+
+  <figure class="flex flex-col items-center gap-4">
+    <app-iphone-frame statusBar="light" homeIndicator="light">
+      <app-step [episodeNumber]="3" [stepNumber]="3" />
+    </app-iphone-frame>
+    <figcaption class="font-serif text-xl text-forest-700">Motivation</figcaption>
+  </figure>
+
+  <figure class="flex flex-col items-center gap-4">
+    <app-iphone-frame statusBar="light" homeIndicator="light">
+      <app-step [episodeNumber]="3" [stepNumber]="5" />
+    </app-iphone-frame>
+    <figcaption class="font-serif text-xl text-forest-700">Chronology</figcaption>
+  </figure>
+
+  <figure class="flex flex-col items-center gap-4">
+    <app-iphone-frame statusBar="light" homeIndicator="light">
+      <app-step [episodeNumber]="3" [stepNumber]="5" answer="started" />
     </app-iphone-frame>
     <figcaption class="font-serif text-xl text-forest-700">
-      Step with a question, success
+      Chronology, first event tapped
     </figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light">
-      <app-step content="question" result="failure" />
+      <app-step [episodeNumber]="3" [stepNumber]="5" answer="right" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">
-      Step with a question, failure
-    </figcaption>
-  </figure>
-
-  <figure class="flex flex-col items-center gap-4">
-    <app-iphone-frame statusBar="light" homeIndicator="light">
-      <app-step content="chronology" />
-    </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">Step with chronology</figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Chronology, right answer</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light">
-      <app-step content="chronology" result="success" />
+      <app-step [episodeNumber]="3" [stepNumber]="5" answer="wrong" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">
-      Step with chronology, success
-    </figcaption>
-  </figure>
-
-  <figure class="flex flex-col items-center gap-4">
-    <app-iphone-frame statusBar="light">
-      <app-step content="chronology" result="failure" />
-    </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">
-      Step with chronology, failure
-    </figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Chronology, wrong answer</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light" homeIndicator="light">
-      <app-step content="lesson" />
+      <app-step [episodeNumber]="2" [stepNumber]="6" />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">Step with the lesson</figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Lesson</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">
     <app-iphone-frame statusBar="light" homeIndicator="light">
-      <app-step-complete />
+      <app-episode-complete />
     </app-iphone-frame>
-    <figcaption class="font-serif text-xl text-forest-700">Step complete</figcaption>
+    <figcaption class="font-serif text-xl text-forest-700">Episode complete</figcaption>
   </figure>
 
   <figure class="flex flex-col items-center gap-4">

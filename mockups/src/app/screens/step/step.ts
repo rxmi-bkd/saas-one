@@ -1,132 +1,93 @@
 import { Component, computed, input } from '@angular/core';
+import {
+  ADAM,
+  ChoiceInteraction,
+  ChronologyInteraction,
+  Interaction,
+} from '../../prophet-stories/prophet-story';
+import { GoldButton } from '../../ui/gold-button/gold-button';
 
-/** Title of the step being played: the current step on `home`. */
-const TITLE = 'Your first win';
-/** Number of the question shown, from 1. */
-const CURRENT = 2;
-/** Number of questions in the step. */
-const TOTAL = 5;
+/** Lives the User has before answering. */
+const LIVES = 5;
 
 /**
- * What the second card holds: the step's text, a multiple choice question, a chronology to put in order,
- * or the lesson that always ends the step.
+ * Where the User is with an Interaction: no answer yet, a chronology with only its first event tapped,
+ * or a complete answer, which is checked straight away.
  */
-type StepContent = 'text' | 'question' | 'chronology' | 'lesson';
+type AnswerState = 'none' | 'started' | 'right' | 'wrong';
 
-/** How the User's answer turned out: not checked yet, right, or wrong. */
-type StepResult = 'pending' | 'success' | 'failure';
+/** How a row is drawn: plain, tapped in a chronology not complete yet, right (green) or wrong (red). */
+type Mark = 'none' | 'picked' | 'right' | 'wrong';
 
-/** How a row is marked once the answer is checked: not marked, right (green) or wrong (red). */
-type Mark = 'none' | 'right' | 'wrong';
-
-/** A row of an ask card: its text, the badge before it, and how it is marked. */
+/** A row of the Interaction card: one option, the badge before an event, and how it is marked. */
 interface Row {
   readonly text: string;
-  readonly badge: string;
+  /** Place the User gave an event, empty until they tap it; `null` for a choice, which has no badge. */
+  readonly badge: string | null;
   readonly mark: Mark;
+  /** Right place of an event, shown on every row of a wrong answer; `null` otherwise. */
+  readonly rightPlace: number | null;
 }
 
-/** Multiple choice: the answers to pick from, lettered A to D. */
-interface Question {
-  readonly kind: 'question';
-  readonly prompt: string;
-  readonly choices: readonly string[];
-  /** Index of the right choice. */
-  readonly answer: number;
-  /** Index of the wrong choice the User picks on the failure screen. */
-  readonly wrongPick: number;
-}
-
-/** Chronology: moments to put in the order they happen, numbered 1 to 4 by position. */
-interface Chronology {
-  readonly kind: 'chronology';
-  readonly prompt: string;
-  /** The moments, shuffled, as first shown. */
-  readonly moments: readonly string[];
-  /** Indexes into `moments`, in the right order. */
-  readonly order: readonly number[];
-  /** Indexes into `moments`, in the wrong order the User sends on the failure screen. */
-  readonly wrongOrder: readonly number[];
-}
-
-/** The lesson that ends every step: its title and its moral. */
-interface Lesson {
-  readonly title: string;
-  readonly moral: string;
-}
-
-const LESSON: Lesson = {
-  title: "Le piège de l'orgueil face à l'humilité",
-  moral:
-    "La véritable grandeur réside dans l'humilité et la capacité d'apprendre, tandis que l'orgueil et le sentiment de supériorité éloignent de la miséricorde et conduisent à l'égarement.",
-};
-
-const LETTERS = ['A', 'B', 'C', 'D'];
-
-const QUESTION: Question = {
-  kind: 'question',
-  prompt: 'What makes a small win worth celebrating?',
-  choices: [
-    'It is big enough to impress others',
-    'It moves you one step closer to your goal',
-    'It happens without any effort',
-    'It only counts if nobody helped',
-  ],
-  answer: 1,
-  wrongPick: 0,
-};
-
-const CHRONOLOGY: Chronology = {
-  kind: 'chronology',
-  prompt: 'Put these moments of your first week in order.',
-  moments: [
-    'Look back on what worked',
-    'Set your goal',
-    'Find the reason you are here',
-    'Get your first win',
-  ],
-  order: [2, 1, 3, 0],
-  wrongOrder: [1, 2, 3, 0],
-};
-
-/** Rows of a multiple choice question: on success the right choice is green; on failure the pick is red too. */
-function questionRows(question: Question, result: StepResult): Row[] {
-  return question.choices.map((text, index) => {
+/** Rows of a choice: once checked, the right option is green; a wrong answer picks the first wrong one. */
+function choiceRows(interaction: ChoiceInteraction, answer: AnswerState): Row[] {
+  const right = interaction.correctAnswer;
+  const wrongPick = right === 0 ? 1 : 0;
+  return interaction.options.map((text, index) => {
     let mark: Mark = 'none';
-    if (result !== 'pending' && index === question.answer) {
+    if (index === right && (answer === 'right' || answer === 'wrong')) {
       mark = 'right';
-    } else if (result === 'failure' && index === question.wrongPick) {
+    } else if (index === wrongPick && answer === 'wrong') {
       mark = 'wrong';
     }
-    const row: Row = { text, badge: LETTERS[index], mark };
+    const row: Row = { text, badge: null, mark, rightPlace: null };
     return row;
   });
 }
 
 /**
- * Rows of a chronology: shuffled while pending; in the right order and all green on success;
- * in the User's order on failure, each green where it is in its right place and red where it is not.
+ * Rows of a chronology, always in the order first shown: the User taps the events in order, and each gets
+ * its place as a badge. Until the last one, tapping a numbered event again removes its number and shifts the
+ * later ones down. A wrong answer swaps the first two events.
  */
-function chronologyRows(chronology: Chronology, result: StepResult): Row[] {
-  const sent = result === 'failure' ? chronology.wrongOrder : chronology.order;
-  const shown = result === 'pending' ? chronology.moments.map((_, index) => index) : sent;
-  return shown.map((momentIndex, position) => {
-    let mark: Mark = 'none';
-    if (result !== 'pending') {
-      mark = chronology.order[position] === momentIndex ? 'right' : 'wrong';
+function chronologyRows(interaction: ChronologyInteraction, answer: AnswerState): Row[] {
+  const rightOrder = interaction.correctAnswer;
+  const [first, second, ...rest] = rightOrder;
+  const givenOrder = answer === 'wrong' ? [second, first, ...rest] : rightOrder;
+  return interaction.options.map((text, index) => {
+    const givenPlace = givenOrder.indexOf(index) + 1;
+    const isTapped = answer !== 'none' && (answer !== 'started' || givenPlace === 1);
+    if (!isTapped) {
+      const untapped: Row = { text, badge: '', mark: 'none', rightPlace: null };
+      return untapped;
     }
-    const row: Row = {
-      text: chronology.moments[momentIndex],
-      badge: String(position + 1),
-      mark,
+    const badge = String(givenPlace);
+    if (answer === 'started') {
+      const tapped: Row = { text, badge, mark: 'picked', rightPlace: null };
+      return tapped;
+    }
+    const rightPlace = rightOrder.indexOf(index) + 1;
+    const isRight = givenPlace === rightPlace;
+    const checked: Row = {
+      text,
+      badge,
+      mark: isRight ? 'right' : 'wrong',
+      rightPlace: answer === 'wrong' ? rightPlace : null,
     };
-    return row;
+    return checked;
   });
+}
+
+function interactionRows(interaction: Interaction, answer: AnswerState): Row[] {
+  return interaction.mechanism === 'chronology'
+    ? chronologyRows(interaction, answer)
+    : choiceRows(interaction, answer);
 }
 
 /** Classes of a row's button, by mark. */
 const ROW_CLASSES: Record<Mark, string> = {
   none: 'border-cream-300 bg-white text-ink shadow-[0_2px_0_var(--color-cream-300)]',
+  picked: 'border-gold-500 bg-gold-200/40 text-ink shadow-[0_2px_0_var(--color-gold-500)]',
   right:
     'border-forest-500 bg-forest-500/10 text-forest-800 shadow-[0_2px_0_var(--color-forest-500)]',
   wrong: 'border-red-400 bg-red-50 text-red-800 shadow-[0_2px_0_var(--color-red-400)]',
@@ -135,60 +96,56 @@ const ROW_CLASSES: Record<Mark, string> = {
 /** Classes of a row's badge, by mark. */
 const BADGE_CLASSES: Record<Mark, string> = {
   none: 'bg-gold-200 text-forest-800',
+  picked: 'bg-gold-500 text-white',
   right: 'bg-forest-500 text-cream-50',
   wrong: 'bg-red-400 text-white',
 };
 
 /**
- * Step screen: shown once Start is pressed in a step's modal on `home`.
- * A card at the top holds the step's title and a progress bar with the question count.
- * A second card below it holds the step's content: text (lorem ipsum for now), a multiple choice question
- * with no choice picked, or a chronology to put in order, not yet sorted.
- * With text, a Continue button at the bottom goes on to the next step.
- * The lesson ends every step: with the progress bar full, the card holds the lesson's title and moral,
- * and a Finish button at the bottom goes back to home.
- * A question or chronology can be drawn once checked: on success, the right rows turn green and a sheet at the
- * bottom says well done; on failure, wrong rows turn red and the sheet says not quite.
- * Both sheets have a Continue button.
- * A cross at the top left of the top card quits the step; it can be drawn pressed, with a modal warning that
- * the step's progress will be lost, a Keep going button and a Quit link back to home.
+ * Step screen: one Step of an Episode of the Prophet Story of Adam, opened from the Episode's modal on `home`.
+ * A card at the top holds a cross to quit, the Episode's title, the progress through its Steps and the Lives left.
+ * A second card holds the Step: a Narration, an Interaction or the Lesson. It scrolls when too tall.
+ * A button at the bottom goes on (Narration) or finishes the Episode (Lesson). An Interaction has none:
+ * tapping an option, or the last event of a chronology, checks the answer straight away.
+ * Its rows then turn green or red and a sheet at the bottom gives the explanation, with a button to go on.
+ * A wrong answer takes a Life.
+ * It can be drawn with the cross pressed: a modal warns that the Episode's progress will be lost.
  */
 @Component({
+  imports: [GoldButton],
   selector: 'app-step',
   host: {
+    lang: 'fr',
     class:
       'relative flex h-full flex-col overflow-hidden bg-gradient-to-b from-forest-600 via-forest-700 to-forest-800',
   },
   templateUrl: './step.html',
 })
 export class Step {
-  /** What the second card holds. */
-  readonly content = input<StepContent>('text');
-  /** How the answer turned out, for a question or chronology. */
-  readonly result = input<StepResult>('pending');
+  /** Number of the Episode, from 1. */
+  readonly episodeNumber = input.required<number>();
+  /** Number of the Step in its Episode, from 1. */
+  readonly stepNumber = input.required<number>();
+  /** Where the User is with their answer, for an Interaction. */
+  readonly answer = input<AnswerState>('none');
   /** Whether the quit modal is drawn open, as after pressing the cross. */
   readonly quitting = input(false);
 
-  protected readonly title = TITLE;
-  protected readonly total = TOTAL;
-  protected readonly lesson = LESSON;
-  /** Number of the question shown; the lesson comes once every question is done. */
-  protected readonly current = computed(() => (this.content() === 'lesson' ? TOTAL : CURRENT));
-  protected readonly percent = computed(() => (this.current() / TOTAL) * 100);
   protected readonly rowClasses = ROW_CLASSES;
   protected readonly badgeClasses = BADGE_CLASSES;
 
-  /** The question or chronology the second card asks, with its rows, or `null` for text or the lesson. */
-  protected readonly ask = computed(() => {
-    const content = this.content();
-    const result = this.result();
-    if (content === 'text' || content === 'lesson') {
-      return null;
-    }
-    const source = content === 'question' ? QUESTION : CHRONOLOGY;
-    const rows =
-      source.kind === 'question' ? questionRows(source, result) : chronologyRows(source, result);
-    const ask = { prompt: source.prompt, rows };
-    return ask;
+  protected readonly episode = computed(() => ADAM.episodes[this.episodeNumber() - 1]);
+  protected readonly step = computed(() => this.episode().steps[this.stepNumber() - 1]);
+  protected readonly total = computed(() => this.episode().steps.length);
+  protected readonly percent = computed(() => (this.stepNumber() / this.total()) * 100);
+  protected readonly lives = computed(() => (this.answer() === 'wrong' ? LIVES - 1 : LIVES));
+  protected readonly checked = computed(
+    () => this.answer() === 'right' || this.answer() === 'wrong',
+  );
+
+  /** The options of the Interaction, or none for a Narration or a Lesson. */
+  protected readonly rows = computed(() => {
+    const step = this.step();
+    return step.type === 'interaction' ? interactionRows(step, this.answer()) : [];
   });
 }

@@ -24,31 +24,17 @@
   </div>
 
   <h1 class="mt-8 text-center font-serif text-[36px] leading-tight text-cream-50">
-    Step complete!
+    Épisode terminé !
   </h1>
   <p class="mt-2 text-center text-[17px] text-cream-50/75">{{ title }}</p>
 
-  <!-- What the step earned: one cream tile each, framed by a thin gold ring -->
-  <ul class="mt-10 grid w-full grid-cols-3 gap-3">
+  <!-- How the Episode went: one cream tile each, framed by a thin gold ring -->
+  <ul class="mt-10 grid w-full grid-cols-2 gap-4">
     @for (stat of stats; track stat.label) {
       <li
         class="flex flex-col items-center rounded-2xl bg-cream-50 px-2 pt-4 pb-3 outline-2 outline-offset-[3px] outline-gold-300/70 shadow-[0_10px_24px_rgb(0_0_0/0.35)]"
       >
         @switch (stat.icon) {
-          @case ('gold') {
-            <!-- Coin -->
-            <svg class="size-7 text-gold-400" viewBox="0 0 24 24">
-              <circle cx="12" cy="12" r="8.5" fill="currentColor" />
-              <circle
-                cx="12"
-                cy="12"
-                r="5.5"
-                fill="none"
-                stroke="var(--color-gold-600)"
-                stroke-width="1.4"
-              />
-            </svg>
-          }
           @case ('correct') {
             <!-- Check in a green circle -->
             <span
@@ -84,11 +70,6 @@
     }
   </ul>
 
-  <!-- Continue: back to home; pinned to the bottom, clear of the home indicator, styled like a gold medallion -->
-  <a
-    class="mt-auto mb-[46px] flex h-[52px] w-full items-center justify-center rounded-2xl bg-gradient-to-b from-gold-300 via-gold-400 to-gold-500 text-[17px] font-bold text-forest-800 outline-2 outline-offset-[3px] outline-gold-200/70 shadow-[inset_0_2px_0_rgb(255_255_255/0.55),inset_0_-3px_0_rgb(0_0_0/0.12),0_3px_0_var(--color-gold-600),0_10px_24px_rgb(0_0_0/0.35)] active:translate-y-0.5"
-    href="#"
-  >
-    Continue
-  </a>
+  <!-- Continue: back to home; pinned to the bottom, clear of the home indicator -->
+  <a appGoldButton class="mt-auto mb-[46px] w-full" href="#"> Continuer </a>
 </div>

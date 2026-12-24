@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { ChangePassword } from '../../screens/change-password/change-password';
 import { DeleteAccount } from '../../screens/delete-account/delete-account';
+import { EpisodeComplete } from '../../screens/episode-complete/episode-complete';
 import { ForgotPassword } from '../../screens/forgot-password/forgot-password';
 import { Home } from '../../screens/home/home';
 import { IphoneFrame } from '../../iphone-frame/iphone-frame';
@@ -10,13 +11,13 @@ import { Profile } from '../../screens/profile/profile';
 import { SignIn } from '../../screens/sign-in/sign-in';
 import { Splash } from '../../screens/splash/splash';
 import { Step } from '../../screens/step/step';
-import { StepComplete } from '../../screens/step-complete/step-complete';
 
 /** Gallery of every app screen. */
 @Component({
   imports: [
     ChangePassword,
     DeleteAccount,
+    EpisodeComplete,
     ForgotPassword,
     Home,
     IphoneFrame,
@@ -26,7 +27,6 @@ import { StepComplete } from '../../screens/step-complete/step-complete';
     SignIn,
     Splash,
     Step,
-    StepComplete,
   ],
   selector: 'app-application-gallery',
   templateUrl: './application.html',

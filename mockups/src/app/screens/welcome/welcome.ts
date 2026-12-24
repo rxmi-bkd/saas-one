@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Logo } from '../../ui/logo/logo';
+import { GoldButton } from '../../ui/gold-button/gold-button';
 import { Ornament } from '../../ui/ornament/ornament';
 
 /**
@@ -8,7 +9,7 @@ import { Ornament } from '../../ui/ornament/ornament';
  * and a link to Sign in for Users who already have an account.
  */
 @Component({
-  imports: [Logo, Ornament],
+  imports: [GoldButton, Logo, Ornament],
   selector: 'app-welcome',
   host: {
     class:

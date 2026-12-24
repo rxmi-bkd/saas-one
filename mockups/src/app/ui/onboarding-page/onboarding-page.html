@@ -21,12 +21,7 @@
 
   @if (action()) {
     <!-- Action: pinned to the bottom, clear of the home indicator -->
-    <a
-      class="mt-auto mb-[46px] flex w-full py-5 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-b from-gold-300 via-gold-400 to-gold-500 text-lg font-bold outline-4 outline-gold-200/70"
-      [class.text-forest-800]="!actionDisabled()"
-      [class.text-ink-muted]="actionDisabled()"
-      href="#"
-    >
+    <a appGoldButton class="mt-auto mb-[46px] w-full" [disabled]="actionDisabled()" href="#">
       {{ action() }}
     </a>
   } @else {
