@@ -164,6 +164,13 @@ export const en = {
   },
   episode: {
     quit: "Quit the episode",
+    quitCard: {
+      title: "Quit this episode?",
+      explanation:
+        "Your progress in this episode will be lost, and you will have to start it again from the beginning.",
+      continue: "Continue the episode",
+      quit: "Quit",
+    },
     // Read by screen readers only.
     progress: {
       label: "Progress",
