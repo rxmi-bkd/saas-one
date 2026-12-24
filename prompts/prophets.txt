@@ -1,0 +1,31 @@
+# Les Prophet Stories, dans l'ordre de l'application. L'ordre décide de ce qui se débloque : ne pas le changer.
+# id | nom dans le texte (toutes les langues) | nom courant en français | nom courant en anglais
+adam | Adam | |
+shith | Shith | Seth | Seth
+idris | Idris | |
+nuh | Nuh | Noé | Noah
+hud | Hud | |
+salih | Salih | |
+ibrahim | Ibrahim | Abraham | Abraham
+ismail | Ismail | Ismaël | Ishmael
+ishaq | Ishaq | Isaac | Isaac
+lut | Lut | Loth | Lot
+yaqub | Yaqub | Jacob | Jacob
+yusuf | Yusuf | Joseph | Joseph
+ayyub | Ayyub | Job | Job
+shuayb | Shuayb | |
+musa | Musa | Moïse | Moses
+harun | Harun | Aaron | Aaron
+yusha | Yusha | Josué | Joshua
+samuel | Samuel | |
+dhul-kifl | Dhul Kifl | |
+dawud | Dawud | David | David
+sulayman | Sulayman | Salomon | Solomon
+ilyas | Ilyas | Élie | Elijah
+alyasa | Alyasa | Élisée | Elisha
+yunus | Yunus | Jonas | Jonah
+daniyal | Daniyal | Daniel | Daniel
+uzayr | Uzayr | Esdras | Ezra
+zakariya | Zakariya | Zacharie | Zechariah
+yahya | Yahya | Jean | John
+isa | Isa | Jésus | Jesus

@@ -16,8 +16,11 @@ const twoProphetStories = [prophetStoryWithEpisodes("first", 2), prophetStoryWit
 test("a new User starts with the first Episode of Adam, the others being locked", async () => {
   const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
 
-  expect(prophetStories.map(({ title }) => title)).toEqual(["Adam, le premier homme et le premier prophète"]);
-  expect(getEpisodeStates(prophetStories, {})).toEqual({ adam: ["current", "locked", "locked", "locked"] });
+  const { adam, ...others } = getEpisodeStates(prophetStories, {});
+
+  expect(prophetStories[0].title).toBe("Adam, le premier homme et le premier prophète");
+  expect(adam).toEqual(["current", "locked", "locked", "locked"]);
+  expect(new Set(Object.values(others).flat())).toEqual(new Set(["locked"]));
 });
 
 // What a translation must leave alone: everything but the words.
@@ -39,7 +42,7 @@ async function fetchWithoutWords(language: Language) {
 test("the Prophet Stories are told in the language asked for", async () => {
   const prophetStories = await queryClient.query(prophetStoriesQuery("en"));
 
-  expect(prophetStories.map(({ title }) => title)).toEqual(["Adam, the first human and the first prophet"]);
+  expect(prophetStories[0].title).toBe("Adam, the first human and the first prophet");
 });
 
 test.each(SUPPORTED_LANGUAGES)(

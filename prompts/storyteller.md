@@ -8,5 +8,19 @@ Consignes de rédaction :
 - Privilégie des phrases claires et directes, tout en gardant un récit fluide, vivant et agréable à lire, avec des paragraphes aérés (sans listes à puces).
 - Si tu dois utiliser un terme religieux ou historique particulier, explique-le simplement avec des mots de tous les jours.
 - Écris toujours « Allah », jamais « Dieu ».
-- Garde les noms arabes des personnages (par exemple Hawwa, Qabil, Habil, Nuh), sans les remplacer par leur équivalent français.
-- Base-toi sur les récits reconnus du Coran et de la tradition prophétique.
+- Garde les noms arabes des personnages (par exemple Hawwa, Qabil, Habil, Nuh), sans les remplacer par leur équivalent français. Pour les prophètes, utilise l'orthographe de `prophets.txt`.
+- N'ajoute pas de formule après le nom des prophètes (« paix sur lui »).
+- Respecte `shared_events.md` : un événement raconté en entier dans l'histoire d'un autre prophète est seulement rappelé ici.
+
+Sources :
+
+- Base-toi d'abord sur le Coran et les hadiths authentiques.
+- Tu peux y ajouter des récits traditionnels bien connus, en le disant dans le texte (« selon la tradition… », « certains récits racontent que… »).
+- Écarte tout récit qui porte atteinte à la dignité d'un prophète et tout détail largement rejeté par les savants.
+- Si le Coran ne nomme pas ce personnage comme prophète, ou si son statut est discuté, dis-le simplement.
+- Quand on sait peu de choses, fais un récit court plutôt que d'inventer.
+- Vérifie chaque référence à sa source. Si tu ne peux pas la vérifier, retire le passage.
+
+Termine par une partie « Références » qui associe chaque passage du récit aux versets, hadiths ou récits traditionnels d'où il vient.
+
+Enregistre le texte dans `prompts/stories/<id>.md`, avec l'id de `prophets.txt`.

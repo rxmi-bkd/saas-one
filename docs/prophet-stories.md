@@ -8,14 +8,17 @@ The Mobile Client gets Prophet Stories from the backend. Until the backend serve
 |---|---|
 | HTTP call (simulated for now) | `application/src/features/prophet-stories/prophet-stories-api.ts` |
 | React Query options that load and cache them | `application/src/features/prophet-stories/prophet-stories-query.ts` |
-| Prophet Story served by the simulation, one file per language | `application/assets/prophet-stories/adam.<language>.json` |
+| Prophet Stories served by the simulation, one file per language | `application/assets/prophet-stories/<id>.<language>.json` |
 | Conversion into the domain model | `application/src/features/prophet-stories/parse-prophet-story.ts` |
 | Which Episodes are done, current or locked | `application/src/features/prophet-stories/episode-states.ts` |
 | Going through an Episode, from its first Step to its end | `application/src/features/episode/episode-run.ts` |
 | What the User has finished | `application/src/features/progress/` |
 | Checking a User's answer | `application/src/features/prophet-stories/is-correct-answer.ts` |
 | Domain types and the raw JSON format | `application/src/features/prophet-stories/models/` |
-| Prompts that generate Prophet Story files | `prompts/storyteller.md`, `prompts/narrative_architect.md` |
+| Order, ids and names of the Prophet Stories | `prompts/prophets.txt` |
+| Prompts that generate Prophet Story files | `prompts/storyteller.md`, `prompts/narrative_architect.md`, `prompts/translator.md` |
+| Which Prophet Story tells an event that several prophets share | `prompts/shared_events.md` |
+| Accounts the files are made from, with their references | `prompts/stories/<id>.md` |
 
 ## Fetching Prophet Stories
 
@@ -29,8 +32,8 @@ const { data: prophetStories } = useQuery(prophetStoriesQuery(language));
 - **Language:** Prophet Stories are asked for in the language of the app, and each language is cached on its own. Changing it loads them again and leaves the progress alone. `useProphetStoriesWithProgress` does this for the screens.
 - **Translations:** every Prophet Story exists in every language of the app, under the same `id`. Only the words change: the Episodes, the Steps, the order of the options and the right answers are the same, because progress is a number of Episodes. `prophet-stories.test.ts` checks it. There is no fallback to another language.
 - **Wording:** God is called "Allah" in every language, and people keep their Arabic names (Hawwa, Qabil, Habil).
-- **Mockups:** `mockups/src/app/prophet-stories/` holds copies of the files: change both.
-- **Simulation:** for now the only Prophet Story is Adam, with the id `adam`. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
+- **Mockups:** `mockups/src/app/prophet-stories/` holds copies of Adam's files only: change both.
+- **Simulation:** `prophet-stories-api.ts` lists the files in the order of the app. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
 - Check a User's answer with `isCorrectAnswer(interaction, answer)`.
 
 ## Going through an Episode
@@ -64,6 +67,14 @@ const episodeRun = startEpisode({ ...data, prophetStoryId, episodeIndex }); // n
 
 `correctOrder` lists **option indices in chronological order**: `[1, 2, 0]` means option 1 happens first, then option 2, then option 0. A User's chronology answer has the same shape.
 
-## No validation
+## Adding a Prophet Story
+
+1. Add it to `prompts/prophets.txt`, and to `prompts/shared_events.md` if it shares events with another one. Added before a Prophet Story that Users have started, it locks what they have not finished there until they finish the new one.
+2. Write its account in `prompts/stories/<id>.md` with `storyteller.md`, and check every reference at its source.
+3. Turn it into `<id>.fr.json` with `narrative_architect.md`, then into `<id>.en.json` with `translator.md`.
+4. List both files in `prophet-stories-api.ts`, in the same place as in `prophets.txt`.
+5. Run `npm test`: `prophet-story-files.test.ts` checks the structure of every file.
+
+## No validation at runtime
 
 Responses are trusted to follow the `ProphetStoryResponse` format. `parseProphetStory` only converts them and checks nothing, so a response that breaks the format fails in an unpredictable way at runtime.
