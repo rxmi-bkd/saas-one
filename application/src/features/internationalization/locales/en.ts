@@ -135,6 +135,17 @@ export const en = {
     home: "Home",
     profile: "Profile",
   },
+  // Shared by Home and an Episode.
+  lives: {
+    // Read by screen readers only.
+    held: "Lives: {{held}} of {{max}}",
+    // The spaces do not break, so that the time stays on one line.
+    timeLeft: {
+      minutes: "{{minutes}}\u00a0min",
+      hours: "{{hours}}\u00a0h",
+      hoursAndMinutes: "{{hours}}\u00a0h\u00a0{{minutes}}\u00a0min",
+    },
+  },
   // Shared by the pages that need the Prophet Stories: Home and an Episode.
   prophetStories: {
     loading: "Loading the Prophet Stories…",
@@ -159,6 +170,11 @@ export const en = {
       locked: {
         explanation: "Finish the previous episodes to unlock this one.",
         action: "Locked",
+      },
+      outOfLives: {
+        // The tags mark the time: keep them around it.
+        explanation: "You're out of lives. Next life in <time>{{timeLeft}}</time>.",
+        action: "Out of lives",
       },
     },
   },
@@ -201,6 +217,12 @@ export const en = {
       rightAnswers: "Right answers",
       // Read by screen readers only.
       rightAnswersCount: "Right answers: {{right}} of {{total}}",
+    },
+    outOfLives: {
+      title: "Out of lives",
+      explanation: "That was your last life. Your progress in this episode is lost.",
+      nextLife: "Next life in",
+      backToHome: "Back to home",
     },
   },
   profile: {

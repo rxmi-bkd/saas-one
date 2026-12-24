@@ -140,6 +140,17 @@ export const fr: typeof en = {
     home: "Accueil",
     profile: "Profil",
   },
+  // Shared by Home and an Episode.
+  lives: {
+    // Read by screen readers only.
+    held: "Vies : {{held}} sur {{max}}",
+    // The spaces do not break, so that the time stays on one line.
+    timeLeft: {
+      minutes: "{{minutes}}\u00a0min",
+      hours: "{{hours}}\u00a0h",
+      hoursAndMinutes: "{{hours}}\u00a0h\u00a0{{minutes}}\u00a0min",
+    },
+  },
   // Shared by the pages that need the Prophet Stories: Home and an Episode.
   prophetStories: {
     loading: "Chargement des histoires des prophètes…",
@@ -164,6 +175,11 @@ export const fr: typeof en = {
       locked: {
         explanation: "Termine les épisodes précédents pour débloquer celui-ci.",
         action: "Verrouillé",
+      },
+      outOfLives: {
+        // The tags mark the time: keep them around it.
+        explanation: "Tu n'as plus de vies. Prochaine vie dans <time>{{timeLeft}}</time>.",
+        action: "Plus de vies",
       },
     },
   },
@@ -205,6 +221,12 @@ export const fr: typeof en = {
       rightAnswers: "Bonnes réponses",
       // Read by screen readers only.
       rightAnswersCount: "Bonnes réponses : {{right}} sur {{total}}",
+    },
+    outOfLives: {
+      title: "Plus de vies",
+      explanation: "C'était ta dernière vie. Ta progression dans cet épisode est perdue.",
+      nextLife: "Prochaine vie dans",
+      backToHome: "Retour à l'accueil",
     },
   },
   profile: {

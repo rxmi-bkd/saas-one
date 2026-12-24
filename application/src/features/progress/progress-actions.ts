@@ -1,6 +1,7 @@
 import { queryClient } from "@/api/query-client";
 import { currentUserQuery } from "@/features/users/current-user-query";
 
+import { withoutOneLife } from "./lives";
 import type { Progress } from "./models/progress";
 import { progressQuery } from "./progress-query";
 import { saveProgress } from "./progress-storage";
@@ -28,4 +29,15 @@ export function finishEpisode(prophetStoryId: string, episodeIndex: number) {
     };
     return { ...progress, finishedEpisodes };
   });
+}
+
+/** Takes a Life for a wrong answer, saved at once. Returns whether it was the last one. */
+export function loseLife(): boolean {
+  let wasLast = false;
+  updateProgress((progress) => {
+    const lives = withoutOneLife(progress.lives, Date.now());
+    wasLast = lives.count === 0;
+    return { ...progress, lives };
+  });
+  return wasLast;
 }

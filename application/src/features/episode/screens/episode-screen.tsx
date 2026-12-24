@@ -6,14 +6,18 @@ import { useStore } from "zustand";
 
 import { EpisodeComplete } from "@/features/episode/components/episode-complete";
 import { OngoingEpisode } from "@/features/episode/components/ongoing-episode";
+import { OutOfLives } from "@/features/episode/components/out-of-lives";
 import {
   type EpisodeRun,
   type EpisodeRunStore,
   type EpisodeToStart,
   startEpisode,
 } from "@/features/episode/episode-run";
+import { type HeldLives, getHeldLives } from "@/features/progress/lives";
+import type { Lives } from "@/features/progress/models/progress";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
 import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
+import { useNow } from "@/hooks/use-now";
 import { gradients } from "@/theme";
 
 // Closes the Episode, back to the Home already open below it.
@@ -26,33 +30,45 @@ function GoHome() {
   return null;
 }
 
-function renderPage(run: EpisodeRun) {
+function renderPage(run: EpisodeRun, lives: HeldLives) {
   switch (run.status) {
     case "ongoing":
-      return <OngoingEpisode run={run} onQuit={goHome} />;
+      return <OngoingEpisode run={run} lives={lives.count} onQuit={goHome} />;
     case "complete":
       return <EpisodeComplete run={run} onContinue={goHome} />;
+    case "outOfLives":
+      return <OutOfLives lives={lives} onLeave={goHome} />;
   }
 }
 
-function EpisodeRunPages({ episodeRun }: { episodeRun: EpisodeRunStore }) {
+type EpisodeRunPagesProps = {
+  episodeRun: EpisodeRunStore;
+  lives: Lives;
+};
+
+function EpisodeRunPages({ episodeRun, lives }: EpisodeRunPagesProps) {
   const run = useStore(episodeRun);
+  const now = useNow();
 
   return (
     <>
       {/* The iOS back swipe would leave the Episode without the confirmation that quitting asks for. */}
       <Stack.Screen options={{ gestureEnabled: run.status !== "ongoing" }} />
-      {renderPage(run)}
+      {renderPage(run, getHeldLives(lives, now))}
     </>
   );
 }
 
 // Starts the Episode when it opens, and keeps that run until it closes: what changes meanwhile, such as the progress
-// that finishing the Episode makes, does not start it again.
+// that finishing the Episode makes or the Lives lost in it, does not start it again.
 function StartedEpisode(episodeToStart: EpisodeToStart) {
   const [episodeRun] = useState(() => startEpisode(episodeToStart));
 
-  return episodeRun === null ? <GoHome /> : <EpisodeRunPages episodeRun={episodeRun} />;
+  return episodeRun === null ? (
+    <GoHome />
+  ) : (
+    <EpisodeRunPages episodeRun={episodeRun} lives={episodeToStart.progress.lives} />
+  );
 }
 
 // An Episode from its first Step to its end. All of it is one route, so going back never returns into a finished Episode.

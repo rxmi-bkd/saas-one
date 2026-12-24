@@ -1,13 +1,16 @@
+import type { ReactNode } from "react";
 import { View } from "react-native";
 
-import { Icon, type IconName } from "@/components/icon";
 import { Text } from "@/components/text";
 import { palette, radii, spacing } from "@/theme";
 
 type UnavailableButtonProps = {
   label: string;
-  icon: IconName;
+  // Drawn before the label, in the color UNAVAILABLE_COLOR.
+  icon: ReactNode;
 };
+
+export const UNAVAILABLE_COLOR = palette.inkMuted;
 
 // Stands in for the action of a card when the User cannot take it. It does nothing: the text above it says why.
 export function UnavailableButton({ label, icon }: UnavailableButtonProps) {
@@ -27,8 +30,8 @@ export function UnavailableButton({ label, icon }: UnavailableButtonProps) {
         backgroundColor: palette.cream200,
       }}
     >
-      <Icon name={icon} size={20} color={palette.inkMuted} />
-      <Text variant="bodyBold" style={{ flexShrink: 1, color: palette.inkMuted }}>
+      {icon}
+      <Text variant="bodyBold" style={{ flexShrink: 1, color: UNAVAILABLE_COLOR }}>
         {label}
       </Text>
     </View>

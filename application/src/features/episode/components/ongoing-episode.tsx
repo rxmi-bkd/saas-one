@@ -14,6 +14,8 @@ import { spacing } from "@/theme";
 
 type OngoingEpisodeProps = {
   run: EpisodeRun;
+  // The Lives held now.
+  lives: number;
   // Called once the User has confirmed.
   onQuit: () => void;
 };
@@ -25,7 +27,7 @@ const SHEET_OVERLAP = spacing.xl;
 // bottom what lets them go on. An Interaction has no button: it is answered first, then its result has one.
 // The cross and Android's back button ask to confirm before quitting. This does not use `usePreventRemove`, which would
 // also hold back the route guard when the User is signed out.
-export function OngoingEpisode({ run, onQuit }: OngoingEpisodeProps) {
+export function OngoingEpisode({ run, lives, onQuit }: OngoingEpisodeProps) {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   const [isQuitCardVisible, setIsQuitCardVisible] = useState(false);
@@ -56,6 +58,7 @@ export function OngoingEpisode({ run, onQuit }: OngoingEpisodeProps) {
           title={episode.title}
           stepNumber={stepIndex + 1}
           stepCount={episode.steps.length}
+          lives={lives}
           onQuit={() => setIsQuitCardVisible(true)}
         />
       </View>

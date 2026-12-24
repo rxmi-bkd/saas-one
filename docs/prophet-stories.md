@@ -38,9 +38,10 @@ const episodeRun = startEpisode({ ...data, prophetStoryId, episodeIndex }); // n
 
 - `startEpisode` returns a store holding the current Step, the answer and the number of right answers, with the two actions of the screen: `pressOption(optionIndex)` and `continueFrom(stepIndex)`. It stays in memory only, so an Episode left midway starts again from its first Step.
 - Finishing the last Step completes the run and calls `finishEpisode`, which opens the next Episode. Progress is kept on the phone for each User.
+- A wrong answer takes a Life at once. When it was the last one, continuing ends the Episode with the status `outOfLives`, and `startEpisode` returns null until a Life comes back. Progress keeps a count and the start of the current wait: `getHeldLives(lives, now)` gives the Lives held now and the time left, with `now` from `useNow` on a screen.
 - A choice is checked as soon as an option is pressed. In a chronology, `pressOption` numbers the event, or removes its number and shifts the later ones down. Pressing the last event checks the answer. `getOptionMarks` and `getEventPlaces` say how each option shows.
 - The Episode and its end are states of one route, `/episodes/[prophetStoryId]/[episodeNumber]`, with Episodes numbered from 1. An Episode that cannot start leads to Home.
-- Tests go through these same actions, then read the run and the progress: see `episode-run.test.ts` and `progress.test.ts`.
+- Tests go through these same actions, then read the run and the progress: see `episode-run.test.ts`, `lives.test.ts` and `progress.test.ts`.
 
 ## JSON format and domain model
 

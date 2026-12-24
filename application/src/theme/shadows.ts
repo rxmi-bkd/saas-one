@@ -21,6 +21,12 @@ const goldRelief = [
 export const shadows = {
   goldRelief,
   goldReliefGlowing: `${goldRelief}, 0 0 24px ${withOpacity(palette.gold400, 0.55)}`,
+  dangerRelief: [
+    `inset 0 2px 0 ${withOpacity(palette.white, 0.35)}`,
+    `inset 0 -3px 0 ${withOpacity(palette.black, 0.15)}`,
+    `0 3px 0 ${palette.danger800}`,
+    `0 10px 24px ${withOpacity(palette.black, 0.35)}`,
+  ].join(", "),
   forestRelief: [
     `inset 0 1px 0 ${withOpacity(palette.white, 0.08)}`,
     `0 3px 0 ${withOpacity(palette.black, 0.25)}`,

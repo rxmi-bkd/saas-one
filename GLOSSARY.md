@@ -113,7 +113,7 @@ A Step that states the moral the User should take away from an Episode.
 _Avoid_: Moral, takeaway, conclusion
 
 **Life**:
-One of the up to five chances a User holds, lost with each wrong answer to an Interaction and regained over time. Losing the last one ends the Episode, and its progress is lost.
+One of the up to five chances a User holds, lost with each wrong answer to an Interaction. One Life comes back every 5 hours. No Episode starts without a Life, and losing the last one ends the Episode, whose progress is lost.
 _Avoid_: Heart, energy
 
 **Streak**:
