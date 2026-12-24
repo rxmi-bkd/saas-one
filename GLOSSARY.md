@@ -111,3 +111,11 @@ _Avoid_: Interaction type, question type
 **Lesson**:
 A Step that states the moral the User should take away from an Episode.
 _Avoid_: Moral, takeaway, conclusion
+
+**Life**:
+One of the up to five chances a User holds, lost with each wrong answer to an Interaction and regained over time. Losing the last one ends the Episode, and its progress is lost.
+_Avoid_: Heart, energy
+
+**Streak**:
+The number of days in a row on which the User finished at least one Episode. Reaching the Daily Goal is not required.
+_Avoid_: Series, chain
