@@ -14,6 +14,7 @@ Expo ships breaking changes every SDK release. APIs you remember are likely rena
 - Before declaring a task done, run `npm run format:check`, `npm run lint:check`, `npm run typecheck` and `npm test`.
 - `ios/` and `android/` are generated and ignored by git. Configure native behavior in `app.json` and config plugins.
 - The app needs a development build (`npm run ios:device`, `npm run android:device`), not Expo Go. Make a new one after changing a native dependency or `app.json`.
+- `npm run dev:progress` shows the progress kept on the connected Android device, and changes it with `-- --lives 5 --episodes 3 --streak 7`. It stops the app first.
 - Worklets, Gesture Handler, `expo-font`, `expo-linking` and `expo-constants` are not imported by our code, but other packages need them.
 
 ## Conventions
