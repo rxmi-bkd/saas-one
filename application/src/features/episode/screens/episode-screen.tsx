@@ -42,7 +42,7 @@ function renderPage(run: EpisodeRun, lives: HeldLives) {
     case "ongoing":
       return <OngoingEpisode run={run} lives={lives.count} onQuit={goHome} />;
     case "complete":
-      return <EpisodeComplete run={run} onContinue={goHome} />;
+      return <EpisodeComplete run={run} lives={lives} onContinue={goHome} />;
     case "outOfLives":
       return <OutOfLives lives={lives} onLeave={goHome} />;
   }

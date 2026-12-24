@@ -23,8 +23,8 @@ function updateProgress(change: (progress: Progress) => Progress) {
 }
 
 /**
- * Records that the User finished an Episode, which opens the next one and counts for their Streak. Going through a done
- * one again locks nothing, and counts too.
+ * Records that the User finished an Episode, which opens the next one, counts for their Streak and takes a Life, even
+ * the last one. All of it is saved at once. Going through a done one again locks nothing, and counts and costs the same.
  */
 export function finishEpisode(prophetStoryId: string, episodeIndex: number) {
   updateProgress((progress) => {
@@ -33,7 +33,13 @@ export function finishEpisode(prophetStoryId: string, episodeIndex: number) {
       ...progress.finishedEpisodes,
       [prophetStoryId]: Math.max(finishedCount, episodeIndex + 1),
     };
-    return { ...progress, finishedEpisodes, streak: extendStreak(progress.streak, Date.now()) };
+    const now = Date.now();
+    return {
+      ...progress,
+      finishedEpisodes,
+      streak: extendStreak(progress.streak, now),
+      lives: withoutOneLife(progress.lives, now),
+    };
   });
 }
 

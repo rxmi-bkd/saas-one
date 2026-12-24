@@ -2,17 +2,23 @@ import { useTranslation } from "react-i18next";
 import { View } from "react-native";
 
 import { FlameIcon } from "@/components/flame-icon";
+import { HeartIcon } from "@/components/heart-icon";
 import { Icon } from "@/components/icon";
 import { EpisodeEnd } from "@/features/episode/components/episode-end";
+import { NextLifeCard } from "@/features/episode/components/next-life-card";
 import { StatTile } from "@/features/episode/components/stat-tile";
 import { TrophyMedallion } from "@/features/episode/components/trophy-medallion";
 import type { EpisodeRun } from "@/features/episode/episode-run";
+import type { HeldLives } from "@/features/progress/lives";
+import { MAX_LIVES } from "@/features/progress/models/progress";
 import { useStreakTexts } from "@/features/progress/use-streak-texts";
 import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
 import { palette, radii, spacing } from "@/theme";
 
 type EpisodeCompleteProps = {
   run: EpisodeRun;
+  // The Lives held now: some may come back while the page is open.
+  lives: HeldLives;
   onContinue: () => void;
 };
 
@@ -58,8 +64,22 @@ function StreakTile() {
   );
 }
 
-// The end of an Episode: how well it went and the Streak, then back to Home.
-export function EpisodeComplete({ run, onContinue }: EpisodeCompleteProps) {
+function LivesLeftTile({ count }: { count: number }) {
+  const { t } = useTranslation();
+
+  return (
+    <StatTile
+      icon={<HeartIcon variant="filled" size={28} color={palette.danger400} />}
+      value={`${count}`}
+      label={t("episode.complete.livesLeft")}
+      description={t("lives.held", { held: count, max: MAX_LIVES })}
+    />
+  );
+}
+
+// The end of a finished Episode: how well it went, the Streak and the Lives left, with the time before the next one when
+// there are none. Then back to Home.
+export function EpisodeComplete({ run, lives, onContinue }: EpisodeCompleteProps) {
   const { t } = useTranslation();
 
   return (
@@ -70,10 +90,12 @@ export function EpisodeComplete({ run, onContinue }: EpisodeCompleteProps) {
       actionLabel={t("episode.continue")}
       onAction={onContinue}
     >
-      <View style={{ alignSelf: "stretch", flexDirection: "row", gap: spacing.md }}>
+      <View style={{ alignSelf: "stretch", flexDirection: "row", flexWrap: "wrap", gap: spacing.xs }}>
         <RightAnswersTile {...run} />
         <StreakTile />
+        <LivesLeftTile count={lives.count} />
       </View>
+      {lives.count === 0 && lives.nextLifeIn !== null ? <NextLifeCard nextLifeIn={lives.nextLifeIn} /> : null}
     </EpisodeEnd>
   );
 }

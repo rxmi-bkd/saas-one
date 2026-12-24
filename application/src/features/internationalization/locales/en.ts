@@ -139,6 +139,8 @@ export const en = {
   lives: {
     // Read by screen readers only.
     held: "Lives: {{held}} of {{max}}",
+    // Above the time left.
+    next: "Next life in",
     // The spaces do not break, so that the time stays on one line.
     timeLeft: {
       minutes: "{{minutes}}\u00a0min",
@@ -221,6 +223,7 @@ export const en = {
     },
     complete: {
       title: "Episode complete!",
+      livesLeft: "Lives left",
       rightAnswers: "Right answers",
       // Read by screen readers only.
       rightAnswersCount: "Right answers: {{right}} of {{total}}",
@@ -228,7 +231,6 @@ export const en = {
     outOfLives: {
       title: "Out of lives",
       explanation: "That was your last life. Your progress in this episode is lost.",
-      nextLife: "Next life in",
       backToHome: "Back to home",
     },
   },
