@@ -23,7 +23,7 @@ function setClock(localTime: string) {
 
 // Goes through an Episode of Adam with right answers only, up to its end.
 async function finishAdam(episodeIndex: number) {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const progress = await queryClient.query(progressQuery);
   const episodeRun = startEpisode({ prophetStories, progress, prophetStoryId: "adam", episodeIndex });
   if (episodeRun === null) throw new Error("The Episode was expected to start");

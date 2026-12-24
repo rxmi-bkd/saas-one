@@ -19,7 +19,7 @@ const amina = {
 
 // Opens an Episode of Adam as its screen does, once everything is loaded.
 async function openEpisode(episodeIndex: number, prophetStoryId = "adam") {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const progress = await queryClient.query(progressQuery);
   return startEpisode({ prophetStories, progress, prophetStoryId, episodeIndex });
 }
@@ -70,7 +70,7 @@ function goThroughFirstEpisode(episodeRun: EpisodeRunStore, [first, second]: [nu
 
 // The states of the Episodes of Adam, as Home shows them.
 async function adamOnHome() {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const { finishedEpisodes } = await queryClient.query(progressQuery);
   return getEpisodeStates(prophetStories, finishedEpisodes).adam;
 }

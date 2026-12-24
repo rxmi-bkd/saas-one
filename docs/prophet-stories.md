@@ -8,7 +8,7 @@ The Mobile Client gets Prophet Stories from the backend. Until the backend serve
 |---|---|
 | HTTP call (simulated for now) | `application/src/features/prophet-stories/prophet-stories-api.ts` |
 | React Query options that load and cache them | `application/src/features/prophet-stories/prophet-stories-query.ts` |
-| Prophet Story served by the simulation | `application/assets/prophet-stories/adam.fr.json` |
+| Prophet Story served by the simulation, one file per language | `application/assets/prophet-stories/adam.<language>.json` |
 | Conversion into the domain model | `application/src/features/prophet-stories/parse-prophet-story.ts` |
 | Which Episodes are done, current or locked | `application/src/features/prophet-stories/episode-states.ts` |
 | Going through an Episode, from its first Step to its end | `application/src/features/episode/episode-run.ts` |
@@ -20,13 +20,17 @@ The Mobile Client gets Prophet Stories from the backend. Until the backend serve
 ## Fetching Prophet Stories
 
 ```ts
-const { data: prophetStories } = useQuery(prophetStoriesQuery);
+const { data: prophetStories } = useQuery(prophetStoriesQuery(language));
 ```
 
-- Screens load Prophet Stories through React Query, with `prophetStoriesQuery`. It calls `fetchProphetStories()`, which returns a `ProphetStory[]`, already converted into the domain model.
+- Screens load Prophet Stories through React Query, with `prophetStoriesQuery(language)`. It calls `fetchProphetStories(language)`, which returns a `ProphetStory[]`, already converted into the domain model.
 - **Response:** each item is a Prophet Story exactly as `narrative_architect.md` produces it (`RawProphetStory` in `models/raw-prophet-story.ts`), plus an `id` (`ProphetStoryResponse`).
 - **Identifier:** the `id` does not come from the file. It never changes, even when the title does, because the User's progress is kept under it.
-- **Simulation:** for now the only response is `adam.fr.json` with the id `adam`. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
+- **Language:** Prophet Stories are asked for in the language of the app, and each language is cached on its own. Changing it loads them again and leaves the progress alone. `useProphetStoriesWithProgress` does this for the screens.
+- **Translations:** every Prophet Story exists in every language of the app, under the same `id`. Only the words change: the Episodes, the Steps, the order of the options and the right answers are the same, because progress is a number of Episodes. `prophet-stories.test.ts` checks it. There is no fallback to another language.
+- **Wording:** God is called "Allah" in every language, and people keep their Arabic names (Hawwa, Qabil, Habil).
+- **Mockups:** `mockups/src/app/prophet-stories/` holds copies of the files: change both.
+- **Simulation:** for now the only Prophet Story is Adam, with the id `adam`. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
 - Check a User's answer with `isCorrectAnswer(interaction, answer)`.
 
 ## Going through an Episode

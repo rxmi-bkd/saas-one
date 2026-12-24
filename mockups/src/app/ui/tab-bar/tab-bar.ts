@@ -1,9 +1,9 @@
 import { Component, computed, input } from '@angular/core';
+import { AppLanguage } from '../../app-language';
 
 type Tab = 'home' | 'profile';
-type Language = 'en' | 'fr';
 
-const LABELS: Record<Language, Record<Tab, string>> = {
+const LABELS: Record<AppLanguage, Record<Tab, string>> = {
   en: { home: 'Home', profile: 'Profile' },
   fr: { home: 'Accueil', profile: 'Profil' },
 };
@@ -20,7 +20,7 @@ export class TabBar {
   /** Tab drawn as selected. */
   readonly active = input<Tab>('home');
   /** Language of the labels. */
-  readonly language = input<Language>('en');
+  readonly language = input<AppLanguage>('en');
 
   protected readonly labels = computed(() => LABELS[this.language()]);
 }

@@ -24,7 +24,7 @@
 <main
   class="min-h-0 flex-1 overflow-x-hidden overflow-y-auto px-5 pt-5 pb-10 [scrollbar-width:none] [mask-image:linear-gradient(to_bottom,transparent,black_24px)]"
 >
-  @for (prophetStory of prophetStories; track prophetStory.title) {
+  @for (prophetStory of prophetStories(); track prophetStory.title) {
     <section class="relative mb-10">
       <!-- Ornament beside the path, on the side it does not bend towards -->
       <app-ornament
@@ -122,7 +122,7 @@
 </main>
 
 <!-- Tab bar, at the bottom of the screen -->
-<app-tab-bar class="shrink-0" active="home" language="fr" />
+<app-tab-bar class="shrink-0" active="home" [language]="language()" />
 
 @if (openEpisode(); as episode) {
   <!-- Episode modal: dims the whole screen behind the card -->
@@ -140,7 +140,7 @@
       <button
         class="absolute top-3 right-3 flex size-9 items-center justify-center rounded-full text-ink-muted"
         type="button"
-        aria-label="Fermer"
+        [attr.aria-label]="copy().close"
       >
         <svg
           class="size-5"
@@ -163,7 +163,7 @@
       @if (episode.state === 'locked') {
         <!-- Locked: says how to unlock it, with a greyed-out button that does nothing -->
         <p class="mt-5 text-[15px] leading-snug text-ink-muted">
-          Termine les épisodes précédents pour débloquer celui-ci.
+          {{ copy().lockedExplanation }}
         </p>
         <span
           class="mt-5 flex items-center justify-center gap-2 rounded-2xl bg-cream-200 py-5 text-lg font-bold text-ink-muted"
@@ -179,12 +179,12 @@
             <rect x="4.5" y="10.5" width="15" height="10" rx="2.5" />
             <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke-linecap="round" />
           </svg>
-          Verrouillé
+          {{ copy().locked }}
         </span>
       } @else if (lives() === 0) {
         <!-- No Lives left: says when the next one comes back, with a greyed-out button that does nothing -->
         <p class="mt-5 text-[15px] leading-snug text-ink-muted">
-          Tu n'as plus de vies. Prochaine vie dans
+          {{ copy().outOfLivesExplanation }}
           <span class="font-bold whitespace-nowrap tabular-nums">{{ nextLifeIn }}</span>.
         </p>
         <span
@@ -203,12 +203,12 @@
               d="M12 20.5s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3c0 5.8-8 10.5-8 10.5Z"
             />
           </svg>
-          Plus de vies
+          {{ copy().outOfLives }}
         </span>
       } @else {
         <!-- Action: start the current Episode, or go through a done one again -->
         <a appGoldButton class="mt-7" href="#">
-          {{ episode.state === 'current' ? 'Commencer' : 'Revoir' }}
+          {{ episode.state === 'current' ? copy().start : copy().review }}
         </a>
       }
     </div>

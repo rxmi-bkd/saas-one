@@ -7,4 +7,6 @@ Consignes de rédaction :
 - Utilise un vocabulaire simple, courant et facile à comprendre au quotidien. Évite les mots compliqués, soutenus ou trop littéraires.
 - Privilégie des phrases claires et directes, tout en gardant un récit fluide, vivant et agréable à lire, avec des paragraphes aérés (sans listes à puces).
 - Si tu dois utiliser un terme religieux ou historique particulier, explique-le simplement avec des mots de tous les jours.
+- Écris toujours « Allah », jamais « Dieu ».
+- Garde les noms arabes des personnages (par exemple Hawwa, Qabil, Habil, Nuh), sans les remplacer par leur équivalent français.
 - Base-toi sur les récits reconnus du Coran et de la tradition prophétique.

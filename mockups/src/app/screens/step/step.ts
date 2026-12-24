@@ -1,4 +1,5 @@
 import { Component, computed, input } from '@angular/core';
+import { AppLanguage } from '../../app-language';
 import {
   ADAM,
   ChoiceInteraction,
@@ -101,6 +102,60 @@ const BADGE_CLASSES: Record<Mark, string> = {
   wrong: 'bg-red-400 text-white',
 };
 
+interface StepCopy {
+  readonly quit: string;
+  readonly progress: string;
+  readonly lesson: string;
+  readonly rightPlace: string;
+  readonly right: string;
+  readonly wrong: string;
+  readonly continue: string;
+  readonly finish: string;
+  readonly quitCard: {
+    readonly title: string;
+    readonly explanation: string;
+    readonly continue: string;
+    readonly quit: string;
+  };
+}
+
+const COPY: Record<AppLanguage, StepCopy> = {
+  en: {
+    quit: 'Quit the episode',
+    progress: 'Progress',
+    lesson: 'Lesson',
+    rightPlace: 'Right place: ',
+    right: 'Well done!',
+    wrong: 'Not quite',
+    continue: 'Continue',
+    finish: 'Finish',
+    quitCard: {
+      title: 'Quit this episode?',
+      explanation:
+        'Your progress in this episode will be lost, and you will have to start it again from the beginning.',
+      continue: 'Continue the episode',
+      quit: 'Quit',
+    },
+  },
+  fr: {
+    quit: "Quitter l'épisode",
+    progress: 'Progression',
+    lesson: 'Leçon',
+    rightPlace: 'Bonne place : ',
+    right: 'Bien joué !',
+    wrong: 'Pas tout à fait',
+    continue: 'Continuer',
+    finish: 'Terminer',
+    quitCard: {
+      title: 'Quitter cet épisode ?',
+      explanation:
+        'Ta progression dans cet épisode sera perdue, et tu devras le recommencer depuis le début.',
+      continue: "Continuer l'épisode",
+      quit: 'Quitter',
+    },
+  },
+};
+
 /**
  * Step screen: one Step of an Episode of the Prophet Story of Adam, opened from the Episode's modal on `home`.
  * A card at the top holds a cross to quit, the Episode's title, the progress through its Steps and the Lives left.
@@ -115,7 +170,7 @@ const BADGE_CLASSES: Record<Mark, string> = {
   imports: [GoldButton],
   selector: 'app-step',
   host: {
-    lang: 'fr',
+    '[attr.lang]': 'language()',
     class:
       'relative flex h-full flex-col overflow-hidden bg-gradient-to-b from-forest-600 via-forest-700 to-forest-800',
   },
@@ -130,11 +185,16 @@ export class Step {
   readonly answer = input<AnswerState>('none');
   /** Whether the quit modal is drawn open, as after pressing the cross. */
   readonly quitting = input(false);
+  /** Language of the texts. */
+  readonly language = input<AppLanguage>('en');
 
   protected readonly rowClasses = ROW_CLASSES;
   protected readonly badgeClasses = BADGE_CLASSES;
 
-  protected readonly episode = computed(() => ADAM.episodes[this.episodeNumber() - 1]);
+  protected readonly copy = computed(() => COPY[this.language()]);
+  protected readonly episode = computed(
+    () => ADAM[this.language()].episodes[this.episodeNumber() - 1],
+  );
   protected readonly step = computed(() => this.episode().steps[this.stepNumber() - 1]);
   protected readonly total = computed(() => this.episode().steps.length);
   protected readonly percent = computed(() => (this.stepNumber() / this.total()) * 100);

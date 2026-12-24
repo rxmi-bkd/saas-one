@@ -42,7 +42,7 @@ async function restartApp() {
 }
 
 async function startAdam(episodeIndex: number): Promise<EpisodeRunStore> {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const progress = await queryClient.query(progressQuery);
   const episodeRun = startEpisode({ prophetStories, progress, prophetStoryId: "adam", episodeIndex });
   if (episodeRun === null) throw new Error("The Episode was expected to start");
@@ -63,7 +63,7 @@ function finish(episodeRun: EpisodeRunStore) {
 
 // How many Episodes of Adam are done, as Home shows them.
 async function doneOnHome() {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const { finishedEpisodes } = await queryClient.query(progressQuery);
   return getEpisodeStates(prophetStories, finishedEpisodes).adam.filter((state) => state === "done").length;
 }

@@ -1,11 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
+import { AppLanguage } from '../../app-language';
 import { ADAM } from '../../prophet-stories/prophet-story';
 import { GoldButton } from '../../ui/gold-button/gold-button';
 import { Ornament } from '../../ui/ornament/ornament';
 
-/** The Episode just finished: the current one on `home`. */
-const EPISODE = ADAM.episodes[1];
-const INTERACTION_COUNT = EPISODE.steps.filter((step) => step.type === 'interaction').length;
+/** Place in Adam of the Episode just finished, from 0: the current one on `home`. */
+const EPISODE_INDEX = 1;
 
 /** One result of the Episode, shown as a tile: its label, value and the icon it is drawn with. */
 interface Stat {
@@ -14,14 +14,30 @@ interface Stat {
   readonly icon: 'correct' | 'streak';
 }
 
-const STATS: readonly Stat[] = [
-  {
-    label: 'Bonnes réponses',
-    value: `${INTERACTION_COUNT} / ${INTERACTION_COUNT}`,
-    icon: 'correct',
+interface EpisodeCompleteCopy {
+  readonly title: string;
+  readonly rightAnswers: string;
+  readonly streak: string;
+  readonly streakDays: string;
+  readonly continue: string;
+}
+
+const COPY: Record<AppLanguage, EpisodeCompleteCopy> = {
+  en: {
+    title: 'Episode complete!',
+    rightAnswers: 'Right answers',
+    streak: 'Streak',
+    streakDays: '13 days',
+    continue: 'Continue',
   },
-  { label: 'Série', value: '13 jours', icon: 'streak' },
-];
+  fr: {
+    title: 'Épisode terminé !',
+    rightAnswers: 'Bonnes réponses',
+    streak: 'Série',
+    streakDays: '13 jours',
+    continue: 'Continuer',
+  },
+};
 
 /**
  * Episode complete screen: shown once the button on the Episode's Lesson is pressed.
@@ -32,13 +48,24 @@ const STATS: readonly Stat[] = [
   imports: [GoldButton, Ornament],
   selector: 'app-episode-complete',
   host: {
-    lang: 'fr',
+    '[attr.lang]': 'language()',
     class:
       'relative flex h-full flex-col overflow-hidden bg-gradient-to-b from-forest-600 via-forest-700 to-forest-800',
   },
   templateUrl: './episode-complete.html',
 })
 export class EpisodeComplete {
-  protected readonly title = EPISODE.title;
-  protected readonly stats = STATS;
+  /** Language of the texts. */
+  readonly language = input<AppLanguage>('en');
+
+  protected readonly copy = computed(() => COPY[this.language()]);
+  protected readonly episode = computed(() => ADAM[this.language()].episodes[EPISODE_INDEX]);
+  protected readonly stats = computed<readonly Stat[]>(() => {
+    const { rightAnswers, streak, streakDays } = this.copy();
+    const count = this.episode().steps.filter((step) => step.type === 'interaction').length;
+    return [
+      { label: rightAnswers, value: `${count} / ${count}`, icon: 'correct' },
+      { label: streak, value: streakDays, icon: 'streak' },
+    ];
+  });
 }

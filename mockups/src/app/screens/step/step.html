@@ -8,7 +8,7 @@
     <button
       class="-ml-2 flex size-9 shrink-0 items-center justify-center rounded-full text-ink-muted"
       type="button"
-      aria-label="Quitter l'épisode"
+      [attr.aria-label]="copy().quit"
     >
       <svg
         class="size-5"
@@ -29,7 +29,7 @@
     <div
       class="h-3 flex-1 overflow-hidden rounded-full bg-cream-200"
       role="progressbar"
-      aria-label="Progression"
+      [attr.aria-label]="copy().progress"
       [attr.aria-valuenow]="stepNumber()"
       aria-valuemin="0"
       [attr.aria-valuemax]="total()"
@@ -76,7 +76,9 @@
       <section
         class="rounded-3xl bg-cream-50 px-5 py-6 outline-2 outline-offset-[3px] outline-gold-300/70 shadow-[0_10px_24px_rgb(0_0_0/0.35)] text-center"
       >
-        <p class="text-[13px] font-bold tracking-widest text-gold-500 uppercase">Leçon</p>
+        <p class="text-[13px] font-bold tracking-widest text-gold-500 uppercase">
+          {{ copy().lesson }}
+        </p>
         <h2 class="mt-1 font-serif text-[24px] leading-snug text-forest-700">
           {{ current.lessonTitle }}
         </h2>
@@ -123,7 +125,7 @@
                   <span
                     class="flex size-7 shrink-0 items-center justify-center rounded-full bg-forest-500 text-[14px] font-bold text-cream-50"
                     role="img"
-                    [attr.aria-label]="'Bonne place : ' + row.rightPlace"
+                    [attr.aria-label]="copy().rightPlace + row.rightPlace"
                   >
                     {{ row.rightPlace }}
                   </span>
@@ -187,7 +189,7 @@
           </svg>
         </span>
 
-        <h3 class="font-serif text-[24px] leading-tight text-forest-700">Bien joué !</h3>
+        <h3 class="font-serif text-[24px] leading-tight text-forest-700">{{ copy().right }}</h3>
       } @else {
         <!-- Cross in a red circle -->
         <span class="flex size-10 items-center justify-center rounded-full bg-red-400 text-white">
@@ -203,18 +205,18 @@
           </svg>
         </span>
 
-        <h3 class="font-serif text-[24px] leading-tight text-red-800">Pas tout à fait</h3>
+        <h3 class="font-serif text-[24px] leading-tight text-red-800">{{ copy().wrong }}</h3>
       }
     </div>
     <p class="mt-3 text-[16px] leading-snug text-ink">{{ current.explanation }}</p>
 
     <!-- Continue -->
-    <a appGoldButton class="mt-5" href="#"> Continuer </a>
+    <a appGoldButton class="mt-5" href="#"> {{ copy().continue }} </a>
   </aside>
 } @else if (current.type !== 'interaction') {
   <!-- Action, on a Narration or a Lesson: pinned to the bottom, clear of the home indicator -->
   <a appGoldButton class="mx-5 mb-[46px]" href="#">
-    {{ current.type === 'lesson' ? 'Terminer' : 'Continuer' }}
+    {{ current.type === 'lesson' ? copy().finish : copy().continue }}
   </a>
 }
 
@@ -228,18 +230,22 @@
       class="w-full rounded-3xl bg-cream-50 px-6 pt-8 pb-6 text-center outline-2 outline-offset-[3px] outline-gold-300/70 shadow-[0_20px_50px_rgb(0_0_0/0.45)]"
       role="alertdialog"
       aria-modal="true"
-      aria-label="Quitter cet épisode ?"
+      [attr.aria-label]="copy().quitCard.title"
     >
-      <h2 class="font-serif text-[26px] leading-tight text-forest-700">Quitter cet épisode ?</h2>
+      <h2 class="font-serif text-[26px] leading-tight text-forest-700">
+        {{ copy().quitCard.title }}
+      </h2>
       <p class="mt-3 text-[17px] leading-snug text-ink">
-        Ta progression dans cet épisode sera perdue, et tu devras le recommencer depuis le début.
+        {{ copy().quitCard.explanation }}
       </p>
 
       <!-- Keep going: stays in the Episode -->
-      <a appGoldButton class="mt-7" href="#"> Continuer l'épisode </a>
+      <a appGoldButton class="mt-7" href="#"> {{ copy().quitCard.continue }} </a>
 
       <!-- Quit: leaves the Episode and goes back to home -->
-      <a class="mt-4 block text-[16px] font-bold text-red-400" href="#">Quitter</a>
+      <a class="mt-4 block text-[16px] font-bold text-red-400" href="#">{{
+        copy().quitCard.quit
+      }}</a>
     </div>
   </div>
 }

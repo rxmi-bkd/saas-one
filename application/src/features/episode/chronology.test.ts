@@ -8,7 +8,7 @@ import { getEventPlaces } from "./event-places";
 import { getOptionMarks } from "./option-marks";
 
 async function startAdam(episodeIndex: number): Promise<EpisodeRunStore> {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const progress = await queryClient.query(progressQuery);
   const episodeRun = startEpisode({ prophetStories, progress, prophetStoryId: "adam", episodeIndex });
   if (episodeRun === null) throw new Error("The Episode was expected to start");

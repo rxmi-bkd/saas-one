@@ -23,7 +23,7 @@ const HOUR = 60 * MINUTE;
 
 // Opens an Episode of Adam as its screen does, once everything is loaded.
 async function openAdam(episodeIndex: number) {
-  const prophetStories = await queryClient.query(prophetStoriesQuery);
+  const prophetStories = await queryClient.query(prophetStoriesQuery("fr"));
   const progress = await queryClient.query(progressQuery);
   return startEpisode({ prophetStories, progress, prophetStoryId: "adam", episodeIndex });
 }

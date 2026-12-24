@@ -1,4 +1,5 @@
 import { Component, computed, input } from '@angular/core';
+import { AppLanguage } from '../../app-language';
 import { ADAM } from '../../prophet-stories/prophet-story';
 import { GoldButton } from '../../ui/gold-button/gold-button';
 import { Ornament } from '../../ui/ornament/ornament';
@@ -72,44 +73,111 @@ const ADAM_PROGRESS: readonly Pick<PathEpisode, 'state' | 'offset'>[] = [
   { state: 'locked', offset: 0 },
 ];
 
-const ADAM_PROPHET_STORY: PathProphetStory = {
-  title: ADAM.storyTitle,
-  episodes: ADAM_PROGRESS.map((progress, index) => {
-    const { title, hook } = ADAM.episodes[index];
-    const episode: PathEpisode = { ...progress, title, hook };
-    return episode;
-  }),
-};
+function adamProphetStory(language: AppLanguage): PathProphetStory {
+  const { storyTitle, episodes } = ADAM[language];
+  const prophetStory: PathProphetStory = {
+    title: storyTitle,
+    episodes: ADAM_PROGRESS.map((progress, index) => {
+      const { title, hook } = episodes[index];
+      const episode: PathEpisode = { ...progress, title, hook };
+      return episode;
+    }),
+  };
+  return prophetStory;
+}
 
 /** Made up for the mockup, to show how one Prophet Story follows another: this one is not written yet. */
-const NUH_PROPHET_STORY: PathProphetStory = {
-  title: 'Nuh, le prophète de la patience',
-  episodes: [
-    {
-      state: 'locked',
-      offset: 0,
-      title: "L'appel de Nuh",
-      hook: 'Un homme seul se lève pour rappeler à son peuple ce que tous ont oublié.',
-    },
-    {
-      state: 'locked',
-      offset: 48,
-      title: "La construction de l'arche",
-      hook: 'Sous les moqueries, un immense navire prend forme.',
-    },
-    {
-      state: 'locked',
-      offset: 72,
-      title: 'Le déluge',
-      hook: "Le ciel s'ouvre, la terre déborde, et l'arche commence à flotter.",
-    },
-    {
-      state: 'locked',
-      offset: 24,
-      title: 'Un nouveau départ',
-      hook: 'Quand les eaux se retirent, tout reste à reconstruire.',
-    },
-  ],
+const NUH: Record<AppLanguage, PathProphetStory> = {
+  en: {
+    title: 'Nuh, the prophet of patience',
+    episodes: [
+      {
+        state: 'locked',
+        offset: 0,
+        title: 'The call of Nuh',
+        hook: 'One man alone rises to remind his people of what they have all forgotten.',
+      },
+      {
+        state: 'locked',
+        offset: 48,
+        title: 'The building of the ark',
+        hook: 'Amid the mockery, an immense ship takes shape.',
+      },
+      {
+        state: 'locked',
+        offset: 72,
+        title: 'The flood',
+        hook: 'The sky opens, the earth overflows, and the ark begins to float.',
+      },
+      {
+        state: 'locked',
+        offset: 24,
+        title: 'A new beginning',
+        hook: 'When the waters recede, everything has to be rebuilt.',
+      },
+    ],
+  },
+  fr: {
+    title: 'Nuh, le prophète de la patience',
+    episodes: [
+      {
+        state: 'locked',
+        offset: 0,
+        title: "L'appel de Nuh",
+        hook: 'Un homme seul se lève pour rappeler à son peuple ce que tous ont oublié.',
+      },
+      {
+        state: 'locked',
+        offset: 48,
+        title: "La construction de l'arche",
+        hook: 'Sous les moqueries, un immense navire prend forme.',
+      },
+      {
+        state: 'locked',
+        offset: 72,
+        title: 'Le déluge',
+        hook: "Le ciel s'ouvre, la terre déborde, et l'arche commence à flotter.",
+      },
+      {
+        state: 'locked',
+        offset: 24,
+        title: 'Un nouveau départ',
+        hook: 'Quand les eaux se retirent, tout reste à reconstruire.',
+      },
+    ],
+  },
+};
+
+interface HomeCopy {
+  readonly close: string;
+  readonly start: string;
+  readonly review: string;
+  readonly locked: string;
+  readonly lockedExplanation: string;
+  readonly outOfLives: string;
+  /** Followed by the time left. */
+  readonly outOfLivesExplanation: string;
+}
+
+const COPY: Record<AppLanguage, HomeCopy> = {
+  en: {
+    close: 'Close',
+    start: 'Start',
+    review: 'Review',
+    locked: 'Locked',
+    lockedExplanation: 'Finish the previous episodes to unlock this one.',
+    outOfLives: 'Out of lives',
+    outOfLivesExplanation: "You're out of lives. Next life in",
+  },
+  fr: {
+    close: 'Fermer',
+    start: 'Commencer',
+    review: 'Revoir',
+    locked: 'Verrouillé',
+    lockedExplanation: 'Termine les épisodes précédents pour débloquer celui-ci.',
+    outOfLives: 'Plus de vies',
+    outOfLivesExplanation: "Tu n'as plus de vies. Prochaine vie dans",
+  },
 };
 
 /** Smooth SVG path through the given points, bending halfway between each pair. */
@@ -167,7 +235,7 @@ function placeProphetStory(
   imports: [GoldButton, Ornament, TabBar],
   selector: 'app-home',
   host: {
-    lang: 'fr',
+    '[attr.lang]': 'language()',
     class:
       'relative flex h-full flex-col overflow-hidden bg-gradient-to-b from-forest-600 via-forest-700 to-forest-800',
   },
@@ -177,9 +245,6 @@ export class Home {
   protected readonly pathWidth = PATH_WIDTH;
   protected readonly episodeClasses = EPISODE_CLASSES;
   protected readonly nextLifeIn = NEXT_LIFE_IN;
-  protected readonly prophetStories = [ADAM_PROPHET_STORY, NUH_PROPHET_STORY].map(
-    placeProphetStory,
-  );
 
   /** Id of the Episode whose modal is drawn open, or `null` for none. */
   readonly openEpisodeId = input<string | null>(null);
@@ -187,10 +252,19 @@ export class Home {
   /** Lives the User has left. */
   readonly lives = input(5);
 
+  /** Language of the texts. */
+  readonly language = input<AppLanguage>('en');
+
+  protected readonly copy = computed(() => COPY[this.language()]);
+  protected readonly prophetStories = computed(() => {
+    const language = this.language();
+    return [adamProphetStory(language), NUH[language]].map(placeProphetStory);
+  });
+
   /** The Episode whose modal is drawn open, or `null` for none. */
   protected readonly openEpisode = computed(() => {
     const id = this.openEpisodeId();
-    const episodes = this.prophetStories.flatMap((prophetStory) => prophetStory.episodes);
+    const episodes = this.prophetStories().flatMap((prophetStory) => prophetStory.episodes);
     return episodes.find((episode) => episode.id === id) ?? null;
   });
 }

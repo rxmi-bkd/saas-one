@@ -1,3 +1,5 @@
+import { AppLanguage } from '../app-language';
+import adamEn from './adam.en.json';
 import adamFr from './adam.fr.json';
 
 /** A Step that tells a short passage of the Prophet Story. */
@@ -52,5 +54,5 @@ export interface ProphetStory {
   readonly episodes: readonly Episode[];
 }
 
-/** The Prophet Story of Adam. `adam.fr.json` is a copy of the one in `application/assets/prophet-stories`. */
-export const ADAM = adamFr as ProphetStory;
+/** The Prophet Story of Adam in each language. The files are copies of the ones in `application/assets/prophet-stories`. */
+export const ADAM = { en: adamEn, fr: adamFr } as Record<AppLanguage, ProphetStory>;

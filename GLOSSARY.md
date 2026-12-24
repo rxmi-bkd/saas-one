@@ -81,7 +81,7 @@ The moment of the day the User wants a daily notification to come back and learn
 _Avoid_: Notification, alarm, schedule
 
 **Prophet Story**:
-The interactive retelling of one prophet's life, written in a single language and divided into ordered Episodes.
+The interactive retelling of one prophet's life, divided into ordered Episodes. It exists in every language of the app and stays the same Prophet Story in each: only the words change, never the Episodes, their Steps or the right answers, so a User who changes language keeps their progress.
 _Avoid_: Story, tale, course, lesson (a Lesson is a Step)
 
 **Episode**:

@@ -24,13 +24,13 @@
   </div>
 
   <h1 class="mt-8 text-center font-serif text-[36px] leading-tight text-cream-50">
-    Épisode terminé !
+    {{ copy().title }}
   </h1>
-  <p class="mt-2 text-center text-[17px] text-cream-50/75">{{ title }}</p>
+  <p class="mt-2 text-center text-[17px] text-cream-50/75">{{ episode().title }}</p>
 
   <!-- How the Episode went: one cream tile each, framed by a thin gold ring -->
   <ul class="mt-10 grid w-full grid-cols-2 gap-4">
-    @for (stat of stats; track stat.label) {
+    @for (stat of stats(); track stat.icon) {
       <li
         class="flex flex-col items-center rounded-2xl bg-cream-50 px-2 pt-4 pb-3 outline-2 outline-offset-[3px] outline-gold-300/70 shadow-[0_10px_24px_rgb(0_0_0/0.35)]"
       >
@@ -71,5 +71,5 @@
   </ul>
 
   <!-- Continue: back to home; pinned to the bottom, clear of the home indicator -->
-  <a appGoldButton class="mt-auto mb-[46px] w-full" href="#"> Continuer </a>
+  <a appGoldButton class="mt-auto mb-[46px] w-full" href="#"> {{ copy().continue }} </a>
 </div>
