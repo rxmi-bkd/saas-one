@@ -7,8 +7,8 @@ import { palette, radii, shadows, spacing, withOpacity } from "@/theme";
 
 type ModalCardProps = {
   visible: boolean;
-  // What a screen reader says for the cross.
-  closeLabel: string;
+  // What a screen reader says for the cross. Without it the card has no cross, and its content must offer a way to close.
+  closeLabel?: string;
   // Called by the cross, Android's back button and the escape gesture of VoiceOver.
   onClose: () => void;
   children: ReactNode;
@@ -16,7 +16,7 @@ type ModalCardProps = {
 
 const MAX_WIDTH = 480;
 
-// A cream card over the dimmed page, with a cross to close it. Its content scrolls when it is taller than the screen.
+// A cream card over the dimmed page, usually with a cross to close it. Its content scrolls when it is taller than the screen.
 export function ModalCard({ visible, closeLabel, onClose, children }: ModalCardProps) {
   // Read outside the Modal, which is a window of its own.
   const insets = useSafeAreaInsets();
@@ -68,9 +68,11 @@ export function ModalCard({ visible, closeLabel, onClose, children }: ModalCardP
             {children}
           </ScrollView>
 
-          <View style={{ position: "absolute", top: spacing["2xs"], right: spacing["2xs"] }}>
-            <CrossButton label={closeLabel} onPress={onClose} />
-          </View>
+          {closeLabel !== undefined ? (
+            <View style={{ position: "absolute", top: spacing["2xs"], right: spacing["2xs"] }}>
+              <CrossButton label={closeLabel} onPress={onClose} />
+            </View>
+          ) : null}
         </View>
       </View>
     </Modal>

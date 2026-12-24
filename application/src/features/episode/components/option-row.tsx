@@ -10,6 +10,12 @@ import { edgeShadow, palette, radii, spacing, withOpacity } from "@/theme";
 type OptionRowProps = {
   text: string;
   mark: OptionMark;
+  /** What stands before the text. */
+  leading?: ReactNode;
+  /** What stands after the text, instead of the icon of the mark. */
+  trailing?: ReactNode;
+  /** What a screen reader says after the text, instead of the mark. */
+  spokenStatus?: string;
   disabled: boolean;
   onPress: () => void;
 };
@@ -22,6 +28,15 @@ const markStyles: Record<OptionMark, { row: ViewStyle; textColor: string; icon: 
       borderColor: palette.cream300,
       backgroundColor: palette.white,
       boxShadow: edgeShadow(palette.cream300),
+    },
+    textColor: palette.ink,
+    icon: null,
+  },
+  picked: {
+    row: {
+      borderColor: palette.gold500,
+      backgroundColor: withOpacity(palette.gold200, 0.4),
+      boxShadow: edgeShadow(palette.gold500),
     },
     textColor: palette.ink,
     icon: null,
@@ -47,14 +62,17 @@ const markStyles: Record<OptionMark, { row: ViewStyle; textColor: string; icon: 
 };
 
 // An option of an Interaction, green or red once the answer is checked.
-export function OptionRow({ text, mark, disabled, onPress }: OptionRowProps) {
+export function OptionRow({ text, mark, leading, trailing, spokenStatus, disabled, onPress }: OptionRowProps) {
   const { t } = useTranslation();
   const { row, textColor, icon } = markStyles[mark];
+  const isMarked = mark === "right" || mark === "wrong";
+  const label = isMarked && spokenStatus === undefined ? t(`episode.option.${mark}`, { option: text }) : text;
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={mark === "none" ? text : t(`episode.option.${mark}`, { option: text })}
+      accessibilityLabel={label}
+      accessibilityValue={spokenStatus === undefined ? undefined : { text: spokenStatus }}
       disabled={disabled}
       onPress={onPress}
       style={({ pressed }) => [
@@ -72,10 +90,11 @@ export function OptionRow({ text, mark, disabled, onPress }: OptionRowProps) {
         pressed && { backgroundColor: palette.cream200 },
       ]}
     >
+      {leading}
       <Text variant="cardNote" style={{ flex: 1, color: textColor }}>
         {text}
       </Text>
-      {icon}
+      {trailing === undefined ? icon : trailing}
     </Pressable>
   );
 }

@@ -42,6 +42,7 @@ These win over the Expo skills wherever they disagree.
 - Pages with fields scroll through `FormScrollView`, which `CreamLayout` and `OnboardingLayout` with `isForm` already use.
 - `useAnnouncement` and a live region make screen readers say what appears without taking the focus, as `ErrorMessage` does.
 - A card that opens over the page is a `ModalCard`, which handles the cross and Android's back button.
+- Motion uses Reanimated, and is left out when `useReducedMotion` says so.
 - Text that opens another screen is a `TextLink`: the `Link` of Expo Router cannot show that it is pressed.
 - Every `Pressable` shows that it is pressed and has an accessibility role. Touch targets are at least 48, except for links inside a sentence.
 

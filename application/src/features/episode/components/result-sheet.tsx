@@ -1,11 +1,14 @@
+import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { ScrollView, View } from "react-native";
+import Animated, { Easing, type EntryAnimationsValues, useReducedMotion, withTiming } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Button } from "@/components/button";
 import { Icon, type IconName } from "@/components/icon";
 import { Text } from "@/components/text";
 import type { AnswerResult } from "@/features/episode/episode-run";
+import { vibrateForResult } from "@/features/episode/vibrate-for-result";
 import { useAnnouncement } from "@/hooks/use-announcement";
 import { palette, radii, shadows, spacing } from "@/theme";
 
@@ -32,11 +35,23 @@ const badges: Record<AnswerResult, { icon: IconName; iconColor: string; badgeCol
   },
 };
 
+// Rises from below the page by the sheet's own height, whatever the length of the explanation.
+function rise({ targetHeight }: EntryAnimationsValues) {
+  "worklet";
+  return {
+    initialValues: { transform: [{ translateY: targetHeight }] },
+    animations: {
+      transform: [{ translateY: withTiming(0, { duration: 300, easing: Easing.bezier(0.32, 0.72, 0, 1) }) }],
+    },
+  };
+}
+
 // Pinned to the bottom once an answer is checked: how it turned out and why, with the button to go on.
 // It takes at most half of the page, so that the marked options stay within reach: a longer explanation scrolls.
 export function ResultSheet({ result, explanation, onContinue }: ResultSheetProps) {
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
+  const isMotionReduced = useReducedMotion();
   const { icon, iconColor, badgeColor, titleColor } = badges[result];
 
   const title = t(`episode.result.${result}`);
@@ -44,8 +59,12 @@ export function ResultSheet({ result, explanation, onContinue }: ResultSheetProp
   const announcement = `${title}\n${explanation}`;
   useAnnouncement(announcement);
 
+  // The sheet appears together with the colors of the options, once per answer.
+  useEffect(() => vibrateForResult(result), [result]);
+
   return (
-    <View
+    <Animated.View
+      entering={isMotionReduced ? undefined : rise}
       style={{
         maxHeight: "50%",
         gap: spacing.lg,
@@ -83,6 +102,6 @@ export function ResultSheet({ result, explanation, onContinue }: ResultSheetProp
         </View>
       </ScrollView>
       <Button variant="gold" label={t("episode.continue")} onPress={onContinue} />
-    </View>
+    </Animated.View>
   );
 }

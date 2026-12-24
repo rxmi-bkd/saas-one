@@ -1,4 +1,4 @@
-import { router, useFocusEffect, useLocalSearchParams } from "expo-router";
+import { Stack, router, useFocusEffect, useLocalSearchParams } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useState } from "react";
 import { View } from "react-native";
@@ -6,7 +6,12 @@ import { useStore } from "zustand";
 
 import { EpisodeComplete } from "@/features/episode/components/episode-complete";
 import { OngoingEpisode } from "@/features/episode/components/ongoing-episode";
-import { type EpisodeRunStore, type EpisodeToStart, startEpisode } from "@/features/episode/episode-run";
+import {
+  type EpisodeRun,
+  type EpisodeRunStore,
+  type EpisodeToStart,
+  startEpisode,
+} from "@/features/episode/episode-run";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
 import { useProphetStoriesWithProgress } from "@/features/prophet-stories/use-prophet-stories-with-progress";
 import { gradients } from "@/theme";
@@ -21,15 +26,25 @@ function GoHome() {
   return null;
 }
 
-function EpisodeRunPages({ episodeRun }: { episodeRun: EpisodeRunStore }) {
-  const run = useStore(episodeRun);
-
+function renderPage(run: EpisodeRun) {
   switch (run.status) {
     case "ongoing":
       return <OngoingEpisode run={run} onQuit={goHome} />;
     case "complete":
       return <EpisodeComplete run={run} onContinue={goHome} />;
   }
+}
+
+function EpisodeRunPages({ episodeRun }: { episodeRun: EpisodeRunStore }) {
+  const run = useStore(episodeRun);
+
+  return (
+    <>
+      {/* The iOS back swipe would leave the Episode without the confirmation that quitting asks for. */}
+      <Stack.Screen options={{ gestureEnabled: run.status !== "ongoing" }} />
+      {renderPage(run)}
+    </>
+  );
 }
 
 // Starts the Episode when it opens, and keeps that run until it closes: what changes meanwhile, such as the progress
