@@ -50,10 +50,6 @@
     "error": {
       "heading": "Something went wrong",
       "description": "We could not enable your account. Please try again later."
-    },
-    "pending": {
-      "heading": "Check your email",
-      "description": "Your account has been created. Click the link we sent you by email to enable your account."
     }
   },
   "landing": {

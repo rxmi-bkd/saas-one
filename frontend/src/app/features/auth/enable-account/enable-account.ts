@@ -5,7 +5,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { AuthStore } from '../auth-store';
 import { TranslocoPipe } from '@jsverse/transloco';
 
-type EnableAccountState = 'pending' | 'loading' | 'enabled' | 'invalid' | 'error';
+type EnableAccountState = 'loading' | 'enabled' | 'invalid' | 'error';
 
 @Component({
   selector: 'app-enable-account',
@@ -13,19 +13,19 @@ type EnableAccountState = 'pending' | 'loading' | 'enabled' | 'invalid' | 'error
   templateUrl: './enable-account.html',
 })
 export class EnableAccount implements OnInit {
-  private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly authStore = inject(AuthStore);
 
-  protected readonly state = signal<EnableAccountState>('pending');
+  /** Read once: the token then leaves the address. */
+  private readonly token = inject(ActivatedRoute).snapshot.queryParamMap.get('token');
+
+  protected readonly state = signal<EnableAccountState>(this.token ? 'loading' : 'invalid');
 
   async ngOnInit(): Promise<void> {
-    const token = this.route.snapshot.queryParamMap.get('token');
-    if (token) {
+    if (this.token) {
       try {
         await this.router.navigate([], { replaceUrl: true, queryParams: {} });
-        this.state.set('loading');
-        await this.authStore.enableUser(token);
+        await this.authStore.enableUser(this.token);
         this.state.set('enabled');
       } catch (error) {
         this.state.set(this.mapErrorToState(error));

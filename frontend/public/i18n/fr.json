@@ -50,10 +50,6 @@
     "error": {
       "heading": "Une erreur est survenue",
       "description": "Nous n'avons pas pu activer votre compte. Veuillez réessayer plus tard."
-    },
-    "pending": {
-      "heading": "Vérifiez votre e-mail",
-      "description": "Votre compte a été créé. Cliquez sur le lien que nous vous avons envoyé par e-mail pour l'activer."
     }
   },
   "landing": {
