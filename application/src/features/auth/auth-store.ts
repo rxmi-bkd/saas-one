@@ -3,6 +3,7 @@ import { create } from "zustand";
 import { setUnauthorizedHandler } from "@/api/backend";
 import { classifyApiError } from "@/api/errors/classify-api-error";
 import { queryClient } from "@/api/query-client";
+import { eraseProgress } from "@/features/progress/progress-storage";
 import { currentUserQuery } from "@/features/users/current-user-query";
 import { deleteCurrentUser } from "@/features/users/users-api";
 import { deleteAccessToken, readAccessToken, saveAccessToken } from "@/utils/token-storage";
@@ -18,7 +19,7 @@ type AuthState = {
   /** Creates the account, then signs the User in. Calling it again after a failed Sign In does not sign up twice. */
   signUp: (email: string, password: string) => Promise<void>;
   signOut: () => Promise<void>;
-  /** Permanently deletes the User's account, then signs them out. */
+  /** Permanently deletes the User's account, then signs them out and erases their progress from the phone. */
   deleteAccount: (password: string) => Promise<void>;
 };
 
@@ -84,13 +85,18 @@ export const useAuthStore = create<AuthState>()((set, get) => {
   }
 
   async function deleteAccount(password: string) {
+    let userId: string | undefined;
     try {
+      // Nobody can tell whose progress to erase once the account is gone. The User is only loaded if they are not yet.
+      const user = await queryClient.query({ ...currentUserQuery, staleTime: Infinity, retry: false });
+      userId = user.id;
       await deleteCurrentUser(password);
     } catch (error) {
       // The User is already gone: an earlier request deleted them, but its response was lost.
       if (classifyApiError(error) !== "notFound") throw error;
     }
-    await signOut();
+    // Signing out comes first, so that no change can be stored after the progress is erased.
+    await Promise.all([signOut(), userId === undefined ? undefined : eraseProgress(userId)]);
   }
 
   // An Access Token rejected on any later request signs the User out. While no User is signed in, a 401 is only a failed Sign In.

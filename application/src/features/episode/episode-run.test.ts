@@ -1,5 +1,4 @@
 import { queryClient } from "@/api/query-client";
-import { useAuthStore } from "@/features/auth/auth-store";
 import { progressQuery } from "@/features/progress/progress-query";
 import { getEpisodeStates } from "@/features/prophet-stories/episode-states";
 import { prophetStoriesQuery } from "@/features/prophet-stories/prophet-stories-query";
@@ -205,12 +204,4 @@ test.each([
   ["a Prophet Story that does not exist", "nobody", 0],
 ])("%s does not start", async (_, prophetStoryId, episodeIndex) => {
   expect(await openEpisode(episodeIndex, prophetStoryId)).toBeNull();
-});
-
-test("signing out forgets the progress, and the next User starts afresh", async () => {
-  goThroughFirstEpisode(await startAdam(0), [0, 1]);
-
-  await useAuthStore.getState().signOut();
-
-  expect(await adamOnHome()).toEqual(["current", "locked", "locked", "locked"]);
 });

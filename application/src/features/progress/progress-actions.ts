@@ -1,14 +1,21 @@
 import { queryClient } from "@/api/query-client";
+import { currentUserQuery } from "@/features/users/current-user-query";
 
 import type { Progress } from "./models/progress";
 import { progressQuery } from "./progress-query";
+import { saveProgress } from "./progress-storage";
 
-// Every change of the User's progress goes through here. Without loaded progress, as once the User has signed out,
-// there is nothing to change.
+// Every change of the User's progress goes through here: it shows at once, and is stored behind it. Without loaded
+// progress, as once the User has signed out, there is nothing to change. Signing out forgets the User and their
+// progress together, so progress is never stored under another User.
 function updateProgress(change: (progress: Progress) => Progress) {
+  const user = queryClient.getQueryData(currentUserQuery.queryKey);
   const progress = queryClient.getQueryData(progressQuery.queryKey);
-  if (progress === undefined) return;
-  queryClient.setQueryData(progressQuery.queryKey, change(progress));
+  if (user === undefined || progress === undefined) return;
+
+  const changed = change(progress);
+  queryClient.setQueryData(progressQuery.queryKey, changed);
+  void saveProgress(user.id, changed);
 }
 
 /** Records that the User finished an Episode, which opens the next one. Going through a done one again locks nothing. */
