@@ -179,6 +179,14 @@ export const fr: typeof en = {
       right: "{{option}} Bonne réponse.",
       wrong: "{{option}} Ta réponse, incorrecte.",
     },
+    // Read by screen readers only, after the text of an event.
+    event: {
+      none: "Pas encore de numéro.",
+      picked: "Numéro {{place}}.",
+      right: "Numéro {{place}}, bonne place.",
+      wrong: "Numéro {{place}}, mauvaise place. Bonne place : {{rightPlace}}.",
+      removed: "Numéro retiré.",
+    },
     lesson: "Leçon",
     continue: "Continuer",
     finish: "Terminer",

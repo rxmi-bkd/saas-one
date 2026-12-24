@@ -1,4 +1,4 @@
-import type { Answer } from "@/features/prophet-stories/models/answer";
+import type { Answer, ChronologyAnswer } from "@/features/prophet-stories/models/answer";
 import type { Interaction } from "@/features/prophet-stories/models/step";
 
 type PressedAnswer = {
@@ -9,7 +9,13 @@ type PressedAnswer = {
 
 /** The User's answer to an Interaction once they have pressed one more of its options. */
 export function pressOption(interaction: Interaction, answer: Answer | null, optionIndex: number): PressedAnswer {
-  // A chronology cannot be answered yet.
-  if (interaction.mechanism === "chronology") return { answer, isComplete: false };
+  if (interaction.mechanism === "chronology") {
+    const order: ChronologyAnswer = Array.isArray(answer) ? answer : [];
+    if (order.includes(optionIndex)) {
+      return { answer: order.filter((numberedIndex) => numberedIndex !== optionIndex), isComplete: false };
+    }
+    const longerOrder = [...order, optionIndex];
+    return { answer: longerOrder, isComplete: longerOrder.length === interaction.options.length };
+  }
   return { answer: optionIndex, isComplete: true };
 }

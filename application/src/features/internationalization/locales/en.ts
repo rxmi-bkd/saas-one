@@ -174,6 +174,14 @@ export const en = {
       right: "{{option}} Right answer.",
       wrong: "{{option}} Your answer, incorrect.",
     },
+    // Read by screen readers only, after the text of an event.
+    event: {
+      none: "No number yet.",
+      picked: "Number {{place}}.",
+      right: "Number {{place}}, right place.",
+      wrong: "Number {{place}}, wrong place. Right place: {{rightPlace}}.",
+      removed: "Number removed.",
+    },
     lesson: "Lesson",
     continue: "Continue",
     finish: "Finish",
