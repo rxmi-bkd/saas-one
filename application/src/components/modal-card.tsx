@@ -58,6 +58,8 @@ export function ModalCard({ visible, closeLabel, onClose, children }: ModalCardP
         >
           <ScrollView
             alwaysBounceVertical={false}
+            // Android draws its bar on a card that fits too, as a grey stripe along the edge.
+            showsVerticalScrollIndicator={false}
             style={{ flexGrow: 0, borderRadius: radii["3xl"] }}
             contentContainerStyle={{
               paddingTop: spacing["2xl"],
