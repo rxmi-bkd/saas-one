@@ -41,23 +41,19 @@
     "loading": "Enabling your account ...",
     "enabled": {
       "heading": "Account enabled",
-      "description": "Your account is enabled. You can now sign in.",
-      "link": "Go to sign in"
+      "description": "Your account is enabled. You can now sign in from the app."
     },
     "invalid": {
       "heading": "Invalid or expired link",
-      "description": "This activation link is invalid or has expired.",
-      "link": "Back to sign in"
+      "description": "This activation link is invalid or has expired."
     },
     "error": {
       "heading": "Something went wrong",
-      "description": "We could not enable your account. Please try again later.",
-      "link": "Back to sign in"
+      "description": "We could not enable your account. Please try again later."
     },
     "pending": {
       "heading": "Check your email",
-      "description": "Your account has been created. Click the link we sent you by email to enable your account.",
-      "link": "Back to sign in"
+      "description": "Your account has been created. Click the link we sent you by email to enable your account."
     }
   },
   "landing": {

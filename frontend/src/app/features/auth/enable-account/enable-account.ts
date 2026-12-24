@@ -1,8 +1,7 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { HttpErrorResponse } from '@angular/common/http';
-import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 
-import { ROUTE_URLS } from '../../../route-paths';
 import { AuthStore } from '../auth-store';
 import { TranslocoPipe } from '@jsverse/transloco';
 
@@ -10,12 +9,10 @@ type EnableAccountState = 'pending' | 'loading' | 'enabled' | 'invalid' | 'error
 
 @Component({
   selector: 'app-enable-account',
-  imports: [RouterLink, TranslocoPipe],
+  imports: [TranslocoPipe],
   templateUrl: './enable-account.html',
 })
 export class EnableAccount implements OnInit {
-  protected readonly ROUTE_URLS = ROUTE_URLS;
-
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly authStore = inject(AuthStore);

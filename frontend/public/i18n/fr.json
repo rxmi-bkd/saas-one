@@ -41,23 +41,19 @@
     "loading": "Activation de votre compte ...",
     "enabled": {
       "heading": "Compte activé",
-      "description": "Votre compte est activé. Vous pouvez maintenant vous connecter.",
-      "link": "Aller à la connexion"
+      "description": "Votre compte est activé. Vous pouvez maintenant vous connecter depuis l'application."
     },
     "invalid": {
       "heading": "Lien invalide ou expiré",
-      "description": "Ce lien d'activation est invalide ou a expiré.",
-      "link": "Retour à la connexion"
+      "description": "Ce lien d'activation est invalide ou a expiré."
     },
     "error": {
       "heading": "Une erreur est survenue",
-      "description": "Nous n'avons pas pu activer votre compte. Veuillez réessayer plus tard.",
-      "link": "Retour à la connexion"
+      "description": "Nous n'avons pas pu activer votre compte. Veuillez réessayer plus tard."
     },
     "pending": {
       "heading": "Vérifiez votre e-mail",
-      "description": "Votre compte a été créé. Cliquez sur le lien que nous vous avons envoyé par e-mail pour l'activer.",
-      "link": "Retour à la connexion"
+      "description": "Votre compte a été créé. Cliquez sur le lien que nous vous avons envoyé par e-mail pour l'activer."
     }
   },
   "landing": {
