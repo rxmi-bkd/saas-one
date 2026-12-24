@@ -1,0 +1,23 @@
+@switch (state()) {
+  @case ('loading') {
+    <p class="text-center text-lg">{{ 'enableAccount.loading' | transloco }}</p>
+  }
+  @case ('enabled') {
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'enableAccount.enabled.heading' | transloco }}</h1>
+      <p>{{ 'enableAccount.enabled.description' | transloco }}</p>
+    </section>
+  }
+  @case ('invalid') {
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'error.invalidLink' | transloco }}</h1>
+      <p>{{ 'enableAccount.invalid.description' | transloco }}</p>
+    </section>
+  }
+  @case ('error') {
+    <section class="ui-message">
+      <h1 class="ui-title">{{ 'enableAccount.error.heading' | transloco }}</h1>
+      <p>{{ 'enableAccount.error.description' | transloco }}</p>
+    </section>
+  }
+}

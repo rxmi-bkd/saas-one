@@ -1,0 +1,14 @@
+import { Component, input } from '@angular/core';
+import { FieldTree, FormRoot } from '@angular/forms/signals';
+
+/** A form with its title and submit button, for a green surface. */
+@Component({
+  selector: 'app-form-container',
+  imports: [FormRoot],
+  templateUrl: './form-container.html',
+})
+export class FormContainer {
+  readonly form = input.required<FieldTree<unknown>>();
+  readonly heading = input.required<string>();
+  readonly submitLabel = input.required<string>();
+}

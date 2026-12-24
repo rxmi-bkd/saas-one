@@ -10,15 +10,22 @@ import {
   provideBrowserGlobalErrorListeners,
 } from '@angular/core';
 
-import { InMemoryScrollingOptions, provideRouter, withInMemoryScrolling } from '@angular/router';
+import {
+  InMemoryScrollingOptions,
+  provideRouter,
+  withInMemoryScrolling,
+  withNavigationErrorHandler,
+  withRouterConfig,
+} from '@angular/router';
 
 import { provideTransloco } from '@jsverse/transloco';
 
 import { routes } from './app.routes';
-import { AuthenticationService } from './core/service/authentication.service';
-import { LANGUAGES } from './core/constant/language.constant';
-import { LanguageService } from './core/service/language.service';
-import { TranslocoHttpLoader } from './core/service/transloco-loader';
+import { AuthStore } from './features/auth/auth-store';
+import { LANGUAGES } from './features/internationalization/languages';
+import { LanguageStore } from './features/internationalization/language-store';
+import { TranslationLoader } from './features/internationalization/translation-loader';
+import { handleNavigationError } from './page-download';
 
 registerLocaleData(localeFr);
 
@@ -28,7 +35,13 @@ const scrollingOptions: InMemoryScrollingOptions = { scrollPositionRestoration: 
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideRouter(routes, withInMemoryScrolling(scrollingOptions)),
+    provideRouter(
+      routes,
+      withInMemoryScrolling(scrollingOptions),
+      withNavigationErrorHandler(handleNavigationError),
+      // The handler above deals with every navigation error, so callers of the router don't have to.
+      withRouterConfig({ resolveNavigationPromiseOnError: true }),
+    ),
     provideHttpClient(
       withXsrfConfiguration({
         cookieName: 'XSRF-TOKEN',
@@ -43,9 +56,9 @@ export const appConfig: ApplicationConfig = {
         reRenderOnLangChange: true,
         prodMode: !isDevMode(),
       },
-      loader: TranslocoHttpLoader,
+      loader: TranslationLoader,
     }),
-    provideAppInitializer(() => inject(LanguageService).initializeLanguage()),
-    provideAppInitializer(() => inject(AuthenticationService).fetchCurrentUser()),
+    provideAppInitializer(() => inject(LanguageStore).initializeLanguage()),
+    provideAppInitializer(() => inject(AuthStore).fetchCurrentUser()),
   ],
 };
