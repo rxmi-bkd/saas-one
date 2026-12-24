@@ -149,6 +149,13 @@ export const fr: typeof en = {
       other: "Impossible de charger les histoires. Réessaie.",
     },
   },
+  // Shared by Home and Episode complete.
+  streak: {
+    label: "Série",
+    days: { none: "0 jour", one: "1 jour", many: "{{count}} jours" },
+    // Read by screen readers only.
+    description: "Série : {{days}}",
+  },
   home: {
     empty: "Aucune histoire pour le moment. Reviens bientôt.",
     // Read by screen readers only.

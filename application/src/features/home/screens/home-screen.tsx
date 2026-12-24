@@ -8,6 +8,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Text } from "@/components/text";
 import { EpisodeCard } from "@/features/home/components/episode-card";
 import { ProphetStoryPath } from "@/features/home/components/prophet-story-path";
+import { StatsBar } from "@/features/home/components/stats-bar";
 import type { Progress } from "@/features/progress/models/progress";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
 import { getEpisodeStates } from "@/features/prophet-stories/episode-states";
@@ -111,7 +112,7 @@ function Path({ prophetStories, progress }: PathProps) {
   );
 }
 
-// The Home tab: the Prophet Stories and their Episodes, on a winding path.
+// The Home tab: the User's Streak, then the Prophet Stories and their Episodes, on a winding path.
 // Tabs stay mounted when left, so the status bar follows the focus: light on Home, dark on the cream screens. Dark is
 // set explicitly because Android's default is light once another style has been applied.
 export function HomeScreen() {
@@ -123,7 +124,10 @@ export function HomeScreen() {
     <View style={{ flex: 1, paddingTop: insets.top, backgroundImage: gradients.forest }}>
       <StatusBar style={isFocused ? "light" : "dark"} />
       {data !== undefined ? (
-        <Path prophetStories={data.prophetStories} progress={data.progress} />
+        <>
+          <StatsBar progress={data.progress} />
+          <Path prophetStories={data.prophetStories} progress={data.progress} />
+        </>
       ) : (
         <ProphetStoriesStatus {...status} />
       )}

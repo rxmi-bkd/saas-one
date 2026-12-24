@@ -59,6 +59,7 @@
   },
   "jest": {
     "preset": "jest-expo",
+    "globalSetup": "<rootDir>/src/testing/set-time-zone.ts",
     "setupFilesAfterEnv": [
       "<rootDir>/src/testing/setup-tests.ts"
     ]
