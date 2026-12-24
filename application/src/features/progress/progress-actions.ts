@@ -5,6 +5,7 @@ import { withoutOneLife } from "./lives";
 import type { Progress } from "./models/progress";
 import { progressQuery } from "./progress-query";
 import { saveProgress } from "./progress-storage";
+import { extendStreak } from "./streak";
 
 // Every change of the User's progress goes through here: it shows at once, and is stored behind it. Without loaded
 // progress, as once the User has signed out, there is nothing to change. Signing out forgets the User and their
@@ -19,7 +20,10 @@ function updateProgress(change: (progress: Progress) => Progress) {
   void saveProgress(user.id, changed);
 }
 
-/** Records that the User finished an Episode, which opens the next one. Going through a done one again locks nothing. */
+/**
+ * Records that the User finished an Episode, which opens the next one and counts for their Streak. Going through a done
+ * one again locks nothing, and counts too.
+ */
 export function finishEpisode(prophetStoryId: string, episodeIndex: number) {
   updateProgress((progress) => {
     const finishedCount = progress.finishedEpisodes[prophetStoryId] ?? 0;
@@ -27,7 +31,7 @@ export function finishEpisode(prophetStoryId: string, episodeIndex: number) {
       ...progress.finishedEpisodes,
       [prophetStoryId]: Math.max(finishedCount, episodeIndex + 1),
     };
-    return { ...progress, finishedEpisodes };
+    return { ...progress, finishedEpisodes, streak: extendStreak(progress.streak, Date.now()) };
   });
 }
 

@@ -2,11 +2,11 @@ import { Trans, useTranslation } from "react-i18next";
 import { View } from "react-native";
 
 import { Button } from "@/components/button";
+import { HeartIcon } from "@/components/heart-icon";
 import { Icon } from "@/components/icon";
 import { ModalCard } from "@/components/modal-card";
 import { Text } from "@/components/text";
 import { UNAVAILABLE_COLOR, UnavailableButton } from "@/features/home/components/unavailable-button";
-import { HeartIcon } from "@/features/progress/components/heart-icon";
 import { formatTimeLeft } from "@/features/progress/format-time-left";
 import type { HeldLives } from "@/features/progress/lives";
 import type { EpisodeState } from "@/features/prophet-stories/episode-states";

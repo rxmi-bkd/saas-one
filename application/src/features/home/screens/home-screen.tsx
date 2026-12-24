@@ -9,7 +9,7 @@ import { Text } from "@/components/text";
 import { EpisodeCard } from "@/features/home/components/episode-card";
 import { ProphetStoryPath } from "@/features/home/components/prophet-story-path";
 import { StatsBar } from "@/features/home/components/stats-bar";
-import { type HeldLives, getHeldLives } from "@/features/progress/lives";
+import { getHeldLives } from "@/features/progress/lives";
 import type { Progress } from "@/features/progress/models/progress";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
 import { getEpisodeStates } from "@/features/prophet-stories/episode-states";
@@ -26,8 +26,6 @@ type PressedEpisode = {
 type PathProps = {
   prophetStories: ProphetStory[];
   progress: Progress;
-  // The Lives held now.
-  lives: HeldLives;
 };
 
 const FADE_HEIGHT = 24;
@@ -35,12 +33,13 @@ const FADE_HEIGHT = 24;
 // The Prophet Stories one after the other. Pressing an Episode opens its card.
 // The ScrollView asks for the inset of the tab bar itself: iOS adds it alone only to a ScrollView that is the first
 // view of its tab.
-function Path({ prophetStories, progress, lives }: PathProps) {
+function Path({ prophetStories, progress }: PathProps) {
   const { t } = useTranslation();
   // Kept once the card is closed, so that its content does not vanish while it fades out.
   const [pressedEpisode, setPressedEpisode] = useState<PressedEpisode | null>(null);
   const [isCardVisible, setIsCardVisible] = useState(false);
 
+  const lives = getHeldLives(progress.lives, useNow());
   const episodeStates = getEpisodeStates(prophetStories, progress.finishedEpisodes);
 
   function openCard(episode: PressedEpisode) {
@@ -117,18 +116,7 @@ function Path({ prophetStories, progress, lives }: PathProps) {
   );
 }
 
-function HomeContent({ prophetStories, progress }: Omit<PathProps, "lives">) {
-  const lives = getHeldLives(progress.lives, useNow());
-
-  return (
-    <>
-      <StatsBar lives={lives.count} />
-      <Path prophetStories={prophetStories} progress={progress} lives={lives} />
-    </>
-  );
-}
-
-// The Home tab: the Lives, then the Prophet Stories and their Episodes on a winding path.
+// The Home tab: the User's Streak and Lives, then the Prophet Stories and their Episodes, on a winding path.
 // Tabs stay mounted when left, so the status bar follows the focus: light on Home, dark on the cream screens. Dark is
 // set explicitly because Android's default is light once another style has been applied.
 export function HomeScreen() {
@@ -137,13 +125,17 @@ export function HomeScreen() {
   const { data, status } = useProphetStoriesWithProgress();
 
   return (
-    <View style={{ flex: 1, paddingTop: insets.top, backgroundImage: gradients.forest }}>
+    <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: palette.forest600 }}>
       <StatusBar style={isFocused ? "light" : "dark"} />
-      {data !== undefined ? (
-        <HomeContent prophetStories={data.prophetStories} progress={data.progress} />
-      ) : (
-        <ProphetStoriesStatus {...status} />
-      )}
+      {data !== undefined ? <StatsBar progress={data.progress} /> : null}
+      {/* The gradient starts below the bar, on the color of the fade over the path, so that no edge shows there. */}
+      <View style={{ flex: 1, backgroundImage: gradients.forest }}>
+        {data !== undefined ? (
+          <Path prophetStories={data.prophetStories} progress={data.progress} />
+        ) : (
+          <ProphetStoriesStatus {...status} />
+        )}
+      </View>
     </View>
   );
 }

@@ -155,6 +155,13 @@ export const en = {
       other: "Can't load the stories. Try again.",
     },
   },
+  // Shared by Home and Episode complete.
+  streak: {
+    label: "Streak",
+    days: { none: "0 days", one: "1 day", many: "{{count}} days" },
+    // Read by screen readers only.
+    description: "Streak: {{days}}",
+  },
   home: {
     empty: "No stories yet. Come back soon.",
     // Read by screen readers only.

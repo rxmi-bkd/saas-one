@@ -117,5 +117,5 @@ One of the up to five chances a User holds, lost with each wrong answer to an In
 _Avoid_: Heart, energy
 
 **Streak**:
-The number of days in a row on which the User finished at least one Episode. Reaching the Daily Goal is not required.
+The number of days in a row on which the User finished at least one Episode. A full day missed brings it back to 0. Reaching the Daily Goal is not required.
 _Avoid_: Series, chain

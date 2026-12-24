@@ -8,6 +8,7 @@ import { fakeAsyncStorage } from "@/testing/fake-async-storage";
 import { fakeNetwork } from "@/testing/fake-network";
 
 import { progressQuery } from "./progress-query";
+import { getStreakDays } from "./streak";
 
 const SIGN_IN = "/api/v1/public/mobile/security/login";
 const CURRENT_USER = "/api/v1/mobile/users/me";
@@ -66,6 +67,11 @@ async function doneOnHome() {
   return getEpisodeStates(prophetStories, finishedEpisodes).adam.filter((state) => state === "done").length;
 }
 
+async function streakOnHome() {
+  const { streak } = await queryClient.query(progressQuery);
+  return getStreakDays(streak, Date.now());
+}
+
 // The phone answers at once unless a write is held, so nothing is left to wait for after one turn of the event loop.
 function letThePhoneAnswer() {
   return new Promise((resolve) => setTimeout(resolve, 0));
@@ -82,6 +88,14 @@ test("a finished Episode is still finished after the app restarts", async () => 
   await restartApp();
 
   expect(await doneOnHome()).toBe(1);
+});
+
+test("the Streak is still there after the app restarts", async () => {
+  finish(await startAdam(0));
+
+  await restartApp();
+
+  expect(await streakOnHome()).toBe(1);
 });
 
 test("an Episode left midway when the app closes starts again from its first Step", async () => {
@@ -246,6 +260,21 @@ describe("stored progress", () => {
     await restartApp();
 
     expect(await doneOnHome()).toBe(1);
+  });
+
+  test.each([
+    ["from before the Streak", '{"finishedEpisodes":{"adam":2}}'],
+    ["with an unreadable Streak", '{"finishedEpisodes":{"adam":2},"streak":{"days":"two"}}'],
+  ])("%s keeps the finished Episodes, and the next one starts a Streak", async (_, text) => {
+    fakeAsyncStorage.holdProgress(amina.id, text);
+    expect(await doneOnHome()).toBe(2);
+    expect(await streakOnHome()).toBe(0);
+
+    finish(await startAdam(0));
+    await restartApp();
+
+    expect(await doneOnHome()).toBe(2);
+    expect(await streakOnHome()).toBe(1);
   });
 
   test("that the phone fails to read is reported, then found by trying again", async () => {

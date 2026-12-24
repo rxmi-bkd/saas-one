@@ -3,12 +3,12 @@ import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Button } from "@/components/button";
+import { HeartIcon } from "@/components/heart-icon";
 import { Ornament } from "@/components/ornament";
 import { Text } from "@/components/text";
 import { FirstRead } from "@/features/episode/components/first-read";
 import { FramedCard } from "@/features/episode/components/framed-card";
 import { MEDALLION_EMBLEM_SIZE, Medallion } from "@/features/episode/components/medallion";
-import { HeartIcon } from "@/features/progress/components/heart-icon";
 import { formatTimeLeft } from "@/features/progress/format-time-left";
 import type { HeldLives } from "@/features/progress/lives";
 import { MAX_LIVES } from "@/features/progress/models/progress";
