@@ -5,7 +5,12 @@ Structure ton récit de manière chronologique en abordant naturellement sa vie 
 Consignes de rédaction :
 
 - Utilise un vocabulaire simple, courant et facile à comprendre au quotidien. Évite les mots compliqués, soutenus ou trop littéraires.
-- Privilégie des phrases claires et directes, tout en gardant un récit fluide, vivant et agréable à lire, avec des paragraphes aérés (sans listes à puces).
+- Remplace les mots difficiles par des mots de tous les jours : « les chefs » plutôt que « les notables », « tué à coups de pierres » plutôt que « lapidé ».
+- Raconte au présent. N'utilise jamais le passé simple.
+- Écris des phrases courtes, avec une seule idée chacune : environ 12 mots, 15 au maximum.
+- Garde un récit fluide, vivant et agréable à lire, avec des paragraphes courts (sans listes à puces).
+- Dans les dialogues, redis le sens des versets avec des mots simples, sans le changer.
+- Si on ne sait rien de la vie du prophète avant sa mission, dis-le.
 - Si tu dois utiliser un terme religieux ou historique particulier, explique-le simplement avec des mots de tous les jours.
 - Écris toujours « Allah », jamais « Dieu ».
 - Garde les noms arabes des personnages (par exemple Hawwa, Qabil, Habil, Nuh), sans les remplacer par leur équivalent français. Pour les prophètes, utilise l'orthographe de `prophets.txt`.
