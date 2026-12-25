@@ -1,3 +1,6 @@
+import type { EpisodeState } from "@/features/prophet-stories/episode-states";
+import type { ProphetStory } from "@/features/prophet-stories/models/prophet-story";
+
 /** Height of the row of an Episode on the path. */
 export const ROW_HEIGHT = 104;
 
@@ -15,6 +18,52 @@ export function getFirstBend(prophetStoryIndex: number): "left" | "right" {
 export function getEpisodeOffsets(prophetStoryIndex: number, episodeCount: number): number[] {
   const direction = getFirstBend(prophetStoryIndex) === "left" ? 1 : -1;
   return Array.from({ length: episodeCount }, (_, index) => OFFSETS[index % OFFSETS.length] * direction);
+}
+
+// How many Episodes, with the banner of their Prophet Story, show above the current one on a small phone.
+const EPISODES_ABOVE_CURRENT = 3;
+
+/**
+ * Where Home opens: at the Prophet Story in progress, scrolled past its first Episodes when they would push the current
+ * one off the screen. It opens at the top once every Episode is done.
+ */
+export function getStartingPlace(
+  prophetStories: readonly ProphetStory[],
+  episodeStates: Readonly<Record<string, readonly EpisodeState[]>>,
+): { prophetStoryIndex: number; offset: number } {
+  const prophetStoryIndex = prophetStories.findIndex(({ id }) => episodeStates[id].includes("current"));
+  if (prophetStoryIndex === -1) return { prophetStoryIndex: 0, offset: 0 };
+
+  const episodeIndex = episodeStates[prophetStories[prophetStoryIndex].id].indexOf("current");
+  return { prophetStoryIndex, offset: Math.max(0, episodeIndex - EPISODES_ABOVE_CURRENT) * ROW_HEIGHT };
+}
+
+/** Where a Prophet Story sits in the path, once it is laid out. */
+export type Frame = {
+  y: number;
+  height: number;
+};
+
+/** The first and last Prophet Stories whose Episodes are drawn, by their place on Home. */
+export type DrawnRange = {
+  first: number;
+  last: number;
+};
+
+/**
+ * The Prophet Stories to draw: those on the screen, and those less than one screen above or below it, to be ready before
+ * they are scrolled to. Null while none of them is laid out.
+ */
+export function getDrawnRange(
+  frames: readonly (Frame | undefined)[],
+  scrollY: number,
+  screenHeight: number,
+): DrawnRange | null {
+  const isNear = (frame: Frame | undefined) =>
+    frame !== undefined && frame.y < scrollY + 2 * screenHeight && frame.y + frame.height > scrollY - screenHeight;
+
+  const first = frames.findIndex(isNear);
+  return first === -1 ? null : { first, last: frames.findLastIndex(isNear) };
 }
 
 /** The SVG path that links the Episodes, bending halfway between each pair, around the given center. */

@@ -1,14 +1,15 @@
 import { router, useIsFocused } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { ScrollView, View } from "react-native";
+import { ScrollView, type ScrollViewInstance, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Text } from "@/components/text";
 import { EpisodeCard } from "@/features/home/components/episode-card";
 import { ProphetStoryPath } from "@/features/home/components/prophet-story-path";
 import { StatsBar } from "@/features/home/components/stats-bar";
+import { type DrawnRange, type Frame, getDrawnRange, getStartingPlace } from "@/features/home/episode-path";
 import type { Progress } from "@/features/progress/models/progress";
 import { useHeldLives } from "@/features/progress/use-held-lives";
 import { ProphetStoriesStatus } from "@/features/prophet-stories/components/prophet-stories-status";
@@ -30,7 +31,8 @@ type PathProps = {
 
 const FADE_HEIGHT = 24;
 
-// The Prophet Stories one after the other. Pressing an Episode opens its card.
+// The Prophet Stories one after the other, opened at the one in progress. Pressing an Episode opens its card.
+// Every Prophet Story takes its full height, so that positions are exact, but only those near the screen are drawn.
 // The ScrollView asks for the inset of the tab bar itself: iOS adds it alone only to a ScrollView that is the first
 // view of its tab.
 function Path({ prophetStories, progress }: PathProps) {
@@ -41,6 +43,33 @@ function Path({ prophetStories, progress }: PathProps) {
 
   const lives = useHeldLives(progress.lives, useNow());
   const episodeStates = getEpisodeStates(prophetStories, progress.finishedEpisodes);
+
+  // Read once: finishing an Episode does not move the path.
+  const [startingPlace] = useState(() => getStartingPlace(prophetStories, episodeStates));
+  const startIndex = startingPlace.prophetStoryIndex;
+  const [drawnRange, setDrawnRange] = useState<DrawnRange>({ first: startIndex, last: startIndex });
+  // Hidden until it is scrolled to its starting place, or the first Prophet Story would flash.
+  const [isPlaced, setIsPlaced] = useState(false);
+  const scrollViewRef = useRef<ScrollViewInstance>(null);
+  const framesRef = useRef<Frame[]>([]);
+  const scrollYRef = useRef(0);
+  const screenHeightRef = useRef(0);
+
+  function updateDrawnRange() {
+    const range = getDrawnRange(framesRef.current, scrollYRef.current, screenHeightRef.current);
+    if (range === null) return;
+    setDrawnRange((drawn) => (drawn.first === range.first && drawn.last === range.last ? drawn : range));
+  }
+
+  function placeProphetStory(index: number, frame: Frame) {
+    framesRef.current[index] = frame;
+    if (index === startIndex && !isPlaced) {
+      scrollYRef.current = Math.max(0, frame.y - spacing.xl + startingPlace.offset);
+      scrollViewRef.current?.scrollTo({ y: scrollYRef.current, animated: false });
+      setIsPlaced(true);
+    }
+    updateDrawnRange();
+  }
 
   function openCard(episode: PressedEpisode) {
     setPressedEpisode(episode);
@@ -76,6 +105,17 @@ function Path({ prophetStories, progress }: PathProps) {
   return (
     <View style={{ flex: 1 }}>
       <ScrollView
+        ref={scrollViewRef}
+        onLayout={({ nativeEvent }) => {
+          screenHeightRef.current = nativeEvent.layout.height;
+          updateDrawnRange();
+        }}
+        onScroll={({ nativeEvent }) => {
+          scrollYRef.current = nativeEvent.contentOffset.y;
+          updateDrawnRange();
+        }}
+        scrollEventThrottle={16}
+        style={{ opacity: isPlaced || prophetStories.length === 0 ? 1 : 0 }}
         contentInsetAdjustmentBehavior="automatic"
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
@@ -86,13 +126,15 @@ function Path({ prophetStories, progress }: PathProps) {
         }}
       >
         {prophetStories.map((prophetStory, index) => (
-          <ProphetStoryPath
-            key={prophetStory.id}
-            prophetStory={prophetStory}
-            index={index}
-            episodeStates={episodeStates[prophetStory.id]}
-            onEpisodePress={(episodeIndex) => openCard({ prophetStoryId: prophetStory.id, episodeIndex })}
-          />
+          <View key={prophetStory.id} onLayout={({ nativeEvent }) => placeProphetStory(index, nativeEvent.layout)}>
+            <ProphetStoryPath
+              prophetStory={prophetStory}
+              index={index}
+              episodeStates={episodeStates[prophetStory.id]}
+              isDrawn={index >= drawnRange.first && index <= drawnRange.last}
+              onEpisodePress={(episodeIndex) => openCard({ prophetStoryId: prophetStory.id, episodeIndex })}
+            />
+          </View>
         ))}
         {prophetStories.length === 0 ? (
           <Text variant="body" style={{ textAlign: "center", color: palette.cream50 }}>

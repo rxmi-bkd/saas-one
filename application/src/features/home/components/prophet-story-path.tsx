@@ -15,6 +15,8 @@ type ProphetStoryPathProps = {
   index: number;
   // The state of each Episode, in order.
   episodeStates: readonly EpisodeState[];
+  // Whether it is near enough to the screen to draw its Episodes. Their room is kept either way.
+  isDrawn: boolean;
   onEpisodePress: (episodeIndex: number) => void;
 };
 
@@ -65,7 +67,13 @@ function DottedLine({ offsets }: { offsets: readonly number[] }) {
 }
 
 // A Prophet Story on Home: its banner, then its Episodes winding down along a dotted line.
-export function ProphetStoryPath({ prophetStory, index, episodeStates, onEpisodePress }: ProphetStoryPathProps) {
+export function ProphetStoryPath({
+  prophetStory,
+  index,
+  episodeStates,
+  isDrawn,
+  onEpisodePress,
+}: ProphetStoryPathProps) {
   const { title, episodes } = prophetStory;
   const offsets = getEpisodeOffsets(index, episodes.length);
   // On the side the path leaves free.
@@ -73,11 +81,13 @@ export function ProphetStoryPath({ prophetStory, index, episodeStates, onEpisode
 
   return (
     <View style={{ gap: spacing.xl }}>
-      <Ornament size={ORNAMENT_SIZE} opacity={0.2} style={{ position: "absolute", top: 160, ...ornamentSide }} />
+      {isDrawn ? (
+        <Ornament size={ORNAMENT_SIZE} opacity={0.2} style={{ position: "absolute", top: 160, ...ornamentSide }} />
+      ) : null}
       <Banner title={title} />
-      <View>
-        <DottedLine offsets={offsets} />
-        {episodes.map((episode, episodeIndex) => (
+      <View style={{ height: episodes.length * ROW_HEIGHT }}>
+        {isDrawn ? <DottedLine offsets={offsets} /> : null}
+        {(isDrawn ? episodes : []).map((episode, episodeIndex) => (
           <View
             key={episodeIndex}
             style={{
