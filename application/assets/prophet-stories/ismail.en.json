@@ -1,0 +1,220 @@
+{
+  "storyTitle": "Ismail (Ishmael), the man who keeps his promises",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A valley without water",
+      "hook": "A mother and her baby are left alone in a valley where nothing grows.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ismail is still only a baby when his father, Ibrahim, takes him and his mother, Hajar, to an empty valley. The city of Makkah stands there today, but at that time, there are neither people nor water. Ibrahim leaves them some dates and a small leather bag full of water, then he goes away."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Hajar follows him: \"Ibrahim, where are you going? Are you leaving us in this valley where there is nobody?\" She says it again and again, but he does not turn round. Then she asks: \"Is it Allah who asked you to do this?\" \"Yes,\" answers Ibrahim."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Hajar say?",
+          "options": [
+            "\"Then at least take your son.\"",
+            "\"Then Allah will not abandon us.\"",
+            "\"Then stay with us until tomorrow.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Hajar does not know how help will come. But if Allah is the one who asked for this, she is sure He will not forget them."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Hajar goes back to Ismail. She drinks the water and feeds her son, but soon the bag is empty, and the child is very thirsty. She cannot bear to see him suffer. She climbs the nearest hill, Safa, to look for someone, but she sees nobody."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "She comes down, runs across the valley and climbs another hill, Marwa. Nobody there either. She makes this trip seven times."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Hajar is sure that Allah will help them. So why does she run?",
+          "options": [
+            "She also wants to do her part.",
+            "She has lost all trust.",
+            "She wants to catch up with Ibrahim."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Trusting Allah does not mean sitting and waiting. Hajar searches with all her strength, and she relies on Him for the rest."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The last time, she sees an angel digging the ground, and water gushes out. Hajar puts her hands around it to keep it, drinks and feeds her son. \"Do not be afraid,\" the angel tells her. \"Here, this boy and his father will build the house of Allah.\" This spring is called Zamzam, and it is because of Hajar that pilgrims still walk between Safa and Marwa."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Searching and trusting",
+          "moral": "Hajar runs seven times without finding anything, then help comes from a place she did not expect. Do all you can, and do not think your efforts are wasted because you see nothing yet."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The child of Zamzam",
+      "hook": "A bird circles in the sky, and Ismail's life is about to change.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Some people from the tribe of Jurhum pass near the valley. They see a bird circling in the sky, like those that stay near water. This surprises them, because they know there is no water here. Then they find the spring, with Hajar sitting beside it. \"Will you let us settle near you?\" they ask her."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Hajar answer?",
+          "options": [
+            "\"No, this valley belongs to my son.\"",
+            "\"Yes, if you pay me for the water.\"",
+            "\"Yes, but the water is not yours.\""
+          ],
+          "correctAnswer": 2,
+          "explanation": "Hajar is happy to welcome these people, but she is also careful. She shares the spring without losing what Allah gave her."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "They agree. Hajar is happy, because she loves company. The families settle there, and Ismail grows up among them. He learns Arabic from them, and the more he grows, the more people love and admire him."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "One day, Ibrahim sees in a dream that he must sacrifice his son. The Quran does not name this son, but many scholars think it is Ismail, who is still young. The boy tells his father to do what Allah asks, and promises to be patient. Allah saves him, and an animal is sacrificed in his place."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What gives this boy the strength to accept?",
+          "options": [
+            "His wish to be admired.",
+            "His trust in Allah.",
+            "His fear of his father."
+          ],
+          "correctAnswer": 1,
+          "explanation": "He is young, but he already knows whom he trusts. He promises to be patient, and he keeps his promise."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Ismail becomes a young man. He hunts to feed his family, and he is very good with a bow. He marries a woman from Jurhum, then his mother, Hajar, dies. She had come to an empty valley, and she leaves behind her a place full of life."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Ismail marries a woman from Jurhum.",
+            "A bird circles above the valley.",
+            "Ismail learns Arabic.",
+            "Families settle near the spring."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "explanation": "It all begins with a little water in an empty valley. Thanks to this spring, Ismail finds a people, a language and a family."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Making room for others",
+          "moral": "Hajar shares her spring, and her son grows up surrounded by people who love him. What you share with others can come back to you in ways you do not imagine."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The threshold of the door",
+      "hook": "An old man comes to Ismail's home and leaves a very strange message.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "One day, Ibrahim comes to see his son, but Ismail has gone out to look for food. His wife does not know who this old man is, and she complains: \"We live in misery.\" Ibrahim leaves her a message: \"Greet your husband, and tell him to change the threshold of his door.\" The threshold is the place you step over to enter the house."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What does this message mean?",
+          "options": [
+            "Ismail must build another house.",
+            "Ismail must part from his wife.",
+            "Ismail must leave Makkah."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ibrahim does not criticise this woman to her face. He chooses an image that only his son will understand."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Ismail understands that this old man was his father, and that the threshold is his wife. He follows his advice, then he marries another woman. Later, Ibrahim comes back. Ismail is away again, but his new wife says that they live well, and she thanks Allah. Yet they have only meat and water."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What message does Ibrahim leave this time?",
+          "options": [
+            "\"Keep the threshold of your door.\"",
+            "\"Change the threshold of your door again.\"",
+            "\"Close the threshold of your door.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "This woman first sees what Allah has given them. Ibrahim understands that his son is in good company."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Ibrahim also asks Allah to bless their food. When he comes back, Ismail tells his wife: \"That was my father. You are the threshold, and he asks me to keep you.\" Later still, the father and the son build the Kaaba together, as the angel had told Hajar."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "For which quality does the Quran praise Ismail?",
+          "options": [
+            "He wins all his battles.",
+            "He becomes rich and powerful.",
+            "He keeps his promises."
+          ],
+          "correctAnswer": 2,
+          "explanation": "People can count on him. Even as a child, according to many scholars, he had promised his father to be patient, and he was."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Ismail is a prophet and a messenger. The Quran also says that he asks his family to pray and to give a share of what they own to the poor, and that Allah is pleased with him. Much later, the Prophet Muhammad ﷺ, who is descended from him, passes by two teams practising with their bows: \"Shoot, children of Ismail, for your father was a great archer!\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Saying thank you and keeping your word",
+          "moral": "With only a little, we can complain or give thanks. Look at what you already have, and when you make a promise, even a small one, keep it: that is what the Quran remembers about Ismail."
+        }
+      ]
+    }
+  ]
+}

@@ -24,27 +24,25 @@ function press(episodeRun: EpisodeRunStore, ...optionIndexes: number[]) {
   for (const optionIndex of optionIndexes) episodeRun.getState().pressOption(optionIndex);
 }
 
-// Goes to the end of an Episode, pressing these options in its Interactions, which are at these Steps.
-function finish(episodeRun: EpisodeRunStore, answers: Record<number, number>) {
-  while (episodeRun.getState().status === "ongoing") {
-    const answer = answers[episodeRun.getState().stepIndex];
-    if (answer !== undefined) press(episodeRun, answer);
+// Goes through the Steps, giving right answers, up to a chronology or to the end of the Episode.
+function goThroughChoices(episodeRun: EpisodeRunStore) {
+  for (const step of episodeRun.getState().episode.steps) {
+    if (step.kind === "interaction") {
+      if (step.mechanism === "chronology") return;
+      press(episodeRun, step.correctOption);
+    }
     goOn(episodeRun);
   }
 }
 
-// The chronology of Adam is the fifth Step of the third Episode, after a choice answered right here.
-// Its events happen in this order: the second one shown, the third one, then the first one.
+// The chronology of Adam is the seventh Step of the third Episode, after two choices answered right here.
+// Its four events happen in this order: the third one shown, the first one, the fourth one, then the second one.
 async function goToChronology(): Promise<EpisodeRunStore> {
-  finish(await startAdam(0), { 2: 0, 4: 1 });
-  finish(await startAdam(1), { 1: 1, 4: 1 });
+  goThroughChoices(await startAdam(0));
+  goThroughChoices(await startAdam(1));
 
   const episodeRun = await startAdam(2);
-  goOn(episodeRun);
-  goOn(episodeRun);
-  press(episodeRun, 1);
-  goOn(episodeRun);
-  goOn(episodeRun);
+  goThroughChoices(episodeRun);
   return episodeRun;
 }
 
@@ -71,16 +69,18 @@ test("each event pressed takes the next number, and nothing is checked before th
     [null, "none", null],
     [null, "none", null],
     [null, "none", null],
+    [null, "none", null],
   ]);
 
-  press(episodeRun, 2, 0);
+  press(episodeRun, 2, 0, 1);
 
   expect(events(episodeRun)).toEqual([
     [2, "picked", null],
-    [null, "none", null],
+    [3, "picked", null],
     [1, "picked", null],
+    [null, "none", null],
   ]);
-  expect(episodeRun.getState()).toMatchObject({ stepIndex: 4, result: null });
+  expect(episodeRun.getState()).toMatchObject({ stepIndex: 6, result: null });
 });
 
 test("pressing a numbered event removes its number and shifts the later ones down", async () => {
@@ -93,6 +93,7 @@ test("pressing a numbered event removes its number and shifts the later ones dow
     [1, "picked", null],
     [null, "none", null],
     [null, "none", null],
+    [null, "none", null],
   ]);
   expect(episodeRun.getState().result).toBeNull();
 });
@@ -100,30 +101,32 @@ test("pressing a numbered event removes its number and shifts the later ones dow
 test("pressing the last event of a right order checks it: every event is green and the answer counts", async () => {
   const episodeRun = await goToChronology();
 
-  press(episodeRun, 1, 2, 0);
+  press(episodeRun, 2, 0, 3, 1);
 
-  expect(episodeRun.getState()).toMatchObject({ stepIndex: 4, result: "right", rightAnswerCount: 2 });
+  expect(episodeRun.getState()).toMatchObject({ stepIndex: 6, result: "right", rightAnswerCount: 3 });
   expect(events(episodeRun)).toEqual([
-    [3, "right", null],
-    [1, "right", null],
     [2, "right", null],
+    [4, "right", null],
+    [1, "right", null],
+    [3, "right", null],
   ]);
 
   goOn(episodeRun);
   goOn(episodeRun);
-  expect(episodeRun.getState()).toMatchObject({ status: "complete", rightAnswerCount: 2, interactionCount: 2 });
+  expect(episodeRun.getState()).toMatchObject({ status: "complete", rightAnswerCount: 3, interactionCount: 3 });
 });
 
 test("a wrong order marks each event by its place, and shows the right place of every one", async () => {
   const episodeRun = await goToChronology();
 
-  press(episodeRun, 2, 1, 0);
+  press(episodeRun, 2, 3, 0, 1);
 
-  expect(episodeRun.getState()).toMatchObject({ result: "wrong", rightAnswerCount: 1 });
+  expect(episodeRun.getState()).toMatchObject({ result: "wrong", rightAnswerCount: 2 });
   expect(events(episodeRun)).toEqual([
-    [3, "right", 3],
-    [2, "wrong", 1],
-    [1, "wrong", 2],
+    [3, "wrong", 2],
+    [4, "right", 4],
+    [1, "right", 1],
+    [2, "wrong", 3],
   ]);
 });
 
@@ -131,23 +134,24 @@ test("a number removed is given again to the next event pressed", async () => {
   const episodeRun = await goToChronology();
   press(episodeRun, 2, 1);
 
-  press(episodeRun, 2, 2, 0);
+  press(episodeRun, 1, 0, 3, 1);
 
-  expect(episodeRun.getState()).toMatchObject({ result: "right", rightAnswerCount: 2 });
+  expect(episodeRun.getState()).toMatchObject({ result: "right", rightAnswerCount: 3 });
   expect(events(episodeRun)).toEqual([
-    [3, "right", null],
-    [1, "right", null],
     [2, "right", null],
+    [4, "right", null],
+    [1, "right", null],
+    [3, "right", null],
   ]);
 });
 
 test("a chronology is checked once: pressing an event again changes nothing", async () => {
   const episodeRun = await goToChronology();
-  press(episodeRun, 2, 1, 0);
+  press(episodeRun, 2, 3, 0, 1);
   const checkedEvents = events(episodeRun);
 
   press(episodeRun, 0, 1);
 
-  expect(episodeRun.getState()).toMatchObject({ result: "wrong", rightAnswerCount: 1 });
+  expect(episodeRun.getState()).toMatchObject({ result: "wrong", rightAnswerCount: 2 });
   expect(events(episodeRun)).toEqual(checkedEvents);
 });

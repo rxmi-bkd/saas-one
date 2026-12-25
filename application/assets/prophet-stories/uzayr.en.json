@@ -1,0 +1,89 @@
+{
+  "storyTitle": "Uzayr (Ezra), and the man of a hundred years",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The ruined city",
+      "hook": "A man stops in front of a ruined city and asks himself a question.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The Quran names Uzayr only once and does not tell his life. Many scholars count him among the prophets, but it is not certain. The Prophet Muhammad ﷺ even says in a hadith, one of his reported sayings, that he does not know."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "The Quran also tells the story of a man without giving his name. Many scholars think that he is Uzayr, others think of another man. He passes by a ruined and empty city, and he wonders: \"How will Allah bring this city back to life?\""
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will Allah answer him?",
+          "options": [
+            "He will send him a dream.",
+            "He will make him die, then live again.",
+            "He will take him to another city."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah does not only give him an explanation. He makes him live the answer, and makes him a sign for people."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah then makes him die for a hundred years, and brings him back to life. He asks him: \"How long have you stayed like this?\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will he answer?",
+          "options": [
+            "\"A day, or less.\"",
+            "\"Almost a year.\"",
+            "\"At least a hundred years.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "For him, it is as if he had just fallen asleep. He does not know yet what Allah has done with him."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Allah tells him: \"No, you have stayed a hundred years.\" The man looks at his food and drink: nothing has spoiled. But of his donkey, according to the scholars, only bones are left. In front of him, Allah gathers these bones and covers them with flesh."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "He thinks he has stayed one day.",
+            "He sees the bones come together.",
+            "He passes by a ruined city.",
+            "He dies for a hundred years."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "The man asked a question about a city. Allah shows him the answer in himself, then before his very eyes."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "The man then says: \"I know that Allah is able to do all things.\" Tradition also tells that at a time when nobody knows the Torah by heart any more, the book given to Musa, Allah allows Uzayr to remember it. He then recites it to his people."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Nothing is impossible for Allah",
+          "moral": "What seems lost to you is not always lost. When you cannot see how something can get better, remember that Allah is able to do all things."
+        }
+      ]
+    }
+  ]
+}

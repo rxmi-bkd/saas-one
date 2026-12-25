@@ -1,0 +1,160 @@
+{
+  "storyTitle": "Harun (Aaron), the brother to count on",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Two brothers, one mission",
+      "hook": "Musa has to face Pharaoh, and he does not want to go alone.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Harun is Musa's brother. We know little about his life before his mission. According to tradition, he was born before Musa, in a year when Pharaoh, the king of Egypt, let boys live among the children of Israel, the people he mistreated."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Musa had to leave Egypt and lived far away for years. One day, near a mountain, Allah asks him to go and speak to Pharaoh. Musa is afraid of being called a liar, and he finds it hard to express himself. He then thinks of his brother, and asks Allah to give him to him as a helper."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Musa want Harun by his side?",
+          "options": [
+            "Harun is a friend of Pharaoh.",
+            "Harun speaks better than he does.",
+            "Harun knows more about magic."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa knows his own limits and his brother's qualities. He also wants them to remember Allah together: \"so that we may glorify You much\"."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah accepts, and Harun becomes a prophet too. Early scholars used to say that nobody ever made a more beautiful request for someone than Musa did for his brother. The two brothers fear Pharaoh's violence, but Allah tells them: \"Do not be afraid, I am with you.\""
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "So Harun stands beside Musa before Pharaoh. The leaders look down on them: \"Shall we believe two men like us, whose people are our slaves?\" Pharaoh sends for magicians to win against Musa."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The leaders look down on the two brothers. What do the magicians do?",
+          "options": [
+            "They refuse to come before Pharaoh.",
+            "They make fun of them to the end.",
+            "They believe in the Lord of the two brothers."
+          ],
+          "correctAnswer": 2,
+          "explanation": "When they see the sign given by Allah, they say: \"We believe in the Lord of Harun and Musa.\" They look at the sign, not at where the two brothers come from."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Life stays hard for the believers. Allah asks the two brothers to make the houses a place of prayer, and to give the believers good news. One day, Musa prays against the injustice of Pharaoh and his leaders. Allah answers both brothers: \"Your prayer is accepted.\""
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to tradition, what was Harun doing while Musa prayed?",
+          "options": [
+            "He was saying \"amin\" to his prayer.",
+            "He was watching the door of the house.",
+            "He was talking with Pharaoh's leaders."
+          ],
+          "correctAnswer": 0,
+          "explanation": "\"Amin\" means: \"O Allah, answer us.\" One word is enough, and the prayer becomes that of both brothers. Later, Allah saves them along with their people."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Helping without being in front",
+          "moral": "Harun is not the one people talk about most, but Musa needs him. Helping someone do good is doing good too."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Alone before the people",
+      "hook": "Musa goes away for forty nights, and Harun has to take his place.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Pharaoh has drowned in the sea, and the people are saved. Musa goes up the mountain to meet Allah, and he tells Harun: \"Take my place among my people, and do good.\" While he is away, a man called the Samiri makes a statue of a calf, and some people begin to worship it."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Harun do?",
+          "options": [
+            "Tell them to stop and follow him.",
+            "Wait without saying anything to anyone.",
+            "Leave alone to join his brother."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Harun has nothing to do with this statue. He does not stay silent, even though the crowd disagrees with him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Harun tells them: \"My people, this is a test! Your Lord is the Most Merciful. Follow me and listen to me.\" They answer that they will go on until Musa comes back. They think he is weak, and they even come close to killing him. Yet Harun stays with them, and waits for his brother."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Harun not leave these people?",
+          "options": [
+            "He thinks they may be right.",
+            "He does not know the way.",
+            "He is afraid of dividing the people."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Harun told them the truth, then he chose patience. He fears that Musa will blame him for splitting the people."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Musa comes back, angry and very sad. He seizes Harun by the head and pulls him close: \"What stopped you from coming to join me?\""
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Musa is angry. How does Harun answer him?",
+          "options": [
+            "He gets angry in turn.",
+            "He speaks to him gently.",
+            "He refuses to answer him."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Harun calls him \"son of my mother\" to remind him of what binds them. He defends himself without hurting his brother."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "\"Son of my mother, these people thought I was weak, and they almost killed me. Do not put me with those who did wrong.\" Harun also explains that he was afraid of dividing the people. Musa then asks Allah to forgive them both, and to cover them with His mercy."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "According to most scholars, Harun dies in the desert, about two years before Musa. Much later, on a night when Allah raises the Prophet Muhammad ﷺ to the heavens, Harun welcomes him and calls him his brother. And when the Prophet leaves Medina in the care of his cousin Ali, he tells him: \"You are to me like Harun was to Musa, but there will be no prophet after me.\""
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Gentleness is not weakness",
+          "moral": "Harun tells the crowd the truth, then he calms his brother with gentle words. You can stand firm on what is right and keep a calm voice."
+        }
+      ]
+    }
+  ]
+}

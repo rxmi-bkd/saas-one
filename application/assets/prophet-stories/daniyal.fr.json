@@ -1,0 +1,83 @@
+{
+  "storyTitle": "Daniyal (Daniel), protégé au milieu des lions",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La bague aux deux lions",
+      "hook": "Un bébé se retrouve au milieu des lions, et son histoire traverse les siècles.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Coran ne parle pas de Daniyal, mais il dit qu'Allah a envoyé des messagers dont Il n'a pas raconté l'histoire. Beaucoup de savants musulmans comptent Daniyal parmi les prophètes. Ce qu'on sait de lui vient de récits traditionnels."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Selon l'un de ces récits, on annonce à un roi qu'un garçon va naître et lui faire perdre son royaume. Le roi menace alors les garçons qui naissent cette nuit-là. Daniyal, encore bébé, se retrouve au milieu des lions."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Selon ce récit, que vont faire les lions ?",
+          "options": [
+            "Ils vont le lécher doucement.",
+            "Ils vont s'enfuir devant lui.",
+            "Ils vont se battre entre eux."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Un bébé ne peut pas se défendre. Mais Allah protège qui Il veut, même au milieu des lions."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Un lion et une lionne le lèchent sans lui faire de mal, et c'est ainsi que sa mère le retrouve. Plus tard, toujours selon ce récit, Daniyal fait dessiner cette scène sur sa bague : un homme entre deux lions."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi veut-il cette image sur sa bague ?",
+          "options": [
+            "Pour montrer à tous son courage.",
+            "Pour faire peur au roi.",
+            "Pour se souvenir de l'aide d'Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Il était trop petit pour s'en souvenir tout seul. En regardant sa bague, il n'oublie pas ce qu'Allah a fait pour lui."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Bien plus tard, au temps du calife Umar, les musulmans entrent dans la ville de Tustar, dans l'Iran d'aujourd'hui. Ils y trouvent le corps d'un homme mort depuis très longtemps, et on leur dit que c'est Daniyal. Quand la pluie manque, les habitants sortent son lit dehors et espèrent qu'elle va tomber."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va demander Umar ?",
+          "options": [
+            "De lui construire un grand monument.",
+            "De l'enterrer dans un endroit secret.",
+            "De le laisser là où il est."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Umar veut que cet homme repose en paix, et que personne ne vienne le déterrer. C'est Allah seul qui donne la pluie."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "Un homme qui était là raconte qu'ils creusent treize tombes pendant la journée. La nuit, ils l'enterrent dans l'une d'elles, puis ils les recouvrent toutes de la même façon. L'historien Ibn Kathir pense que c'est probablement Daniyal, mais il précise que ce n'est pas certain."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Se souvenir et remercier",
+          "moral": "Daniyal garde sur lui le souvenir de l'aide d'Allah. Toi aussi, trouve une façon de te rappeler les bonnes choses que tu as reçues, et remercie Allah."
+        }
+      ]
+    }
+  ]
+}

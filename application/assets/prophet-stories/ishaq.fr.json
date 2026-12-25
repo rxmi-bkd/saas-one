@@ -1,0 +1,78 @@
+{
+  "storyTitle": "Ishaq (Isaac), l'enfant qu'on n'attendait plus",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Une naissance inattendue",
+      "hook": "Avant même sa naissance, Ishaq a déjà un nom et un avenir.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sarah, la femme d'Ibrahim, est âgée, et elle n'a jamais pu avoir d'enfant. Un jour, des anges viennent annoncer à la famille la naissance d'un garçon plein de savoir. Avant même sa naissance, on connaît son nom : Ishaq."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Les anges annoncent encore autre chose. Quoi ?",
+          "options": [
+            "Ishaq sera un jour un grand roi.",
+            "Ishaq partira vivre à La Mecque.",
+            "Ishaq aura un jour un fils, Yaqub."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Sarah pensait ne jamais être mère, et on lui parle déjà de son petit-fils. Allah peut donner bien plus que ce qu'on espère."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "La promesse d'Allah se réalise. Ibrahim Le remercie : « Louange à Allah, qui m'a donné Ismail et Ishaq malgré ma vieillesse. » Le Prophète Muhammad ﷺ raconte qu'Ibrahim demandait à Allah de protéger ses deux fils contre tout ce qui peut leur faire du mal. Bien plus tard, Muhammad ﷺ dit les mêmes mots pour Hasan et Husayn, ses petits-fils."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Ibrahim confie-t-il ses fils à Allah ?",
+          "options": [
+            "Il n'a pas le temps de s'en occuper.",
+            "Il sait qu'Allah protège mieux que lui.",
+            "Il trouve que ses fils sont trop faibles."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Un père ne peut pas être partout ni tout empêcher. En priant pour ses enfants, Ibrahim leur donne de l'amour et leur montre vers qui se tourner."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "On sait peu de choses sur la vie d'Ishaq. Le Coran dit clairement qu'Allah fait de lui un prophète et qu'Il le bénit, comme Ibrahim. Avec son père et son fils Yaqub, il fait partie de ceux qui guident les autres. Allah leur demande de faire le bien, de prier et de donner une part de leurs biens aux pauvres."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "La tradition ajoute quelques détails. Elle raconte qu'Ishaq se marie avec Rifqa. Comme elle ne peut pas avoir d'enfant, Ishaq prie Allah, et elle attend des jumeaux : al-Is et Yaqub. Yaqub devient prophète à son tour, puis Yusuf, le fils de Yaqub, l'est aussi."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Quel est le point commun entre Ibrahim, Ishaq et Yaqub ?",
+          "options": [
+            "Ils guident les autres vers le bien.",
+            "Ils construisent ensemble la Kaaba.",
+            "Ils gagnent beaucoup de batailles."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ishaq continue ce que son père a commencé, et Yaqub le continue après lui. Dans une famille, le bien aussi peut se transmettre."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Garder espoir et transmettre",
+          "moral": "La naissance d'Ishaq semblait impossible, et pourtant plusieurs prophètes naissent dans sa famille. Garde espoir quand une chose tarde, et transmets autour de toi le bien que tu as reçu."
+        }
+      ]
+    }
+  ]
+}

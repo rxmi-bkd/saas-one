@@ -1,0 +1,78 @@
+{
+  "storyTitle": "Idris, le prophète élevé à un haut rang",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La rencontre au quatrième ciel",
+      "hook": "Le Coran parle de lui en quelques mots, mais ce sont de très belles paroles.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Coran parle d'Idris en quelques mots seulement. Il dit que c'est un prophète et un homme très sincère, et il le cite parmi ceux qui sont patients. On ne connaît pas les détails de sa vie. Beaucoup de savants pensent qu'il vit après Adam et Shith, et avant Nuh, mais d'autres pensent qu'il vit bien plus tard."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Selon la tradition, Idris est le premier homme à faire une chose. Laquelle ?",
+          "options": [
+            "Construire un bateau.",
+            "Écrire avec une plume.",
+            "Monter à cheval."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Écrire permet de garder une parole et de la partager avec d'autres. C'est l'historien Ibn Ishaq qui rapporte ce récit."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Selon Ibn Ishaq, Idris est le premier à écrire avec une plume. D'autres récits racontent qu'il est aussi le premier à coudre des vêtements, et qu'avant lui, les gens portent des peaux de bêtes. Ces récits viennent de la tradition, pas du Coran."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Le Coran dit aussi : « Nous l'avons élevé à un haut rang. » Certains savants pensent que cela parle du Paradis, d'autres du quatrième ciel. Bien plus tard, une nuit, le Prophète Muhammad ﷺ monte à travers les cieux avec l'ange Jibril. C'est un voyage extraordinaire, qu'on appelle l'Ascension. Au quatrième ciel, il rencontre Idris et le salue."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment Idris va-t-il accueillir le Prophète Muhammad ﷺ ?",
+          "options": [
+            "Comme un étranger qu'il faut interroger.",
+            "Comme un élève qui vient apprendre.",
+            "Comme un frère qui est le bienvenu."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Les deux hommes n'ont pas vécu à la même époque. Mais ils sont tous les deux prophètes et servent le même Seigneur."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "« Bienvenue, frère et prophète ! » lui répond Idris. Puis il demande à Allah du bien pour lui. Le Coran dit qu'Allah a fait entrer Idris dans Sa bonté, avec Ismail et Dhul Kifl, parce qu'ils étaient des hommes de bien."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "La tradition parle de ce qu'Idris savait faire. Et le Coran, que retient-il ?",
+          "options": [
+            "Il est sincère et patient.",
+            "Il est riche et puissant.",
+            "Il est fort et rapide."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Savoir écrire ou coudre est une bonne chose. Mais le Coran parle d'abord de ce qu'Idris a dans le cœur et de sa façon de vivre."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Ce qui reste d'une personne",
+          "moral": "On connaît très peu de choses sur Idris, mais on sait qu'il était sincère et patient. Dis la vérité et fais le bien, même si peu de gens le voient, car Allah le sait."
+        }
+      ]
+    }
+  ]
+}

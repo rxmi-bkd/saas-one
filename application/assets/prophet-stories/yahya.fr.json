@@ -1,0 +1,129 @@
+{
+  "storyTitle": "Yahya (Jean), le prophète au cœur tendre",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Un enfant plein de sagesse",
+      "hook": "Allah choisit Lui-même le nom d'un petit garçon dont la naissance semblait impossible.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yahya est un enfant très attendu. Son père, le prophète Zakariya, est déjà vieux quand il demande un fils à Allah, et sa mère n'a jamais pu avoir d'enfant. Allah leur donne ce fils, et Il choisit Lui-même son nom, un nom que personne n'a porté avant lui."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah s'adresse à Yahya : « Yahya, tiens le Livre avec force ! » Ce Livre est la Torah, donnée autrefois à Musa, et Yahya doit l'apprendre sérieusement et avec énergie. Allah lui donne la sagesse alors qu'il est encore un enfant."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Selon la tradition, des enfants l'appellent pour jouer. Que va-t-il répondre ?",
+          "options": [
+            "« Je n'ai pas été créé pour jouer. »",
+            "« Attendez, je demande à mon père. »",
+            "« Je ne joue qu'avec mon cousin. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ce récit ne vient pas du Prophète Muhammad ﷺ, mais les commentateurs du Coran le citent. Il montre un enfant qui prend déjà très au sérieux ce qu'Allah lui demande."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Yahya n'est pas dur pour autant. Le Coran dit qu'Allah met en lui de la tendresse et un cœur pur. Il est très bon avec son père et sa mère, et il n'est ni violent ni désobéissant."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Yahya est très sérieux. Comment se comporte-t-il avec ses parents ?",
+          "options": [
+            "Il leur parle peu et reste loin d'eux.",
+            "Il leur fait souvent des reproches.",
+            "Il est doux et bon avec eux."
+          ],
+          "correctAnswer": 2,
+          "explanation": "On peut être sérieux dans sa foi et tendre avec les autres. Chez Yahya, les deux vont ensemble."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Certains récits racontent que Yahya aime être seul dans la nature. Il mange des feuilles d'arbres, il boit l'eau des rivières, et il se dit : « Qui est plus gâté que toi, Yahya ? » On raconte aussi qu'il pleure souvent, tant il prend au sérieux sa rencontre avec Allah."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Sérieux et tendre à la fois",
+          "moral": "La sagesse ne dépend pas de l'âge. Sois sérieux dans ce qui compte, reste doux avec tes proches, et apprends à être content avec peu."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Cinq choses à transmettre",
+      "hook": "Allah confie à Yahya cinq choses importantes, et tout un peuple vient l'écouter.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Prophète Muhammad ﷺ raconte qu'un jour, Allah donne à Yahya cinq choses à faire, et lui demande de les transmettre aux enfants d'Israël. Yahya tarde un peu à parler. Isa, son cousin, le lui rappelle : « Soit tu leur transmets ces cinq choses, soit je le fais. »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Yahya ?",
+          "options": [
+            "Laisser son cousin parler à sa place.",
+            "Réunir les gens et leur parler.",
+            "Attendre que les gens viennent le voir."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yahya a peur d'être puni si Isa parle avant lui. Il ne se vexe pas : il écoute le rappel de son cousin et se met au travail."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Les gens remplissent le lieu de prière de Jérusalem, et certains s'assoient même sur les balcons. Yahya explique d'abord qu'il faut adorer Allah seul. Imaginez, dit-il, un serviteur payé par un homme, mais qui donne tout ce qu'il gagne à quelqu'un d'autre : qui voudrait d'un serviteur pareil ? Ensuite vient la prière, où l'on ne se détourne pas, car Allah est tourné vers celui qui Le prie."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Celui qui jeûne est comme un homme qui porte un petit sac de parfum précieux : tous ceux qui l'entourent en profitent. Celui qui donne aux autres est comme un prisonnier qui rachète sa liberté, avec un peu ou beaucoup. Enfin, celui qui pense souvent à Allah est comme un homme poursuivi par son ennemi, qui entre dans un château solide : là, Shaytan ne peut pas l'atteindre."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Yahya utilise-t-il toutes ces images ?",
+          "options": [
+            "Pour faire rire les gens qui l'écoutent.",
+            "Pour montrer qu'il sait bien parler.",
+            "Pour que chacun comprenne facilement."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Un serviteur, un parfum, un prisonnier, un château : tout le monde peut les imaginer. Yahya transmet de grandes choses avec des mots simples."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Le Coran ne raconte pas la mort de Yahya. Des récits anciens disent qu'il est tué injustement, mais leurs détails ne viennent pas d'une source sûre. Le Coran dit que la paix est sur lui le jour de sa naissance, le jour de sa mort, et le jour où il sera ramené à la vie."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Bien plus tard, pendant la nuit où il monte au ciel, le Prophète Muhammad ﷺ rencontre Yahya et Isa ensemble, au deuxième ciel. Il les salue, et tous les deux lui souhaitent la bienvenue comme à un frère."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Transmettre avec des mots simples",
+          "moral": "Quand tu apprends quelque chose de bon, partage-le sans trop attendre, avec des mots que chacun comprend. Et si un proche te rappelle ce que tu dois faire, écoute-le sans te vexer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "storyTitle": "Sulayman (Salomon), le roi qui comprend les oiseaux",
+  "numberOfEpisodes": 6,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le fils qui juge avec sagesse",
+      "hook": "Des moutons ont mangé tout un champ, et le fils du roi a une idée.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sulayman est le fils de Dawud, le roi prophète. Une nuit, des moutons entrent dans un champ et mangent tout. Le propriétaire du champ et celui des moutons viennent demander justice. Le Coran parle de cette affaire en quelques mots, et ce sont des compagnons du Prophète Muhammad ﷺ qui en racontent les détails."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Selon eux, Dawud décide de donner les moutons au propriétaire du champ. Sulayman propose une autre solution. Le propriétaire des moutons soignera le champ jusqu'à ce qu'il repousse, et pendant ce temps, l'autre profitera des moutons. Ensuite, chacun reprendra ce qui est à lui."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Qu'est-ce que la solution de Sulayman a de différent ?",
+          "options": [
+            "Elle punit plus durement le propriétaire des moutons.",
+            "Elle partage le champ entre les deux hommes.",
+            "Elle permet à chacun de retrouver son bien."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Sulayman répare ce qui a été abîmé sans ruiner personne. Le Coran dit que c'est Allah qui lui fait comprendre cette affaire, et qu'Il a donné à Dawud comme à lui le savoir et le don de juger."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Le Prophète Muhammad ﷺ raconte une autre histoire. Un loup emporte l'enfant d'une femme, et deux mères se disputent l'enfant qui reste : chacune dit qu'il est à elle. Dawud le donne à la plus âgée. En sortant, elles vont voir Sulayman, qui demande un couteau pour couper l'enfant en deux et le partager entre elles."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment va-t-on reconnaître la vraie mère ?",
+          "options": [
+            "Elle va préférer laisser l'enfant à l'autre.",
+            "Elle va appeler l'enfant par son nom.",
+            "Elle va demander à Dawud de revenir."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sulayman cherche la vérité par une phrase qui fait peur. Une mère peut accepter de perdre son enfant, mais pas de le voir souffrir."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "La plus jeune s'écrie aussitôt : « Ne fais pas ça ! L'enfant est à elle. » Sulayman comprend alors que c'est elle, la vraie mère, et il lui rend l'enfant."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Chercher une solution juste",
+          "moral": "Être juste demande d'écouter et de réfléchir, pas seulement de trouver un coupable. Dans une dispute, cherche ce qui répare vraiment les choses."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Un royaume comme aucun autre",
+      "hook": "Sulayman demande à Allah un royaume que personne n'aura après lui.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Après Dawud, Sulayman devient roi, et il est prophète comme lui. Il dit aux gens qu'Allah leur a appris, à son père et à lui, le langage des oiseaux. Il n'en tire pas d'orgueil : pour lui, c'est un cadeau d'Allah."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Sulayman demande un jour à Allah de lui pardonner et de lui donner un royaume que personne n'aura après lui. Allah accepte. Le vent souffle là où Sulayman le veut, et ce vent parcourt en une matinée la distance d'un mois de marche."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Allah met d'autres êtres au service de Sulayman. Lesquels ?",
+          "options": [
+            "Les poissons et les baleines.",
+            "Les djinns, des êtres invisibles.",
+            "Les étoiles et la Lune."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Les djinns sont des êtres créés par Allah, que les humains ne voient pas. S'ils travaillent pour Sulayman, c'est parce qu'Allah le permet."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Des djinns construisent pour lui de grands bâtiments et fabriquent d'immenses plats et marmites, et certains plongent dans la mer. Allah fait aussi couler pour lui une source de cuivre, un métal utile. Puis Il demande à la famille de Dawud de Le remercier par ses actes."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Le Prophète Muhammad ﷺ raconte que, quand Sulayman a fini de construire la mosquée de Jérusalem, il demande trois choses à Allah : juger en accord avec le jugement d'Allah, avoir ce royaume unique, et que celui qui vient dans cette mosquée seulement pour prier reparte sans aucun péché."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "À qui Sulayman pense-t-il dans sa troisième demande ?",
+          "options": [
+            "À ceux qui viendront prier là.",
+            "À ceux qui ont construit la mosquée.",
+            "À ses soldats partis en voyage."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sulayman est le plus puissant des rois, mais il ne demande pas seulement pour lui. Il pense à tous ceux qui viendront après."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Que faire de ce qu'on reçoit",
+          "moral": "Sulayman a presque tout, et il sait que tout vient d'Allah. Ce que tu sais faire et ce que tu possèdes ont plus de valeur quand les autres en profitent aussi."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "La fourmi et la huppe",
+      "hook": "Une immense armée s'approche d'une vallée pleine de fourmis.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sulayman rassemble son armée, faite de djinns, d'humains et d'oiseaux, bien rangés. Quand ils arrivent près d'une vallée, une fourmi crie aux autres : « Rentrez chez vous, sinon Sulayman et son armée vont vous écraser sans s'en rendre compte ! »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Sulayman comprend ce que dit la fourmi. Que va-t-il faire ?",
+          "options": [
+            "Il va se vexer et accélérer.",
+            "Il va demander qui a parlé.",
+            "Il va sourire et remercier Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Le roi le plus puissant s'arrête aux paroles d'une fourmi. Au lieu de se sentir plus grand, il pense à Celui qui lui a tout donné."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Sulayman sourit, et il demande à Allah de l'aider à Le remercier et à faire le bien. Plus tard, il passe ses oiseaux en revue et remarque qu'il manque la huppe, un oiseau à crête. Il dit qu'il la punira durement, sauf si elle a une vraie bonne raison."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Peu après, la huppe arrive : « J'ai appris une chose que tu ne sais pas. » Elle revient du pays de Saba, où elle a vu une reine qui a tout ce qu'on peut désirer, avec un trône magnifique. Mais cette reine et son peuple adorent le soleil au lieu d'adorer Allah."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment Sulayman va-t-il réagir à cette nouvelle ?",
+          "options": [
+            "Il va croire la huppe sans rien demander.",
+            "Il va vérifier si elle dit vrai.",
+            "Il va envoyer aussitôt son armée."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Une nouvelle étonnante peut être vraie ou fausse. Sulayman ne se fâche pas et ne s'emballe pas : il cherche à savoir."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "« Nous allons voir si tu dis la vérité », répond Sulayman. Il confie une lettre à la huppe et lui demande de la jeter à la reine et à son peuple, puis de rester à l'écart pour voir ce qu'ils vont faire."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Écouter les plus petits",
+          "moral": "Un grand roi écoute une fourmi et apprend une nouvelle d'un oiseau. Écoute aussi ceux que l'on remarque peu, et vérifie ce qu'on te raconte avant d'agir."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "La lettre de Sulayman",
+      "hook": "Au pays de Saba, une lettre tombe devant la reine.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Coran ne donne pas le nom de la reine, mais la tradition l'appelle Bilqis. Elle réunit les chefs de son pays et leur lit la lettre : « Elle vient de Sulayman : Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. Ne vous croyez pas au-dessus de moi, et venez à moi en vous soumettant à Allah. »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Elle leur demande conseil, car elle ne décide jamais rien sans eux. Les chefs répondent : « Nous sommes forts et nous savons nous battre, mais c'est toi qui décides. »"
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va choisir la reine ?",
+          "options": [
+            "Envoyer un cadeau à Sulayman.",
+            "Attaquer Sulayman par surprise.",
+            "Faire comme si elle n'avait rien reçu."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ses chefs parlent de leur force, mais elle pense à ce que la guerre ferait à son peuple. Elle veut d'abord savoir à qui elle a affaire."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "La reine explique : « Quand des rois entrent dans une ville, ils l'abîment et humilient ses habitants les plus respectés. Je vais envoyer un cadeau, et nous verrons ce que mes messagers rapportent. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Sulayman va-t-il refuser le cadeau ?",
+          "options": [
+            "Il trouve le cadeau trop petit.",
+            "Il veut garder les messagers.",
+            "Il ne cherche pas la richesse."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Un roi avide aurait gardé le cadeau. Sulayman a demandé autre chose : que ce peuple adore Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Sulayman dit aux messagers : « Vous voulez me donner de l'argent ? Ce qu'Allah m'a donné est meilleur que ce qu'Il vous a donné. » Il les renvoie avec un avertissement : il viendra avec une armée à laquelle ils ne pourront pas résister. Selon la tradition, la reine décide alors d'aller le voir elle-même."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Réfléchir avant de répondre",
+          "moral": "La reine demande conseil au lieu de choisir la guerre, et Sulayman ne se laisse pas acheter. Prends le temps d'écouter, et ne vends pas ce que tu crois juste."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "Le trône et le palais de cristal",
+      "hook": "La reine de Saba est en route, et Sulayman lui prépare une surprise.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Avant l'arrivée de la reine, Sulayman demande : « Qui peut m'apporter son trône ? » Un djinn très fort propose de le faire avant que Sulayman se lève de sa place. Mais quelqu'un qui connaît le Livre d'Allah dit : « Je te l'apporte avant que tu clignes des yeux. »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Le trône est soudain devant lui. Que va dire Sulayman ?",
+          "options": [
+            "« Personne n'est plus fort que moi. »",
+            "« C'est un cadeau de mon Seigneur. »",
+            "« La reine va avoir très peur. »"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Au moment où il pourrait se vanter, Sulayman pense à Allah. Il voit même dans ce cadeau une question : va-t-il savoir remercier ?"
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "« C'est un cadeau de mon Seigneur, dit Sulayman, pour voir si je suis reconnaissant ou ingrat. » Il fait ensuite changer l'apparence du trône, pour voir si la reine va le reconnaître. Quand elle arrive, on lui demande : « Ton trône est-il comme celui-ci ? » Elle répond avec prudence : « On dirait que c'est lui. »"
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "On l'invite ensuite à entrer dans un palais. En voyant le sol, elle croit qu'il y a de l'eau profonde et relève le bas de ses vêtements pour passer. Sulayman lui explique que c'est un palais au sol de cristal, un verre très pur."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire la reine après tout ce qu'elle a vu ?",
+          "options": [
+            "Elle va repartir avec son trône.",
+            "Elle va demander un palais semblable.",
+            "Elle va choisir d'adorer Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ses yeux l'ont trompée devant le cristal, et elle comprend qu'elle s'est aussi trompée sur le soleil. Il faut du courage pour le reconnaître."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "La reine dit : « Seigneur, je me suis fait du tort à moi-même. Avec Sulayman, je me soumets à Allah, le Seigneur de tous les mondes. » Le Coran arrête là son histoire et ne raconte pas ce qu'elle devient ensuite."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "La reine entre dans le palais de cristal.",
+            "Le trône arrive devant Sulayman.",
+            "La reine choisit d'adorer Allah.",
+            "On montre à la reine le trône modifié."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "Étape après étape, la reine observe et réfléchit. Sa décision vient à la fin, quand elle a compris."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Oser changer d'avis",
+          "moral": "Une reine puissante reconnaît qu'elle s'est trompée. Changer d'avis quand on découvre la vérité n'est pas une faiblesse."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "Le bâton de Sulayman",
+      "hook": "Les djinns travaillent sans s'arrêter, sous les yeux de Sulayman appuyé sur son bâton.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les djinns continuent leurs durs travaux pour Sulayman. On croit parfois qu'ils connaissent l'invisible, c'est-à-dire ce qui est caché à tous et que seul Allah connaît. La fin de la vie de Sulayman va montrer ce qu'il en est vraiment."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Quand Allah décide que la vie de Sulayman est finie, il meurt appuyé sur son bâton, et son corps reste debout. Selon la tradition, il reste ainsi près d'un an."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont faire les djinns pendant ce temps ?",
+          "options": [
+            "Ils vont continuer à travailler.",
+            "Ils vont prévenir le peuple.",
+            "Ils vont s'enfuir très loin."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ils voient Sulayman debout et le croient vivant. S'ils connaissaient vraiment ce qui est caché, ils l'auraient su tout de suite."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Personne ne s'en rend compte, jusqu'à ce qu'une toute petite bête ronge le bâton. Le bâton cède, et Sulayman tombe. Les djinns comprennent alors que s'ils connaissaient l'invisible, ils n'auraient pas continué ce travail si pénible."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les djinns sont très forts. Qui révèle pourtant la mort du roi ?",
+          "options": [
+            "Un oiseau de son armée.",
+            "Une toute petite bête.",
+            "Un messager de Saba."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Des êtres capables de construire de grands bâtiments n'ont rien vu. Allah montre leur limite avec l'une de Ses plus petites créatures."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Certains ont dit que Sulayman tenait son pouvoir de la magie. Le Coran répond clairement que c'est faux : Sulayman n'a jamais cessé de croire, et ce sont des démons qui enseignaient la magie. Le Coran dit de lui : « Quel bon serviteur ! », car il revenait toujours vers Allah."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Rester un serviteur",
+          "moral": "Même le plus grand royaume a une fin, et seul Allah sait tout. Ne crois pas ceux qui disent connaître l'avenir, et occupe-toi de ce que tu fais aujourd'hui."
+        }
+      ]
+    }
+  ]
+}

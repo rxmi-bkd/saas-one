@@ -1,0 +1,379 @@
+{
+  "storyTitle": "Sulayman (Solomon), the king who understands the birds",
+  "numberOfEpisodes": 6,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The son who judges wisely",
+      "hook": "Sheep have eaten a whole field, and the king's son has an idea.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sulayman is the son of Dawud, the prophet king. One night, sheep get into a field and eat everything. The owner of the field and the owner of the sheep come to ask for justice. The Quran speaks of this case in a few words, and it is companions of the Prophet Muhammad ﷺ who tell the details."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "According to them, Dawud decides to give the sheep to the owner of the field. Sulayman suggests another solution. The owner of the sheep will look after the field until it grows back, and meanwhile, the other man will have the use of the sheep. Then each will take back what is his."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "What is different about Sulayman's solution?",
+          "options": [
+            "It punishes the owner of the sheep more harshly.",
+            "It splits the field between the two men.",
+            "It lets each man get his property back."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Sulayman repairs the damage without ruining anyone. The Quran says that it is Allah who makes him understand this case, and that He gave both Dawud and him knowledge and the gift of judging."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The Prophet Muhammad ﷺ tells another story. A wolf carries off one woman's child, and two mothers argue over the child who is left: each says he is hers. Dawud gives him to the older one. On their way out, they go to see Sulayman, who asks for a knife to cut the child in two and share him between them."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will the real mother be recognised?",
+          "options": [
+            "She will choose to let the other keep him.",
+            "She will call the child by his name.",
+            "She will ask Dawud to come back."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sulayman looks for the truth with words that frighten. A mother may accept losing her child, but not seeing him suffer."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The younger one cries out at once: \"Do not do that! The child is hers.\" Sulayman then understands that she is the real mother, and he gives the child back to her."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Looking for a fair solution",
+          "moral": "Being fair means listening and thinking, not just finding someone to blame. In an argument, look for what really puts things right."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "A kingdom like no other",
+      "hook": "Sulayman asks Allah for a kingdom that nobody will have after him.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "After Dawud, Sulayman becomes king, and he is a prophet like him. He tells people that Allah has taught his father and him the language of the birds. He takes no pride in it: for him, it is a gift from Allah."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "One day, Sulayman asks Allah to forgive him and to give him a kingdom that nobody will have after him. Allah grants it. The wind blows wherever Sulayman wants, and in one morning this wind covers the distance of a month's walk."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Allah puts other beings to work for Sulayman. Which ones?",
+          "options": [
+            "The fish and the whales.",
+            "The jinn, invisible beings.",
+            "The stars and the Moon."
+          ],
+          "correctAnswer": 1,
+          "explanation": "The jinn are beings created by Allah that humans cannot see. If they work for Sulayman, it is because Allah allows it."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Jinn build great buildings for him and make huge dishes and cooking pots, and some dive into the sea. Allah also makes a spring of copper, a useful metal, flow for him. Then He asks Dawud's family to thank Him through their actions."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "The Prophet Muhammad ﷺ tells that when Sulayman has finished building the mosque of Jerusalem, he asks Allah for three things: to judge in agreement with Allah's judgement, to have this unique kingdom, and that whoever comes to this mosque only to pray should leave it without any sin."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Who is Sulayman thinking of in his third request?",
+          "options": [
+            "Those who will come to pray there.",
+            "Those who built the mosque.",
+            "His soldiers away on a journey."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sulayman is the most powerful of kings, but he does not ask only for himself. He thinks of all those who will come after."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "What to do with what we receive",
+          "moral": "Sulayman has almost everything, and he knows that it all comes from Allah. What you can do and what you own are worth more when others benefit too."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The ant and the hoopoe",
+      "hook": "A mighty army comes near a valley full of ants.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sulayman gathers his army of jinn, humans and birds, all in neat rows. When they come to a valley, an ant calls out to the others: \"Go back into your homes, or Sulayman and his army will crush you without noticing!\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Sulayman understands what the ant says. What will he do?",
+          "options": [
+            "He will be offended and speed up.",
+            "He will ask who spoke.",
+            "He will smile and thank Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The most powerful king pays attention to the words of an ant. Instead of feeling bigger, he thinks of the One who gave him everything."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Sulayman smiles, and he asks Allah to help him thank Him and do good. Later, he inspects his birds and notices that the hoopoe, a bird with a crest, is missing. He says he will punish it harshly, unless it has a really good reason."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Soon after, the hoopoe arrives: \"I have learned something you do not know.\" It has come back from the land of Saba, where it saw a queen who has everything one could want, with a magnificent throne. But this queen and her people worship the sun instead of worshipping Allah."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will Sulayman react to this news?",
+          "options": [
+            "He will believe the hoopoe without question.",
+            "He will check whether it is telling the truth.",
+            "He will send his army at once."
+          ],
+          "correctAnswer": 1,
+          "explanation": "A surprising piece of news may be true or false. Sulayman does not get angry or carried away: he wants to find out."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"We will see whether you are telling the truth,\" Sulayman answers. He gives the hoopoe a letter and tells it to drop it before the queen and her people, then to stand aside and see what they will do."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Listening to the smallest",
+          "moral": "A great king listens to an ant and learns news from a bird. Listen to those who are hardly noticed too, and check what you are told before you act."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Sulayman's letter",
+      "hook": "In the land of Saba, a letter falls in front of the queen.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The Quran does not give the queen's name, but tradition calls her Bilqis. She gathers the leaders of her country and reads them the letter: \"It is from Sulayman: In the name of Allah, the Entirely Merciful, the Especially Merciful. Do not think yourselves above me, and come to me, submitting to Allah.\""
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "She asks them for advice, for she never decides anything without them. The leaders answer: \"We are strong and we know how to fight, but the decision is yours.\""
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the queen choose?",
+          "options": [
+            "To send Sulayman a gift.",
+            "To attack Sulayman by surprise.",
+            "To act as if she had received nothing."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Her leaders speak of their strength, but she thinks of what war would do to her people. First, she wants to know who she is dealing with."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The queen explains: \"When kings enter a city, they ruin it and humiliate its most respected people. I will send a gift, and we will see what my messengers bring back.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why will Sulayman refuse the gift?",
+          "options": [
+            "He finds the gift too small.",
+            "He wants to keep the messengers.",
+            "He is not looking for wealth."
+          ],
+          "correctAnswer": 2,
+          "explanation": "A greedy king would have kept the gift. Sulayman asked for something else: for this people to worship Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Sulayman tells the messengers: \"You want to give me money? What Allah has given me is better than what He has given you.\" He sends them back with a warning: he will come with an army they will not be able to resist. According to tradition, the queen then decides to go and see him herself."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Thinking before you answer",
+          "moral": "The queen asks for advice instead of choosing war, and Sulayman cannot be bought. Take time to listen, and do not sell what you believe is right."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "The throne and the crystal palace",
+      "hook": "The queen of Saba is on her way, and Sulayman is preparing a surprise for her.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Before the queen arrives, Sulayman asks: \"Who can bring me her throne?\" A very strong jinn offers to do it before Sulayman gets up from his seat. But someone who has knowledge of Allah's Book says: \"I will bring it to you before you blink.\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "The throne is suddenly in front of him. What will Sulayman say?",
+          "options": [
+            "\"Nobody is stronger than I am.\"",
+            "\"This is a gift from my Lord.\"",
+            "\"The queen will be very afraid.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "At the very moment he could boast, Sulayman thinks of Allah. He even sees a question in this gift: will he know how to give thanks?"
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"This is a gift from my Lord,\" says Sulayman, \"to see whether I am grateful or ungrateful.\" He then has the look of the throne changed, to see whether the queen will recognise it. When she arrives, she is asked: \"Is your throne like this one?\" She answers carefully: \"It looks as if it is the one.\""
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "She is then invited to enter a palace. When she sees the floor, she thinks there is deep water and lifts the hem of her clothes to walk through. Sulayman explains that it is a palace with a floor of crystal, a very clear glass."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the queen do after all she has seen?",
+          "options": [
+            "She will go home with her throne.",
+            "She will ask for a palace like it.",
+            "She will choose to worship Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Her eyes deceived her in front of the crystal, and she understands that she was also wrong about the sun. It takes courage to admit it."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The queen says: \"Lord, I have wronged myself. With Sulayman, I submit to Allah, the Lord of all the worlds.\" The Quran ends her story there and does not tell what becomes of her afterwards."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "The queen enters the crystal palace.",
+            "The throne arrives in front of Sulayman.",
+            "The queen chooses to worship Allah.",
+            "The queen is shown the altered throne."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "Step by step, the queen watches and thinks. Her decision comes at the end, once she has understood."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Daring to change your mind",
+          "moral": "A powerful queen admits that she was wrong. Changing your mind when you discover the truth is not a weakness."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "Sulayman's staff",
+      "hook": "The jinn work without stopping, before the eyes of Sulayman leaning on his staff.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The jinn go on with their hard work for Sulayman. People sometimes think that they know the unseen, meaning what is hidden from everyone and known to Allah alone. The end of Sulayman's life will show the truth of the matter."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "When Allah decides that Sulayman's life is over, he dies leaning on his staff, and his body stays upright. According to tradition, he stays like this for nearly a year."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the jinn do during this time?",
+          "options": [
+            "They will go on working.",
+            "They will warn the people.",
+            "They will run far away."
+          ],
+          "correctAnswer": 0,
+          "explanation": "They see Sulayman standing and believe he is alive. If they really knew what is hidden, they would have known at once."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Nobody notices, until a tiny creature gnaws through the staff. The staff gives way, and Sulayman falls. The jinn then understand that if they knew the unseen, they would not have gone on with such hard work."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The jinn are very strong. Yet who reveals the king's death?",
+          "options": [
+            "A bird from his army.",
+            "A tiny creature.",
+            "A messenger from Saba."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Beings able to build great buildings saw nothing. Allah shows their limits with one of His smallest creatures."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Some have said that Sulayman got his power from magic. The Quran answers clearly that this is false: Sulayman never stopped believing, and it was devils who taught magic. The Quran says of him: \"What a good servant!\", for he always turned back to Allah."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Remaining a servant",
+          "moral": "Even the greatest kingdom comes to an end, and only Allah knows everything. Do not believe those who claim to know the future, and take care of what you do today."
+        }
+      ]
+    }
+  ]
+}

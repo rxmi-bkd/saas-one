@@ -1,0 +1,89 @@
+{
+  "storyTitle": "Uzayr (Esdras), et l'homme aux cent ans",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La ville en ruine",
+      "hook": "Un homme s'arrête devant une ville en ruine et se pose une question.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Coran nomme Uzayr une seule fois et ne raconte pas sa vie. Beaucoup de savants le comptent parmi les prophètes, mais ce n'est pas certain. Le Prophète Muhammad ﷺ dit même, dans un hadith, c'est-à-dire une de ses paroles rapportées, qu'il ne le sait pas."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Le Coran raconte aussi l'histoire d'un homme sans donner son nom. Beaucoup de commentateurs pensent que c'est Uzayr, d'autres pensent à un autre homme. Il passe près d'une ville détruite et vide, et il se demande : « Comment Allah va-t-Il redonner la vie à cette ville ? »"
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment Allah va-t-Il lui répondre ?",
+          "options": [
+            "Il va lui envoyer un rêve.",
+            "Il va le faire mourir, puis revivre.",
+            "Il va l'emmener dans une autre ville."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah ne lui donne pas seulement une explication. Il lui fait vivre la réponse, et fait de lui un signe pour les gens."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah le fait alors mourir pendant cent ans, puis Il lui rend la vie. Il lui demande : « Combien de temps es-tu resté ainsi ? »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va-t-il répondre ?",
+          "options": [
+            "« Un jour, ou moins. »",
+            "« Presque une année. »",
+            "« Au moins cent ans. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Pour lui, c'est comme s'il venait de s'endormir. Il ne sait pas encore ce qu'Allah a fait de lui."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Allah lui dit : « Non, tu es resté cent ans. » L'homme regarde sa nourriture et sa boisson : rien n'est abîmé. Mais de son âne, selon les commentateurs, il ne reste que des os. Devant lui, Allah rassemble ces os et les couvre de chair."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Il croit être resté un jour.",
+            "Il voit les os se rassembler.",
+            "Il passe près d'une ville détruite.",
+            "Il meurt pendant cent ans."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "L'homme a posé une question sur une ville. Allah lui montre la réponse sur lui-même, puis sous ses propres yeux."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "L'homme dit alors : « Je sais qu'Allah est capable de tout. » La tradition raconte aussi qu'à une époque où plus personne ne connaît par cœur la Torah, le livre donné à Musa, Allah permet à Uzayr de la retenir. Il la récite alors à son peuple."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Rien n'est impossible pour Allah",
+          "moral": "Ce qui te semble perdu ne l'est pas forcément. Quand tu ne vois pas comment une chose peut s'arranger, rappelle-toi qu'Allah est capable de tout."
+        }
+      ]
+    }
+  ]
+}

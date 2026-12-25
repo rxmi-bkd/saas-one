@@ -1,0 +1,536 @@
+{
+  "storyTitle": "Yusuf (Joseph), le prophète qui pardonne",
+  "numberOfEpisodes": 8,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le rêve aux onze étoiles",
+      "hook": "Yusuf fait un rêve étonnant, et son père lui demande de le garder secret.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yusuf est le fils de Yaqub, le petit-fils d'Ishaq et l'arrière-petit-fils d'Ibrahim, tous des prophètes. Il a onze frères. Un jour, il raconte un rêve à son père : onze étoiles, le soleil et la lune s'inclinent devant lui."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Yaqub lui conseille de ne pas en parler à ses frères, car ils pourraient lui tendre un piège. Il lui rappelle que Shaytan est l'ennemi des humains. Puis il lui annonce une grande nouvelle : Allah va le choisir, et lui apprendre à expliquer les rêves."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Yaqub veut-il garder ce rêve secret ?",
+          "options": [
+            "Il pense que ce rêve ne veut rien dire.",
+            "Il a peur de la jalousie des frères.",
+            "Il veut le raconter lui-même à tous."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yaqub comprend que ce rêve annonce quelque chose de grand. Il connaît ses fils, et il veut protéger Yusuf."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Ses frères sont déjà jaloux. « Notre père aime Yusuf et son frère plus que nous, disent-ils, alors que nous sommes nombreux et forts. » Certains proposent de le tuer ou de l'envoyer très loin. Ils se disent qu'ils deviendront des gens bien après."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Que veulent vraiment les frères ?",
+          "options": [
+            "Avoir les mêmes rêves que Yusuf.",
+            "Prendre l'argent de leur père.",
+            "Avoir l'amour de leur père pour eux seuls."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ils veulent être aimés, et cela n'a rien de mal. Mais la jalousie leur fait croire qu'il faut faire disparaître Yusuf pour y arriver."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "L'un d'eux refuse qu'on tue Yusuf. Il propose plutôt de le jeter au fond d'un puits, où des voyageurs le trouveront. Les frères se mettent d'accord. Il ne reste plus qu'à convaincre leur père de le laisser partir avec eux."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Surveiller la jalousie",
+          "moral": "La jalousie commence souvent par une comparaison : « Pourquoi lui, et pas moi ? » Si tu la sens venir, parles-en et demande à Allah de t'aider, avant qu'elle te pousse à faire du mal."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Au fond du puits",
+      "hook": "Les frères de Yusuf promettent de veiller sur lui, mais ils ont un autre plan.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les frères vont voir leur père : « Laisse Yusuf venir avec nous demain, il pourra jouer, et nous veillerons sur lui. » Yaqub a peur qu'un loup le dévore pendant qu'ils ne font pas attention. Ils répondent qu'ils sont trop nombreux pour que cela arrive."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Une fois loin, ils descendent Yusuf au fond du puits. Mais il n'est pas vraiment seul : Allah lui fait savoir qu'un jour, il parlera à ses frères de ce qu'ils ont fait, sans qu'ils sachent qui il est."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont raconter les frères à leur père ?",
+          "options": [
+            "Qu'un loup a dévoré Yusuf.",
+            "Que Yusuf s'est perdu en route.",
+            "Que des voyageurs ont pris Yusuf."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Les frères reprennent la peur de leur père pour en faire un mensonge. Ils se servent de ses propres mots."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Le soir, ils reviennent en pleurant et disent qu'ils ont fait la course, et qu'un loup a dévoré Yusuf, resté près de leurs affaires. Ils montrent sa chemise, tachée d'un faux sang. Yaqub ne les croit pas, mais il choisit la patience et demande l'aide d'Allah."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Une caravane, un groupe de voyageurs, s'arrête près du puits. L'homme chargé de l'eau descend son seau et s'écrie : « Bonne nouvelle, il y a un garçon ! » On cache Yusuf comme une marchandise, puis on le vend pour quelques pièces."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Les frères montrent une chemise tachée.",
+            "Les frères promettent de veiller sur Yusuf.",
+            "Yusuf est vendu pour quelques pièces.",
+            "Yusuf est descendu dans le puits."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "En peu de temps, Yusuf perd sa famille et sa liberté. Mais Allah lui a fait une promesse, et Il ne l'oublie pas."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "L'homme qui achète Yusuf vit en Égypte. Il dit à sa femme : « Traite-le bien. Il pourra nous être utile, ou nous l'adopterons comme notre fils. »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Jamais vraiment seul",
+          "moral": "Au fond du puits, Yusuf ne voit pas de sortie, mais Allah sait déjà où il va. Quand tu traverses un moment sombre, rappelle-toi que ton histoire n'est pas finie."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "La chemise déchirée",
+      "hook": "Dans une belle maison d'Égypte, on accuse Yusuf d'une faute qu'il n'a pas commise.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "L'homme qui a acheté Yusuf est important : les savants expliquent que c'est un ministre du roi. Yusuf grandit dans sa maison. Quand il devient adulte, Allah lui donne la sagesse et le savoir. Il est aussi très beau : le Prophète Muhammad ﷺ raconte qu'il a reçu la moitié de la beauté."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "La femme du ministre est attirée par lui. Un jour, elle ferme les portes et veut l'entraîner à faire ce qui est interdit."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Yusuf ?",
+          "options": [
+            "Accepter, car personne ne les voit.",
+            "Hésiter et demander du temps.",
+            "Refuser et courir vers la porte."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Les portes sont fermées et personne ne regarde. Mais Yusuf sait qu'Allah le voit, et il ne veut pas trahir l'homme qui l'a bien accueilli."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Yusuf répond : « Qu'Allah me protège ! Mon maître m'a bien accueilli. Ceux qui agissent mal ne réussissent pas. » Allah éloigne de lui le mal, car il est l'un de Ses serviteurs choisis. Yusuf court vers la porte, mais elle court derrière lui et déchire sa chemise dans le dos."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "À la porte, ils trouvent le mari, et la femme accuse Yusuf et demande qu'il soit puni. Yusuf dit la vérité : c'est elle qui a voulu l'entraîner. Un témoin de la famille de la femme propose alors de regarder la chemise. Si elle est déchirée devant, c'est elle qui dit la vérité."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "La chemise est déchirée derrière. Qu'est-ce que cela montre ?",
+          "options": [
+            "Yusuf voulait s'enfuir.",
+            "Yusuf a voulu l'attaquer.",
+            "Yusuf portait une vieille chemise."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Quand quelqu'un avance vers toi, tu ne peux pas déchirer sa chemise dans le dos. Une simple chemise suffit à montrer que Yusuf dit la vérité."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Le mari regarde la chemise, et il comprend. Il demande à Yusuf de ne plus y penser, et à sa femme de demander pardon. Mais l'histoire se répand dans la ville."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Quand personne ne regarde",
+          "moral": "Ce que tu fais quand personne ne te voit montre qui tu es vraiment. Si une situation te pousse vers le mal, fais comme Yusuf : demande l'aide d'Allah et éloigne-toi."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Plutôt la prison",
+      "hook": "Yusuf est innocent, mais on lui demande de choisir entre le mal et la prison.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Des femmes de la ville critiquent la femme du ministre. Elle les invite, donne un couteau à chacune pour le repas, puis fait entrer Yusuf. Elles sont si surprises par sa beauté qu'elles se coupent les mains : « Ce n'est pas un homme, c'est un ange ! »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "La femme du ministre dit devant elles que Yusuf lui a résisté, et que s'il n'obéit pas, il ira en prison. Alors Yusuf se tourne vers Allah."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va-t-il dire à Allah ?",
+          "options": [
+            "Qu'il veut être vengé de ces femmes.",
+            "Qu'il préfère la prison à cette faute.",
+            "Qu'il va obéir pour rester libre."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yusuf aime la liberté comme tout le monde. Mais pour lui, perdre sa liberté est moins grave que faire ce qu'Allah interdit."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "« Seigneur, dit-il, je préfère la prison à ce qu'elles me demandent. » Il demande à Allah de l'aider à rester loin du mal, et Allah répond à sa prière. On le met pourtant en prison, alors qu'on a vu les preuves de son innocence."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Deux jeunes hommes entrent en prison avec lui. L'un rêve qu'il presse du raisin. L'autre rêve qu'il porte du pain sur la tête, et que des oiseaux en mangent. Ils demandent à Yusuf d'expliquer leurs rêves."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi s'adressent-ils à Yusuf ?",
+          "options": [
+            "Ils savent qu'il connaît le roi.",
+            "Ils veulent se moquer de lui.",
+            "Ils voient qu'il est quelqu'un de bien."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Même en prison, Yusuf reste bon avec les autres. Ses compagnons le remarquent, et ils lui font confiance."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Yusuf leur parle d'abord d'Allah, et leur dit de n'adorer que Lui. Puis il explique les rêves : le premier servira de nouveau à boire au roi, son maître, et l'autre sera condamné à mort. Il demande au premier de parler de lui à son maître, mais Shaytan le lui fait oublier, et Yusuf reste encore plusieurs années en prison."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Rester bon partout",
+          "moral": "Yusuf fait le bon choix, et il va quand même en prison. Faire le bien ne rend pas toujours la vie plus facile, mais tu peux rester quelqu'un de bien partout, même là où tu n'as pas choisi d'être."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "Le rêve du roi",
+      "hook": "Le roi fait un rêve étrange, et ses conseillers ne savent pas l'expliquer.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le roi fait un rêve : sept vaches maigres mangent sept vaches grasses, et il voit sept épis de blé verts et sept autres secs. Ses conseillers ne savent pas l'expliquer. L'ancien prisonnier se souvient enfin de Yusuf et demande à aller le voir."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Cet homme avait oublié Yusuf. Comment Yusuf va-t-il l'accueillir ?",
+          "options": [
+            "Il va l'aider sans rien demander.",
+            "Il va refuser de lui parler.",
+            "Il va d'abord demander à sortir."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Yusuf pourrait lui en vouloir pour toutes ces années. Mais il sait que ce rêve peut sauver beaucoup de gens, et il répond tout de suite."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yusuf explique le rêve. Pendant sept ans, les récoltes seront bonnes, et il faudra garder le blé dans ses épis, sauf le peu qu'on mange. Ensuite viendront sept années très dures, où l'on mangera ce qu'on a gardé. Puis viendra une année où la pluie tombera de nouveau."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Le roi veut faire sortir Yusuf de prison. Que va faire Yusuf ?",
+          "options": [
+            "Sortir vite, avant que le roi change d'avis.",
+            "Demander d'abord que la vérité soit connue.",
+            "Refuser de rencontrer le roi, par colère."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yusuf attend la liberté depuis des années. Mais il ne veut pas sortir comme un coupable à qui on a pardonné, car il n'a rien fait de mal."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Yusuf demande qu'on interroge les femmes qui se sont coupé les mains. « Nous ne savons rien de mal sur lui », disent-elles au roi. Et la femme du ministre avoue : « C'est moi qui ai voulu l'entraîner, et lui dit la vérité. » Le Prophète Muhammad ﷺ admire Yusuf : il dit qu'à sa place, il aurait accepté de sortir tout de suite."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Le roi parle avec Yusuf et lui donne toute sa confiance. Yusuf lui demande alors de s'occuper des réserves du pays. C'est ainsi qu'Allah lui donne une grande place en Égypte."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Yusuf demande-t-il ce travail ?",
+          "options": [
+            "Il veut devenir plus riche que le ministre.",
+            "Il veut punir ceux qui l'ont enfermé.",
+            "Il sait qu'il gardera bien les réserves."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yusuf connaît les années difficiles qui arrivent. Il sait qu'il est honnête et capable, alors il propose son aide."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Se rendre utile",
+          "moral": "Yusuf aide ceux qui l'ont oublié, puis met son savoir au service de tout un pays. Si tu sais bien faire quelque chose, propose ton aide, sans te vanter et sans attendre qu'on te la demande."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "Des visages connus",
+      "hook": "Des hommes affamés arrivent devant Yusuf, et il les connaît très bien.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les années dures arrivent. Selon la tradition, la faim touche aussi le pays où vit Yaqub. Les frères de Yusuf viennent alors chercher de la nourriture en Égypte. Yusuf les reconnaît, mais eux ne le reconnaissent pas."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi ses frères ne le reconnaissent-ils pas ?",
+          "options": [
+            "Yusuf se cache derrière un rideau.",
+            "Ils l'ont perdu quand il était très jeune.",
+            "Ils ont oublié qu'ils avaient un frère."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Beaucoup d'années ont passé, et Yusuf a grandi. Surtout, ils n'imaginent pas que l'enfant du puits puisse devenir un homme si important."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yusuf leur donne de bonnes provisions. Il leur demande de revenir avec leur autre frère, celui qui est resté avec leur père, sinon ils n'auront plus rien. La tradition appelle ce frère Binyamin. Yusuf fait aussi remettre en secret, dans leurs sacs, ce qu'ils ont apporté pour payer."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Yusuf leur rend-il leur paiement ?",
+          "options": [
+            "Il espère qu'ils reviendront.",
+            "Il veut les faire accuser de vol.",
+            "Il trouve qu'ils ont trop peu payé."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Yusuf ne dit pas encore qui il est. Mais il leur donne une bonne raison de revenir, cette fois avec Binyamin."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "De retour chez eux, les frères demandent à emmener Binyamin. Yaqub hésite : « Vais-je vous le confier comme je vous ai confié son frère ? » Il ajoute qu'Allah est le meilleur gardien."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "En ouvrant leurs sacs, ils trouvent ce qu'ils avaient payé, et ils insistent. Yaqub leur fait promettre devant Allah de ramener Binyamin, sauf s'ils ne peuvent vraiment pas. Ils promettent, puis repartent avec lui."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Yusuf fait remettre le paiement dans les sacs.",
+            "Les frères repartent avec Binyamin.",
+            "Les frères arrivent en Égypte.",
+            "Yaqub leur demande une promesse."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Yaqub a déjà perdu un fils à cause d'eux. Il accepte quand même, mais il s'en remet à Allah."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "La confiance se mérite",
+          "moral": "Quand on a trompé quelqu'un, ses doutes sont normaux. Si tu as perdu la confiance d'une personne, ne te fâche pas : montre-lui par tes actes que tu as changé."
+        }
+      ]
+    },
+    {
+      "episodeId": 7,
+      "title": "La coupe du roi",
+      "hook": "Une coupe disparaît, et les frères de Yusuf doivent montrer qui ils sont devenus.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "En Égypte, Yusuf prend Binyamin à part et lui dit : « Je suis ton frère. Ne sois pas triste pour ce qu'ils ont fait. » Puis il met la coupe du roi dans son sac. Le Coran dit que c'est Allah qui lui a inspiré cette idée, pour qu'il puisse garder son frère près de lui."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Au moment du départ, un homme crie que des voleurs sont dans la caravane. Les frères jurent que non, et disent eux-mêmes que celui qui a la coupe dans son sac devra rester. On la trouve dans le sac de Binyamin. Ils disent alors : « S'il a volé, son frère aussi a volé avant lui. »"
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Ils parlent de Yusuf, qui les écoute. Comment réagit-il ?",
+          "options": [
+            "Il les fait mettre en prison.",
+            "Il leur crie qu'ils mentent.",
+            "Il ne leur répond rien."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ces mots sont injustes et lui font mal. Yusuf garde sa peine pour lui, car ce n'est pas encore le moment de tout dire."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Les frères pensent à leur père, qui est très vieux. Ils supplient Yusuf de garder l'un d'eux à la place de Binyamin. Yusuf refuse, car il ne serait pas juste de prendre quelqu'un d'autre. L'aîné n'ose pas rentrer, à cause de la promesse faite à son père, et il reste en Égypte."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Autrefois, ils ont abandonné Yusuf. Que font-ils pour Binyamin ?",
+          "options": [
+            "L'un d'eux veut bien rester à sa place.",
+            "Ils le laissent et rentrent soulagés.",
+            "Ils demandent de l'argent pour lui."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Avant, ils ne pensaient pas à la peine de leur père. Maintenant, ils cherchent à lui rendre son fils."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Quand Yaqub apprend la nouvelle, sa peine est si grande qu'il perd la vue. Mais il garde espoir et renvoie ses fils : « Partez chercher Yusuf et son frère, et ne perdez jamais espoir en la bonté d'Allah. »"
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "On peut changer",
+          "moral": "Les frères de Yusuf ont fait beaucoup de mal, mais ils apprennent à penser aux autres. Une erreur passée ne t'oblige pas à la refaire : tu peux agir mieux la prochaine fois."
+        }
+      ]
+    },
+    {
+      "episodeId": 8,
+      "title": "Le rêve se réalise",
+      "hook": "Yusuf a tout pouvoir sur les frères qui l'ont jeté dans un puits.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les frères reviennent devant Yusuf. La faim les a touchés, et ils n'ont presque rien pour payer. Ils lui demandent d'être généreux. Alors Yusuf leur dit : « Savez-vous ce que vous avez fait à Yusuf et à son frère, quand vous étiez ignorants ? »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Ils comprennent d'un coup : « Es-tu Yusuf ? » Il répond : « Je suis Yusuf, et voici mon frère. Allah nous a comblés. » Il ajoute qu'Allah n'oublie jamais ceux qui sont patients et qui font le bien. Ses frères reconnaissent leur faute."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va leur dire Yusuf ?",
+          "options": [
+            "« Vous irez en prison, comme moi. »",
+            "« Je ne vous fais aucun reproche. »",
+            "« Partez, je ne veux plus vous voir. »"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yusuf pourrait se venger, et personne ne l'en empêcherait. Mais il choisit de pardonner, juste au moment où il est le plus fort."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "« Aujourd'hui, je ne vous fais aucun reproche, dit-il. Qu'Allah vous pardonne. » Il leur donne sa chemise, à poser sur le visage de leur père, et leur demande d'amener toute la famille. Dès que la chemise touche son visage, Yaqub voit de nouveau."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Autrefois, une chemise tachée a fait souffrir Yaqub. Et celle-ci ?",
+          "options": [
+            "Elle lui rappelle un mauvais souvenir.",
+            "Elle lui apporte un nouveau mensonge.",
+            "Elle lui apporte une bonne nouvelle."
+          ],
+          "correctAnswer": 2,
+          "explanation": "La première chemise cachait un mensonge, la seconde apporte la vérité. Yaqub retrouve la vue, et bientôt son fils."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Quand toute la famille arrive en Égypte, Yusuf installe ses parents sur le trône, et tous s'inclinent devant lui. Les savants expliquent qu'à cette époque, c'est une façon de saluer, et que plus tard, l'islam réserve ce geste à Allah seul. Yusuf dit : « Mon père, voilà ce que voulait dire mon rêve d'autrefois. Mon Seigneur l'a réalisé. »"
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Selon les savants, les onze étoiles étaient ses frères, et le soleil et la lune ses parents. Yusuf remercie Allah de l'avoir fait sortir de prison et de lui avoir ramené sa famille. Puis il fait cette prière : « Fais-moi mourir en étant soumis à Toi, et mets-moi avec les gens de bien. »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Pardonner quand on est fort",
+          "moral": "Yusuf ne fait pas semblant que rien ne s'est passé, mais il choisit de ne pas se venger. Pardonner ne change pas le passé, mais cela peut te libérer et réunir ceux qui s'aiment."
+        }
+      ]
+    }
+  ]
+}

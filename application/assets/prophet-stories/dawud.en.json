@@ -1,0 +1,247 @@
+{
+  "storyTitle": "Dawud (David), the king who prays and works",
+  "numberOfEpisodes": 4,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The small group and the great army",
+      "hook": "A small army marches towards an enemy far stronger than itself.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah has given the children of Israel a king, Talut, to defend them against the army of Jalut, a very powerful enemy. Among Talut's soldiers is a man called Dawud. The Quran says nothing about his life before this moment."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "On the way, Talut warns his soldiers: \"Allah will test you with a river. Whoever drinks from it will no longer come with me, unless he takes just a little water in the hollow of his hand.\""
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the soldiers do at the river?",
+          "options": [
+            "Most of them will drink.",
+            "Nobody will touch the water.",
+            "They will choose another way."
+          ],
+          "correctAnswer": 0,
+          "explanation": "The order is simple, but it is hard to follow when the water is right in front of you. This river shows who can hold back."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Most of them drink, and only a small group goes on with Talut. Seeing the enemy, some say: \"We do not have the strength to beat Jalut and his army.\" But those who are sure they will meet Allah one day answer: \"How many times has a small group beaten a large one, by Allah's permission! Allah is with the patient.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Some are afraid, others stay confident. Where does this confidence come from?",
+          "options": [
+            "They have better weapons than Jalut.",
+            "They count on Allah's help.",
+            "They think Jalut will run away."
+          ],
+          "correctAnswer": 1,
+          "explanation": "They can see that the enemy has more men. But for them, victory depends on Allah, not on the number of soldiers."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Facing the enemy, the believers ask Allah for patience, the courage not to step back, and victory. By Allah's permission, they win, and it is Dawud who kills Jalut. The Quran does not say how, but some accounts tell that he throws a stone with a sling, a cord used to hurl stones."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Not just counting numbers",
+          "moral": "Being few does not mean that all is lost. Do what you can with care, ask for Allah's help and do not step back at the first fear."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The king who works with his hands",
+      "hook": "Dawud becomes king, and even the mountains answer his voice.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah gives Dawud power and wisdom. Dawud becomes king, and he is also a prophet. Allah gives him a book, the Zabur, and he recites it very quickly, in the time it takes to get his animals ready to leave."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Morning and evening, when Dawud speaks of the greatness of Allah, the mountains speak of it with him, and the birds gather to do the same. His voice is very beautiful. Much later, when the Prophet Muhammad ﷺ hears one of his companions recite the Quran, he compares his voice to those of Dawud's family."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Allah will also make a very hard material easy to work. Which one?",
+          "options": [
+            "The wood of tall trees.",
+            "The stone of the mountains.",
+            "The iron of tools and weapons."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Iron is hard and difficult to bend. With this gift, Allah lets Dawud learn a craft that is useful to everyone."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah makes iron soft for Dawud, and according to tradition, he can bend it in his hands without heating it. Allah teaches him to make clothes out of small iron rings, which protect people in battle. He tells him to measure the rings well and to do good."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Dawud is a king and could live without working. Yet the Prophet Muhammad ﷺ tells that he only eats what he earns by the work of his hands. He says that nobody has ever eaten a better meal than that."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "A king can live off the work of others. What does Dawud choose?",
+          "options": [
+            "To earn his own food himself.",
+            "To eat only what people give him.",
+            "To make those who listen to him pay."
+          ],
+          "correctAnswer": 0,
+          "explanation": "For Dawud, being king does not give him the right to lean on others. Working with his hands takes nothing away from his greatness."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "The value of work",
+          "moral": "No honest work is small, and even a prophet who is a king works with his hands. Do your work with care, and use your skills to help others."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The two men on the wall",
+      "hook": "Dawud is alone in his place of prayer when two men climb over the wall.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah has given Dawud wisdom and the gift of judging well. One day, he is in his place of prayer, away from people. Suddenly, two men climb over the wall and come in, and Dawud is afraid."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Why have these two men come?",
+          "options": [
+            "To pray with him.",
+            "To ask him to judge between them.",
+            "To warn him of an attack."
+          ],
+          "correctAnswer": 1,
+          "explanation": "The way they come in is frightening, but they are looking for justice. Dawud takes the time to listen to them."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"Do not be afraid,\" they tell him. \"One of us has wronged the other. Judge between us with justice.\" The first one explains: \"My brother has ninety-nine ewes, and I have only one. He told me to hand it over to him, and he pushed so hard that I could not stand up to him.\""
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Dawud answers: \"He was unfair to you when he asked for your ewe on top of his own.\" He adds that many people who share goods wrong one another, except those who believe and do good, and they are few. Then Dawud understands that through this case, Allah has just tested him."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Dawud do now?",
+          "options": [
+            "He will have his place of prayer closed.",
+            "He will call the two men back.",
+            "He will ask Allah for forgiveness."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Dawud is king, and nobody can tell him off. Yet he turns to Allah at once."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Dawud asks for forgiveness and bows down with his forehead on the ground. Allah forgives him and promises him a place near Him. The Quran does not say what Dawud blames himself for, and scholars like Ibn Kathir advise us not to look any further. When the Prophet Muhammad ﷺ recites this passage, he bows down too."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah then tells him: \"Dawud, We have given you a responsibility on Earth. Judge between people with justice, and do not follow your desires, for they would lead you away from the path of Allah.\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Knowing how to turn back to Allah",
+          "moral": "Even a very wise person can stop and ask for forgiveness. When you have doubts about something you did, do not look for excuses: turn back to Allah."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "A night in three parts",
+      "hook": "By day, Dawud rules a kingdom, and at night, he gets up while others sleep.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Despite all his work, Dawud keeps time for Allah. The Prophet Muhammad ﷺ tells that he sleeps for the first half of the night, then gets up to pray for a third of the night, and goes back to sleep a little before morning. He says that this is the night prayer Allah loves most."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Dawud also fasts often. How does he go about it?",
+          "options": [
+            "He fasts every day without stopping.",
+            "He fasts every other day.",
+            "He fasts only before battles."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Dawud does not use up all his strength, and he keeps some energy for everything else. That is what lets him keep going for a long time."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Dawud fasts one day, then eats the next. A companion of the Prophet Muhammad ﷺ wants to fast every day and pray every night. The Prophet answers that his body will get tired, and he gives him the example of Dawud, who fasts every other day and does not run from the enemy."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah also gives Dawud a son, Sulayman. One day, they both have to judge a case of sheep that got into a field at night, and it is Sulayman whom Allah helps to understand the best solution. Yet the Quran does not blame Dawud at all: it says that both received knowledge and the gift of judging."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Dawud and Sulayman have received much. What do they do with this knowledge?",
+          "options": [
+            "They thank Allah for it.",
+            "They keep it secret.",
+            "They say they have earned it."
+          ],
+          "correctAnswer": 0,
+          "explanation": "They say: \"Praise be to Allah\". For them, knowledge is a gift, not a reason to feel superior."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Dawud and Sulayman say together: \"Praise be to Allah, who has given us so much.\" Allah also asks Dawud's family to show their gratitude through their actions, for few people really know how to give thanks. When Dawud dies, Sulayman takes his place."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "A little, but for a long time",
+          "moral": "Dawud prays, sleeps, fasts, eats and works, without forgetting one thing for another. Choose a good deed you can do regularly, and make it your way of saying thank you."
+        }
+      ]
+    }
+  ]
+}

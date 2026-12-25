@@ -1,0 +1,686 @@
+{
+  "storyTitle": "Musa (Moïse), celui à qui Allah a parlé",
+  "numberOfEpisodes": 9,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Un bébé sur le fleuve",
+      "hook": "Pharaon fait tuer les petits garçons, et une mère cherche comment sauver le sien.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "En Égypte, un roi très puissant, Pharaon, se croit au-dessus de tout le monde. Il maltraite un peuple qu'il a affaibli, les enfants d'Israël, c'est-à-dire les descendants du prophète Yaqub. Il fait même tuer leurs petits garçons, et il laisse vivre les filles."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "C'est à ce moment-là que Musa naît. Sa mère a peur pour lui. Allah lui inspire alors quoi faire : le nourrir, puis, quand elle craindra pour sa vie, le mettre dans un coffre et le poser sur le fleuve. Il lui promet de lui rendre son enfant et de faire de lui un messager."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi la mère de Musa ose-t-elle poser son bébé sur le fleuve ?",
+          "options": [
+            "Elle fait confiance à la promesse d'Allah.",
+            "Elle pense que Pharaon a changé d'avis.",
+            "Elle connaît quelqu'un sur l'autre rive."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Laisser partir son enfant est terrible pour elle. Mais Allah lui a promis de le lui rendre, et elle s'appuie sur cette promesse."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Le fleuve porte le coffre jusqu'à la rive, et ce sont les gens de Pharaon qui trouvent le bébé. Le cœur de sa mère est vide, et elle est tout près de tout raconter, mais Allah lui donne la force de se taire. Elle demande à la sœur de Musa de le suivre de loin, sans se faire remarquer."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire la femme de Pharaon en voyant le bébé ?",
+          "options": [
+            "Elle va le cacher sans rien dire à Pharaon.",
+            "Elle va demander à Pharaon de ne pas le tuer.",
+            "Elle va faire chercher sa vraie mère."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah protège Musa dans la maison même de son ennemi. Il met de l'amour pour lui dans le cœur de ceux qui le voient."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "La femme de Pharaon, Asiya, aime ce bébé dès qu'elle le voit : « Il sera une joie pour toi et pour moi. Ne le tuez pas ! » Mais Musa refuse le lait de toutes les nourrices, ces femmes qui allaitent les bébés des autres. Sa sœur propose alors une famille qui prendra bien soin de lui. C'est ainsi que Musa retrouve les bras de sa mère, comme Allah l'a promis."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Musa refuse le lait des nourrices.",
+            "Sa mère pose le coffre sur le fleuve.",
+            "Musa retrouve sa mère.",
+            "Les gens de Pharaon trouvent le bébé."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "Tout ce qui semblait éloigner Musa de sa mère finit par le ramener vers elle. Allah tient Sa promesse."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Quand on ne voit pas la suite",
+          "moral": "La mère de Musa ne sait pas comment son fils va revenir, mais elle fait ce qu'Allah lui a demandé. Quand tu as fait tout ton possible, confie le reste à Allah."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "La fuite vers Madyan",
+      "hook": "Un seul coup de poing change toute la vie de Musa.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Musa passe son enfance chez Pharaon. Quand il devient adulte, Allah lui donne la sagesse et le savoir. Un jour, il entre en ville et voit deux hommes se battre : l'un est de son peuple, l'autre est du camp ennemi. Le premier l'appelle au secours. Musa donne un coup de poing à l'autre, et l'homme meurt."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Musa ne voulait pas le tuer. Que va-t-il faire tout de suite ?",
+          "options": [
+            "Accuser l'homme qui l'a appelé au secours.",
+            "Demander à Pharaon de le protéger.",
+            "Reconnaître sa faute et demander pardon à Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Musa ne cherche pas d'excuse. Il dit : « Seigneur, je me suis fait du tort à moi-même », et Allah lui pardonne."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Musa promet de ne jamais aider ceux qui font le mal. Mais le lendemain, un homme arrive en courant : « Musa, les chefs préparent ta mort. Pars d'ici ! » Musa quitte la ville avec la peur au ventre, et il demande à Allah de le sauver et de lui montrer le chemin."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Il arrive à Madyan, près d'un point d'eau où des bergers font boire leurs bêtes. Deux femmes attendent à l'écart avec leur troupeau. Elles lui expliquent qu'elles passeront après les bergers, et que leur père est très âgé."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Musa est en fuite, loin de chez lui. Que va-t-il faire ?",
+          "options": [
+            "Leur demander à manger et un endroit où dormir.",
+            "Faire boire leurs bêtes sans rien demander.",
+            "Se cacher pour que personne ne le reconnaisse."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa a lui-même besoin d'aide, mais il voit d'abord le besoin des autres. Ensuite, il va s'asseoir à l'ombre et demande à Allah, pas aux gens."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "À l'ombre, Musa dit : « Seigneur, j'ai grand besoin du bien que Tu m'enverras. » Bientôt, l'une des deux femmes revient, avec pudeur : son père l'invite pour le remercier. Le vieil homme écoute son histoire et le rassure. L'une de ses filles lui conseille d'engager Musa, parce qu'il est fort et qu'on peut lui faire confiance."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Le père propose à Musa d'épouser l'une de ses filles et de travailler pour lui pendant huit ans, ou dix s'il le veut bien. Musa accepte, et selon Ibn Abbas, un compagnon du Prophète Muhammad ﷺ, il choisit la durée la plus longue. Le Coran ne nomme pas ce vieil homme : certains savants pensent que c'est le prophète Shuayb, d'autres non."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Musa arrive à Madyan sans rien. Qu'est-ce qui change sa situation ?",
+          "options": [
+            "Un service rendu à deux inconnues.",
+            "Son ancienne vie chez Pharaon.",
+            "Une dispute avec les bergers."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa n'attendait rien en échange. Allah répond pourtant à sa demande, et lui donne un abri, un travail et une famille."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Se relever après une faute",
+          "moral": "Musa a commis une erreur grave, mais elle n'a pas décidé de toute sa vie. Reconnais tes torts, demande pardon, puis recommence à faire du bien là où tu es."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Le feu dans la vallée",
+      "hook": "Musa va chercher un peu de feu, et sa vie va changer.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Une fois son temps de travail terminé, Musa part avec sa famille. Du côté d'une montagne, il aperçoit un feu. Il demande aux siens de l'attendre : il veut rapporter de quoi se réchauffer, ou trouver quelqu'un qui lui indique le chemin."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Près du feu, une voix l'appelle : « Musa ! Je suis ton Seigneur. Enlève tes sandales, tu es dans la vallée sacrée de Tuwa. » Allah lui dit qu'Il l'a choisi, et lui demande de L'adorer et de faire la prière. Puis Il lui demande ce qu'il tient à la main. « C'est mon bâton, répond Musa. Je m'appuie dessus, et je fais tomber des feuilles pour mes moutons. »"
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Allah lui dit de jeter son bâton par terre. Que va-t-il se passer ?",
+          "options": [
+            "Le bâton va s'enflammer.",
+            "Le bâton va se couvrir de feuilles.",
+            "Le bâton va devenir un serpent."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Allah transforme un simple bâton de berger en signe. Ce que Musa utilise tous les jours va lui servir devant l'homme le plus puissant d'Égypte."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Musa recule, effrayé. Allah lui dit de reprendre le serpent sans crainte, et il redevient un bâton. Musa met ensuite sa main dans son vêtement, et elle en sort toute blanche, sans aucune maladie. Ce sont deux signes pour Pharaon, car Allah envoie Musa vers lui. Or Musa a tué un homme en Égypte, et il a du mal à s'exprimer."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Musa a peur de cette mission. Que va-t-il demander à Allah ?",
+          "options": [
+            "Une armée pour combattre Pharaon.",
+            "L'aide de son frère Harun.",
+            "Quelques années pour se préparer."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa ne refuse pas la mission et ne cache pas ses peurs. Il demande du courage, une parole plus facile, et un frère sur qui compter."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Harun parle mieux que lui, et Allah accepte de l'envoyer aussi. Il leur dit d'aller voir Pharaon et de lui parler gentiment. Il les rassure : « N'ayez pas peur, Je suis avec vous. J'entends et Je vois. »"
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi parler gentiment à un roi aussi cruel ?",
+          "options": [
+            "Pour lui laisser une chance de réfléchir.",
+            "Pour lui faire croire qu'ils l'admirent.",
+            "Pour obtenir une place dans son palais."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Allah dit que Pharaon réfléchira peut-être. Même le pire des hommes a le droit d'entendre la vérité avec douceur."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Avoir peur et y aller quand même",
+          "moral": "Musa dit ses peurs à Allah, demande de l'aide, puis il y va. Avoir peur n'est pas une honte : parle de ce qui t'inquiète, et cherche quelqu'un pour avancer avec toi."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Face à Pharaon",
+      "hook": "Musa revient en Égypte, devant le roi qu'il a fui.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Musa et Harun disent à Pharaon qu'ils sont envoyés par le Seigneur de l'univers, et ils lui demandent de laisser partir les enfants d'Israël. Pharaon répond : « Ne t'avons-nous pas élevé chez nous ? Et tu as tué un homme ! » Musa ne nie pas son geste, mais il lui rappelle qu'il a fait de tout un peuple ses esclaves."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Pharaon le menace de prison. Alors Musa jette son bâton, qui devient un serpent, et il montre sa main toute blanche. Pharaon déclare que c'est de la magie. Il fait venir les meilleurs magiciens, et on fixe un rendez-vous devant tout le monde, un jour de fête."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Que craignent Pharaon et ses chefs ?",
+          "options": [
+            "Que la fête soit gâchée par Musa.",
+            "Que les magiciens demandent trop d'argent.",
+            "Que Musa prenne leur pays et leur pouvoir."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ils accusent Musa de vouloir les chasser et prendre le pouvoir. Pourtant, il demande seulement de croire en Allah et de laisser partir un peuple maltraité."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Pharaon promet aux magiciens une récompense et une place près de lui. Ils jettent leurs cordes et leurs bâtons, et les gens croient les voir ramper. Musa lui-même a un peu peur, mais Allah lui dit : « Jette ton bâton, c'est toi qui gagneras. » Et le bâton de Musa avale tout ce qu'ils ont fabriqué."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Les magiciens ont perdu devant tout le monde. Que vont-ils faire ?",
+          "options": [
+            "S'enfuir avant la colère de Pharaon.",
+            "Dire qu'ils croient au Seigneur de Musa.",
+            "Accuser Musa d'avoir triché."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ils connaissent la magie mieux que personne. C'est pour cela qu'ils comprennent les premiers que le signe de Musa n'en est pas."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Les magiciens se prosternent, le front au sol : « Nous croyons au Seigneur de Harun et de Musa. » Pharaon est furieux et les menace d'une mort terrible. Ils lui répondent : « Décide ce que tu veux, tu ne peux décider que pour cette vie. » Et ils demandent à Allah de leur pardonner et de leur donner de la patience."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Au début, les magiciens veulent une récompense de Pharaon. Et après ?",
+          "options": [
+            "Ils veulent le pardon d'Allah.",
+            "Ils veulent une récompense plus grande.",
+            "Ils veulent prendre la place de Musa."
+          ],
+          "correctAnswer": 0,
+          "explanation": "En quelques instants, leur désir change. L'argent et les menaces de Pharaon ne comptent plus face à ce qu'ils viennent de comprendre."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Changer d'avis devant la vérité",
+          "moral": "Les magiciens osent reconnaître qu'ils se trompaient, devant tout le monde. Quand tu comprends que tu as tort, le dire n'est pas une défaite, c'est du courage."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "Le chemin dans la mer",
+      "hook": "Pharaon refuse toujours de laisser partir les enfants d'Israël.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah envoie des années de sécheresse, puis des inondations, des sauterelles, des poux, des grenouilles et du sang. Chaque fois, les gens de Pharaon supplient Musa : « Prie ton Seigneur ! S'Il nous libère de ce malheur, nous croirons, et nous laisserons partir les enfants d'Israël. »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que font-ils chaque fois que le malheur s'arrête ?",
+          "options": [
+            "Ils laissent partir quelques familles.",
+            "Ils remercient Musa avec des cadeaux.",
+            "Ils oublient ce qu'ils ont promis."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ils se tournent vers Allah quand ils ont mal, puis ils reviennent à leur orgueil dès que tout va mieux."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Tout le monde ne suit pourtant pas Pharaon. Dans sa propre famille, un homme cache sa foi. Quand Pharaon veut faire tuer Musa, il ose parler : « Allez-vous tuer un homme parce qu'il dit : mon Seigneur est Allah ? » La femme de Pharaon croit aussi, et elle demande à Allah de lui construire une maison près de Lui, au Paradis."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Un jour, Allah ordonne à Musa de partir de nuit avec les croyants. Pharaon rassemble son armée et les rattrape au lever du soleil. Devant eux, il y a la mer, et derrière eux, les soldats. Les compagnons de Musa s'écrient : « Nous sommes perdus ! »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va leur répondre Musa ?",
+          "options": [
+            "« Mon Seigneur est avec moi, Il va me guider. »",
+            "« Courez vers la montagne, vite ! »",
+            "« Je vais aller parler à Pharaon. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa ne sait pas encore que la mer va s'ouvrir. Il sait seulement qu'Allah ne l'abandonnera pas, et cela lui suffit."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Musa frappe la mer avec son bâton, comme Allah le lui dit. L'eau se dresse de chaque côté comme une grande montagne, et les croyants traversent sur un chemin sec. Pharaon et ses soldats les suivent, et l'eau se referme sur eux. Au moment de se noyer, Pharaon dit qu'il croit, mais il est trop tard. Allah garde son corps, pour qu'il serve de leçon à ceux qui viendront après."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "La mer s'ouvre.",
+            "Pharaon se noie.",
+            "Les croyants partent de nuit.",
+            "L'armée de Pharaon les rattrape."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "Le chemin s'ouvre seulement quand il n'y a plus aucune issue. L'aide d'Allah arrive au moment où tout semble fini."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "Pour remercier Allah, Musa jeûne ce jour-là. Bien plus tard, à Médine, le Prophète Muhammad ﷺ apprend que des juifs jeûnent en souvenir de ce jour. Il jeûne lui aussi et demande aux musulmans de le faire : c'est le jour d'Achoura."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Garder confiance devant la mer",
+          "moral": "Parfois, tu ne vois aucune solution, comme les compagnons de Musa devant la mer. Avance quand même vers ce qui est juste, car Allah peut ouvrir un chemin auquel tu n'as pas pensé."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "La montagne et les tablettes",
+      "hook": "Musa part quarante nuits, et son peuple reste sans lui.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah donne rendez-vous à Musa sur la montagne. Musa confie son peuple à son frère Harun, puis il part. Là-haut, Allah lui parle, et Musa Lui demande : « Seigneur, laisse-moi Te voir ! » Allah répond qu'il ne Le verra pas, et lui dit de regarder la montagne. Quand Allah Se montre à elle, la montagne tombe en poussière, et Musa perd connaissance. En se réveillant, il dit : « Gloire à Toi ! »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah lui donne des tablettes où sont écrits des conseils et des lois pour guider son peuple. Selon des savants comme Ibn Kathir, elles contiennent la Torah, le livre donné à Musa. Mais Il lui apprend aussi une mauvaise nouvelle : pendant son absence, son peuple a été mis à l'épreuve."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que s'est-il passé en bas, pendant l'absence de Musa ?",
+          "options": [
+            "Des gens sont repartis en Égypte.",
+            "Des gens ont adoré une statue de veau.",
+            "Des gens ont choisi un nouveau chef."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah vient de les sauver de la mer. Mais sans Musa à leurs côtés, certains se laissent vite entraîner."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Un homme appelé le Samiri a utilisé des bijoux des Égyptiens pour faire la statue d'un veau, et un son en sort. Harun dit à ceux qui l'adorent que c'est une épreuve et leur demande de le suivre, mais ils le repoussent et manquent de le tuer. Musa revient, en colère et très triste. Il jette les tablettes, attrape son frère par la tête et le tire vers lui."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Allah parle à Musa et le guide. Et la statue, que peut-elle faire ?",
+          "options": [
+            "Répondre à ceux qui lui parlent.",
+            "Aider ceux qui ont peur.",
+            "Faire du bruit, et rien d'autre."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Le Coran le fait remarquer : elle ne leur répond pas, et elle ne peut ni les aider ni leur faire du mal. Ces gens n'ont pas pris le temps de réfléchir."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Harun explique qu'il a essayé d'arrêter ces gens. Musa demande alors pardon à Allah, pour lui-même et pour son frère. Il éloigne le Samiri, et la statue est brûlée, puis jetée dans la mer. Les gens regrettent et demandent pardon, et Allah pardonne à ceux qui reviennent vers Lui. Quand sa colère est passée, Musa reprend les tablettes, où se trouve de quoi guider son peuple."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Musa était-il si en colère ?",
+          "options": [
+            "Son peuple s'est éloigné d'Allah.",
+            "Harun a pris sa place de chef.",
+            "Le Samiri a volé ses tablettes."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sa colère vient de sa tristesse pour les siens. Et dès qu'il comprend que son frère a fait ce qu'il pouvait, il prie pour lui."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Revenir après s'être trompé",
+          "moral": "On peut s'éloigner vite du bon chemin, même après avoir vu de grandes choses. Mais la porte du pardon reste ouverte : si tu t'es trompé, reconnais-le et reviens vers Allah."
+        }
+      ]
+    },
+    {
+      "episodeId": 7,
+      "title": "Quarante ans dans le désert",
+      "hook": "Le voyage touche à sa fin, mais il reste une porte à passer.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Musa rappelle aux siens tout ce qu'Allah leur a donné. Puis il leur demande, de la part d'Allah, d'entrer dans la Terre sainte. Mais un peuple très fort y habite, et ils ont peur."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont-ils répondre à Musa ?",
+          "options": [
+            "« Laisse-nous quelques jours pour nous préparer. »",
+            "« Nous n'entrerons pas tant qu'ils y sont. »",
+            "« Passe devant, et nous te suivrons. »"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah a ouvert la mer devant eux. Pourtant, ils regardent seulement la force de ceux d'en face."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Deux hommes qui craignent Allah les encouragent : « Entrez par la porte, et vous gagnerez. Faites confiance à Allah. » Le Coran ne donne pas leurs noms. Selon la tradition, ce sont Yusha et Kalib."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Tous voient le même danger. Qu'est-ce qui rend ces deux hommes différents ?",
+          "options": [
+            "Ils sont plus forts que les autres.",
+            "Ils connaissent un passage secret.",
+            "Ils comptent sur l'aide d'Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ils ne disent pas que le danger n'existe pas. Ils disent qu'avec la confiance en Allah, on peut avancer quand même."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Les autres refusent encore : « Va avec ton Seigneur, et combattez tous les deux. Nous, nous restons ici. » Musa se tourne vers Allah et Lui dit qu'il ne peut décider que pour lui-même et pour son frère. Allah répond que cette terre leur sera interdite pendant quarante ans, et qu'ils marcheront sans trouver leur route."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Pourtant, Allah ne les laisse pas sans rien. Un nuage leur fait de l'ombre, et Il leur donne à manger la manne, une nourriture qui vient de Lui, et des cailles, de petits oiseaux. Quand l'eau manque, Musa frappe un rocher avec son bâton, et douze sources en sortent, une pour chaque tribu, c'est-à-dire chaque grande famille."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Ces gens ont désobéi. Que montre Allah en les nourrissant ?",
+          "options": [
+            "Il reste bon envers eux malgré tout.",
+            "Il a changé d'avis sur leur punition.",
+            "Il veut qu'ils oublient la Terre sainte."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Leur refus a des conséquences, mais Allah continue à prendre soin d'eux. L'ombre, la nourriture et l'eau viennent toutes de Lui."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "Musa continue à guider son peuple, même quand des paroles le blessent. Des siècles plus tard, le Prophète Muhammad ﷺ, blessé lui aussi par une parole injuste, dira que Musa a été blessé encore plus que lui, et qu'il a été patient."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Ne pas laisser la peur décider",
+          "moral": "La peur a fait perdre quarante ans à tout un peuple. Quand tu dois faire une chose juste et difficile, regarde aussi l'aide que tu as déjà reçue, pas seulement l'obstacle."
+        }
+      ]
+    },
+    {
+      "episodeId": 8,
+      "title": "Le voyage avec al-Khidr",
+      "hook": "Musa rencontre un homme dont les gestes n'ont aucun sens, du moins au début.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Un jour, on ne sait pas exactement quand, on demande à Musa qui est l'homme le plus savant. « C'est moi », répond-il. Allah lui apprend alors qu'un de Ses serviteurs, à l'endroit où deux mers se rejoignent, sait des choses que lui ne sait pas. Musa veut le rencontrer, même s'il doit marcher pendant des années."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Musa est-il prêt à marcher si longtemps ?",
+          "options": [
+            "Il veut savoir lequel des deux est le meilleur.",
+            "Il veut apprendre ce qu'il ne sait pas.",
+            "Il veut voir l'endroit où les mers se rejoignent."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa est un grand prophète, et pourtant il se met en route comme un élève. Il accepte tout de suite qu'un autre puisse lui apprendre quelque chose."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Il part avec son jeune compagnon, Yusha, et un poisson dans un panier : là où le poisson disparaîtra, l'homme sera là. C'est ainsi que Musa trouve al-Khidr. « Puis-je te suivre, pour que tu m'apprennes ce que tu sais ? » Al-Khidr le prévient qu'il n'aura pas la patience, et lui demande de ne poser aucune question. Musa promet."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Des gens les prennent dans leur bateau sans les faire payer, et al-Khidr en arrache une planche. Musa proteste, puis s'excuse : il a oublié sa promesse. Plus loin, al-Khidr ôte la vie à un garçon, et Musa est bouleversé. Enfin, dans un village où l'on refuse de leur donner à manger, al-Khidr répare un mur qui va tomber. Musa s'étonne : « Tu aurais pu te faire payer ! »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "C'est la remarque de trop. Que va faire al-Khidr ?",
+          "options": [
+            "Le quitter sans dire un mot.",
+            "Lui donner une dernière chance.",
+            "Lui expliquer ses gestes, puis le quitter."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Al-Khidr avait prévenu Musa : il est difficile d'être patient devant ce qu'on ne comprend pas. Mais il ne le laisse pas sans réponse."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Le bateau appartient à des pauvres qui travaillent en mer, et un roi prend de force tous les bateaux : abîmé, celui-ci leur restera. Sous le mur se cache le trésor de deux orphelins, dont le père était un homme de bien. Allah veut qu'ils le trouvent quand ils seront grands."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Quant au garçon, ses parents sont croyants, et il les aurait entraînés vers le mal. Allah veut leur donner à sa place un enfant meilleur et plus tendre. « Je n'ai pas fait cela de moi-même », dit al-Khidr. Il suit un ordre d'Allah, qui seul connaît l'avenir. Personne d'autre ne peut donc faire comme lui."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Musa voit un bateau abîmé. Que sait al-Khidr de plus ?",
+          "options": [
+            "Un roi allait prendre ce bateau.",
+            "Le bateau allait couler plus loin.",
+            "Ces gens avaient un autre bateau."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ce qui ressemblait à un dégât a en fait protégé ces pauvres gens. Musa ne voyait qu'une partie de l'histoire."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "On ne voit pas toute l'histoire",
+          "moral": "Même un prophète comme Musa ne sait pas tout. Reste curieux, et quand une épreuve te semble incompréhensible, souviens-toi qu'Allah voit ce que tu ne vois pas encore."
+        }
+      ]
+    },
+    {
+      "episodeId": 9,
+      "title": "Tout près de la Terre sainte",
+      "hook": "Après une vie de voyages, Musa reçoit une dernière visite.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les années passent dans le désert. Selon la plupart des savants, Harun y meurt, puis vient le tour de Musa. Un hadith raconte que l'ange de la mort vient le voir, et que Musa le repousse. Allah renvoie l'ange avec une proposition : Musa peut poser la main sur le dos d'un bœuf, et il vivra une année de plus pour chaque poil sous sa main."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va demander Musa ?",
+          "options": [
+            "Ce qui se passera après toutes ces années.",
+            "Si son peuple peut aussi vivre plus longtemps.",
+            "Où trouver le plus gros bœuf du pays."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa regarde plus loin que le cadeau. Même une vie très longue a une fin."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "« Et après ? » demande Musa. « Après, ce sera la mort. » Alors Musa répond : « Dans ce cas, maintenant. » Il demande seulement à mourir tout près de la Terre sainte. Le Prophète Muhammad ﷺ dit que sa tombe se trouve au bord d'un chemin, près d'une dune rouge."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Bien plus tard, pendant son Voyage nocturne, une nuit où Allah le fait monter au ciel, le Prophète Muhammad ﷺ voit Musa en train de prier dans sa tombe. Cette même nuit, Allah demande aux musulmans cinquante prières par jour. Musa conseille au Prophète de retourner demander moins."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Musa donne-t-il ce conseil ?",
+          "options": [
+            "Il trouve que la prière n'est pas importante.",
+            "Il veut que son peuple prie davantage.",
+            "Il sait que ce sera trop dur pour eux."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Musa a guidé un peuple pendant des années. Il pense à des gens qu'il ne connaît pas, et il veut leur rendre les choses plus faciles."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Il le lui conseille plusieurs fois, jusqu'à ce qu'il reste cinq prières, qui comptent comme cinquante. Le Coran raconte l'histoire de Musa dans de nombreux passages, et il dit qu'Allah lui a parlé directement. L'enfant posé sur le fleuve, l'homme en fuite et le berger de Madyan est devenu l'un des plus grands messagers."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Jeune, Musa quitte l'Égypte en ayant peur de mourir. Et à la fin ?",
+          "options": [
+            "Il a toujours aussi peur.",
+            "Il est prêt à rejoindre son Seigneur.",
+            "Il veut retourner en Égypte."
+          ],
+          "correctAnswer": 1,
+          "explanation": "On lui propose des années de vie en plus, et il choisit de partir maintenant. Toute une vie avec Allah a changé son regard sur la mort."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Ce qui reste de nous",
+          "moral": "Musa n'est pas entré dans la Terre sainte, mais son courage et ses conseils aident encore les gens. Fais ta part du chemin avec sérieux, même si d'autres la termineront après toi."
+        }
+      ]
+    }
+  ]
+}

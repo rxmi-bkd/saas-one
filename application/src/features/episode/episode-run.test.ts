@@ -52,7 +52,7 @@ function optionMarks(episodeRun: EpisodeRunStore) {
   return getOptionMarks(step, answer, result);
 }
 
-// The first Episode of Adam: its Interactions are the third and the fifth of its six Steps.
+// The first Episode of Adam: its Interactions are the third and the sixth of its seven Steps.
 function goToFirstInteraction(episodeRun: EpisodeRunStore) {
   goOn(episodeRun);
   goOn(episodeRun);
@@ -61,6 +61,7 @@ function goToFirstInteraction(episodeRun: EpisodeRunStore) {
 function goThroughFirstEpisode(episodeRun: EpisodeRunStore, [first, second]: [number, number]) {
   goToFirstInteraction(episodeRun);
   pressOption(episodeRun, first);
+  goOn(episodeRun);
   goOn(episodeRun);
   goOn(episodeRun);
   pressOption(episodeRun, second);
@@ -148,8 +149,9 @@ test("the next Interaction starts without an answer", async () => {
 
   goOn(episodeRun);
   goOn(episodeRun);
+  goOn(episodeRun);
 
-  expect(episodeRun.getState()).toMatchObject({ stepIndex: 4, result: null, rightAnswerCount: 1 });
+  expect(episodeRun.getState()).toMatchObject({ stepIndex: 5, result: null, rightAnswerCount: 1 });
   expect(optionMarks(episodeRun)).toEqual(["none", "none", "none"]);
 });
 
@@ -174,14 +176,15 @@ test("an Episode left before the end unlocks nothing and starts again from its f
 });
 
 test("going through a done Episode again starts from its first Step and locks nothing", async () => {
-  goThroughFirstEpisode(await startAdam(0), [0, 1]);
+  goThroughFirstEpisode(await startAdam(0), [0, 2]);
   const secondEpisode = await startAdam(1);
   goOn(secondEpisode);
   pressOption(secondEpisode, 1);
   goOn(secondEpisode);
   goOn(secondEpisode);
   goOn(secondEpisode);
-  pressOption(secondEpisode, 1);
+  pressOption(secondEpisode, 2);
+  goOn(secondEpisode);
   goOn(secondEpisode);
   goOn(secondEpisode);
   expect(await adamOnHome()).toEqual(["done", "done", "current", "locked"]);

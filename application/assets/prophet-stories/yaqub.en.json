@@ -1,0 +1,153 @@
+{
+  "storyTitle": "Yaqub (Jacob), the father who keeps hope",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A beautiful patience",
+      "hook": "One evening, Yaqub's sons come home, but one of them is missing.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "When the angels tell Ibrahim's wife that she will have a son, Ishaq, they also tell her that Yaqub will come after him. So he is Ibrahim's grandson, and Allah makes him a prophet. Scholars explain that he has another name, Israel: this is why his descendants are called the children of Israel."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Yaqub has twelve sons, and one of them is called Yusuf. One evening, his sons come home crying, without Yusuf. They say that a wolf has eaten him, and show his shirt stained with blood. The story of Yusuf tells what really happened."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Yaqub does not believe his sons. What will he do?",
+          "options": [
+            "Drive them out of the house.",
+            "Stay patient and ask Allah for help.",
+            "Go off alone to hunt the wolf."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yaqub feels that the truth is being hidden from him. His pain is huge, but he does not let anger decide for him."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "He tells them that they have made something up, then he adds: \"All I have left is a beautiful patience, and it is Allah I ask for help.\" To have a beautiful patience, here, is to stay strong and take your pain to Allah."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Much later, another of his sons is held in Egypt, and the eldest stays there too. Yaqub hopes that Allah will bring them all back to him. But his old pain returns, and he is so sad for Yusuf that he loses his sight. His sons blame him for still thinking of Yusuf, at the risk of dying of grief."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "His sons think that it is all over. And Yaqub?",
+          "options": [
+            "He thinks the same as they do.",
+            "He wants to forget Yusuf to suffer less.",
+            "He keeps hope, even after so many years."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yaqub cries, and yet he hopes. Being patient does not mean feeling nothing."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Yaqub answers them: \"I complain of my pain only to Allah, and I know from Him what you do not know.\" Then he sends them to look for the missing: \"Go, look for Yusuf and his brother, and never lose hope in the mercy of Allah.\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Crying and hoping",
+          "moral": "You are allowed to be sad: a prophet cried too. Tell Allah about your pain, and keep looking for solutions, like Yaqub who sends his sons out on the road."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "A father's last words",
+      "hook": "After years of waiting, a caravan leaves Egypt carrying a shirt.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yaqub is still far from the caravan, and yet he says that he can smell the scent of Yusuf. Those around him think he is mistaken. But a messenger arrives, lays Yusuf's shirt on his face, and Yaqub can see again. His son is alive."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "His sons are ashamed and ask him for help. What do they want?",
+          "options": [
+            "For him to ask Allah to forgive them.",
+            "For him to hide their wrong from Yusuf.",
+            "For him to give them money to leave."
+          ],
+          "correctAnswer": 0,
+          "explanation": "They finally understand all the harm they did. They admit their wrong and turn to their father, the very one they made suffer."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yaqub does not blame them: he promises to ask Allah to forgive them, for He forgives and is full of mercy. Some early scholars say that he waits for the end of the night to do so. The whole family then leaves to join Yusuf in Egypt."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Time passes, and Yaqub feels that death is near. He speaks to his sons, for he wants to ask them one last question."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What question does Yaqub ask his sons?",
+          "options": [
+            "\"Who will be your leader after me?\"",
+            "\"How will you share what I own?\"",
+            "\"What will you worship after me?\""
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yaqub speaks neither of money nor of power. What matters to him is that his sons keep their faith when he is no longer there."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "They answer: \"We will worship your Lord, the Lord of Ibrahim, Ismail and Ishaq. He is One, and we submit to Him.\" To submit to Allah is to trust Him and follow what He asks. Like Ibrahim before him, Yaqub advises his sons to stay true to this religion until they die."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Much later, Aisha, the wife of the Prophet Muhammad ﷺ, is wrongly accused. To speak of her pain, she finds no better example than Yusuf's father, and she repeats his words about patience. Soon after, Allah makes her innocence known."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Yaqub promises to ask forgiveness for his sons.",
+            "Yaqub asks his sons what they will worship.",
+            "Yaqub gets his sight back.",
+            "The family leaves for Egypt."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Yaqub lost his sight and got it back, and his sons with it. And until the end, he thinks of what is best for them."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "The finest gift to leave",
+          "moral": "Yaqub leaves his children faith, patience and forgiveness. Ask yourself what you want to pass on to those you love, and start today."
+        }
+      ]
+    }
+  ]
+}

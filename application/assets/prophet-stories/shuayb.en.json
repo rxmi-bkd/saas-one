@@ -1,0 +1,214 @@
+{
+  "storyTitle": "Shuayb, the prophet of honesty",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The scales that lie",
+      "hook": "In Madyan, people live well, but their scales do not tell the truth.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Madyan is the name of a people and of its city, which lies between western Arabia and the region of Syria, according to scholars. These people were few, then Allah made them a large people. Now they have everything they need to live well."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Yet they cheat. When they sell, they measure and weigh less than they should give, and the buyer is robbed without knowing it. They also worship other deities than Allah, and they sit by the roads to threaten people."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The people of Madyan cheat. Yet how do they live?",
+          "options": [
+            "They have almost nothing to eat.",
+            "They have everything they need.",
+            "They owe a lot of money."
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Quran says that the people of Madyan live well. So it is not poverty that pushes them to take what belongs to others."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah chooses one of them, Shuayb, to pass on His message to them. Shuayb tells them to worship Allah alone. And right after that, he talks to them about their business: \"Give full measure, weigh with fair scales, and do not give people less than what is theirs.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Shuayb speaks of Allah, then of scales. What does he want to show?",
+          "options": [
+            "Faith also shows in business.",
+            "Business comes before faith.",
+            "Faith stays far from business."
+          ],
+          "correctAnswer": 0,
+          "explanation": "For Shuayb, you cannot worship Allah well and rob people at the market. Faith also changes the way you buy and sell."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Shuayb explains that what Allah leaves them, money earned honestly, is better for them. He also tells them that he is not their guardian: it is up to them to choose to be honest, even when nobody is looking."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Honest in every detail",
+          "moral": "Cheating just a little is already taking what belongs to someone else. Be fair in small things, even when nobody can notice: Allah sees it."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The art of answering",
+      "hook": "The people of Madyan make fun of Shuayb, but he knows how to find the words.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Scholars of the past call Shuayb \"the orator of the prophets\", because he speaks so well. But his people make fun of him: \"Is it your prayer that asks you to make us leave the deities of our ancestors? And are we no longer allowed to do what we want with our money?\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will Shuayb answer this mockery?",
+          "options": [
+            "By making fun of them in turn.",
+            "By leaving without a word.",
+            "By calmly explaining what he wants."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Shuayb does not answer mockery with mockery. He prefers to explain, because he wants to help his people, not shame them."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"I do not want to do myself what I forbid you to do,\" he tells them. \"I only want to make things better, as much as I can. My success depends on Allah, and He is the one I trust.\""
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Shuayb talk about his own behaviour?",
+          "options": [
+            "He follows the advice he gives.",
+            "He wants the leaders to admire him.",
+            "He is sorry he cheated before them."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Advice carries more weight when the person who gives it follows it too. Shuayb asks nothing of others that he does not do himself."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Shuayb then reminds them of what happened to the peoples of Nuh, Hud, Salih and Lut. He asks them not to end up like them just because they are angry with him. \"Ask my Lord for forgiveness,\" he says, \"He is kind and full of love.\""
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "But they answer him: \"We do not understand much of what you say, and we find you weak. If it were not for your family, we would have killed you with stones!\""
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "They are afraid of Shuayb's family. What does he answer?",
+          "options": [
+            "\"My family is stronger than you.\"",
+            "\"Does my family matter more than Allah?\"",
+            "\"Leave my family out of all this.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Shuayb shows what is wrong with their way of thinking. They are careful about a clan, but they turn their backs on Allah, who knows everything they do."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Setting an example",
+          "moral": "If you want others to change, start by doing yourself what you ask of them. And when people make fun of you, a calm, clear answer is better than an insult."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The day of the shadow",
+      "hook": "The leaders want to force Shuayb and the believers to choose: give up or leave.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The leaders of Madyan threaten Shuayb: \"We will drive you out of our city, you and those who believe with you, or else you will come back to our religion!\" Shuayb asks them: \"Even if we do not want to?\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Shuayb decide?",
+          "options": [
+            "Pretend to agree so he can stay.",
+            "Refuse and trust in Allah.",
+            "Gather an army against the leaders."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Shuayb knows that nobody can believe under threat. He would rather risk losing his city than lie."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Shuayb refuses: \"If we came back to your religion, we would be lying about Allah.\" Then he prays: \"Lord, judge between us and our people, You are the best of judges.\" But the leaders warn the others: \"If you follow Shuayb, you will be the losers!\""
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The Quran also tells that Shuayb speaks to the people of al-Ayka, \"the woods\", without asking them for any pay. For some scholars, this is another name for the people of Madyan, and for others, they are a different people. These people challenge him: \"Make pieces of the sky fall on us, if you are telling the truth!\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to tradition, terrible heat comes, then a cloud. What do they do?",
+          "options": [
+            "They run to stand in its shade.",
+            "They ask Shuayb for forgiveness.",
+            "They lock themselves in their houses."
+          ],
+          "correctAnswer": 0,
+          "explanation": "They are looking for some cool air, and the cloud looks like shelter. They do not think that their challenge has just been answered."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "It is under this shade that the punishment strikes them, says tradition, and the Quran calls this day \"the day of the shadow\". For Madyan, the Quran speaks of a terrible cry and an earthquake. Their city becomes empty, as if nobody had ever lived there."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah saves Shuayb and those who believe with him. Shuayb moves away and says: \"My people, I passed on my Lord's messages to you and I advised you.\" He did all he could."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The leaders said that the believers would be the losers. Who lost in the end?",
+          "options": [
+            "Those who followed Shuayb.",
+            "Those who bought things in Madyan.",
+            "Those who called Shuayb a liar."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The leaders found Shuayb weak and thought they could drive him out. In the end, they are the ones who lose everything, and those they wanted to drive out are saved."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "What we really win",
+          "moral": "Cheating can feel like winning, but that gain does not last. Stay honest even when it costs you something: that is how you truly win."
+        }
+      ]
+    }
+  ]
+}

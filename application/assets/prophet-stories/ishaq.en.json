@@ -1,0 +1,78 @@
+{
+  "storyTitle": "Ishaq (Isaac), the child no longer expected",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "An unexpected birth",
+      "hook": "Even before he is born, Ishaq already has a name and a future.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Sarah, Ibrahim's wife, is old, and she has never been able to have a child. One day, angels come to tell the family that a boy full of knowledge will be born. Even before his birth, his name is known: Ishaq."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "The angels announce something else too. What is it?",
+          "options": [
+            "Ishaq will one day be a great king.",
+            "Ishaq will go and live in Makkah.",
+            "Ishaq will one day have a son, Yaqub."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Sarah thought she would never be a mother, and she is already told about her grandson. Allah can give far more than we hope for."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Allah's promise comes true. Ibrahim thanks Him: \"Praise be to Allah, who gave me Ismail and Ishaq despite my old age.\" The Prophet Muhammad ﷺ says that Ibrahim used to ask Allah to protect his two sons from everything that could harm them. Much later, Muhammad ﷺ says the same words for Hasan and Husayn, his grandsons."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Ibrahim place his sons in Allah's care?",
+          "options": [
+            "He has no time to look after them.",
+            "He knows Allah protects better than he can.",
+            "He thinks his sons are too weak."
+          ],
+          "correctAnswer": 1,
+          "explanation": "A father cannot be everywhere or prevent everything. By praying for his children, Ibrahim gives them love and shows them whom to turn to."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Little is known about Ishaq's life. The Quran clearly says that Allah makes him a prophet and blesses him, as He blessed Ibrahim. With his father and his son Yaqub, he is one of those who guide others. Allah asks them to do good, to pray and to give a share of what they own to the poor."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Tradition adds a few details. It says that Ishaq marries Rifqa. As she cannot have a child, Ishaq prays to Allah, and she becomes pregnant with twins: al-Is and Yaqub. Yaqub becomes a prophet in his turn, and then so does Yusuf, Yaqub's son."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "What do Ibrahim, Ishaq and Yaqub have in common?",
+          "options": [
+            "They guide others towards good.",
+            "They build the Kaaba together.",
+            "They win many battles."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ishaq continues what his father began, and Yaqub continues it after him. In a family, good too can be passed on."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Keeping hope and passing it on",
+          "moral": "Ishaq's birth seemed impossible, and yet several prophets are born in his family. Keep hope when something is slow to come, and pass on to those around you the good you have received."
+        }
+      ]
+    }
+  ]
+}

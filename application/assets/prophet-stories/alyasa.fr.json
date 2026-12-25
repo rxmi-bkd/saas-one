@@ -1,0 +1,65 @@
+{
+  "storyTitle": "Alyasa (Élisée), le compagnon d'Ilyas",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Après Ilyas",
+      "hook": "Le Coran cite son nom, mais on ne sait presque rien de sûr sur sa vie.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Coran nomme Alyasa deux fois, à côté d'autres prophètes, mais il ne raconte pas son histoire. On ne sait donc presque rien de sûr sur sa vie. Ce qui suit vient de récits traditionnels."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Selon ces récits, Alyasa est proche du prophète Ilyas. Certains disent même qu'il est son cousin. Quand Ilyas doit se cacher du roi de Baalbek, Alyasa se cache avec lui, sur une montagne près de Damas. Puis vient le jour où Ilyas n'est plus là."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Selon ces récits, que va faire Alyasa ?",
+          "options": [
+            "Il va enseigner un message différent.",
+            "Il va rester caché dans la montagne.",
+            "Il va continuer le travail d'Ilyas."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Alyasa a vu de près les dangers qu'Ilyas a connus. Il accepte pourtant de prendre la suite."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Toujours selon ces récits, Allah choisit Alyasa comme prophète après Ilyas. Il n'invente pas un nouveau chemin : il continue d'appeler les gens vers Allah et il reste fidèle à ce qu'Ilyas enseignait, jusqu'à la fin de sa vie."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "On sait peu de choses sur Alyasa. Où le Coran le place-t-il ?",
+          "options": [
+            "Parmi les plus riches.",
+            "Parmi les meilleurs.",
+            "Parmi les plus âgés."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Une vie peut être peu connue des gens et avoir une grande valeur pour Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Le Coran dit qu'Alyasa fait partie des meilleurs. Il dit aussi qu'Allah a donné à ces prophètes le Livre, la sagesse et la prophétie, et il demande au Prophète Muhammad ﷺ de suivre leur chemin."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Continuer le bien",
+          "moral": "Tu n'as pas besoin d'être le premier pour faire une grande chose. Continuer le bien commencé par quelqu'un d'autre compte aussi, même si peu de gens le remarquent."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "storyTitle": "Daniyal (Daniel), protected among the lions",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The ring with two lions",
+      "hook": "A baby ends up among lions, and his story travels through the centuries.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The Quran does not speak of Daniyal, but it says that Allah sent messengers whose story He has not told. Many Muslim scholars count Daniyal among the prophets. What we know about him comes from traditional accounts."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "According to one of these accounts, a king is told that a boy will be born and make him lose his kingdom. So the king threatens the boys born that night. Daniyal, still a baby, ends up among lions."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to this account, what will the lions do?",
+          "options": [
+            "They will lick him gently.",
+            "They will run away from him.",
+            "They will fight each other."
+          ],
+          "correctAnswer": 0,
+          "explanation": "A baby cannot defend himself. But Allah protects whom He wills, even among lions."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "A lion and a lioness lick him without hurting him, and that is how his mother finds him. Later, still according to this account, Daniyal has this scene drawn on his ring: a man between two lions."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does he want this picture on his ring?",
+          "options": [
+            "To show everyone his courage.",
+            "To frighten the king.",
+            "To remember the help of Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "He was too little to remember it by himself. When he looks at his ring, he does not forget what Allah did for him."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Much later, in the time of the caliph Umar, the Muslims enter the city of Tustar, in what is now Iran. There they find the body of a man who died very long ago, and they are told that it is Daniyal. When there is no rain, the people carry his bed outside and hope that it will fall."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Umar ask for?",
+          "options": [
+            "To build him a great monument.",
+            "To bury him in a secret place.",
+            "To leave him where he is."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Umar wants this man to rest in peace, and nobody to come and dig him up. Allah alone gives the rain."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "A man who was there tells that they dig thirteen graves during the day. At night, they bury him in one of them, then they cover them all in the same way. The historian Ibn Kathir thinks that this is probably Daniyal, but he adds that it is not certain."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Remembering and giving thanks",
+          "moral": "Daniyal keeps the memory of Allah's help with him. You too can find a way to remember the good things you have been given, and thank Allah."
+        }
+      ]
+    }
+  ]
+}

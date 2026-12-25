@@ -1,0 +1,160 @@
+{
+  "storyTitle": "Harun (Aaron), le frère sur qui compter",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Deux frères, une mission",
+      "hook": "Musa doit affronter Pharaon, et il ne veut pas y aller seul.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Harun est le frère de Musa. On sait peu de choses de sa vie avant sa mission. Selon la tradition, il est né avant Musa, une année où Pharaon, le roi d'Égypte, laissait vivre les garçons des enfants d'Israël, le peuple qu'il maltraitait."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Musa, lui, a dû quitter l'Égypte et a vécu loin de là pendant des années. Un jour, près d'une montagne, Allah lui demande d'aller parler à Pharaon. Musa a peur qu'on le traite de menteur, et il a du mal à s'exprimer. Il pense alors à son frère, et demande à Allah de le lui donner comme aide."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Musa veut-il Harun à ses côtés ?",
+          "options": [
+            "Harun est un ami de Pharaon.",
+            "Harun parle mieux que lui.",
+            "Harun connaît mieux la magie."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa connaît ses propres limites et les qualités de son frère. Il veut aussi qu'ils se souviennent d'Allah ensemble : « pour que nous Te glorifiions beaucoup »."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah accepte, et Harun devient prophète à son tour. Des savants des premiers temps disaient que personne n'a jamais fait une plus belle demande pour quelqu'un que Musa pour son frère. Les deux frères craignent la violence de Pharaon, mais Allah leur dit : « N'ayez pas peur, Je suis avec vous. »"
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Harun se tient donc aux côtés de Musa devant Pharaon. Les chefs les regardent de haut : « Allons-nous croire deux hommes comme nous, dont le peuple est notre esclave ? » Pharaon fait venir des magiciens pour gagner contre Musa."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les chefs méprisent les deux frères. Et les magiciens, que font-ils ?",
+          "options": [
+            "Ils refusent de venir devant Pharaon.",
+            "Ils se moquent d'eux jusqu'au bout.",
+            "Ils croient au Seigneur des deux frères."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Quand ils voient le signe donné par Allah, ils disent : « Nous croyons au Seigneur de Harun et de Musa. » Eux regardent le signe, et non l'origine des deux frères."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "La vie des croyants reste difficile. Allah demande aux deux frères de faire des maisons un lieu de prière, et d'annoncer une bonne nouvelle aux croyants. Un jour, Musa prie contre l'injustice de Pharaon et de ses chefs. Allah répond aux deux frères : « Votre prière est acceptée. »"
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Selon la tradition, que faisait Harun pendant que Musa priait ?",
+          "options": [
+            "Il disait « amine » à sa prière.",
+            "Il surveillait la porte de la maison.",
+            "Il parlait avec les chefs de Pharaon."
+          ],
+          "correctAnswer": 0,
+          "explanation": "« Amine » veut dire : « Ô Allah, réponds-nous. » Un seul mot suffit, et la prière devient celle des deux frères. Plus tard, Allah les sauve avec leur peuple."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Aider sans être devant",
+          "moral": "Harun n'est pas celui dont on parle le plus, mais Musa a besoin de lui. Aider quelqu'un à faire le bien, c'est aussi faire le bien."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Seul face au peuple",
+      "hook": "Musa s'en va quarante nuits, et Harun doit le remplacer.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Pharaon s'est noyé dans la mer, et le peuple est sauvé. Musa part sur la montagne pour rencontrer Allah, et il dit à Harun : « Remplace-moi auprès de mon peuple, et fais le bien. » Pendant son absence, un homme appelé le Samiri fait la statue d'un veau, et des gens se mettent à l'adorer."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Harun ?",
+          "options": [
+            "Leur dire d'arrêter et de le suivre.",
+            "Attendre sans rien dire à personne.",
+            "Partir seul rejoindre son frère."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Harun n'a rien à voir avec cette statue. Il ne se tait pas, même si la foule n'est pas d'accord avec lui."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Harun leur dit : « Mon peuple, c'est une épreuve ! Votre Seigneur est le Tout Miséricordieux. Suivez-moi et écoutez-moi. » Ils lui répondent qu'ils continueront jusqu'au retour de Musa. Ils le croient faible, et ils manquent même de le tuer. Harun reste pourtant avec eux, et il attend son frère."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Harun ne quitte-t-il pas ce peuple ?",
+          "options": [
+            "Il pense qu'ils ont peut-être raison.",
+            "Il ne connaît pas le chemin.",
+            "Il a peur de diviser le peuple."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Harun leur a dit la vérité, puis il a choisi la patience. Il craint que Musa lui reproche d'avoir séparé les gens."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Musa revient, en colère et très triste. Il attrape Harun par la tête et le tire vers lui : « Qu'est-ce qui t'a empêché de me rejoindre ? »"
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Musa est en colère. Comment Harun lui répond-il ?",
+          "options": [
+            "Il se met en colère à son tour.",
+            "Il lui parle avec douceur.",
+            "Il refuse de lui répondre."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Harun l'appelle « fils de ma mère » pour lui rappeler ce qui les unit. Il se défend sans blesser son frère."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "« Fils de ma mère, ces gens m'ont cru faible, et ils ont failli me tuer. Ne me mets pas avec ceux qui ont mal agi. » Harun lui explique aussi qu'il a eu peur de diviser le peuple. Musa demande alors à Allah de leur pardonner à tous les deux, et de les couvrir de Sa bonté."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "Selon la plupart des savants, Harun meurt dans le désert, environ deux ans avant Musa. Bien plus tard, une nuit où Allah fait monter le Prophète Muhammad ﷺ au ciel, Harun l'accueille en l'appelant son frère. Et quand le Prophète confie Médine à son cousin Ali, il lui dit : « Tu es pour moi comme Harun pour Musa, mais il n'y aura pas de prophète après moi. »"
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "La douceur n'est pas la faiblesse",
+          "moral": "Harun dit la vérité à la foule, puis il calme son frère avec des mots doux. Tu peux rester ferme sur ce qui est juste et garder une voix tranquille."
+        }
+      ]
+    }
+  ]
+}

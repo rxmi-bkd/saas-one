@@ -1,0 +1,153 @@
+{
+  "storyTitle": "Yaqub (Jacob), le père qui garde espoir",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La belle patience",
+      "hook": "Un soir, les fils de Yaqub rentrent à la maison, mais il en manque un.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Quand les anges annoncent à la femme d'Ibrahim qu'elle aura un fils, Ishaq, ils lui annoncent aussi, après lui, Yaqub. Il est donc le petit-fils d'Ibrahim, et Allah fait de lui un prophète. Les savants expliquent qu'il a un autre nom, Israël : c'est pour cela que ses descendants s'appellent les enfants d'Israël."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Yaqub a douze fils, et l'un d'eux s'appelle Yusuf. Un soir, ses fils rentrent en pleurant, sans Yusuf. Ils disent qu'un loup l'a dévoré, et montrent sa chemise tachée de sang. L'histoire de Yusuf raconte ce qui s'est vraiment passé."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Yaqub ne croit pas ses fils. Que va-t-il faire ?",
+          "options": [
+            "Les chasser de la maison.",
+            "Rester patient et demander l'aide d'Allah.",
+            "Partir seul à la chasse au loup."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yaqub sent qu'on lui cache la vérité. Sa peine est immense, mais il ne laisse pas la colère décider pour lui."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Il leur dit qu'ils ont inventé quelque chose, puis il ajoute : « Il ne me reste qu'une belle patience, et c'est à Allah que je demande de l'aide. » Avoir une belle patience, ici, c'est tenir bon et confier sa peine à Allah."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Bien plus tard, un autre de ses fils est retenu en Égypte, et l'aîné reste là-bas lui aussi. Yaqub espère qu'Allah les lui ramènera tous. Mais son ancienne peine revient, et il est si triste pour Yusuf qu'il perd la vue. Ses fils lui reprochent de penser encore à lui, au risque d'en mourir."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Ses fils pensent que tout est fini. Et Yaqub ?",
+          "options": [
+            "Il pense la même chose qu'eux.",
+            "Il veut oublier Yusuf pour moins souffrir.",
+            "Il garde espoir, même après tant d'années."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yaqub pleure, et pourtant il espère. Être patient ne veut pas dire ne rien ressentir."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Yaqub leur répond : « Je ne me plains de ma peine qu'à Allah, et je sais de Lui ce que vous ne savez pas. » Puis il les envoie chercher les disparus : « Partez, cherchez Yusuf et son frère, et ne perdez jamais espoir en la bonté d'Allah. »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Pleurer et espérer",
+          "moral": "Tu as le droit d'être triste : un prophète aussi a pleuré. Parle de ta peine à Allah, et continue à chercher des solutions, comme Yaqub qui envoie ses fils sur la route."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Les derniers mots d'un père",
+      "hook": "Après des années d'attente, une caravane quitte l'Égypte avec une chemise.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yaqub est encore loin de la caravane, et il dit pourtant qu'il sent l'odeur de Yusuf. Son entourage pense qu'il se trompe. Mais un messager arrive, pose la chemise de Yusuf sur son visage, et Yaqub voit de nouveau. Son fils est vivant."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Ses fils ont honte et lui demandent de l'aide. Que veulent-ils ?",
+          "options": [
+            "Qu'il demande à Allah de leur pardonner.",
+            "Qu'il cache leur faute à Yusuf.",
+            "Qu'il leur donne de l'argent pour partir."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ils comprennent enfin tout le mal qu'ils ont fait. Ils reconnaissent leur faute et se tournent vers leur père, celui qu'ils ont fait souffrir."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yaqub ne leur fait aucun reproche : il promet de demander leur pardon à Allah, qui pardonne et qui est plein de bonté. Certains anciens savants disent qu'il attend la fin de la nuit pour le faire. Toute la famille part ensuite retrouver Yusuf en Égypte."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Le temps passe, et Yaqub sent que la mort approche. Il parle à ses fils, car il veut leur poser une dernière question."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Quelle question Yaqub pose-t-il à ses fils ?",
+          "options": [
+            "« Qui sera votre chef après moi ? »",
+            "« Comment allez-vous partager mes biens ? »",
+            "« Qu'adorerez-vous après moi ? »"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yaqub ne parle ni d'argent ni de pouvoir. Ce qui compte pour lui, c'est que ses fils gardent leur foi quand il ne sera plus là."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Ils répondent : « Nous adorerons ton Seigneur, Celui d'Ibrahim, d'Ismail et d'Ishaq. Il est unique, et nous Lui sommes soumis. » Être soumis à Allah, c'est Lui faire confiance et suivre ce qu'Il demande. Comme Ibrahim avant lui, Yaqub conseille à ses fils de rester fidèles à cette religion jusqu'à leur mort."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Bien plus tard, Aïcha, l'épouse du Prophète Muhammad ﷺ, est accusée à tort. Pour parler de sa peine, elle ne trouve pas de meilleur exemple que le père de Yusuf, et elle répète ses mots sur la patience. Peu après, Allah fait connaître son innocence."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Yaqub promet de demander pardon pour ses fils.",
+            "Yaqub demande à ses fils ce qu'ils adoreront.",
+            "Yaqub retrouve la vue.",
+            "La famille part pour l'Égypte."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Yaqub a perdu puis retrouvé la vue, et ses fils avec elle. Et jusqu'à la fin, il pense à ce qui est le mieux pour eux."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Le plus bel héritage",
+          "moral": "Yaqub laisse à ses enfants une foi, une patience et un pardon. Demande-toi ce que tu veux transmettre à ceux que tu aimes, et commence dès aujourd'hui."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "storyTitle": "Ismail (Ismaël), l'homme qui tient ses promesses",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Une vallée sans eau",
+      "hook": "Une mère et son bébé restent seuls dans une vallée où rien ne pousse.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ismail n'est encore qu'un bébé quand son père, Ibrahim, l'emmène avec sa mère, Hajar, dans une vallée vide. La ville de La Mecque s'y trouve aujourd'hui, mais à cette époque, il n'y a là ni habitants ni eau. Ibrahim leur laisse des dattes et un petit sac en cuir rempli d'eau, puis il s'en va."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Hajar le suit : « Ibrahim, où vas-tu ? Tu nous laisses dans cette vallée où il n'y a personne ? » Elle le répète plusieurs fois, mais il ne se retourne pas. Alors elle demande : « Est-ce Allah qui te l'a demandé ? » « Oui », répond Ibrahim."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va dire Hajar ?",
+          "options": [
+            "« Alors emmène au moins ton fils. »",
+            "« Alors Allah ne nous abandonnera pas. »",
+            "« Alors reste avec nous jusqu'à demain. »"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Hajar ne sait pas comment l'aide viendra. Mais si c'est Allah qui a demandé cela, elle est sûre qu'Il ne les oubliera pas."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Hajar revient près d'Ismail. Elle boit l'eau et allaite son fils, mais bientôt le sac est vide, et l'enfant a très soif. Elle ne supporte pas de le voir souffrir. Elle monte sur la colline la plus proche, Safa, pour chercher quelqu'un du regard, mais elle ne voit personne."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Elle descend, court dans la vallée et monte sur une autre colline, Marwa. Personne non plus. Elle fait ce trajet sept fois."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Hajar est sûre qu'Allah les aidera. Alors pourquoi court-elle ?",
+          "options": [
+            "Elle veut aussi faire sa part.",
+            "Elle a perdu toute confiance.",
+            "Elle veut rattraper Ibrahim."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Faire confiance à Allah, ce n'est pas rester assis à attendre. Hajar cherche de toutes ses forces, et elle compte sur Lui pour le reste."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "La dernière fois, elle voit un ange qui creuse le sol, et l'eau jaillit. Hajar l'entoure avec ses mains pour la garder, boit et allaite son fils. « N'aie pas peur, lui dit l'ange. Ici, ce garçon et son père construiront la maison d'Allah. » Cette source s'appelle Zamzam, et c'est à cause de Hajar que les pèlerins marchent encore entre Safa et Marwa."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Chercher et faire confiance",
+          "moral": "Hajar court sept fois sans rien trouver, puis l'aide arrive d'un endroit qu'elle n'attendait pas. Fais tout ce que tu peux, et ne crois pas que tes efforts sont perdus parce que tu ne vois encore rien."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "L'enfant de Zamzam",
+      "hook": "Un oiseau tourne dans le ciel, et la vie d'Ismail va changer.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Des gens de la tribu de Jurhum passent près de la vallée. Ils voient un oiseau tourner dans le ciel, comme ceux qui restent près de l'eau. Cela les étonne, car ils savent qu'il n'y a pas d'eau ici. Ils trouvent alors la source, avec Hajar assise à côté. « Nous permets-tu de nous installer près de toi ? » lui demandent-ils."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va répondre Hajar ?",
+          "options": [
+            "« Non, cette vallée est à mon fils. »",
+            "« Oui, si vous me payez l'eau. »",
+            "« Oui, mais l'eau n'est pas à vous. »"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Hajar accueille ces gens avec plaisir, mais elle est aussi prudente. Elle partage la source sans perdre ce qu'Allah lui a donné."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Ils acceptent. Hajar est contente, car elle aime la compagnie. Les familles s'installent, et Ismail grandit au milieu d'elles. Il apprend l'arabe avec elles, et plus il grandit, plus on l'aime et on l'admire."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Un jour, Ibrahim voit en rêve qu'il doit sacrifier son fils. Le Coran ne donne pas le nom de ce fils, mais beaucoup de savants pensent que c'est Ismail, encore jeune. Le garçon répond à son père de faire ce qu'Allah demande, et promet d'être patient. Allah le sauve, et une bête est sacrifiée à sa place."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Qu'est-ce qui donne à ce garçon la force d'accepter ?",
+          "options": [
+            "Son envie d'être admiré.",
+            "Sa confiance en Allah.",
+            "Sa peur de son père."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Il est jeune, mais il sait déjà en qui il a confiance. Il promet d'être patient, et il tient sa promesse."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Ismail devient un jeune homme. Il chasse pour nourrir sa famille, et il est très bon à l'arc. Il se marie avec une femme de Jurhum, puis sa mère, Hajar, meurt. Elle était arrivée dans une vallée vide, et elle laisse derrière elle un lieu plein de vie."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Ismail se marie avec une femme de Jurhum.",
+            "Un oiseau tourne au-dessus de la vallée.",
+            "Ismail apprend l'arabe.",
+            "Des familles s'installent près de la source."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "explanation": "Tout commence par un peu d'eau dans une vallée vide. Grâce à cette source, Ismail trouve un peuple, une langue et une famille."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Faire une place aux autres",
+          "moral": "Hajar partage sa source, et son fils grandit entouré de gens qui l'aiment. Ce que tu partages avec les autres peut te revenir d'une façon que tu n'imagines pas."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Le seuil de la porte",
+      "hook": "Un vieil homme vient chez Ismail et laisse un message bien étrange.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Un jour, Ibrahim vient voir son fils, mais Ismail est parti chercher de quoi manger. Sa femme ne sait pas qui est ce vieil homme, et elle se plaint : « Nous vivons dans la misère. » Ibrahim lui laisse un message : « Salue ton mari, et dis-lui de changer le seuil de sa porte. » Le seuil, c'est l'endroit où l'on passe pour entrer dans la maison."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que veut dire ce message ?",
+          "options": [
+            "Ismail doit construire une autre maison.",
+            "Ismail doit se séparer de sa femme.",
+            "Ismail doit quitter La Mecque."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ibrahim ne critique pas cette femme devant elle. Il choisit une image que seul son fils comprendra."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Ismail comprend que ce vieil homme était son père, et que le seuil, c'est sa femme. Il suit son conseil, puis il se marie avec une autre femme. Plus tard, Ibrahim revient. Ismail est encore absent, mais sa nouvelle femme dit qu'ils vivent bien, et elle remercie Allah. Ils n'ont pourtant que de la viande et de l'eau."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Quel message Ibrahim laisse-t-il cette fois ?",
+          "options": [
+            "« Garde bien le seuil de ta porte. »",
+            "« Change encore le seuil de ta porte. »",
+            "« Ferme bien le seuil de ta porte. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Cette femme voit d'abord ce qu'Allah leur a donné. Ibrahim comprend que son fils est bien entouré."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Ibrahim demande aussi à Allah de bénir leur nourriture. À son retour, Ismail dit à sa femme : « C'était mon père. Le seuil, c'est toi, et il me demande de te garder. » Plus tard encore, le père et le fils construisent ensemble la Kaaba, comme l'ange l'avait annoncé à Hajar."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Pour quelle qualité le Coran félicite-t-il Ismail ?",
+          "options": [
+            "Il gagne tous ses combats.",
+            "Il devient riche et puissant.",
+            "Il tient ses promesses."
+          ],
+          "correctAnswer": 2,
+          "explanation": "On peut compter sur lui. Enfant déjà, selon beaucoup de savants, il avait promis à son père d'être patient, et il l'a été."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Ismail est un prophète et un messager. Le Coran dit aussi qu'il demande à sa famille de prier et de donner une part de ses biens aux pauvres, et qu'Allah est content de lui. Bien plus tard, le Prophète Muhammad ﷺ, qui descend de lui, passe près de deux équipes qui s'entraînent à l'arc : « Tirez, enfants d'Ismail, car votre père était un grand archer ! »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Dire merci et tenir parole",
+          "moral": "Avec peu de choses, on peut se plaindre ou remercier. Regarde ce que tu as déjà, et quand tu fais une promesse, même petite, tiens-la : c'est ce que le Coran retient d'Ismail."
+        }
+      ]
+    }
+  ]
+}

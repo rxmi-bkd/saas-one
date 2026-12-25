@@ -1,0 +1,210 @@
+{
+  "storyTitle": "Ayyub (Job), le prophète qui garde confiance",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Un homme qui perd tout",
+      "hook": "Ayyub a tout pour être heureux, jusqu'au jour où l'épreuve arrive.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ayyub est un prophète de la famille d'Ibrahim. Selon les commentateurs du Coran, c'est un homme très riche, avec de grands troupeaux, des champs et beaucoup d'enfants. Puis il perd ses biens et ses enfants, et il tombe gravement malade. Peu à peu, les gens s'éloignent de lui."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire sa femme ?",
+          "options": [
+            "Elle va repartir vivre dans sa famille.",
+            "Elle va rester et travailler pour le nourrir.",
+            "Elle va demander aux voisins de le soigner."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Elle a tout perdu, elle aussi. Pourtant, elle ne pense pas seulement à sa propre peine : elle prend soin de lui."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Toujours selon eux, sa femme vivait dans la richesse, et elle travaille maintenant chez les autres pour le nourrir. Malgré la douleur, Ayyub continue de penser à Allah, le jour et la nuit."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Un récit parle aussi de deux amis qui continuent de lui rendre visite. Certains savants le font remonter au Prophète Muhammad ﷺ, d'autres pensent qu'il vient plutôt d'un de ses compagnons. Un jour, l'un des deux dit à l'autre : « Ayyub a sûrement commis une faute très grave. Sinon, Allah l'aurait déjà guéri. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Dans ce récit, pourquoi cet ami accuse-t-il Ayyub ?",
+          "options": [
+            "Il pense que le malheur est toujours une punition.",
+            "Il est jaloux de ses anciennes richesses.",
+            "Il a entendu quelqu'un raconter son secret."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Il cherche une raison à cette souffrance, et il croit la trouver chez celui qui souffre. Il n'a pourtant aucune preuve."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Toujours selon ce récit, quand Ayyub l'apprend, il répond qu'il ne voit pas de quoi cet homme parle. Son ami se trompe : le Prophète Muhammad ﷺ explique que les personnes les plus éprouvées sont justement les prophètes."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Ne pas juger celui qui souffre",
+          "moral": "Quand quelqu'un traverse un moment difficile, ne cherche pas ce qu'il a fait de mal. Reste près de lui et aide-le, comme la femme d'Ayyub."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Des années de patience",
+      "hook": "L'épreuve dure depuis des années, et Ayyub se tourne vers Allah.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "L'épreuve dure longtemps. Le Coran ne dit pas combien de temps : selon les récits, c'est trois ans, sept ans ou dix-huit ans. Ayyub reste patient, puis il se tourne vers Allah pour Lui parler de sa douleur."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va-t-il dire à Allah ?",
+          "options": [
+            "« Pourquoi est-ce tombé sur moi ? »",
+            "« J'ai déjà attendu bien trop longtemps. »",
+            "« Personne n'a plus de bonté que Toi. »"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ayyub ne cache pas qu'il souffre, mais il n'accuse pas Allah. Même au plus dur de l'épreuve, il se souvient de Sa bonté."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Ayyub dit : « Le mal m'a touché, et personne n'a plus de bonté que Toi. » Alors Allah lui répond : « Frappe la terre de ton pied. »"
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va-t-il trouver ?",
+          "options": [
+            "De l'eau fraîche.",
+            "Un trésor caché.",
+            "Une plante qui soigne."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ce geste semble tout petit pour un homme aussi malade. Mais c'est Allah qui guérit, et Il peut le faire avec une chose très simple."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Une eau fraîche est là, pour se laver et pour boire. Ayyub se lave, il boit, et Allah enlève le mal qu'il avait. Après toutes ces années, il est guéri."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Ayyub se lave et il est guéri.",
+            "Ayyub tombe malade.",
+            "Allah lui dit de frapper la terre.",
+            "Ayyub parle à Allah de sa douleur."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "explanation": "Entre la maladie et la guérison, il y a des années de patience. Ayyub n'a jamais cessé de faire confiance à Allah."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Patient, mais pas silencieux",
+          "moral": "Être patient ne veut pas dire cacher sa douleur. Tu peux dire à Allah que tu as mal et Lui demander de l'aide, sans perdre confiance en Lui."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Tout retrouver",
+      "hook": "Ayyub est guéri, et Allah va lui donner bien plus encore.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Selon le récit des deux amis, la femme d'Ayyub trouve qu'il met longtemps à revenir, et elle part à sa rencontre. Elle voit un homme en pleine santé. « As-tu vu le prophète qui était malade ? lui demande-t-elle. Tu lui ressembles beaucoup, quand il était en bonne santé. »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Dans ce récit, que va-t-il lui répondre ?",
+          "options": [
+            "« Je ne le connais pas. »",
+            "« C'est moi. »",
+            "« Il est parti. »"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Elle est restée près de lui pendant les pires années. Elle peut maintenant partager sa joie."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "« C'est moi », répond Ayyub. Le Coran dit qu'Allah lui rend sa famille, avec autant de personnes encore. Le Prophète Muhammad ﷺ raconte aussi qu'un jour, pendant qu'Ayyub se lave, des sauterelles en or tombent sur lui. Il les ramasse, et Allah lui demande : « Ne t'ai-Je pas donné assez pour te passer de cela ? » Ayyub répond : « Si, mais je ne peux pas me passer de Ta bénédiction. »"
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Qu'est-ce qui compte le plus pour Ayyub dans cet or ?",
+          "options": [
+            "Il pourra redevenir l'homme le plus riche.",
+            "Il pourra le montrer à ses amis.",
+            "C'est un cadeau qui vient d'Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ayyub a déjà beaucoup reçu. Il ne regarde pas seulement l'or, il regarde Celui qui le donne."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Il reste une promesse à régler. Le Coran en parle, sans dire à qui elle se rapporte. Selon les commentateurs, Ayyub s'est fâché contre sa femme pendant sa maladie, et il a juré de la frapper quand il serait guéri. Mais elle s'est occupée de lui avec tant de bonté !"
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Quelle solution Allah va-t-Il lui montrer ?",
+          "options": [
+            "Tenir sa parole sans faire de mal.",
+            "Faire comme s'il n'avait rien promis.",
+            "Attendre encore quelques années."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Une promesse faite sous la colère ne doit pas blesser quelqu'un qui n'a fait que du bien."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah lui dit de prendre une poignée de brindilles et de frapper avec, pour tenir sa parole. Les commentateurs expliquent que les brindilles sont fines et qu'un seul coup suffit : Allah lui évite ainsi de faire du mal à sa femme. Le Coran dit de lui : « Nous l'avons trouvé vraiment patient. Quel bon serviteur ! »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Après la colère, la douceur",
+          "moral": "Quand tu es en colère, ne promets rien et ne décide rien trop vite. Et n'oublie pas ceux qui sont restés près de toi quand tout allait mal."
+        }
+      ]
+    }
+  ]
+}

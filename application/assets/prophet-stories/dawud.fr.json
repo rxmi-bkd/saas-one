@@ -1,0 +1,247 @@
+{
+  "storyTitle": "Dawud (David), le roi qui prie et qui travaille",
+  "numberOfEpisodes": 4,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le petit groupe et la grande armée",
+      "hook": "Une petite armée marche vers un ennemi bien plus fort qu'elle.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah a donné aux enfants d'Israël un roi, Talut, pour les défendre contre l'armée de Jalut, un ennemi très puissant. Parmi les soldats de Talut se trouve un homme appelé Dawud. Le Coran ne dit rien de sa vie avant ce moment."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "En route, Talut prévient ses soldats : « Allah va vous tester avec une rivière. Celui qui y boit ne vient plus avec moi, sauf s'il prend juste un peu d'eau dans le creux de sa main. »"
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont faire les soldats devant la rivière ?",
+          "options": [
+            "La plupart vont boire.",
+            "Personne ne va toucher l'eau.",
+            "Ils vont choisir un autre chemin."
+          ],
+          "correctAnswer": 0,
+          "explanation": "L'ordre est simple, mais il est dur à suivre quand l'eau est juste devant soi. Cette rivière montre qui sait se retenir."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "La plupart boivent, et seul un petit groupe continue avec Talut. En voyant l'ennemi, certains disent : « Nous n'avons pas la force de battre Jalut et son armée. » Mais ceux qui sont sûrs de rencontrer Allah un jour répondent : « Combien de fois un petit groupe a battu un grand groupe, avec la permission d'Allah ! Allah est avec les patients. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Certains ont peur, d'autres restent confiants. D'où vient cette confiance ?",
+          "options": [
+            "Ils ont de meilleures armes que Jalut.",
+            "Ils comptent sur l'aide d'Allah.",
+            "Ils pensent que Jalut va s'enfuir."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ils voient bien que l'ennemi est plus nombreux. Mais pour eux, la victoire dépend d'Allah, pas du nombre de soldats."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Devant l'ennemi, les croyants demandent à Allah la patience, le courage de ne pas reculer et la victoire. Avec la permission d'Allah, ils gagnent, et c'est Dawud qui tue Jalut. Le Coran ne dit pas comment, mais certains récits racontent qu'il lance une pierre avec une fronde, une corde qui sert à envoyer des pierres."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Ne pas compter seulement le nombre",
+          "moral": "Être peu nombreux ne veut pas dire que tout est perdu. Fais ce que tu peux avec sérieux, demande l'aide d'Allah et ne recule pas à la première peur."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Le roi aux mains d'artisan",
+      "hook": "Dawud devient roi, et les montagnes elles-mêmes répondent à sa voix.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah donne à Dawud le pouvoir et la sagesse. Dawud devient roi, et il est aussi un prophète. Allah lui donne un livre, le Zabur, et il le récite très vite, le temps qu'on prépare ses animaux pour partir."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Matin et soir, quand Dawud dit la grandeur d'Allah, les montagnes la disent avec lui, et les oiseaux se rassemblent pour faire de même. Sa voix est très belle. Bien plus tard, quand le Prophète Muhammad ﷺ entend un de ses compagnons réciter le Coran, il compare sa voix à celles de la famille de Dawud."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Allah va aussi rendre une matière très dure facile à travailler. Laquelle ?",
+          "options": [
+            "Le bois des grands arbres.",
+            "La pierre des montagnes.",
+            "Le fer des outils et des armes."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Le fer est dur et difficile à plier. Avec ce don, Allah permet à Dawud d'apprendre un métier utile à tous."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah rend le fer souple pour Dawud, et selon la tradition, il peut le plier dans ses mains sans le chauffer. Allah lui apprend à fabriquer des vêtements faits de petits anneaux de fer, qui protègent les gens pendant les combats. Il lui demande de bien mesurer les anneaux et de faire le bien."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Dawud est roi et pourrait vivre sans travailler. Pourtant, le Prophète Muhammad ﷺ raconte qu'il ne mange que ce qu'il gagne par le travail de ses mains. Il dit que personne n'a jamais mangé de meilleur repas que celui-là."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Un roi peut vivre du travail des autres. Que choisit Dawud ?",
+          "options": [
+            "Gagner lui-même ce qu'il mange.",
+            "Manger seulement ce qu'on lui offre.",
+            "Faire payer ceux qui l'écoutent."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Pour Dawud, être roi ne donne pas le droit de se reposer sur les autres. Travailler de ses mains n'enlève rien à sa grandeur."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "La valeur du travail",
+          "moral": "Aucun travail honnête n'est petit, et même un prophète roi travaille de ses mains. Fais ton travail avec soin, et utilise ce que tu sais faire pour aider les autres."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Les deux hommes sur le mur",
+      "hook": "Dawud est seul dans son lieu de prière quand deux hommes passent par-dessus le mur.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah a donné à Dawud la sagesse et le don de bien juger. Un jour, il est dans son lieu de prière, à l'écart des gens. Soudain, deux hommes montent par-dessus le mur et entrent chez lui, et Dawud a peur."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Pourquoi ces deux hommes sont-ils venus ?",
+          "options": [
+            "Pour prier avec lui.",
+            "Pour lui demander de les juger.",
+            "Pour l'avertir d'une attaque."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Leur façon d'entrer fait peur, mais ils viennent chercher la justice. Dawud prend le temps de les écouter."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "« N'aie pas peur, lui disent-ils. L'un de nous a fait du tort à l'autre. Juge entre nous avec justice. » Le premier explique : « Mon frère a quatre-vingt-dix-neuf brebis, et moi, je n'en ai qu'une. Il m'a dit de la lui confier, et il a tellement insisté que je n'ai pas pu lui tenir tête. »"
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Dawud répond : « Il a été injuste avec toi en te demandant ta brebis en plus des siennes. » Il ajoute que beaucoup de gens qui partagent des biens se font du tort, sauf ceux qui croient et font le bien, et ils sont peu nombreux. Puis Dawud comprend qu'à travers cette affaire, Allah vient de le tester."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Dawud maintenant ?",
+          "options": [
+            "Il va faire fermer son lieu de prière.",
+            "Il va rappeler les deux hommes.",
+            "Il va demander pardon à Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Dawud est roi, et personne ne peut lui faire de reproches. Pourtant, il se tourne aussitôt vers Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Dawud demande pardon et se prosterne, le front au sol. Allah lui pardonne et lui promet une place près de Lui. Le Coran ne dit pas ce que Dawud se reproche, et des savants comme Ibn Kathir conseillent de ne pas chercher plus loin. Quand le Prophète Muhammad ﷺ récite ce passage, il se prosterne lui aussi."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah lui dit ensuite : « Dawud, Nous t'avons confié une responsabilité sur la Terre. Juge entre les gens avec justice, et ne suis pas tes envies, car elles t'éloigneraient du chemin d'Allah. »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Savoir revenir vers Allah",
+          "moral": "Même quelqu'un de très sage peut s'arrêter et demander pardon. Quand tu as un doute sur ce que tu as fait, ne cherche pas d'excuses : reviens vers Allah."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Une nuit partagée en trois",
+      "hook": "Le jour, Dawud dirige un royaume, et la nuit, il se lève quand les autres dorment.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Malgré tout son travail, Dawud garde du temps pour Allah. Le Prophète Muhammad ﷺ raconte qu'il dort la première moitié de la nuit, puis se lève pour prier pendant un tiers de la nuit, et se rendort un peu avant le matin. Il dit que c'est la prière de nuit qu'Allah aime le plus."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Dawud jeûne aussi souvent. Comment s'y prend-il ?",
+          "options": [
+            "Il jeûne tous les jours sans s'arrêter.",
+            "Il jeûne un jour sur deux.",
+            "Il jeûne seulement avant les combats."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Dawud ne va pas au bout de ses forces, et il garde de l'énergie pour le reste. C'est ce qui lui permet de tenir longtemps."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Dawud jeûne un jour, puis mange le jour suivant. Un compagnon du Prophète Muhammad ﷺ veut jeûner tous les jours et prier toutes les nuits. Le Prophète lui répond que son corps va se fatiguer, et il lui donne l'exemple de Dawud, qui jeûne un jour sur deux et ne s'enfuit pas devant l'ennemi."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah donne aussi à Dawud un fils, Sulayman. Un jour, tous deux doivent juger une affaire de moutons entrés la nuit dans un champ, et c'est à Sulayman qu'Allah fait comprendre la meilleure solution. Le Coran ne fait pourtant aucun reproche à Dawud : il dit que les deux ont reçu le savoir et le don de juger."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Dawud et Sulayman ont reçu beaucoup. Que font-ils de ce savoir ?",
+          "options": [
+            "Ils en remercient Allah.",
+            "Ils le gardent secret.",
+            "Ils disent l'avoir mérité."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ils disent : « Louange à Allah ». Pour eux, le savoir est un cadeau, pas une raison de se croire meilleur."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Dawud et Sulayman disent ensemble : « Louange à Allah, qui nous a tant donné. » Allah demande d'ailleurs à la famille de Dawud de montrer sa reconnaissance par ses actes, car peu de gens savent vraiment remercier. Quand Dawud meurt, Sulayman prend sa suite."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Peu, mais longtemps",
+          "moral": "Dawud prie, dort, jeûne, mange et travaille, sans oublier une chose pour une autre. Choisis une bonne action que tu peux faire régulièrement, et fais-en ta façon de dire merci."
+        }
+      ]
+    }
+  ]
+}

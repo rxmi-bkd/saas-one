@@ -1,0 +1,129 @@
+{
+  "storyTitle": "Yahya (John), the prophet with a tender heart",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A child full of wisdom",
+      "hook": "Allah Himself chooses the name of a little boy whose birth seemed impossible.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yahya is a long-awaited child. His father, the prophet Zakariya, is already old when he asks Allah for a son, and his mother has never been able to have a child. Allah gives them this son, and He Himself chooses his name, a name that nobody has had before him."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah speaks to Yahya: \"Yahya, hold the Book firmly!\" This Book is the Torah, once given to Musa, and Yahya must learn it seriously and with energy. Allah gives him wisdom while he is still a child."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to tradition, some children call him to play. What will he answer?",
+          "options": [
+            "\"I was not created to play.\"",
+            "\"Wait, I will ask my father.\"",
+            "\"I only play with my cousin.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "This account does not come from the Prophet Muhammad ﷺ, but the commentators of the Quran mention it. It shows a child who already takes what Allah asks of him very seriously."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Yet Yahya is not a hard person. The Quran says that Allah places tenderness and a pure heart in him. He is very good to his father and mother, and he is neither violent nor disobedient."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Yahya is very serious. How does he behave with his parents?",
+          "options": [
+            "He speaks little and stays away from them.",
+            "He often finds fault with them.",
+            "He is gentle and good to them."
+          ],
+          "correctAnswer": 2,
+          "explanation": "You can be serious in your faith and tender with others. In Yahya, the two go together."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Some accounts say that Yahya loves to be alone in nature. He eats leaves from the trees, he drinks water from the rivers, and he says to himself: \"Who is better off than you, Yahya?\" It is also said that he often weeps, so seriously does he take his meeting with Allah."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Serious and tender at once",
+          "moral": "Wisdom does not depend on age. Be serious about what matters, stay gentle with those close to you, and learn to be happy with little."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Five things to pass on",
+      "hook": "Allah entrusts Yahya with five important things, and a whole people comes to listen.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The Prophet Muhammad ﷺ tells us that one day, Allah gives Yahya five things to do, and asks him to pass them on to the children of Israel. Yahya takes a little time to speak. Isa, his cousin, reminds him: \"Either you pass these five things on to them, or I will.\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Yahya do?",
+          "options": [
+            "Let his cousin speak for him.",
+            "Gather the people and speak to them.",
+            "Wait for the people to come to him."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yahya is afraid of being punished if Isa speaks before him. He does not take offence: he listens to his cousin's reminder and gets to work."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "The people fill the place of prayer in Jerusalem, and some even sit on the balconies. Yahya first explains that they must worship Allah alone. Imagine, he says, a servant paid by one man, but who gives everything he earns to someone else: who would want such a servant? Next comes prayer, in which we do not turn away, because Allah is facing the one who prays to Him."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Someone who fasts is like a man carrying a small bag of precious perfume: everyone around him enjoys it. Someone who gives to others is like a prisoner who buys back his freedom, with a little or a lot. Finally, someone who often thinks of Allah is like a man chased by his enemy, who enters a strong castle: there, Shaytan cannot reach him."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Yahya use all these images?",
+          "options": [
+            "To make the people listening laugh.",
+            "To show that he speaks well.",
+            "So that everyone understands easily."
+          ],
+          "correctAnswer": 2,
+          "explanation": "A servant, a perfume, a prisoner, a castle: everyone can picture them. Yahya passes on great things with simple words."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The Quran does not tell of Yahya's death. Old accounts say that he is killed unjustly, but their details do not come from a reliable source. The Quran says that peace is upon him the day he is born, the day he dies, and the day he will be brought back to life."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Much later, during the night when he rises to heaven, the Prophet Muhammad ﷺ meets Yahya and Isa together, in the second heaven. He greets them, and both of them welcome him as a brother."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Passing things on in simple words",
+          "moral": "When you learn something good, share it without waiting too long, in words that everyone understands. And if someone close reminds you of what you should do, listen without taking offence."
+        }
+      ]
+    }
+  ]
+}

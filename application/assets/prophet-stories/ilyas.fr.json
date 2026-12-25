@@ -1,0 +1,65 @@
+{
+  "storyTitle": "Ilyas (Élie), le prophète face à la statue",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le Meilleur des créateurs",
+      "hook": "Dans la ville d'Ilyas, les gens se tournent vers une statue.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ilyas est un messager d'Allah, mais le Coran raconte seulement un court moment de sa vie. Selon la tradition, il est envoyé aux habitants de Baalbek, une ville à l'ouest de Damas. Ces gens adorent une statue qu'ils appellent Baal."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Ilyas leur dit : « N'avez-vous pas peur d'Allah ? Vous appelez Baal, et vous laissez le Meilleur des créateurs : Allah, votre Seigneur et le Seigneur de vos ancêtres ! »"
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment son peuple va-t-il répondre ?",
+          "options": [
+            "Ils vont demander du temps pour réfléchir.",
+            "Ils vont le traiter de menteur.",
+            "Ils vont casser leur statue."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ilyas leur pose pourtant une question simple : pourquoi appeler une statue, et oublier Celui qui a tout créé ?"
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Son peuple le traite de menteur. Seuls les serviteurs choisis d'Allah, ceux qui croient en Lui, font exception. Certains récits racontent même qu'Ilyas est menacé de mort et qu'il doit se cacher dans une grotte, dans la montagne, où des corbeaux lui apportent à manger."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Son peuple le rejette. Et le Coran, que dit-il de lui ?",
+          "options": [
+            "« Paix sur Ilyas. »",
+            "« Oubliez Ilyas. »",
+            "« Ilyas a perdu. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Les gens de sa ville le traitent de menteur, mais Allah parle de lui avec honneur. Leur avis ne change pas la vérité."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Le Coran dit qu'on se souvient encore d'Ilyas en bien. Il l'appelle un serviteur croyant, et l'un de ceux qui font le bien. Mais il ne raconte pas la fin de sa vie, et les récits qui le disent toujours vivant ne sont pas sûrs."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Dire ce qui est juste",
+          "moral": "Tu peux avoir raison même quand presque tout le monde pense autrement. Parle avec des mots simples et respectueux, et rappelle-toi qu'Allah connaît la vérité."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "storyTitle": "Nuh (Noah), the prophet of patience",
+  "numberOfEpisodes": 4,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The people of the five statues",
+      "hook": "Long after Adam, a whole people worships five statues, and nobody really knows why any more.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "After Adam, people hold on to his message for a long time: worship Allah alone and do good. Among them live men of strong faith, loved by everyone. When they die, Shaytan, the enemy of humans, whispers an idea that seems kind: make statues in the places where these men used to sit, and give them their names."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "At first, nobody worships these statues. What will happen as time goes by?",
+          "options": [
+            "People will let them fall to pieces.",
+            "People will see the trap and break them.",
+            "People will forget their story and worship them."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Shaytan is patient. He starts with an idea that seems kind, respect for good men, then he waits for people to forget."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Those who made the statues die too, and people forget why they are there. Later on, people start to worship them. Allah then chooses a man from this people, Nuh, and asks him to pass on His message. Nuh tells them: \"Worship Allah, there is no other deity but Him.\""
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The leaders of the people look down on him. \"You are a man like us,\" they tell him, \"and those who follow you are the poorest among us.\" To one another they keep saying: \"Never give up your statues!\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do the leaders not want to listen to Nuh?",
+          "options": [
+            "They think they are better than him and his companions.",
+            "They think he wants to take their money.",
+            "They find what he says too complicated."
+          ],
+          "correctAnswer": 0,
+          "explanation": "The leaders do not think about what Nuh says. They only look at who speaks and who listens, and their pride keeps them from hearing the rest."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Asking questions",
+          "moral": "A mistake can start with a good idea, then become a habit that everyone follows. Ask yourself why you do things, and listen to what is right, whoever says it."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "950 years without giving up",
+      "hook": "His people block their ears, but Nuh refuses to stop.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Nuh speaks to his people day and night, in front of everyone and also in secret. He tells them to ask forgiveness of Allah, who will give them rain, children, gardens and rivers. But the more he calls them, the further away they go. They block their ears and even hide under their clothes so as not to hear him."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "A few people believe Nuh, and many of them are poor. The leaders cannot bear to see them around him. Yet Nuh refuses to send them away, and he answers that he asks nobody for money."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The leaders look down on the poor believers. What does Nuh look at?",
+          "options": [
+            "The work they can do.",
+            "What is in their hearts.",
+            "The help they can give him."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Nuh answers that Allah knows better than anyone what is in these people's hearts. For him, a person's worth does not show in their money."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "So the leaders threaten him: \"If you do not stop, Nuh, we will kill you with stones!\" But Nuh goes on. He stays 950 years with his people, and in all that time, very few believe him."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Nuh go on for so long?",
+          "options": [
+            "He wants to become the leader of his people.",
+            "He wants to show that he is the strongest.",
+            "He wants to pass on Allah's message."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Nuh wants neither money nor power. He does what Allah asked of him, even when almost nobody listens."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "One day, Allah tells him that nobody else will believe, and that he should not be sad. Nuh cannot take any more. He turns to Allah and asks Him: \"I have lost, come to my help.\""
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Keep doing good",
+          "moral": "Doing what is right keeps all its value, even when results are slow or never come. You are responsible for your efforts, not for how others respond."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The ark and the great flood",
+      "hook": "Nuh builds a very big ship, and everyone makes fun of him.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah asks Nuh to build an ark, a very big ship made of planks and nails, and He shows him how. Every time the leaders pass by, they make fun of him. Nuh answers that one day it will be their turn, and he goes on working."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Then the promised sign comes: water comes out of an oven. Nuh brings aboard a pair of every animal, his family and the small group of believers, but not those who refuse to believe. Then very heavy rain falls from the sky, water comes out of the earth too, and the two waters meet."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "The believers and the animals board the ark.",
+            "The leaders make fun of Nuh.",
+            "Very heavy rain falls from the sky.",
+            "Water comes out of an oven."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "Nuh builds the ark long before he sees the first drop of water. When the sign comes, he is ready, because he trusted Allah despite the mockery."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The ark sails between waves as high as mountains. Nuh then sees one of his sons, who has stayed apart, and he calls to him: \"My child, come aboard with us!\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will his son answer?",
+          "options": [
+            "\"I will go up a mountain.\"",
+            "\"Wait for me, I want to come!\"",
+            "\"Let my friends aboard first.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "His son thinks he can save himself on his own. Even facing the waves, he trusts the mountain more than his father's word."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"The mountain will protect me from the water,\" his son answers. Nuh tells him that on this day, nothing can protect him except the mercy of Allah. But a wave comes between them, and his son drowns."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Trusting before seeing",
+          "moral": "Nuh builds the ark while everyone laughs, without waiting to be understood. When something is right, do not wait for others to agree before you do it."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "A new life",
+      "hook": "The water goes away at last, but Nuh thinks of his son.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah tells the earth to swallow its water and the sky to stop. The water goes down, and the ark comes to rest on a mountain, Mount Judi. Nuh thinks of his son and says to Allah: \"Lord, my son is of my family, and Your promise is true.\""
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah answers that this son is not of his family, because he did wrong, and tells him not to ask about what he does not know. Nuh's wife also refused his message. Being married to a prophet did not save her."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Nuh do after Allah's answer?",
+          "options": [
+            "He will get angry.",
+            "He will ask Allah for forgiveness.",
+            "He will ask the question once more."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Nuh loves his son, and he told Allah of his pain. But he accepts that Allah knows things that he does not."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Nuh asks for forgiveness at once. Allah then tells him to leave the ark, with His peace and His blessings, and life begins again. The Quran says that Nuh's children and their families are the ones who remain, which is why he is sometimes called the second father of humans."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "The Quran describes Nuh as a man who thanks Allah a great deal. The Prophet Muhammad ﷺ tells that on the Day of Judgement, Nuh's people will say they received no message. But the Muslims will tell the truth: yes, Nuh did pass on what Allah entrusted to him."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Nuh's son is lost, but the poor believers are saved. Why?",
+          "options": [
+            "Because they are stronger than him.",
+            "Because they arrived before him.",
+            "Because they chose to believe."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Having a prophet for a father is not enough. People whom everyone looked down on are saved, because they chose to listen."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Each person chooses",
+          "moral": "You can love someone and advise them, but you cannot choose for them. Do your best, then trust Allah with the rest."
+        }
+      ]
+    }
+  ]
+}

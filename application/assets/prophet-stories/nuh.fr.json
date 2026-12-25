@@ -1,0 +1,243 @@
+{
+  "storyTitle": "Nuh (Noé), le prophète de la patience",
+  "numberOfEpisodes": 4,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le peuple aux cinq statues",
+      "hook": "Longtemps après Adam, tout un peuple adore cinq statues, et plus personne ne sait vraiment pourquoi.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Après Adam, les gens gardent longtemps son message : adorer Allah seul et faire le bien. Parmi eux vivent des hommes très croyants, que tout le monde aime. Quand ils meurent, Shaytan, l'ennemi des humains, souffle aux gens une idée qui semble gentille : faire des statues à l'endroit où ces hommes s'asseyaient, et leur donner leurs noms."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Au début, personne n'adore ces statues. Que va-t-il arriver avec le temps ?",
+          "options": [
+            "Les gens vont les laisser tomber en morceaux.",
+            "Les gens vont comprendre le piège et les casser.",
+            "Les gens vont oublier leur histoire et les adorer."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Shaytan est patient. Il commence par une idée qui semble gentille, le respect pour des hommes bons, puis il attend que les gens oublient."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Ceux qui ont fait les statues meurent à leur tour, et on oublie pourquoi elles sont là. Plus tard, les gens commencent à les adorer. Allah choisit alors un homme de ce peuple, Nuh, et lui demande de transmettre Son message. Nuh dit aux siens : « Adorez Allah, il n'y a pas d'autre divinité que Lui. »"
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Les chefs du peuple le prennent de haut. « Tu es un homme comme nous, lui disent-ils, et ceux qui te suivent sont les plus pauvres d'entre nous. » Entre eux, ils se répètent : « N'abandonnez jamais vos statues ! »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi les chefs ne veulent-ils pas écouter Nuh ?",
+          "options": [
+            "Ils se croient meilleurs que lui et ses compagnons.",
+            "Ils pensent qu'il veut leur prendre leur argent.",
+            "Ils trouvent qu'il parle de choses trop compliquées."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Les chefs ne réfléchissent pas à ce que dit Nuh. Ils regardent seulement qui parle et qui l'écoute, et leur orgueil les empêche d'entendre le reste."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Se poser des questions",
+          "moral": "Une erreur peut commencer par une bonne idée, puis devenir une habitude que tout le monde suit. Demande-toi pourquoi tu fais les choses, et écoute ce qui est juste, peu importe qui le dit."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "950 ans sans abandonner",
+      "hook": "Son peuple se bouche les oreilles, mais Nuh refuse de s'arrêter.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Nuh parle à son peuple le jour et la nuit, devant tout le monde et aussi en secret. Il leur dit de demander pardon à Allah, qui leur donnera la pluie, des enfants, des jardins et des rivières. Mais plus il les appelle, plus ils s'éloignent. Ils se bouchent les oreilles et se cachent même sous leurs vêtements pour ne plus l'entendre."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Quelques personnes croient Nuh, et beaucoup d'entre elles sont pauvres. Les chefs ne supportent pas de les voir autour de lui. Nuh refuse pourtant de les chasser, et il répond qu'il ne demande d'argent à personne."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les chefs méprisent les croyants pauvres. Et Nuh, que regarde-t-il chez eux ?",
+          "options": [
+            "Le travail qu'ils peuvent faire.",
+            "Ce qu'ils ont dans le cœur.",
+            "L'aide qu'ils peuvent lui donner."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Nuh répond qu'Allah sait mieux que personne ce que ces gens ont dans le cœur. Pour lui, la valeur d'une personne ne se voit pas à son argent."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Alors les chefs le menacent : « Si tu n'arrêtes pas, Nuh, nous te tuerons à coups de pierres ! » Mais Nuh continue. Il reste 950 ans avec son peuple, et malgré tout ce temps, très peu de gens le croient."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Nuh continue-t-il pendant si longtemps ?",
+          "options": [
+            "Il veut devenir le chef de son peuple.",
+            "Il veut montrer qu'il est le plus fort.",
+            "Il veut transmettre le message d'Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Nuh ne cherche ni l'argent ni le pouvoir. Il fait ce qu'Allah lui a demandé, même quand presque personne ne l'écoute."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Un jour, Allah lui dit que personne d'autre ne croira, et qu'il ne doit pas être triste. Nuh n'en peut plus. Il se tourne vers Allah et Lui demande : « J'ai perdu, viens à mon aide. »"
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Continuer à faire le bien",
+          "moral": "Faire ce qui est juste garde toute sa valeur, même quand les résultats tardent ou ne viennent pas. Tu es responsable de tes efforts, pas de la réponse des autres."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "L'arche et la grande inondation",
+      "hook": "Nuh construit un très grand bateau, et tout le monde se moque de lui.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah demande à Nuh de construire une arche, un très grand bateau fait de planches et de clous, et Il lui montre comment faire. Chaque fois que les chefs passent près de lui, ils se moquent. Nuh leur répond qu'un jour ce sera leur tour, et il continue à travailler."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Puis le signe annoncé arrive : de l'eau sort d'un four. Nuh fait monter un couple de chaque animal, sa famille et le petit groupe des croyants, mais pas ceux qui refusent de croire. Alors une pluie très forte tombe du ciel, l'eau sort aussi de la terre, et les deux eaux se rejoignent."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Les croyants et les animaux montent dans l'arche.",
+            "Les chefs se moquent de Nuh.",
+            "Une pluie très forte tombe du ciel.",
+            "De l'eau sort d'un four."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "Nuh construit l'arche bien avant de voir la première goutte d'eau. Quand le signe arrive, il est prêt, parce qu'il a fait confiance à Allah malgré les moqueries."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "L'arche avance entre des vagues hautes comme des montagnes. Nuh voit alors l'un de ses fils, resté à l'écart, et il l'appelle : « Mon enfant, monte avec nous ! »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va répondre son fils ?",
+          "options": [
+            "« Je vais aller sur une montagne. »",
+            "« Attends-moi, je veux monter ! »",
+            "« Fais d'abord monter mes amis. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Son fils croit qu'il peut se sauver tout seul. Même devant les vagues, il fait plus confiance à la montagne qu'à la parole de son père."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "« La montagne me protégera de l'eau », répond son fils. Nuh lui dit que ce jour-là, rien ne peut le protéger, sauf la bonté d'Allah. Mais une vague passe entre eux, et son fils se noie."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Faire confiance avant de voir",
+          "moral": "Nuh construit l'arche alors que tout le monde rit, sans attendre qu'on le comprenne. Quand une chose est juste, n'attends pas que les autres soient d'accord pour la faire."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Une nouvelle vie",
+      "hook": "L'eau s'en va enfin, mais Nuh pense à son fils.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah dit à la terre d'avaler son eau et au ciel de s'arrêter. L'eau descend, et l'arche se pose sur une montagne, le mont Judi. Nuh pense à son fils et dit à Allah : « Seigneur, mon fils est de ma famille, et Ta promesse est vraie. »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah lui répond que ce fils n'est pas de sa famille, parce qu'il a mal agi, et lui dit de ne pas demander ce qu'il ne connaît pas. La femme de Nuh aussi a refusé son message. Être mariée à un prophète ne l'a pas sauvée."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Nuh après la réponse d'Allah ?",
+          "options": [
+            "Il va se mettre en colère.",
+            "Il va demander pardon à Allah.",
+            "Il va poser la question encore une fois."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Nuh aime son fils, et il a dit sa peine à Allah. Mais il accepte qu'Allah sait des choses que lui ne sait pas."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Nuh demande tout de suite pardon. Allah lui dit alors de descendre de l'arche, avec Sa paix et Ses bénédictions, et la vie recommence. Le Coran dit que ce sont les enfants de Nuh et leurs familles qui restent, et c'est pourquoi on l'appelle parfois le deuxième père des humains."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Le Coran décrit Nuh comme un homme qui remercie beaucoup Allah. Le Prophète Muhammad ﷺ raconte qu'au Jour du Jugement, le peuple de Nuh dira n'avoir reçu aucun message. Mais les musulmans diront la vérité : oui, Nuh a bien transmis ce qu'Allah lui a confié."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Le fils de Nuh est perdu, mais les croyants pauvres sont sauvés. Pourquoi ?",
+          "options": [
+            "Parce qu'ils sont plus forts que lui.",
+            "Parce qu'ils sont arrivés avant lui.",
+            "Parce qu'ils ont choisi de croire."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Avoir un prophète pour père ne suffit pas. Des gens que tout le monde méprisait sont sauvés, parce qu'ils ont choisi d'écouter."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Chacun fait ses choix",
+          "moral": "Tu peux aimer quelqu'un et le conseiller, mais tu ne peux pas choisir à sa place. Fais de ton mieux, puis fais confiance à Allah pour le reste."
+        }
+      ]
+    }
+  ]
+}

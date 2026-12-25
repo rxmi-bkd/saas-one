@@ -1,0 +1,78 @@
+{
+  "storyTitle": "Idris, the prophet raised to a high rank",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The meeting in the fourth heaven",
+      "hook": "The Quran speaks of him in a few words, but they are very beautiful ones.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The Quran speaks of Idris in only a few words. It says that he is a prophet and a very sincere man, and it names him among those who are patient. We do not know the details of his life. Many scholars think that he lives after Adam and Shith, and before Nuh, but others think that he lives much later."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to tradition, Idris is the first man to do something. What is it?",
+          "options": [
+            "Build a ship.",
+            "Write with a pen.",
+            "Ride a horse."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Writing makes it possible to keep words and share them with others. It is the historian Ibn Ishaq who reports this account."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "According to Ibn Ishaq, Idris is the first to write with a pen. Other accounts say that he is also the first to sew clothes, and that before him, people wear animal skins. These accounts come from tradition, not from the Quran."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The Quran also says: \"We raised him to a high rank.\" Some scholars think that this means Paradise, others the fourth heaven. Much later, one night, the Prophet Muhammad ﷺ rises through the heavens with the angel Jibril. It is an extraordinary journey, called the Ascension. In the fourth heaven, he meets Idris and greets him."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will Idris welcome the Prophet Muhammad ﷺ?",
+          "options": [
+            "Like a stranger who must be questioned.",
+            "Like a student who comes to learn.",
+            "Like a brother who is welcome."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The two men did not live at the same time. But they are both prophets and serve the same Lord."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"Welcome, brother and prophet!\" answers Idris. Then he asks Allah for good things for him. The Quran says that Allah admitted Idris into His mercy, with Ismail and Dhul Kifl, because they were good men."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Tradition speaks of what Idris could do. What does the Quran remember?",
+          "options": [
+            "He is sincere and patient.",
+            "He is rich and powerful.",
+            "He is strong and fast."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Knowing how to write or sew is a good thing. But the Quran speaks first of what is in Idris's heart and of the way he lives."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "What remains of a person",
+          "moral": "We know very little about Idris, but we know that he was sincere and patient. Tell the truth and do good, even if few people see it, because Allah knows."
+        }
+      ]
+    }
+  ]
+}
