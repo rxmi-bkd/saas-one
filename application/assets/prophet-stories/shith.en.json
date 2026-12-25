@@ -1,0 +1,82 @@
+{
+  "storyTitle": "Shith (Seth), the son who carries on after Adam",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A gift after sadness",
+      "hook": "Adam and Hawwa have lost a son, and another child is about to be born.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Adam and Hawwa have lost their son Habil, killed by his brother Qabil. According to tradition, Allah then gives them another son, and they call him Shith, a name that means \"gift of Allah\"."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do Adam and Hawwa choose this name?",
+          "options": [
+            "Shith is born after Habil's death.",
+            "Shith is their very first child.",
+            "Shith is stronger than his brothers."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Nothing replaces a lost child. But Adam and Hawwa see this birth as a gift from Allah, and they say so in their son's name."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "The Quran does not mention Shith, and we know very little about him. The scholar Ibn Kathir and others say that he is a prophet, because of a hadith, a saying attributed to the Prophet Muhammad. But many specialists find that this hadith is not reliable enough. Allah knows better than we do."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "According to the historian Ibn Ishaq, when Adam feels death coming, he speaks to Shith and gives him his advice. He teaches him the hours of the day and the night, and how to worship Allah at each of these hours. He also tells him that a great flood will come later."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to tradition, what will Shith do after Adam's death?",
+          "options": [
+            "He will go and live far from the others.",
+            "He will let everyone decide for themselves.",
+            "He will take care of his people."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Adam has entrusted him with what matters most. Shith does not keep it to himself: he carries on after his father."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Still according to tradition, Shith carries on after Adam and takes care of his people. According to Ibn Abbas, a companion of the Prophet Muhammad, ten generations live between Adam and Nuh, and all of them follow the right path. When Shith's own life comes to an end, he entrusts his mission to his son Anush."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Adam gives his advice to Shith.",
+            "Shith entrusts his mission to Anush.",
+            "Shith is born after Habil's death."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            1
+          ],
+          "explanation": "The father speaks to the son, then the son speaks to his own child. This is how the right path goes on after Adam's death."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Passing on what matters",
+          "moral": "You can do great work without being well known. Take care of the good things you have been taught, then share them with those who come after you."
+        }
+      ]
+    }
+  ]
+}

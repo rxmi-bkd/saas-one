@@ -1,0 +1,202 @@
+{
+  "storyTitle": "Zakariya (Zacharie), le prophète qui garde espoir",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Une petite fille à protéger",
+      "hook": "Une mère fait une grande promesse à Allah, et un menuisier va recevoir une belle mission.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Zakariya est un prophète des enfants d'Israël, le peuple de Musa et de Dawud. On ne sait presque rien de sa jeunesse, car le Coran parle surtout de lui quand il est déjà vieux. Le Prophète Muhammad raconte qu'il est menuisier : il gagne sa vie en travaillant le bois de ses mains."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "À son époque, la femme d'un homme appelé Imran attend un bébé. Elle promet à Allah que cet enfant sera tout entier à Son service. Quand le bébé arrive, c'est une fille, et sa mère l'appelle Maryam."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va demander la mère à Allah pour sa fille ?",
+          "options": [
+            "De la rendre riche et célèbre.",
+            "De la protéger de Shaytan.",
+            "De la laisser vivre près d'elle."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Elle demande cette protection pour Maryam, et même pour ses futurs enfants. Allah accepte la petite fille avec bonté."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Mais qui va s'occuper de Maryam ? Selon la tradition, son père dirigeait la prière à Jérusalem, et les hommes de ce lieu veulent tous élever sa fille. Zakariya la demande aussi, car d'après les récits, sa femme est de la famille de Maryam."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi ces hommes veulent-ils tous s'occuper de Maryam ?",
+          "options": [
+            "C'est un honneur d'élever cette enfant.",
+            "Ils espèrent recevoir beaucoup d'argent.",
+            "Ils veulent l'éloigner de sa famille."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Maryam est la fille d'un homme respecté, et elle est promise au service d'Allah. S'occuper d'elle est une belle responsabilité, et personne ne veut la laisser à un autre."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Comme ils n'arrivent pas à se mettre d'accord, ils tirent au sort avec les roseaux qui leur servent à écrire. Certains récits racontent qu'ils les jettent dans une rivière : l'eau emporte tous les roseaux, sauf celui de Zakariya, qui reste à sa place. C'est ainsi qu'Allah lui confie Maryam."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Prendre soin des autres",
+          "moral": "S'occuper d'un enfant ou d'une personne plus faible est un honneur, pas un poids. Demande-toi qui, autour de toi, a besoin que tu prennes soin de lui."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Une prière en secret",
+      "hook": "Une réponse de Maryam touche Zakariya, et il ose demander ce qui semble impossible.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Maryam grandit bien, et elle passe beaucoup de temps à prier dans une pièce à part. Chaque fois que Zakariya vient la voir, il trouve près d'elle de la nourriture. Selon la tradition, ce sont des fruits d'été en plein hiver, et des fruits d'hiver en plein été."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Zakariya lui demande d'où vient cette nourriture. Que va répondre Maryam ?",
+          "options": [
+            "« Je l'ai cueillie au jardin. »",
+            "« Ma mère me l'a apportée. »",
+            "« Cela vient d'Allah. »"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Maryam ajoute qu'Allah donne à qui Il veut, sans compter. Elle est encore jeune, mais elle sait à qui elle doit ce qu'elle reçoit."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "À ce moment-là, Zakariya se tourne vers Allah. Il est vieux, sa femme n'a jamais pu avoir d'enfant, et il a peur de ce que les gens feront après lui. Il parle à Allah en secret : « Seigneur, mes os sont faibles et mes cheveux sont blancs, mais Tu ne m'as jamais déçu quand je T'ai prié. »"
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Zakariya veut-il un fils ?",
+          "options": [
+            "Pour que quelqu'un guide les gens après lui.",
+            "Pour que quelqu'un garde tout son argent.",
+            "Pour que quelqu'un l'aide à la menuiserie."
+          ],
+          "correctAnswer": 0,
+          "explanation": "D'après les commentateurs du Coran, Zakariya ne pense pas à son argent. Il veut un fils qui continue son travail et qui plaise à Allah."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "« Seigneur, ne me laisse pas seul », dit Zakariya. Il est debout en prière quand des anges l'appellent et lui annoncent un fils, qui sera prophète. C'est Allah Lui-même qui a choisi son nom : Yahya, un nom que personne n'a reçu avant lui."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Zakariya est bouleversé : « Seigneur, comment aurais-je un fils, alors que je suis très vieux et que ma femme ne peut pas avoir d'enfant ? » La réponse est simple : « C'est facile pour Moi. Je t'ai créé, toi, alors que tu n'étais rien. »"
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Oser demander",
+          "moral": "Zakariya parle à Allah simplement, avec ses faiblesses et ses peurs. Toi aussi, tu peux Lui demander ce qui te tient à cœur, même quand cela semble impossible."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Trois jours sans parler",
+      "hook": "Zakariya vient de recevoir une nouvelle immense, et il demande un signe.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Zakariya demande un signe à Allah. D'après les commentateurs du Coran, il croit à la promesse, mais il veut que son cœur soit tranquille. Allah lui dit que pendant trois jours, il ne pourra parler aux gens que par gestes, alors qu'il est en bonne santé. Pendant ce temps, il doit beaucoup penser à Allah."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Zakariya sort et retrouve son peuple. Que va-t-il leur faire comprendre ?",
+          "options": [
+            "De le laisser se reposer trois jours.",
+            "De glorifier Allah matin et soir.",
+            "De préparer une fête pour son fils."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Glorifier Allah, c'est dire combien Il est grand. Même sans un mot, Zakariya continue à guider les gens et partage sa reconnaissance avec eux."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "La promesse se réalise : Allah guérit sa femme, et Yahya vient au monde. Allah lui donne la sagesse alors qu'il est encore un enfant, et le petit garçon est très bon avec ses parents."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Yahya vient au monde.",
+            "Zakariya prie Allah en secret.",
+            "Zakariya ne parle que par gestes.",
+            "Les anges annoncent un fils."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "explanation": "Tout commence par une prière que personne n'entend, sauf Allah. La réponse arrive alors que Zakariya est déjà très vieux."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Le Coran décrit cette famille avec tendresse : ils se dépêchent de faire le bien, ils prient Allah avec espoir et avec crainte, et ils restent humbles devant Lui. Plus tard, Maryam reçoit à son tour une grande nouvelle : Allah lui donne un fils, Isa. Le Prophète Muhammad dit que Yahya et Isa sont cousins."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "On ne sait pas avec certitude comment la vie de Zakariya se termine : les récits anciens ne sont pas d'accord entre eux. Mais le Coran garde de lui l'image d'un homme qui parle à Allah avec confiance, même quand tout semble impossible."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Zakariya est vieux et faible. Qu'est-ce qui reste fort chez lui ?",
+          "options": [
+            "Son goût pour les voyages.",
+            "Son pouvoir sur les gens.",
+            "Sa confiance en Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Son corps est fatigué, mais il se souvient qu'Allah ne l'a jamais déçu. C'est ce souvenir qui lui donne le courage de demander encore."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Il n'est jamais trop tard",
+          "moral": "Une réponse qui tarde n'est pas forcément un refus. Continue à espérer et à faire le bien, et dis merci quand la bonne nouvelle arrive."
+        }
+      ]
+    }
+  ]
+}

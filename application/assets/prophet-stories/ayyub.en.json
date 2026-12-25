@@ -1,0 +1,210 @@
+{
+  "storyTitle": "Ayyub (Job), the prophet who keeps his trust",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A man who loses everything",
+      "hook": "Ayyub has everything to be happy, until the day his trial begins.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ayyub is a prophet from the family of Ibrahim. According to scholars who explain the Quran, he is a very rich man, with large herds, fields and many children. Then he loses his wealth and his children, and he falls seriously ill. Little by little, people move away from him."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will his wife do?",
+          "options": [
+            "She will go back to live with her family.",
+            "She will stay and work to feed him.",
+            "She will ask the neighbours to care for him."
+          ],
+          "correctAnswer": 1,
+          "explanation": "She has lost everything too. Yet she does not think only of her own pain: she takes care of him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Still according to them, his wife used to live in wealth, and now she works for other people to feed him. Despite the pain, Ayyub keeps Allah in his thoughts, day and night."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "An account also tells of two friends who keep visiting him. Some scholars trace it back to the Prophet Muhammad, others think it comes from one of his companions instead. One day, one of them says to the other: \"Ayyub must have done something very wrong. Otherwise, Allah would have healed him by now.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "In this account, why does this friend accuse Ayyub?",
+          "options": [
+            "He thinks that hardship is always a punishment.",
+            "He is jealous of the wealth he once had.",
+            "He has heard someone tell his secret."
+          ],
+          "correctAnswer": 0,
+          "explanation": "He looks for a reason for this suffering, and thinks he finds it in the one who suffers. Yet he has no proof."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Still according to this account, when Ayyub hears of it, he answers that he does not know what this man is talking about. His friend is wrong: the Prophet Muhammad explains that the people who are tested the most are in fact the prophets."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Do not judge those who suffer",
+          "moral": "When someone goes through a hard time, do not look for what they did wrong. Stay close and help them, like Ayyub's wife."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Years of patience",
+      "hook": "The trial has lasted for years, and Ayyub turns to Allah.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The trial lasts a long time. The Quran does not say how long: depending on the account, it is three, seven or eighteen years. Ayyub stays patient, then he turns to Allah to speak to Him about his pain."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will he say to Allah?",
+          "options": [
+            "\"Why did this happen to me?\"",
+            "\"I have already waited far too long.\"",
+            "\"No one is more merciful than You.\""
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ayyub does not hide that he is suffering, but he does not blame Allah. Even at the hardest point, he remembers His mercy."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Ayyub says: \"Harm has touched me, and no one is more merciful than You.\" Then Allah answers him: \"Strike the ground with your foot.\""
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will he find?",
+          "options": [
+            "Cool water.",
+            "A hidden treasure.",
+            "A healing plant."
+          ],
+          "correctAnswer": 0,
+          "explanation": "It seems a tiny gesture for such a sick man. But Allah is the One who heals, and He can do it with something very simple."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Cool water is there, to wash with and to drink. Ayyub washes, he drinks, and Allah takes away the harm he had. After all these years, he is healed."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Ayyub washes and he is healed.",
+            "Ayyub falls ill.",
+            "Allah tells him to strike the ground.",
+            "Ayyub speaks to Allah about his pain."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "explanation": "Between the illness and the healing, there are years of patience. Ayyub never stopped trusting Allah."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Patient, but not silent",
+          "moral": "Being patient does not mean hiding your pain. You can tell Allah that you are hurting and ask for His help, without losing your trust in Him."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Everything given back",
+      "hook": "Ayyub is healed, and Allah will give him much more.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "According to the account of the two friends, Ayyub's wife finds that he is taking a long time to come back, and she goes to meet him. She sees a man in good health. \"Have you seen the prophet who was ill?\" she asks him. \"You look so much like him, when he was healthy.\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "In this account, what will he answer?",
+          "options": [
+            "\"I do not know him.\"",
+            "\"It is me.\"",
+            "\"He has left.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "She stayed by him through the worst years. Now she can share his joy."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"It is me,\" answers Ayyub. The Quran says that Allah gives him back his family, with as many people again. The Prophet Muhammad also tells that one day, while Ayyub is washing, golden locusts fall on him. He gathers them up, and Allah asks him: \"Have I not given you enough to do without this?\" Ayyub answers: \"Yes, but I cannot do without Your blessing.\""
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What matters most to Ayyub in this gold?",
+          "options": [
+            "He can become the richest man again.",
+            "He can show it to his friends.",
+            "It is a gift that comes from Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ayyub has already been given a lot. He does not only look at the gold, he looks at the One who gives it."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "There is still a promise to settle. The Quran speaks of it, without saying who it is about. According to the scholars, Ayyub got angry with his wife during his illness, and he swore to strike her once he was healed. But she took care of him with so much kindness!"
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What solution will Allah show him?",
+          "options": [
+            "Keep his word without hurting her.",
+            "Act as if he had promised nothing.",
+            "Wait a few more years."
+          ],
+          "correctAnswer": 0,
+          "explanation": "A promise made in anger must not hurt someone who has done nothing but good."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah tells him to take a handful of twigs and strike with it, to keep his word. Scholars explain that the twigs are thin and that a single stroke is enough: this is how Allah spares him from hurting his wife. The Quran says of him: \"We found him truly patient. What a good servant!\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "After anger, gentleness",
+          "moral": "When you are angry, do not promise or decide anything too quickly. And do not forget those who stayed by you when everything was going wrong."
+        }
+      ]
+    }
+  ]
+}

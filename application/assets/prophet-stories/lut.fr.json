@@ -1,0 +1,212 @@
+{
+  "storyTitle": "Lut (Loth), le prophète qui ne se tait pas",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Seul contre toute une ville",
+      "hook": "Lut arrive dans une ville où l'on fait le mal devant tout le monde.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Lut vit au temps d'Ibrahim. Selon la tradition, il est son neveu, le fils de son frère. Quand Ibrahim appelle les gens à adorer Allah seul, Lut le croit. Allah les sauve tous les deux de ceux qui refusent ce message, et les conduit vers une terre bénie."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah choisit Lut comme messager et l'envoie aux habitants d'une ville, que la tradition appelle Sadum. Là-bas, on attaque les voyageurs sur les routes, et on fait le mal devant tout le monde, dans les réunions. Les hommes vont vers d'autres hommes avec désir et laissent de côté leurs épouses."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Lut devant tout cela ?",
+          "options": [
+            "Quitter la ville sans rien dire.",
+            "Parler aux gens, sans demander d'argent.",
+            "Se taire pour garder des amis."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Lut pourrait rester tranquille dans son coin. Mais Allah lui a confié un message, et il le transmet sans rien chercher pour lui-même."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Lut leur dit : « Je suis un messager digne de confiance, et je ne vous demande pas d'argent. Craignez Allah et écoutez-moi. » Craindre Allah, c'est faire attention à ne pas faire ce qu'Il interdit. Lut leur dit aussi clairement que leurs actes sont mauvais."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Les gens de la ville ne veulent rien changer. « Si tu n'arrêtes pas, Lut, nous te chasserons ! » lui disent-ils. Ils se moquent de lui et de sa famille : « Ce sont des gens qui veulent rester purs ! »"
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi veulent-ils chasser Lut ?",
+          "options": [
+            "Il leur dit que leurs actes sont mauvais.",
+            "Il veut devenir le chef de leur ville.",
+            "Il leur demande trop d'argent."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Lut ne leur prend rien. Mais ses paroles les dérangent, et il leur semble plus facile de le chasser que de changer."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Ils le mettent même au défi de faire venir la punition d'Allah. Lut répond qu'il déteste ce qu'ils font, puis il se tourne vers Allah : « Seigneur, sauve-moi, avec ma famille, de ce qu'ils font. »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Rester fidèle à ses valeurs",
+          "moral": "Une chose ne devient pas juste parce que beaucoup de gens la font. Même si tu es seul, tu peux dire ce que tu crois et demander à Allah de t'aider."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Des invités en danger",
+      "hook": "Des inconnus arrivent chez Lut, et il a très peur pour eux.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Un jour, des anges quittent la maison d'Ibrahim, où ils ont annoncé la naissance d'un fils. Ils arrivent chez Lut sous l'apparence d'hommes, et Lut ne sait pas qui ils sont. « Voici un jour terrible », dit-il."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Lut est-il si inquiet ?",
+          "options": [
+            "Il n'a rien à leur donner à manger.",
+            "Il pense qu'ils viennent le voler.",
+            "Il a peur qu'on leur fasse du mal."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Lut connaît son peuple. Il ne pense pas à lui, mais à ses invités, et il ne sait pas comment les protéger."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Les gens de la ville lui ont interdit de recevoir du monde. Quand ils apprennent qu'il a des invités, ils accourent, bien décidés à s'en prendre à eux. Lut leur dit : « Voici mes filles, elles sont plus pures pour vous. » Beaucoup de savants expliquent qu'il parle des femmes de son peuple, qu'ils peuvent épouser."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Il ajoute : « Craignez Allah, et ne me faites pas honte devant mes invités. N'y a-t-il pas parmi vous un homme raisonnable ? » Mais personne ne l'écoute. Lut se sent seul : « Si seulement j'avais la force de vous résister, ou un appui solide ! »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "D'où va venir l'aide ?",
+          "options": [
+            "De ses invités.",
+            "D'un voisin courageux.",
+            "D'une armée envoyée par Ibrahim."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Lut croit devoir protéger ses invités. En réalité, ce sont eux qui apportent l'aide d'Allah, déjà présente dans sa maison."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Les invités lui disent : « Lut, nous sommes les envoyés de ton Seigneur. Ces gens ne pourront pas t'atteindre. » Et Allah fait perdre la vue à ceux qui veulent s'en prendre à eux."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Bien plus tard, le Prophète Muhammad demande à Allah de faire miséricorde à Lut, et il dit que Lut avait déjà un appui très solide. Les savants expliquent que cet appui, c'est Allah."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Un appui solide",
+          "moral": "Protège ceux qui comptent sur toi, comme Lut protège ses invités. Et quand tu te sens seul, souviens-toi que l'aide d'Allah est parfois plus proche que tu ne le crois."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Avant l'aube",
+      "hook": "Lut n'a plus que quelques heures pour quitter la ville.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les anges disent à Lut de partir pendant la nuit avec sa famille, de marcher derrière elle et de ne laisser personne se retourner. Ils le préviennent que sa femme ne sera pas sauvée, et que la punition arrivera à l'aube. « L'aube n'est-elle pas proche ? » lui disent-ils."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Combien y a-t-il de maisons de croyants dans toute la ville ?",
+          "options": [
+            "Aucune.",
+            "Une seule.",
+            "Une dizaine."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Le Coran dit qu'il n'y en a qu'une. Lut a parlé à toute une ville, et presque personne ne l'a écouté."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Lut part avec les siens avant le lever du jour. Pour sa femme, les savants ne sont pas d'accord : beaucoup disent qu'elle reste dans la ville, d'autres qu'elle part, puis se retourne."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Au lever du soleil, un cri terrible saisit les habitants. La ville est renversée, et des pierres d'argile tombent du ciel. Lut et sa famille sont sauvés, mais pas sa femme."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Lut quitte la ville pendant la nuit.",
+            "Les invités disent qui ils sont.",
+            "La ville est renversée au lever du soleil.",
+            "La foule accourt chez Lut."
+          ],
+          "correctAnswer": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "explanation": "Tout se passe en une nuit. Lut se sentait seul face à la foule, et il est à l'abri avant le lever du soleil."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi la femme de Lut n'est-elle pas sauvée ?",
+          "options": [
+            "Elle ne savait rien du danger.",
+            "Elle marchait moins vite que les autres.",
+            "Elle n'a pas cru au message de Lut."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Elle vivait avec un prophète, mais elle l'a trahi. Le Coran la cite avec la femme de Nuh : vivre près d'un homme juste ne suffit pas."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Le Coran dit que Lut fait partie des gens de bien et qu'Allah l'a fait entrer dans Sa miséricorde. Il dit aussi que les restes de la ville sont un signe : ils se trouvent sur un chemin connu, et des voyageurs passent devant le matin et la nuit."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Faire sa part",
+          "moral": "Lut n'a pas pu changer sa ville, mais il a transmis son message jusqu'au bout. Fais ce qui est juste, même si peu de gens te suivent : Allah voit tes efforts."
+        }
+      ]
+    }
+  ]
+}

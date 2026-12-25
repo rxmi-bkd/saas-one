@@ -1,0 +1,210 @@
+{
+  "storyTitle": "Yunus (Jonah), the man of the fish",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The overloaded ship",
+      "hook": "Yunus speaks to a whole city, and nobody wants to listen.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yunus is a messenger of Allah. According to scholars who explain the Quran, Allah sends him to the people of Nineveh, a city in what is now Iraq. He calls them to believe in Allah, but they refuse, and this goes on for a long time."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Yunus is angry. What will he do?",
+          "options": [
+            "Fight against the people.",
+            "Keep quiet and stay at home.",
+            "Leave the city without waiting."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yunus has had enough of being refused. But he leaves before Allah has decided for him and for his people."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yunus goes away without waiting for Allah's decision, and he does not think that leaving will bring him a trial. He boards a ship that is already full. According to the scholars, the waves grow very strong, and everyone is afraid of sinking. So the passengers decide to draw lots."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do they draw lots?",
+          "options": [
+            "To choose who will steer the ship.",
+            "To choose who will leave the ship.",
+            "To choose who will empty out the water."
+          ],
+          "correctAnswer": 1,
+          "explanation": "The ship is too heavy, and they think that one person less can save all the others. Nobody wants to be the one who chooses, so they draw lots."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "The lot falls on Yunus. According to the scholars, the passengers do not want to throw him into the sea, and they try again, but his name comes up three times. So Yunus throws himself into the water, and a very big fish swallows him."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Do not leave too soon",
+          "moral": "Tiredness and anger make you want to leave everything behind. Before you go, take time to calm down and ask Allah to guide you."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Inside the fish",
+      "hook": "Yunus is alone deep in the sea, and nobody knows where he is.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Inside the fish, everything is dark. According to the scholars, there is the darkness of the night, that of the sea and that of the fish's belly. They also tell that Allah ordered the fish not to hurt Yunus."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Yunus do in this darkness?",
+          "options": [
+            "He will call on Allah.",
+            "He will hit the fish.",
+            "He will lose all hope."
+          ],
+          "correctAnswer": 0,
+          "explanation": "No human can hear him in this place. Yunus knows that Allah still hears him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yunus calls on Allah: \"There is no deity but You. Glory be to You! I have truly been unjust.\""
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does he say he has been unjust?",
+          "options": [
+            "He regrets taking such a full ship.",
+            "He thinks he has tricked the passengers.",
+            "He admits that he made a mistake."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yunus does not blame his people, the passengers or the fish. He speaks only of what he himself did."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Allah answers him and saves him from his distress. The Quran says that if Yunus had not been one of those who glorify Allah, he would have stayed in that belly until the day the dead come back to life. We do not know how long he stays there."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Yunus admits his mistake.",
+            "Allah saves him from his distress.",
+            "Yunus leaves his people.",
+            "The fish swallows Yunus."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "Yunus walked away from his mission, but he did not walk away from Allah. Turning back to Him is how he is saved."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The words of Yunus are not only for him. The Prophet Muhammad explains that when a Muslim asks for something with these words, Allah answers."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Admitting your mistake",
+          "moral": "Everyone can make a mistake. Simply say what you did, ask Allah for forgiveness, and never think it is too late."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "A new chance",
+      "hook": "Yunus is safe, and his people have a surprise in store.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yunus finds himself on an empty shore, weak and ill. Allah makes a plant of the squash family grow over him. According to the scholars, its big leaves give shade, and its fruit can be eaten."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What does this plant show Yunus?",
+          "options": [
+            "That he must stay and live on this shore.",
+            "That Allah still takes care of him.",
+            "That he is already back in his city."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah did not only bring him out of the fish. He also gives him the time and the means to get his strength back."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Meanwhile, in the city that Yunus left, everything has changed. According to the scholars, the people see a punishment coming, the one Yunus had announced. They understand that he was telling the truth."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will they do?",
+          "options": [
+            "Ask Allah for forgiveness.",
+            "Run away to another city.",
+            "Hide in their houses."
+          ],
+          "correctAnswer": 0,
+          "explanation": "For a long time they refused to listen. But when they understand their mistake, they do not let pride stop them."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "They all go out together, with their children and their animals, and they ask for forgiveness. They believe, and Allah keeps the punishment away from them. The Quran gives them as a unique example: a whole city saved by its faith at that moment."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Allah sends Yunus to a hundred thousand people, or even more, and they believe. Some scholars think that they are the people he had left. The Quran places Yunus among the righteous, and the Prophet Muhammad asks that nobody say: \"I am better than Yunus.\""
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "What do Yunus and his people have in common?",
+          "options": [
+            "They travelled together on the sea.",
+            "They wanted to leave their city.",
+            "They turned back to Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "He did it in the darkness of the fish, they did it when they all went out of their city together. Both times, Allah answered."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Keeping hope for others",
+          "moral": "Do not be too quick to think that someone will never change. You too can make mistakes, come back and start again."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "storyTitle": "Ibrahim (Abraham), the friend of Allah",
+  "numberOfEpisodes": 7,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Questions that disturb",
+      "hook": "Everyone around Ibrahim worships statues, even his own father.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ibrahim grows up among a people who worship statues, but very early on, Allah guides him to the truth. He asks his people whether these statues hear them when they call, whether they can help them or harm them."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the people answer?",
+          "options": [
+            "\"Our ancestors already did the same.\"",
+            "\"They answer all our prayers.\"",
+            "\"They give us rain every year.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "They do not even say that the statues hear them. They follow a habit, without asking themselves whether it is right."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "According to the scholar Ibn Kathir, these people also worship lights in the sky. One evening, Ibrahim points to a star and says: \"This is my Lord!\" When it disappears, he says he does not love what disappears. He does the same with the moon, then with the sun, which is even bigger. But they too set in the end."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "According to Ibn Kathir and other scholars, why does Ibrahim speak this way?",
+          "options": [
+            "He does not yet know whom to worship.",
+            "He wants to learn to read the sky.",
+            "He wants to make his people think."
+          ],
+          "correctAnswer": 2,
+          "explanation": "For these scholars, Ibrahim has no doubt. He starts from what his people worship, to show them that what disappears cannot be the Lord of the world."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "\"I turn only to the One who created the sky and the earth,\" says Ibrahim. He also speaks to his father, Azar, very gently: \"My father, why do you worship what cannot hear, cannot see and does not help you at all?\" But Azar gets angry: \"If you do not stop, I will drive you away with stones. Go far away from me!\""
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Ibrahim answer his father?",
+          "options": [
+            "\"One day, you will regret these words.\"",
+            "\"Peace be on you. I will pray for you.\"",
+            "\"All right, I will say nothing more.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ibrahim does not agree with his father, but he does not answer his threats with threats. He loves him and fears for him."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "\"Peace be on you,\" Ibrahim answers. \"I will ask my Lord to forgive you.\" He does so, until the day he clearly understands that his father is an enemy of Allah. Then he stops. The Quran describes him as a patient and very gentle man."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Staying gentle and staying true",
+          "moral": "You can refuse a false idea without being disrespectful to the person who believes it. Ibrahim tells his father the truth, and he keeps his words gentle even when he is threatened."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The biggest of the statues",
+      "hook": "Everyone goes away, and Ibrahim is left alone with the statues.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The people still cling to their statues. Ibrahim swears to deal with them as soon as their backs are turned, and some people hear him. According to tradition, a feast day comes, and everyone goes away. Ibrahim stays behind."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "He goes up to the statues. According to tradition, the people have put food in front of them. \"Do you not eat?\" he asks them. \"Why do you not speak?\" Then he breaks them all, except the biggest one."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Ibrahim leave the biggest statue standing?",
+          "options": [
+            "It is too hard to break.",
+            "It belongs to his father.",
+            "It will be used to make people think."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ibrahim is preparing a question. If this statue is really powerful, it should be able to say what happened."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "When they come back, the people look for the culprit. Some have heard a young man speak against the statues, a certain Ibrahim. He is brought in front of everyone: \"Are you the one who did this to our deities?\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Ibrahim answer?",
+          "options": [
+            "\"Go and ask your statues!\"",
+            "\"I do not know, I was asleep.\"",
+            "\"Sorry, I will repair them.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ibrahim is not trying to hide. He wants the people to say for themselves that these statues can do nothing."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"The biggest one did it. Ask them, if they can speak!\" For a moment, the people tell one another that they are wrong. Then they change their minds: \"You know very well that they do not speak!\" \"Then why do you worship what can neither help you nor harm you?\" asks Ibrahim. \"You make them yourselves, when it is Allah who created you.\""
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "The people say that the statues do not speak.",
+            "Ibrahim breaks the statues.",
+            "Ibrahim is brought in front of everyone.",
+            "Everyone leaves for the feast."
+          ],
+          "correctAnswer": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "explanation": "Ibrahim leads the people to the truth step by step. They even say it out loud, but they do not dare to follow it through."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Daring to change your mind",
+          "moral": "For a moment, these people see their mistake, then they go back to their habits. When you understand that you were wrong, do not act as if nothing happened: it is the right time to change."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The fire and the king",
+      "hook": "The people have no answer left for Ibrahim, so they light a fire.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "With no answer left, the people choose force. \"Burn him,\" they say, \"and defend your deities!\" They build a great fire to throw Ibrahim into."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What does Ibrahim say as he is about to be thrown into the fire?",
+          "options": [
+            "\"Wait, I will say nothing more!\"",
+            "\"Allah is enough for us, He protects us.\"",
+            "\"You will all regret this one day!\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Everyone is against him, and he has no way to defend himself. He still has his trust in Allah, and it is enough for him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"Allah is enough for us,\" says Ibrahim, \"He is the best protector.\" Then Allah speaks to the fire: \"O fire, be cool for Ibrahim, and let him be safe.\" Ibrahim is saved, and those who wanted to harm him are the ones who lose."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The Quran also tells of his meeting with a very proud king. Tradition calls this king Namrud, and some accounts place this meeting after the fire. Ibrahim tells him: \"My Lord is the One who gives life and death.\" The king answers: \"I too give life and death.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Ibrahim ask of the king in reply?",
+          "options": [
+            "To make the rain fall.",
+            "To heal a sick man.",
+            "To bring the sun from the west."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ibrahim chooses something that everyone sees each morning. He does not need to shout: a single request is enough."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"Allah brings the sun from the east,\" says Ibrahim. \"So bring it from the west!\" The king finds nothing more to say. It is Allah who gave him his kingdom, but he has forgotten it."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "What sets Ibrahim apart from the king?",
+          "options": [
+            "Ibrahim relies on Allah, the king on his power.",
+            "Ibrahim relies on his strength, the king on his soldiers.",
+            "Ibrahim relies on his people, the king on his gold."
+          ],
+          "correctAnswer": 0,
+          "explanation": "The king thinks he is Allah's equal because he rules over people. Ibrahim has neither throne nor power, but he knows where everything that exists comes from."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Standing firm when you are alone",
+          "moral": "Ibrahim has neither a crowd nor soldiers with him, yet he does not waver. When you feel alone in defending what is right, remember that Allah sees you."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Far from home",
+      "hook": "Ibrahim leaves his people without knowing what lies ahead.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ibrahim understands that he must leave. \"I am going to my Lord,\" he says, \"He will guide me.\" Lut believes in him, and Allah leads them both to a blessed land. The Prophet Muhammad says that Sarah, Ibrahim's wife, makes the journey too."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "One day, Ibrahim asks Allah to show him how He brings the dead back to life. \"Do you not believe yet?\" Allah asks him."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Ibrahim answer?",
+          "options": [
+            "\"No, I need proof first.\"",
+            "\"Yes, but I want to reassure my heart.\"",
+            "\"Yes, but my people want proof.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ibrahim already believes. He asks to see so that his heart can be fully at peace, and Allah agrees to answer him."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah tells him to take four birds, put pieces of them on several mountains, then call them: they will come to him very quickly. Ibrahim also asks for a child who will be among the good. He is already old when Allah gives him a first son, Ismail. The child's mother is called Hajar."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Ismail is still a baby when Allah asks Ibrahim for something very hard: to take him and his mother to an empty valley, where Makkah stands today, and to leave them there. Ibrahim obeys. Once they can no longer see him, he raises his hands to Allah."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will he ask for them?",
+          "options": [
+            "Gold and a big house.",
+            "A horse to go back home.",
+            "People who love them, and fruit."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ibrahim does not forget them as he leaves. He asks for what this valley lacks most: company and food."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "\"Lord, I have left part of my family in a valley where nothing grows, so that they may pray. Make people love them, and give them fruit to eat.\" Allah does not abandon them: the story of Ismail tells how."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Asking without shame",
+          "moral": "Ibrahim talks to Allah about everything: his heart, his wish for a child, his family far away. You too can simply tell Him what you lack and what worries you."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "Ibrahim's dream",
+      "hook": "Ibrahim waited a very long time for a child, and a dream turns everything upside down.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The years go by, and Ibrahim's son is old enough to go about with him. Then Ibrahim sees in a dream that he sacrifices his son, which means taking his life to obey Allah. And the dreams of prophets come from Allah. The Quran does not name this son, but many scholars think it is Ismail."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Ibrahim do after this dream?",
+          "options": [
+            "He will talk to his son about it.",
+            "He will hide it from everyone.",
+            "He will go far away from his son."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ibrahim does not take his son by surprise. He speaks to him with trust and asks him what he thinks."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"My son,\" he tells him, \"I see myself in a dream sacrificing you. What do you think?\""
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will his son answer?",
+          "options": [
+            "\"Father, it is only a bad dream.\"",
+            "\"Father, wait until I am older.\"",
+            "\"Father, do what you are asked.\""
+          ],
+          "correctAnswer": 2,
+          "explanation": "The boy understands that this request comes from Allah. He does not boast of his courage: he relies on Allah to help him be patient."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "\"My dear father, do what you are asked. If Allah wills, you will see that I am patient.\" They both accept, and Ibrahim lays his son down, his forehead against the ground. At that moment, Allah calls him: \"Ibrahim! You have done what the dream asked.\""
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "His son is saved. In his place, Allah gives them a great animal to sacrifice, a ram according to tradition. Allah did not want this child to die: it was a test. Every year, Muslims remember it at the feast of sacrifice."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Ibrahim accept such a hard test?",
+          "options": [
+            "He is afraid of what people will say.",
+            "He trusts Allah more than anything.",
+            "He thinks his son has done wrong."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ibrahim loves his son, and that is what makes the test so hard. The Quran says that Allah rewards those who do good."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Trust in hard times",
+          "moral": "A father and his son go through a terrible moment together, by talking to each other and trusting Allah. When something hard happens to you, do not stay alone: talk about it, and turn to Him."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "Unknown visitors",
+      "hook": "Strangers enter Ibrahim's home, and they are not what they seem.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "One day, visitors whom Ibrahim does not know enter his home. \"Peace!\" they say. \"Peace,\" he answers. He quietly goes to his family, without delay, and comes back with a fat roasted calf."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the visitors do with this meal?",
+          "options": [
+            "They will eat it all very fast.",
+            "They will not touch it.",
+            "They will offer to pay for it."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ibrahim gave the best he had to strangers, without asking them any questions. So their refusal is very strange."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"Will you not eat?\" asks Ibrahim, and he begins to be afraid of them. \"Do not be afraid,\" they tell him. They are angels, sent to the people of Lut."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Sarah is standing close by, and she laughs. The angels tell her that she will have a son, Ishaq, and that after Ishaq will come Yaqub. Sarah is very surprised, because she is old, her husband is too, and she has never been able to have a child."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the angels answer Sarah?",
+          "options": [
+            "\"Are you surprised by what Allah decides?\"",
+            "\"You are wrong, you are still young.\"",
+            "\"You will have to wait a long time yet.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sarah looks at her age and her husband's. The angels remind her that something impossible for us is still possible for Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"Are you surprised by what Allah decides? May His mercy be on you, people of this house!\" The fear leaves Ibrahim, and he thinks at once of the people of Lut, who have done much harm and whom the angels are coming to punish. He speaks up for them, but he is told to stop: Allah's decision is made."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Ibrahim speak up for the people of Lut?",
+          "options": [
+            "He thinks they have done nothing wrong.",
+            "He hopes to get something from them.",
+            "He is gentle and patient with people."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ibrahim has just received very good news, and yet he thinks of others. At that very moment, the Quran recalls that he is patient and very gentle."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "A heart open to others",
+          "moral": "Ibrahim feeds strangers, and he even worries about people who have done wrong. Give a warm welcome to those who come to you, and keep hoping for good for everyone."
+        }
+      ]
+    },
+    {
+      "episodeId": 7,
+      "title": "The house of Allah",
+      "hook": "Years later, a father and his son meet again in the valley of Makkah.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ismail has grown up in Makkah. One day, Ibrahim comes to see him and finds him under a tree, sharpening his arrows. They greet each other with the affection of a father and a son. \"Ismail,\" says Ibrahim, \"Allah has asked something of me.\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Ismail answer?",
+          "options": [
+            "\"Do what your Lord asks of you.\"",
+            "\"Wait, I must finish my arrows.\"",
+            "\"First explain to me why.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ismail does not yet know what Allah has asked, but he already encourages his father. He has the same trust as him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"Will you help me?\" \"I will help you.\" Ibrahim points to a small hill: that is where he must build the Kaaba, a house where Allah alone is worshipped. Ismail brings the stones, and Ibrahim builds. When the walls get too high, Ismail brings him a big stone to stand on."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "As they work, they keep saying: \"Lord, accept this from us.\" They also ask Allah to send one day, from among their descendants, a messenger who will teach people the Book and wisdom. The scholar Ibn Kathir explains that this messenger is the Prophet Muhammad."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do they ask Allah to accept their work?",
+          "options": [
+            "They did not finish in time.",
+            "They fear the walls will fall.",
+            "They stay humble before Him."
+          ],
+          "correctAnswer": 2,
+          "explanation": "They are building the house of Allah, and yet they do not boast. What matters to them is that Allah is pleased with their work."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Allah then asks Ibrahim to call people to the pilgrimage, a journey to come and worship Him in Makkah. Some accounts say that Ibrahim wonders how his voice can reach so far, and that Allah promises to make it heard. The Quran says that people will come on foot and on their mounts, by every road."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah took Ibrahim as a friend, and many prophets are born in his family. The Prophet Muhammad says that he saw him in a dream in a garden, surrounded by children who died very young. And still today, Muslims ask Allah to bless Muhammad and his family, as He blessed Ibrahim and his family."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Doing good without boasting",
+          "moral": "Ibrahim and Ismail work hard, then simply ask for their effort to be accepted. Do your best, even when nobody is watching, and stay humble: Allah sees what you do."
+        }
+      ]
+    }
+  ]
+}

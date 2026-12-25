@@ -1,0 +1,65 @@
+{
+  "storyTitle": "Alyasa (Elisha), the companion of Ilyas",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "After Ilyas",
+      "hook": "The Quran mentions his name, but we know almost nothing certain about his life.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The Quran names Alyasa twice, alongside other prophets, but it does not tell his story. So we know almost nothing certain about his life. What follows comes from traditional accounts."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "According to these accounts, Alyasa is close to the prophet Ilyas. Some even say that he is his cousin. When Ilyas has to hide from the king of Baalbek, Alyasa hides with him, on a mountain near Damascus. Then comes the day when Ilyas is gone."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "According to these accounts, what will Alyasa do?",
+          "options": [
+            "He will teach a different message.",
+            "He will stay hidden in the mountain.",
+            "He will carry on the work of Ilyas."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Alyasa saw up close the dangers Ilyas faced. Yet he agrees to carry on after him."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Still according to these accounts, Allah chooses Alyasa as a prophet after Ilyas. He does not invent a new path: he goes on calling people to Allah and stays faithful to what Ilyas taught, until the end of his life."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "We know little about Alyasa. Where does the Quran place him?",
+          "options": [
+            "Among the richest.",
+            "Among the best.",
+            "Among the oldest."
+          ],
+          "correctAnswer": 1,
+          "explanation": "A life can be little known to people and have great value to Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The Quran says that Alyasa is among the best. It also says that Allah gave these prophets the Book, wisdom and prophethood, and it asks the Prophet Muhammad to follow their path."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Carrying on what is good",
+          "moral": "You do not need to be the first to do something great. Carrying on the good that someone else began counts too, even if few people notice."
+        }
+      ]
+    }
+  ]
+}

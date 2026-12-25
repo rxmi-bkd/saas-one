@@ -1,0 +1,686 @@
+{
+  "storyTitle": "Musa (Moses), the one Allah spoke to",
+  "numberOfEpisodes": 9,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A baby on the river",
+      "hook": "Pharaoh has little boys killed, and a mother looks for a way to save hers.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "In Egypt, a very powerful king, Pharaoh, thinks he is above everyone. He mistreats a people he has weakened, the children of Israel, that is, the descendants of the prophet Yaqub. He even has their little boys killed, and lets the girls live."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "This is when Musa is born. His mother is afraid for him. Allah then inspires her with what to do: feed him, then, when she fears for his life, put him in a chest and lay it on the river. He promises to give her child back to her and to make him a messenger."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Musa's mother dare to lay her baby on the river?",
+          "options": [
+            "She trusts the promise of Allah.",
+            "She thinks Pharaoh has changed his mind.",
+            "She knows someone on the other bank."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Letting her child go is terrible for her. But Allah has promised to give him back, and she leans on that promise."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The river carries the chest to the bank, and it is Pharaoh's people who find the baby. His mother's heart is empty, and she comes close to telling everything, but Allah gives her the strength to stay silent. She asks Musa's sister to follow him from a distance, without being noticed."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Pharaoh's wife do when she sees the baby?",
+          "options": [
+            "She will hide him without telling Pharaoh.",
+            "She will ask Pharaoh not to kill him.",
+            "She will send people to find his real mother."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah protects Musa in the very house of his enemy. He puts love for him in the hearts of those who see him."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Pharaoh's wife, Asiya, loves the baby as soon as she sees him: \"He will be a joy for you and for me. Do not kill him!\" But Musa refuses the milk of every nurse, the women who breastfeed other people's babies. His sister then suggests a family that will take good care of him. That is how Musa finds his mother's arms again, as Allah promised."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Musa refuses the nurses' milk.",
+            "His mother lays the chest on the river.",
+            "Musa is back with his mother.",
+            "Pharaoh's people find the baby."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "Everything that seemed to take Musa away from his mother ends up bringing him back to her. Allah keeps His promise."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "When you cannot see what comes next",
+          "moral": "Musa's mother does not know how her son will come back, but she does what Allah asked of her. When you have done all you can, trust Allah with the rest."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The flight to Madyan",
+      "hook": "A single punch changes Musa's whole life.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Musa spends his childhood in Pharaoh's house. When he becomes a man, Allah gives him wisdom and knowledge. One day, he enters the city and sees two men fighting: one is from his people, the other from the enemy side. The first one calls to him for help. Musa punches the other, and the man dies."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Musa did not mean to kill him. What will he do right away?",
+          "options": [
+            "Blame the man who called him for help.",
+            "Ask Pharaoh to protect him.",
+            "Admit his mistake and ask Allah for forgiveness."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Musa does not look for an excuse. He says: \"Lord, I have wronged myself,\" and Allah forgives him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Musa promises never to help those who do wrong. But the next day, a man comes running: \"Musa, the leaders are planning your death. Get away from here!\" Musa leaves the city full of fear, and he asks Allah to save him and to show him the way."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "He reaches Madyan, near a watering place where shepherds are giving water to their animals. Two women are waiting to one side with their flock. They explain to him that they will go after the shepherds, and that their father is very old."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Musa is on the run, far from home. What will he do?",
+          "options": [
+            "Ask them for food and a place to sleep.",
+            "Water their animals and ask for nothing.",
+            "Hide so that nobody recognises him."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa needs help himself, but he first sees the needs of others. Afterwards he sits in the shade and asks Allah, not people."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "In the shade, Musa says: \"Lord, I am in great need of the good You will send me.\" Soon one of the two women comes back, modestly: her father invites him so that he can thank him. The old man listens to his story and reassures him. One of his daughters advises him to hire Musa, because he is strong and can be trusted."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The father offers Musa marriage to one of his daughters if he works for him for eight years, or ten if he is willing. Musa accepts, and according to Ibn Abbas, a companion of the Prophet Muhammad, he chooses the longer time. The Quran does not name this old man: some scholars think he is the prophet Shuayb, others do not."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Musa arrives in Madyan with nothing. What changes his situation?",
+          "options": [
+            "A good turn done for two strangers.",
+            "His former life in Pharaoh's house.",
+            "An argument with the shepherds."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa expected nothing in return. Yet Allah answers his request, and gives him shelter, work and a family."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Getting up after a mistake",
+          "moral": "Musa made a serious mistake, but it did not decide his whole life. Admit your wrongs, ask forgiveness, then start doing good again right where you are."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The fire in the valley",
+      "hook": "Musa goes to fetch a little fire, and his life is about to change.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Once his time of work is over, Musa sets off with his family. Towards a mountain, he notices a fire. He asks his family to wait for him: he wants to bring back something to warm them, or find someone who can show him the way."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Near the fire, a voice calls him: \"Musa! I am your Lord. Take off your sandals, you are in the sacred valley of Tuwa.\" Allah tells him that He has chosen him, and asks him to worship Him and to pray. Then He asks what he is holding in his hand. \"It is my staff,\" Musa answers. \"I lean on it, and I shake down leaves for my sheep.\""
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Allah tells him to throw his staff on the ground. What will happen?",
+          "options": [
+            "The staff will catch fire.",
+            "The staff will grow leaves.",
+            "The staff will become a snake."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Allah turns a simple shepherd's staff into a sign. What Musa uses every day will serve him in front of the most powerful man in Egypt."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Musa backs away in fright. Allah tells him to pick up the snake without fear, and it becomes a staff again. Musa then puts his hand inside his garment, and it comes out all white, with no illness. These are two signs for Pharaoh, because Allah is sending Musa to him. But Musa killed a man in Egypt, and he finds it hard to express himself."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Musa is afraid of this mission. What will he ask Allah for?",
+          "options": [
+            "An army to fight Pharaoh.",
+            "The help of his brother Harun.",
+            "A few years to get ready."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa does not refuse the mission or hide his fears. He asks for courage, for easier speech, and for a brother he can count on."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Harun speaks better than he does, and Allah agrees to send him too. He tells them to go to Pharaoh and speak to him gently. He reassures them: \"Do not be afraid, I am with you. I hear and I see.\""
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why speak gently to such a cruel king?",
+          "options": [
+            "To give him a chance to think.",
+            "To make him believe they admire him.",
+            "To get a place in his palace."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Allah says that Pharaoh may think it over. Even the worst of men has the right to hear the truth spoken gently."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Being afraid and going anyway",
+          "moral": "Musa tells Allah his fears, asks for help, then he goes. Being afraid is nothing to be ashamed of: talk about what worries you, and find someone to move forward with you."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Facing Pharaoh",
+      "hook": "Musa returns to Egypt, before the king he ran from.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Musa and Harun tell Pharaoh that they are sent by the Lord of the universe, and they ask him to let the children of Israel go. Pharaoh answers: \"Did we not raise you in our home? And you killed a man!\" Musa does not deny what he did, but he reminds him that he has made a whole people his slaves."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Pharaoh threatens him with prison. So Musa throws his staff, which becomes a snake, and he shows his white hand. Pharaoh declares that it is magic. He sends for the best magicians, and a meeting is set in front of everyone, on a feast day."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What are Pharaoh and his leaders afraid of?",
+          "options": [
+            "That Musa will spoil the feast.",
+            "That the magicians will ask for too much money.",
+            "That Musa will take their land and their power."
+          ],
+          "correctAnswer": 2,
+          "explanation": "They accuse Musa of wanting to drive them out and take power. Yet he only asks them to believe in Allah and to let a mistreated people go."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Pharaoh promises the magicians a reward and a place close to him. They throw their ropes and staffs, and people think they see them crawling. Musa himself feels a little afraid, but Allah tells him: \"Throw your staff, you are the one who will win.\" And Musa's staff swallows everything they have made."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "The magicians have lost in front of everyone. What will they do?",
+          "options": [
+            "Run away before Pharaoh gets angry.",
+            "Say that they believe in Musa's Lord.",
+            "Accuse Musa of cheating."
+          ],
+          "correctAnswer": 1,
+          "explanation": "They know magic better than anyone. That is why they are the first to understand that Musa's sign is not magic."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The magicians bow down with their foreheads to the ground: \"We believe in the Lord of Harun and Musa.\" Pharaoh is furious and threatens them with a terrible death. They answer: \"Decide what you want, you can only decide for this life.\" And they ask Allah to forgive them and to give them patience."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "At first, the magicians want a reward from Pharaoh. And afterwards?",
+          "options": [
+            "They want the forgiveness of Allah.",
+            "They want a bigger reward.",
+            "They want to take Musa's place."
+          ],
+          "correctAnswer": 0,
+          "explanation": "In a few moments, what they long for changes. Pharaoh's money and threats no longer matter next to what they have just understood."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Changing your mind before the truth",
+          "moral": "The magicians dare to admit that they were wrong, in front of everyone. When you realise you are wrong, saying so is not a defeat, it is courage."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "The path through the sea",
+      "hook": "Pharaoh still refuses to let the children of Israel go.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah sends years of drought, then floods, locusts, lice, frogs and blood. Each time, Pharaoh's people beg Musa: \"Pray to your Lord! If He frees us from this trouble, we will believe, and we will let the children of Israel go.\""
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What do they do each time the trouble stops?",
+          "options": [
+            "They let a few families go.",
+            "They thank Musa with gifts.",
+            "They forget what they promised."
+          ],
+          "correctAnswer": 2,
+          "explanation": "They turn to Allah when they are suffering, then go back to their pride as soon as things get better."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yet not everyone follows Pharaoh. In his own family, one man hides his faith. When Pharaoh wants to have Musa killed, he dares to speak: \"Will you kill a man because he says: my Lord is Allah?\" Pharaoh's wife believes too, and she asks Allah to build her a house near Him, in Paradise."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "One day, Allah orders Musa to leave by night with the believers. Pharaoh gathers his army and catches up with them at sunrise. In front of them is the sea, and behind them, the soldiers. Musa's companions cry out: \"We are lost!\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Musa answer them?",
+          "options": [
+            "\"My Lord is with me, He will guide me.\"",
+            "\"Run to the mountain, quickly!\"",
+            "\"I will go and talk to Pharaoh.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa does not know yet that the sea will open. He only knows that Allah will not abandon him, and that is enough for him."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Musa strikes the sea with his staff, as Allah tells him. The water stands up on each side like a great mountain, and the believers cross on a dry path. Pharaoh and his soldiers follow them, and the water closes over them. As he drowns, Pharaoh says that he believes, but it is too late. Allah keeps his body, as a lesson for those who will come after."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "The sea opens.",
+            "Pharaoh drowns.",
+            "The believers leave by night.",
+            "Pharaoh's army catches up with them."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "The path opens only when there is no way out left. The help of Allah comes at the moment when all seems over."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "To thank Allah, Musa fasts on that day. Much later, in Medina, the Prophet Muhammad learns that some Jews fast in memory of that day. He fasts too and asks the Muslims to do so: it is the day of Ashura."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Keeping trust before the sea",
+          "moral": "Sometimes you see no solution, like Musa's companions before the sea. Keep moving towards what is right, because Allah can open a path you never thought of."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "The mountain and the tablets",
+      "hook": "Musa goes away for forty nights, and his people are left without him.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Allah gives Musa a meeting on the mountain. Musa leaves his people in the care of his brother Harun, then he goes. Up there, Allah speaks to him, and Musa asks Him: \"Lord, let me see You!\" Allah answers that he will not see Him, and tells him to look at the mountain. When Allah shows Himself to it, the mountain crumbles to dust, and Musa faints. When he wakes, he says: \"Glory to You!\""
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah gives him tablets with advice and laws written on them to guide his people. According to scholars like Ibn Kathir, they contain the Torah, the book given to Musa. But He also tells him some bad news: while he was away, his people have been put to the test."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What happened down below while Musa was away?",
+          "options": [
+            "Some people went back to Egypt.",
+            "Some people worshipped a statue of a calf.",
+            "Some people chose a new leader."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah has just saved them from the sea. But without Musa beside them, some are quickly led astray."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "A man called the Samiri used the Egyptians' jewels to make a statue of a calf, and a sound comes out of it. Harun tells those who worship it that it is a test and asks them to follow him, but they push him aside and almost kill him. Musa comes back, angry and very sad. He throws down the tablets, seizes his brother by the head and pulls him close."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Allah speaks to Musa and guides him. What can the statue do?",
+          "options": [
+            "Answer those who speak to it.",
+            "Help those who are afraid.",
+            "Make a noise, and nothing else."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The Quran points this out: it does not answer them, and it can neither help them nor harm them. These people did not take the time to think."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Harun explains that he tried to stop these people. Musa then asks Allah for forgiveness, for himself and for his brother. He sends the Samiri away, and the statue is burned, then thrown into the sea. The people are sorry and ask for forgiveness, and Allah forgives those who come back to Him. When his anger has passed, Musa picks up the tablets, which hold guidance for his people."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why was Musa so angry?",
+          "options": [
+            "His people had turned away from Allah.",
+            "Harun had taken his place as leader.",
+            "The Samiri had stolen his tablets."
+          ],
+          "correctAnswer": 0,
+          "explanation": "His anger comes from his sadness for his people. And as soon as he understands that his brother did what he could, he prays for him."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Coming back after going wrong",
+          "moral": "It is easy to leave the right path quickly, even after seeing great things. But the door of forgiveness stays open: if you went wrong, admit it and come back to Allah."
+        }
+      ]
+    },
+    {
+      "episodeId": 7,
+      "title": "Forty years in the desert",
+      "hook": "The journey is nearly over, but there is one gate left to go through.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Musa reminds his people of all that Allah has given them. Then he asks them, on behalf of Allah, to enter the Holy Land. But a very strong people lives there, and they are afraid."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will they answer Musa?",
+          "options": [
+            "\"Give us a few days to get ready.\"",
+            "\"We will not go in while they are there.\"",
+            "\"You go first, and we will follow.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah opened the sea before them. Yet they only look at the strength of those they face."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Two men who fear Allah encourage them: \"Go in through the gate, and you will win. Trust in Allah.\" The Quran does not give their names. According to tradition, they are Yusha and Kalib."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Everyone sees the same danger. What makes these two men different?",
+          "options": [
+            "They are stronger than the others.",
+            "They know a secret way in.",
+            "They count on the help of Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "They do not say that there is no danger. They say that with trust in Allah, you can go forward all the same."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "The others still refuse: \"Go with your Lord, and fight, the two of you. We are staying here.\" Musa turns to Allah and tells Him that he can only decide for himself and for his brother. Allah answers that this land will be forbidden to them for forty years, and that they will walk without finding their way."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Yet Allah does not leave them with nothing. A cloud gives them shade, and He feeds them with manna, a food that comes from Him, and quails, which are small birds. When water runs out, Musa strikes a rock with his staff, and twelve springs come out, one for each tribe, that is, each large family."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "These people disobeyed. What does Allah show by feeding them?",
+          "options": [
+            "He is still good to them in spite of everything.",
+            "He has changed His mind about their punishment.",
+            "He wants them to forget the Holy Land."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Their refusal has consequences, but Allah goes on taking care of them. The shade, the food and the water all come from Him."
+        },
+        {
+          "index": 8,
+          "type": "narration",
+          "text": "Musa goes on guiding his people, even when words hurt him. Centuries later, the Prophet Muhammad, also hurt by an unfair remark, will say that Musa was hurt even more than he was, and that he was patient."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Not letting fear decide",
+          "moral": "Fear cost a whole people forty years. When you have to do something right and difficult, look at the help you have already received too, not only at the obstacle."
+        }
+      ]
+    },
+    {
+      "episodeId": 8,
+      "title": "The journey with al-Khidr",
+      "hook": "Musa meets a man whose actions make no sense, at least at first.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "One day, we do not know exactly when, Musa is asked who is the most learned man. \"I am,\" he answers. Allah then tells him that one of His servants, at the place where two seas meet, knows things that he does not know. Musa wants to meet him, even if he has to walk for years."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why is Musa ready to walk for so long?",
+          "options": [
+            "He wants to know which of them is better.",
+            "He wants to learn what he does not know.",
+            "He wants to see the place where the seas meet."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Musa is a great prophet, and yet he sets out like a student. He accepts at once that someone else can teach him something."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "He leaves with his young companion, Yusha, and a fish in a basket: where the fish disappears, the man will be there. That is how Musa finds al-Khidr. \"May I follow you, so that you teach me what you know?\" Al-Khidr warns him that he will not have the patience, and asks him not to ask any questions. Musa promises."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Some people take them on their boat without making them pay, and al-Khidr tears out one of its planks. Musa protests, then apologises: he forgot his promise. Further on, al-Khidr takes the life of a boy, and Musa is deeply shaken. Finally, in a village where people refuse to feed them, al-Khidr repairs a wall that is about to fall. Musa is surprised: \"You could have been paid for that!\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "That is one remark too many. What will al-Khidr do?",
+          "options": [
+            "Leave him without a word.",
+            "Give him one last chance.",
+            "Explain his actions, then leave him."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Al-Khidr had warned Musa: it is hard to be patient with what you do not understand. But he does not leave him without an answer."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The boat belongs to poor people who work at sea, and a king is taking every boat by force: damaged, this one will stay theirs. Under the wall lies the treasure of two orphans, whose father was a good man. Allah wants them to find it when they grow up."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "As for the boy, his parents are believers, and he would have drawn them into evil. Allah wants to give them a better and more loving child in his place. \"I did not do this on my own,\" al-Khidr says. He is following an order from Allah, who alone knows the future. So nobody else can do as he did."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Musa sees a damaged boat. What more does al-Khidr know?",
+          "options": [
+            "A king was going to take that boat.",
+            "The boat was going to sink further on.",
+            "These people had another boat."
+          ],
+          "correctAnswer": 0,
+          "explanation": "What looked like damage actually protected these poor people. Musa could only see part of the story."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "We do not see the whole story",
+          "moral": "Even a prophet like Musa does not know everything. Stay curious, and when a hardship makes no sense to you, remember that Allah sees what you cannot see yet."
+        }
+      ]
+    },
+    {
+      "episodeId": 9,
+      "title": "So close to the Holy Land",
+      "hook": "After a life of journeys, Musa receives one last visit.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The years go by in the desert. According to most scholars, Harun dies there, then it is Musa's turn. A hadith tells that the angel of death comes to see him, and that Musa pushes him away. Allah sends the angel back with an offer: Musa may lay his hand on the back of an ox, and he will live one more year for each hair under his hand."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Musa ask?",
+          "options": [
+            "What will happen after all those years.",
+            "Whether his people can live longer too.",
+            "Where to find the biggest ox in the land."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa looks further than the gift. Even a very long life comes to an end."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"And after that?\" Musa asks. \"After that, there will be death.\" So Musa answers: \"In that case, now.\" He only asks to die very close to the Holy Land. The Prophet Muhammad says that his grave is beside a path, near a red sand hill."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Much later, during his Night Journey, a night when Allah raises him to the heavens, the Prophet Muhammad sees Musa praying in his grave. That same night, Allah asks the Muslims for fifty prayers a day. Musa advises the Prophet to go back and ask for fewer."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Musa give this advice?",
+          "options": [
+            "He thinks prayer is not important.",
+            "He wants his own people to pray more.",
+            "He knows it will be too hard for them."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Musa guided a people for years. He thinks of people he does not know, and he wants to make things easier for them."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "He advises him several times, until five prayers are left, which count as fifty. The Quran tells the story of Musa in many passages, and it says that Allah spoke to him directly. The child laid on the river, the man on the run and the shepherd of Madyan became one of the greatest messengers."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "As a young man, Musa leaves Egypt afraid of dying. And at the end?",
+          "options": [
+            "He is just as afraid as before.",
+            "He is ready to join his Lord.",
+            "He wants to go back to Egypt."
+          ],
+          "correctAnswer": 1,
+          "explanation": "He is offered extra years of life, and he chooses to go now. A whole life with Allah has changed the way he sees death."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "What remains of us",
+          "moral": "Musa did not enter the Holy Land, but his courage and his advice still help people. Do your part of the journey well, even if others will finish it after you."
+        }
+      ]
+    }
+  ]
+}

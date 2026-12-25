@@ -1,0 +1,65 @@
+{
+  "storyTitle": "Ilyas (Elijah), the prophet facing the statue",
+  "numberOfEpisodes": 1,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The Best of creators",
+      "hook": "In the city of Ilyas, people turn to a statue.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Ilyas is a messenger of Allah, but the Quran tells only a short moment of his life. According to tradition, he is sent to the people of Baalbek, a city to the west of Damascus. These people worship a statue they call Baal."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Ilyas tells them: \"Do you not fear Allah? You call on Baal, and you leave the Best of creators: Allah, your Lord and the Lord of your ancestors!\""
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will his people answer?",
+          "options": [
+            "They will ask for time to think.",
+            "They will call him a liar.",
+            "They will break their statue."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yet Ilyas asks them a simple question: why call on a statue, and forget the One who created everything?"
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "His people call him a liar. Only the chosen servants of Allah, those who believe in Him, do not. Some accounts even tell that Ilyas is threatened with death and has to hide in a cave in the mountains, where ravens bring him food."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "His people reject him. What does the Quran say of him?",
+          "options": [
+            "\"Peace upon Ilyas.\"",
+            "\"Forget Ilyas.\"",
+            "\"Ilyas has lost.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "The people of his city call him a liar, but Allah speaks of him with honour. Their opinion does not change the truth."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The Quran says that Ilyas is still remembered well. It calls him a believing servant, and one of those who do good. But it does not tell the end of his life, and the accounts that say he is still alive are not reliable."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Saying what is right",
+          "moral": "You can be right even when almost everyone thinks differently. Speak with simple and respectful words, and remember that Allah knows the truth."
+        }
+      ]
+    }
+  ]
+}

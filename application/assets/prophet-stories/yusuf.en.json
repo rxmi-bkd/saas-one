@@ -1,0 +1,536 @@
+{
+  "storyTitle": "Yusuf (Joseph), the prophet who forgives",
+  "numberOfEpisodes": 8,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "The dream of the eleven stars",
+      "hook": "Yusuf has an amazing dream, and his father asks him to keep it secret.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yusuf is the son of Yaqub, the grandson of Ishaq and the great-grandson of Ibrahim, all of them prophets. He has eleven brothers. One day, he tells his father about a dream: eleven stars, the sun and the moon bow down before him."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Yaqub advises him not to tell his brothers, because they could set a trap for him. He reminds him that Shaytan is the enemy of humans. Then he gives him great news: Allah will choose him, and teach him to explain dreams."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Yaqub want to keep this dream secret?",
+          "options": [
+            "He thinks the dream means nothing.",
+            "He is afraid of the brothers' jealousy.",
+            "He wants to tell everyone himself."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yaqub understands that this dream announces something great. He knows his sons, and he wants to protect Yusuf."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "His brothers are already jealous. \"Our father loves Yusuf and his brother more than us,\" they say, \"yet we are many and strong.\" Some suggest killing him or sending him far away. They tell themselves that they will become good people afterwards."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What do the brothers really want?",
+          "options": [
+            "To have the same dreams as Yusuf.",
+            "To take their father's money.",
+            "To have their father's love all to themselves."
+          ],
+          "correctAnswer": 2,
+          "explanation": "They want to be loved, and there is nothing wrong with that. But jealousy makes them believe that Yusuf must disappear for it to happen."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "One of them refuses to have Yusuf killed. Instead, he suggests throwing him to the bottom of a well, where travellers will find him. The brothers agree. All that is left is to convince their father to let him go with them."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Watching out for jealousy",
+          "moral": "Jealousy often starts with a comparison: \"Why him and not me?\" If you feel it coming, talk about it and ask Allah to help you, before it pushes you to do harm."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "At the bottom of the well",
+      "hook": "Yusuf's brothers promise to watch over him, but they have another plan.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The brothers go to see their father: \"Let Yusuf come with us tomorrow, he can play, and we will watch over him.\" Yaqub is afraid that a wolf will eat him while they are not paying attention. They answer that there are too many of them for that to happen."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Once they are far away, they put Yusuf down at the bottom of the well. But he is not really alone: Allah lets him know that one day, he will speak to his brothers about what they did, without them knowing who he is."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the brothers tell their father?",
+          "options": [
+            "That a wolf has eaten Yusuf.",
+            "That Yusuf got lost on the way.",
+            "That travellers have taken Yusuf."
+          ],
+          "correctAnswer": 0,
+          "explanation": "The brothers take their father's fear and turn it into a lie. They use his own words."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "In the evening, they come back crying and say that they were racing, and that a wolf ate Yusuf, who had stayed near their things. They show his shirt, stained with false blood. Yaqub does not believe them, but he chooses patience and asks for Allah's help."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "A caravan, a group of travellers, stops near the well. The man in charge of water lowers his bucket and cries out: \"Good news, there is a boy!\" Yusuf is hidden like goods, then sold for a few coins."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "The brothers show a stained shirt.",
+            "The brothers promise to watch over Yusuf.",
+            "Yusuf is sold for a few coins.",
+            "Yusuf is put down in the well."
+          ],
+          "correctAnswer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explanation": "In a short time, Yusuf loses his family and his freedom. But Allah has made him a promise, and He does not forget him."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The man who buys Yusuf lives in Egypt. He tells his wife: \"Treat him well. He may be useful to us, or we will adopt him as our son.\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Never really alone",
+          "moral": "At the bottom of the well, Yusuf sees no way out, but Allah already knows where he is going. When you go through a dark time, remember that your story is not over."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The torn shirt",
+      "hook": "In a fine house in Egypt, Yusuf is accused of something he did not do.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The man who bought Yusuf is important: scholars explain that he is a minister of the king. Yusuf grows up in his house. When he becomes an adult, Allah gives him wisdom and knowledge. He is also very handsome: the Prophet Muhammad tells that he was given half of all beauty."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "The minister's wife is attracted to him. One day, she closes the doors and wants to lead him to do what is forbidden."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Yusuf do?",
+          "options": [
+            "Accept, because nobody can see them.",
+            "Hesitate and ask for time.",
+            "Refuse and run to the door."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The doors are closed and nobody is watching. But Yusuf knows that Allah sees him, and he does not want to betray the man who welcomed him well."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Yusuf answers: \"May Allah protect me! My master has welcomed me well. Those who do wrong do not succeed.\" Allah keeps evil away from him, for he is one of His chosen servants. Yusuf runs to the door, but she runs after him and tears the back of his shirt."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "At the door, they find the husband, and the woman accuses Yusuf and asks for him to be punished. Yusuf tells the truth: she is the one who wanted to lead him into wrong. A witness from the woman's family then suggests looking at the shirt. If it is torn at the front, she is telling the truth."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "The shirt is torn at the back. What does this show?",
+          "options": [
+            "Yusuf was trying to run away.",
+            "Yusuf wanted to attack her.",
+            "Yusuf was wearing an old shirt."
+          ],
+          "correctAnswer": 0,
+          "explanation": "When someone is coming towards you, you cannot tear the back of their shirt. A simple shirt is enough to show that Yusuf is telling the truth."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The husband looks at the shirt, and he understands. He asks Yusuf to think no more about it, and his wife to ask for forgiveness. But the story spreads through the city."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "When nobody is watching",
+          "moral": "What you do when nobody sees you shows who you really are. If a situation pushes you towards wrong, do as Yusuf did: ask for Allah's help and move away."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Rather prison",
+      "hook": "Yusuf is innocent, but he is made to choose between wrong and prison.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Some women of the city criticise the minister's wife. She invites them, gives each one a knife for the meal, then has Yusuf come in. They are so surprised by his beauty that they cut their hands: \"This is not a man, this is an angel!\""
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "The minister's wife says in front of them that Yusuf resisted her, and that if he does not obey, he will go to prison. So Yusuf turns to Allah."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will he say to Allah?",
+          "options": [
+            "That he wants revenge on these women.",
+            "That he prefers prison to this wrong.",
+            "That he will obey to stay free."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yusuf loves freedom like everyone else. But for him, losing his freedom is less serious than doing what Allah forbids."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "\"Lord,\" he says, \"I prefer prison to what they ask of me.\" He asks Allah to help him stay away from wrong, and Allah answers his prayer. Yet he is put in prison, even though people have seen the proofs of his innocence."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Two young men enter the prison with him. One dreams that he is pressing grapes. The other dreams that he is carrying bread on his head, and that birds are eating from it. They ask Yusuf to explain their dreams."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do they turn to Yusuf?",
+          "options": [
+            "They know that he knows the king.",
+            "They want to make fun of him.",
+            "They see that he is a good person."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Even in prison, Yusuf stays good to others. His companions notice it, and they trust him."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Yusuf first speaks to them about Allah, and tells them to worship only Him. Then he explains the dreams: the first will again serve drinks to the king, his master, and the other will be sentenced to death. He asks the first to mention him to his master, but Shaytan makes him forget, and Yusuf stays in prison for several more years."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Staying good everywhere",
+          "moral": "Yusuf makes the right choice, and he still goes to prison. Doing good does not always make life easier, but you can stay a good person everywhere, even where you did not choose to be."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "The king's dream",
+      "hook": "The king has a strange dream, and his advisers cannot explain it.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The king has a dream: seven thin cows eat seven fat cows, and he sees seven green ears of wheat and seven dry ones. His advisers cannot explain it. The former prisoner finally remembers Yusuf and asks to go and see him."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "This man had forgotten Yusuf. How will Yusuf receive him?",
+          "options": [
+            "He will help him and ask nothing.",
+            "He will refuse to speak to him.",
+            "He will first ask to be released."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Yusuf could hold all those years against him. But he knows that this dream can save many people, and he answers at once."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yusuf explains the dream. For seven years, the harvests will be good, and the wheat must be kept in its ears, except for the little that is eaten. Then seven very hard years will come, when people will eat what they have kept. After that will come a year when the rain falls again."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "The king wants to release Yusuf from prison. What will Yusuf do?",
+          "options": [
+            "Leave quickly, before the king changes his mind.",
+            "Ask first for the truth to be known.",
+            "Refuse to meet the king, out of anger."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yusuf has been waiting for freedom for years. But he does not want to leave like a guilty man who has been forgiven, because he did nothing wrong."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Yusuf asks for questions to be put to the women who cut their hands. \"We know nothing bad about him,\" they tell the king. And the minister's wife admits: \"I am the one who wanted to lead him into wrong, and he is telling the truth.\" The Prophet Muhammad admires Yusuf: he says that in his place, he would have agreed to leave at once."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The king speaks with Yusuf and gives him his full trust. Yusuf then asks him to be put in charge of the country's food stores. This is how Allah gives him a high place in Egypt."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Yusuf ask for this work?",
+          "options": [
+            "He wants to become richer than the minister.",
+            "He wants to punish those who locked him up.",
+            "He knows he will look after the stores well."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yusuf knows about the hard years that are coming. He knows that he is honest and able, so he offers his help."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Making yourself useful",
+          "moral": "Yusuf helps those who forgot him, then puts his knowledge at the service of a whole country. If you are good at something, offer your help, without boasting and without waiting to be asked."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "Familiar faces",
+      "hook": "Hungry men come before Yusuf, and he knows them very well.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The hard years come. According to tradition, hunger also strikes the land where Yaqub lives. So Yusuf's brothers come to look for food in Egypt. Yusuf recognises them, but they do not recognise him."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do his brothers not recognise him?",
+          "options": [
+            "Yusuf is hiding behind a curtain.",
+            "They lost him when he was very young.",
+            "They have forgotten that they had a brother."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Many years have passed, and Yusuf has grown up. Above all, they do not imagine that the child in the well could become such an important man."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yusuf gives them good supplies. He asks them to come back with their other brother, the one who stayed with their father, or they will get nothing more. Tradition calls this brother Binyamin. Yusuf also has what they brought as payment secretly put back in their bags."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Yusuf give them back their payment?",
+          "options": [
+            "He hopes that they will come back.",
+            "He wants them accused of stealing.",
+            "He thinks they paid too little."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Yusuf does not say who he is yet. But he gives them a good reason to come back, this time with Binyamin."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Back home, the brothers ask to take Binyamin with them. Yaqub hesitates: \"Shall I trust you with him as I trusted you with his brother?\" He adds that Allah is the best guardian."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "When they open their bags, they find what they had paid, and they insist. Yaqub makes them promise before Allah to bring Binyamin back, unless they truly cannot. They promise, then set off again with him."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Yusuf has the payment put back in the bags.",
+            "The brothers set off again with Binyamin.",
+            "The brothers arrive in Egypt.",
+            "Yaqub asks them for a promise."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Yaqub has already lost a son because of them. He agrees all the same, but he relies on Allah."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Trust must be earned",
+          "moral": "When you have deceived someone, it is normal for them to have doubts. If you have lost a person's trust, do not get angry: show them by your actions that you have changed."
+        }
+      ]
+    },
+    {
+      "episodeId": 7,
+      "title": "The king's cup",
+      "hook": "A cup goes missing, and Yusuf's brothers must show who they have become.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "In Egypt, Yusuf takes Binyamin aside and tells him: \"I am your brother. Do not be sad about what they did.\" Then he puts the king's cup in his bag. The Quran says that Allah inspired this idea in him, so that he could keep his brother near him."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "As they are leaving, a man shouts that there are thieves in the caravan. The brothers swear that there are not, and say themselves that whoever has the cup in his bag must stay. It is found in Binyamin's bag. Then they say: \"If he has stolen, his brother also stole before him.\""
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "They are talking about Yusuf, who is listening. How does he react?",
+          "options": [
+            "He has them put in prison.",
+            "He shouts that they are lying.",
+            "He gives them no answer."
+          ],
+          "correctAnswer": 2,
+          "explanation": "These words are unfair and they hurt him. Yusuf keeps his pain to himself, because it is not yet time to say everything."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The brothers think of their father, who is very old. They beg Yusuf to keep one of them in Binyamin's place. Yusuf refuses, because it would not be right to take someone else. The eldest does not dare go home, because of the promise made to his father, and he stays in Egypt."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Long ago, they abandoned Yusuf. What do they do for Binyamin?",
+          "options": [
+            "They offer one of themselves in his place.",
+            "They leave him and go home relieved.",
+            "They ask for money in exchange for him."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Before, they did not think about their father's pain. Now, they try to give him back his son."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "When Yaqub hears the news, his pain is so great that he loses his sight. But he keeps hope and sends his sons back: \"Go and look for Yusuf and his brother, and never lose hope in the mercy of Allah.\""
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "People can change",
+          "moral": "Yusuf's brothers did a lot of harm, but they learn to think of others. A past mistake does not force you to make it again: you can do better next time."
+        }
+      ]
+    },
+    {
+      "episodeId": 8,
+      "title": "The dream comes true",
+      "hook": "Yusuf has full power over the brothers who threw him into a well.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The brothers come back before Yusuf. Hunger has struck them, and they have almost nothing to pay with. They ask him to be generous. Then Yusuf tells them: \"Do you know what you did to Yusuf and his brother, when you were ignorant?\""
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "They suddenly understand: \"Are you Yusuf?\" He answers: \"I am Yusuf, and this is my brother. Allah has been good to us.\" He adds that Allah never forgets those who are patient and do good. His brothers admit their wrong."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Yusuf tell them?",
+          "options": [
+            "\"You will go to prison, as I did.\"",
+            "\"I do not blame you at all.\"",
+            "\"Leave, I never want to see you again.\""
+          ],
+          "correctAnswer": 1,
+          "explanation": "Yusuf could take revenge, and nobody would stop him. But he chooses to forgive, just when he is at his strongest."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "\"Today, I do not blame you at all,\" he says. \"May Allah forgive you.\" He gives them his shirt, to lay on their father's face, and asks them to bring the whole family. As soon as the shirt touches his face, Yaqub can see again."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Long ago, a stained shirt caused Yaqub pain. And this one?",
+          "options": [
+            "It brings back a bad memory.",
+            "It brings him a new lie.",
+            "It brings him good news."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The first shirt hid a lie, the second brings the truth. Yaqub gets back his sight, and soon his son."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "When the whole family arrives in Egypt, Yusuf seats his parents on the throne, and they all bow down before him. Scholars explain that at that time, this is a way of greeting, and that later, Islam keeps this gesture for Allah alone. Yusuf says: \"My father, this is what my dream of long ago meant. My Lord has made it come true.\""
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "According to scholars, the eleven stars were his brothers, and the sun and the moon his parents. Yusuf thanks Allah for taking him out of prison and bringing his family back to him. Then he makes this prayer: \"Let me die submitting to You, and place me with the righteous.\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Forgiving when you are strong",
+          "moral": "Yusuf does not pretend that nothing happened, but he chooses not to take revenge. Forgiving does not change the past, but it can set you free and bring loved ones back together."
+        }
+      ]
+    }
+  ]
+}

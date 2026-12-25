@@ -1,0 +1,212 @@
+{
+  "storyTitle": "Lut (Lot), the prophet who does not stay silent",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Alone against a whole city",
+      "hook": "Lut comes to a city where people do wrong in front of everyone.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Lut lives in the time of Ibrahim. According to tradition, he is his nephew, his brother's son. When Ibrahim calls people to worship Allah alone, Lut believes him. Allah saves them both from those who refuse this message, and leads them to a blessed land."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Allah chooses Lut as a messenger and sends him to the people of a city, which tradition calls Sadum. There, travellers are attacked on the roads, and people do wrong in front of everyone, in their gatherings. The men go to other men with desire and leave their wives aside."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Lut do in the face of all this?",
+          "options": [
+            "Leave the city without a word.",
+            "Speak to the people, asking no money.",
+            "Stay silent to keep his friends."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Lut could keep quietly to himself. But Allah has entrusted him with a message, and he passes it on without wanting anything for himself."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Lut tells them: \"I am a messenger you can trust, and I do not ask you for money. Fear Allah and listen to me.\" To fear Allah is to be careful not to do what He forbids. Lut also tells them clearly that their actions are wrong."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "The people of the city do not want to change anything. \"If you do not stop, Lut, we will drive you out!\" they tell him. They make fun of him and his family: \"These are people who want to stay pure!\""
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why do they want to drive Lut out?",
+          "options": [
+            "He tells them their actions are wrong.",
+            "He wants to become the city's leader.",
+            "He asks them for too much money."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Lut takes nothing from them. But his words disturb them, and driving him out seems easier than changing."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "They even dare him to bring Allah's punishment. Lut answers that he hates what they do, then he turns to Allah: \"Lord, save me and my family from what they do.\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Staying true to your values",
+          "moral": "A thing does not become right because many people do it. Even if you are alone, you can say what you believe and ask Allah to help you."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Guests in danger",
+      "hook": "Strangers come to Lut's home, and he is very afraid for them.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "One day, angels leave the home of Ibrahim, where they announced the birth of a son. They come to Lut looking like men, and Lut does not know who they are. \"This is a terrible day,\" he says."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why is Lut so worried?",
+          "options": [
+            "He has nothing to give them to eat.",
+            "He thinks they come to rob him.",
+            "He is afraid that people will hurt them."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Lut knows his people. He is not thinking of himself but of his guests, and he does not know how to protect them."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "The people of the city have forbidden him to have guests. When they hear that he has some, they come running, determined to harm them. Lut tells them: \"Here are my daughters, they are purer for you.\" Many scholars explain that he means the women of his people, whom they can marry."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "He adds: \"Fear Allah, and do not shame me in front of my guests. Is there not one reasonable man among you?\" But nobody listens to him. Lut feels alone: \"If only I had the strength to resist you, or a strong support!\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Where will help come from?",
+          "options": [
+            "From his guests.",
+            "From a brave neighbour.",
+            "From an army sent by Ibrahim."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Lut thinks he has to protect his guests. In truth, they are the ones bringing Allah's help, which is already in his house."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "The guests tell him: \"Lut, we are the messengers of your Lord. These people will not be able to reach you.\" And Allah takes away the sight of those who want to harm them."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Much later, the Prophet Muhammad asks Allah to have mercy on Lut, and he says that Lut already had a very strong support. Scholars explain that this support is Allah."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "A strong support",
+          "moral": "Protect those who count on you, as Lut protects his guests. And when you feel alone, remember that Allah's help is sometimes closer than you think."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Before dawn",
+      "hook": "Lut has only a few hours left to leave the city.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "The angels tell Lut to leave during the night with his family, to walk behind them and to let nobody look back. They warn him that his wife will not be saved, and that the punishment will come at dawn. \"Is the dawn not near?\" they tell him."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How many houses of believers are there in the whole city?",
+          "options": [
+            "None.",
+            "Only one.",
+            "About ten."
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Quran says there is only one. Lut spoke to a whole city, and almost nobody listened to him."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Lut leaves with his family before daybreak. About his wife, scholars do not agree: many say that she stays in the city, others that she leaves, then looks back."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "At sunrise, a terrible cry seizes the people. The city is turned upside down, and stones of clay fall from the sky. Lut and his family are saved, but not his wife."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Lut leaves the city during the night.",
+            "The guests say who they are.",
+            "The city is turned upside down at sunrise.",
+            "The crowd comes running to Lut's home."
+          ],
+          "correctAnswer": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "explanation": "It all happens in one night. Lut felt alone in front of the crowd, and he is safe before sunrise."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why is Lut's wife not saved?",
+          "options": [
+            "She knew nothing of the danger.",
+            "She walked more slowly than the others.",
+            "She did not believe in Lut's message."
+          ],
+          "correctAnswer": 2,
+          "explanation": "She lived with a prophet, but she betrayed him. The Quran mentions her with the wife of Nuh: living close to a righteous man is not enough."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The Quran says that Lut is one of the righteous and that Allah brought him into His mercy. It also says that the remains of the city are a sign: they lie on a well-known road, and travellers pass by them in the morning and at night."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Doing your part",
+          "moral": "Lut could not change his city, but he passed on his message to the very end. Do what is right, even if few people follow you: Allah sees your efforts."
+        }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,7 @@ Certains prophètes vivent les mêmes événements. Chaque événement est racon
 | L'arrivée de Musa à Madyan et son mariage | musa | aucun : l'identité du vieil homme de Madyan avec Shuayb est discutée |
 | Le Pharaon, la mer, le veau | musa | harun (son appel, son rôle de soutien, sa patience face au veau) |
 | Le refus d'entrer en Terre sainte et l'errance | musa | yusha |
+| Le voyage vers al-Khidr : le poisson oublié | yusha | musa (qui raconte la rencontre avec al-Khidr) |
 | L'entrée en Terre sainte | yusha | aucun |
 | Le choix de Talut comme roi | samuel | dawud |
 | Le combat contre Jalut | dawud | samuel |

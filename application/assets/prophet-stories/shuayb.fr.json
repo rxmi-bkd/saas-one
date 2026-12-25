@@ -1,0 +1,214 @@
+{
+  "storyTitle": "Shuayb, le prophète de l'honnêteté",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La balance qui ment",
+      "hook": "À Madyan, les gens vivent bien, mais leurs balances ne disent pas la vérité.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Madyan est le nom d'un peuple et de sa ville, située entre l'ouest de l'Arabie et la région de la Syrie, d'après les savants. Ces gens étaient peu nombreux, puis Allah a fait d'eux un grand peuple. Maintenant, ils ont tout ce qu'il faut pour bien vivre."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Pourtant, ils trichent. Quand ils vendent, ils mesurent et pèsent moins que ce qu'ils doivent donner, et l'acheteur est volé sans le savoir. Ils adorent aussi d'autres divinités qu'Allah, et ils se mettent au bord des routes pour menacer les gens."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les gens de Madyan trichent. Comment vivent-ils pourtant ?",
+          "options": [
+            "Ils n'ont presque rien à manger.",
+            "Ils ont tout ce qu'il leur faut.",
+            "Ils doivent beaucoup d'argent."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Le Coran dit que les gens de Madyan vivent bien. Ce n'est donc pas la pauvreté qui les pousse à prendre ce qui appartient aux autres."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Allah choisit l'un d'entre eux, Shuayb, pour leur transmettre Son message. Shuayb leur dit d'adorer Allah seul. Et tout de suite après, il leur parle de leurs affaires : « Donnez la bonne mesure, pesez avec une balance juste, et ne donnez pas aux gens moins que ce qui leur revient. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Shuayb parle d'Allah, puis de balances. Que veut-il montrer ?",
+          "options": [
+            "La foi se voit aussi dans les affaires.",
+            "Les affaires passent avant la foi.",
+            "La foi reste loin des affaires."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Pour Shuayb, on ne peut pas bien adorer Allah et voler les gens au marché. La foi change aussi la façon de vendre et d'acheter."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Shuayb leur explique que ce qu'Allah leur laisse, l'argent gagné honnêtement, est meilleur pour eux. Il leur dit aussi qu'il n'est pas leur gardien : c'est à eux de choisir d'être honnêtes, même quand personne ne regarde."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Honnête jusque dans les détails",
+          "moral": "Tricher un tout petit peu, c'est déjà prendre ce qui est à quelqu'un d'autre. Sois juste dans les petites choses, même quand personne ne peut s'en rendre compte : Allah, Lui, le voit."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "L'art de répondre",
+      "hook": "Les gens de Madyan se moquent de Shuayb, mais il sait trouver les mots.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Des savants anciens appellent Shuayb « l'orateur des prophètes », parce qu'il sait très bien parler. Mais son peuple se moque de lui : « Est-ce ta prière qui te demande de nous faire quitter les divinités de nos ancêtres ? Et nous n'avons plus le droit de faire ce que nous voulons de notre argent ? »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment Shuayb va-t-il répondre à ces moqueries ?",
+          "options": [
+            "En se moquant d'eux à son tour.",
+            "En partant sans dire un mot.",
+            "En expliquant calmement ce qu'il veut."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Shuayb ne répond pas à la moquerie par la moquerie. Il préfère expliquer, parce qu'il veut aider son peuple, pas l'humilier."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "« Je ne veux pas faire moi-même ce que je vous interdis, leur dit-il. Je veux seulement rendre les choses meilleures, autant que je le peux. Ma réussite dépend d'Allah, et c'est à Lui que je fais confiance. »"
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Shuayb parle-t-il de sa propre conduite ?",
+          "options": [
+            "Il suit lui-même les conseils qu'il donne.",
+            "Il veut être admiré par les chefs.",
+            "Il s'excuse d'avoir triché avant eux."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Un conseil a plus de poids quand celui qui le donne le suit aussi. Shuayb ne demande rien aux autres qu'il ne fait pas lui-même."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Shuayb leur rappelle ensuite ce qui est arrivé aux peuples de Nuh, de Hud, de Salih et de Lut. Il leur demande de ne pas finir comme eux juste parce qu'ils sont en colère contre lui. « Demandez pardon à mon Seigneur, dit-il, Il est bon et plein d'amour. »"
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Mais ils lui répondent : « Nous ne comprenons pas grand-chose à ce que tu dis, et nous te trouvons faible. Sans ta famille, nous t'aurions tué à coups de pierres ! »"
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Ils ont peur de la famille de Shuayb. Que leur répond-il ?",
+          "options": [
+            "« Ma famille est plus forte que vous. »",
+            "« Ma famille compte-t-elle plus qu'Allah ? »",
+            "« Laissez ma famille en dehors de tout cela. »"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Shuayb montre ce qui ne va pas dans leur façon de penser. Ils font attention à un clan, mais ils tournent le dos à Allah, qui sait tout ce qu'ils font."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Donner l'exemple",
+          "moral": "Si tu veux que les autres changent, commence par faire toi-même ce que tu leur demandes. Et quand on se moque de toi, une réponse calme et claire vaut mieux qu'une insulte."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Le jour de l'ombre",
+      "hook": "Les chefs veulent obliger Shuayb et les croyants à choisir : renoncer ou partir.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les chefs de Madyan menacent Shuayb : « Nous te chasserons de notre ville, toi et ceux qui croient avec toi, ou alors vous reviendrez à notre religion ! » Shuayb leur demande : « Même si nous ne le voulons pas ? »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va décider Shuayb ?",
+          "options": [
+            "Faire semblant d'accepter pour rester.",
+            "Refuser et faire confiance à Allah.",
+            "Rassembler une armée contre les chefs."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Shuayb sait qu'on ne peut pas croire sous la menace. Il préfère risquer de perdre sa ville plutôt que de mentir."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Shuayb refuse : « Si nous revenions à votre religion, ce serait mentir au sujet d'Allah. » Puis il prie : « Seigneur, juge entre nous et notre peuple, Tu es le meilleur des juges. » Mais les chefs préviennent les autres : « Si vous suivez Shuayb, vous serez perdants ! »"
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Le Coran raconte aussi que Shuayb parle aux gens d'al-Ayka, « les bois », sans leur demander de salaire. Pour certains savants, c'est un autre nom du peuple de Madyan, et pour d'autres, c'est un peuple différent. Ces gens le mettent au défi : « Fais tomber sur nous des morceaux du ciel, si tu dis la vérité ! »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Selon la tradition, une chaleur terrible arrive, puis un nuage. Que font-ils ?",
+          "options": [
+            "Ils courent se mettre à son ombre.",
+            "Ils demandent pardon à Shuayb.",
+            "Ils s'enferment dans leurs maisons."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ils cherchent un peu de fraîcheur, et le nuage leur semble être un abri. Ils ne pensent pas que leur défi vient de recevoir sa réponse."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "C'est sous cette ombre que la punition les frappe, dit la tradition, et le Coran appelle ce jour « le jour de l'ombre ». Pour Madyan, le Coran parle d'un cri terrible et d'un tremblement de terre. Leur ville devient vide, comme si personne n'y avait jamais vécu."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah sauve Shuayb et ceux qui croient avec lui. Shuayb s'éloigne et dit : « Mon peuple, je vous ai transmis les messages de mon Seigneur et je vous ai conseillés. » Il a fait tout ce qu'il pouvait."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les chefs disaient que les croyants seraient perdants. Qui a perdu, finalement ?",
+          "options": [
+            "Ceux qui ont suivi Shuayb.",
+            "Ceux qui ont acheté à Madyan.",
+            "Ceux qui ont traité Shuayb de menteur."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Les chefs trouvaient Shuayb faible et pensaient pouvoir le chasser. À la fin, ce sont eux qui perdent tout, et ceux qu'ils voulaient chasser sont sauvés."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Ce qu'on gagne vraiment",
+          "moral": "Tricher peut donner l'impression de gagner, mais ce gain ne dure pas. Reste honnête même quand cela te coûte quelque chose : c'est ainsi qu'on est vraiment gagnant."
+        }
+      ]
+    }
+  ]
+}

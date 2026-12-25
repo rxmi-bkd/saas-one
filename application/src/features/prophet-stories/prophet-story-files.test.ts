@@ -13,6 +13,10 @@ import { prophetStoriesQuery } from "./prophet-stories-query";
 const FOLDER = join(__dirname, "../../../assets/prophet-stories");
 const fileNames: string[] = readdirSync(FOLDER);
 
+// The limits given in `prompts/narrative_architect.md`.
+const MAX_NARRATION_WORDS = 80;
+const MAX_OPTION_WORDS = 10;
+
 const CHOICE_MECHANISMS = ["anticipation", "motivation", "contrast"];
 
 function readText(fileName: string) {
@@ -21,6 +25,10 @@ function readText(fileName: string) {
 
 function readProphetStory(fileName: string) {
   return JSON.parse(readText(fileName)) as RawProphetStory;
+}
+
+function countWords(text: string) {
+  return text.match(/[\p{L}\p{N}'’-]+/gu)?.length ?? 0;
 }
 
 function indicesOf(items: readonly unknown[]) {
@@ -94,6 +102,15 @@ test.each(fileNames)("every Episode has an Interaction and ends on its only Less
     const types = steps.map(({ type }) => type);
     expect(types).toContain("interaction");
     expect(types.indexOf("lesson")).toBe(types.length - 1);
+  }
+});
+
+test.each(fileNames)("the texts stay short enough to read: %s", (fileName) => {
+  for (const step of readProphetStory(fileName).episodes.flatMap(({ steps }) => steps)) {
+    if (step.type === "narration") expect(countWords(step.text)).toBeLessThanOrEqual(MAX_NARRATION_WORDS);
+    if (step.type === "interaction" && step.mechanism !== "chronology") {
+      for (const option of step.options) expect(countWords(option)).toBeLessThanOrEqual(MAX_OPTION_WORDS);
+    }
   }
 });
 

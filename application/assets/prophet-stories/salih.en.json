@@ -1,0 +1,212 @@
+{
+  "storyTitle": "Salih, the prophet of the she-camel",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Houses in the rock",
+      "hook": "The people of Thamud carve their houses in the mountain, and they feel safe there.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "After Ad, another people becomes powerful: Thamud. They live in al-Hijr, between western Arabia and the region of Syria, according to scholars. Around them there are gardens, springs, fields and palm trees full of fruit."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "The people of Thamud build palaces on the plains. They also know how to carve houses in the mountains, straight into the rock, and they feel safe there. But they worship other deities than Allah, like their ancestors before them."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The people of Thamud know how to carve rock. Yet what have they forgotten?",
+          "options": [
+            "How to build well on the plains.",
+            "How to look after their fields.",
+            "Who gave them all of this."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The people of Thamud are proud of what they can do. But the land, the water and their talent come from Allah, and they no longer think about it."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Among them lives Salih, a man of whom everyone has high hopes. Allah chooses him to pass on His message. \"Worship Allah,\" Salih tells his people. \"He is the one who created you from the earth. Ask for His forgiveness: He is near and He answers.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will the people of Thamud react?",
+          "options": [
+            "They will say that he disappoints them.",
+            "They will ask him to become their leader.",
+            "They will offer him a house."
+          ],
+          "correctAnswer": 0,
+          "explanation": "The people of Thamud liked Salih as long as he did not disturb them. As soon as he asks them to change, all they see in him is a disappointment."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"Salih, we had high hopes of you!\" they say. \"Do you want to forbid us to worship what our ancestors worshipped?\" Salih does not change his message to please them. He answers: \"If I disobey Allah, who will protect me?\""
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "The people then split into two groups. The leaders ask the believers, who are among the weakest: \"Do you really know if Salih is sent by his Lord?\" They answer: \"Yes, we believe in his message.\""
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Staying true, even if you disappoint",
+          "moral": "Salih loses the admiration of his people, but he does not change his message. You can listen to others with respect without giving up what is right to please them."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The she-camel of Allah",
+      "hook": "The people of Thamud ask Salih for a miracle, and they are going to see one.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "\"You are only a man like us,\" the people of Thamud tell Salih. \"Show us a miracle, if you are telling the truth!\" Tradition tells that they point to a rock and ask him to bring a she-camel out of it. They promise to believe if this happens."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Still according to tradition, Salih prays, the rock opens and a she-camel comes out. The Quran does not tell how she arrives, but it calls her \"the she-camel of Allah\" and says that she is a sign that everyone can see."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the people of Thamud do when they see this miracle?",
+          "options": [
+            "They will all believe Salih.",
+            "Most of them will still refuse to believe.",
+            "They will ask for a second miracle."
+          ],
+          "correctAnswer": 1,
+          "explanation": "A few believe, but most refuse. They asked for proof and they have it before their eyes, but people do not see what they refuse to see."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Salih gives them a simple rule: one day, the water is for the she-camel, and the next day, it is for them. \"Let her eat on the land of Allah,\" he tells them, \"and do her no harm, or a punishment will come.\" According to tradition, people also enjoy her milk."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does Allah ask them to share the water?",
+          "options": [
+            "To put them to the test.",
+            "To teach them to raise animals.",
+            "To keep the water clean."
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Quran says that the she-camel is a test for Thamud. The rule is easy to follow: it shows who agrees to obey Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "But the people of Thamud no longer want this she-camel. They call one of their own, a powerful man protected by his clan, and he kills her. Then they say to Salih: \"Bring your punishment, if you really are a messenger!\""
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Only one man killed the she-camel. Why are the others guilty too?",
+          "options": [
+            "They lent him their house.",
+            "They forgot to give her water.",
+            "They called him to do it."
+          ],
+          "correctAnswer": 2,
+          "explanation": "The Quran says that Thamud killed the she-camel, as if all of them had done it. Whoever pushes someone to do wrong also carries a share of it."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Not pushing others to do wrong",
+          "moral": "You can do harm without acting yourself, by encouraging the one who does it. When a group attacks someone weaker, do not follow it and do not cheer."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "The last three days",
+      "hook": "The she-camel is dead, and Salih tells his people that only three days are left.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "\"Enjoy your houses for three days,\" says Salih. \"This is a promise that will come true.\" Yet he had done everything to warn them: \"Why are you in such a hurry to see harm come? Ask for Allah's forgiveness instead!\""
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "In the city, nine men cause trouble everywhere. According to accounts reported by the scholar Ibn Kathir, they are the ones who had the she-camel killed, and they want to get rid of Salih before the three days are over."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What plan are these nine men preparing?",
+          "options": [
+            "Pay Salih to leave the city.",
+            "Attack at night, then say they saw nothing.",
+            "Make fun of him in front of everyone."
+          ],
+          "correctAnswer": 1,
+          "explanation": "They want to do wrong and keep a good name. So they know very well that what they are planning is unjust."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "The nine men swear to attack Salih and his family during the night. Afterwards they will say: \"We saw nothing, and we are telling the truth.\" But Allah has a plan too, and they do not realise it: their trap fails."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "In the morning, a terrible cry rings out and the earth shakes. The people of Thamud die in the houses where they thought they were safe. But Allah saves Salih and those who believed with him."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Salih asks them to share the water with the she-camel.",
+            "A terrible cry rings out in the morning.",
+            "The she-camel is killed.",
+            "Salih announces that three days are left."
+          ],
+          "correctAnswer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "explanation": "Salih gave the people of Thamud a simple rule, and he warned them. They had time to listen to him and to ask Allah for forgiveness."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Salih moves away: \"My people, I passed on the message to you and I gave you good advice, but you do not like those who advise.\" Long afterwards, the Prophet Muhammad passes through al-Hijr. He asks his companions to take water from the she-camel's well, and to enter these houses only in tears."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Listening to those who wish us well",
+          "moral": "Sincere advice is not always pleasant to hear. When someone tells you that you are wrong, listen: they may be helping you, and there is still time to change."
+        }
+      ]
+    }
+  ]
+}

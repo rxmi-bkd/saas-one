@@ -1,0 +1,143 @@
+{
+  "storyTitle": "Samuel, the prophet who was asked for a king",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "A people wants a king",
+      "hook": "Driven out of their homes, a people comes to ask their prophet for help.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Long after Musa, the children of Israel go through difficult years. The Quran tells how they go to see their prophet, but it does not give his name. According to tradition, he is Samuel."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Some accounts tell of his birth. His mother is expecting a child, and her husband has been killed. She asks Allah again and again to give her a boy, and when he is born, she gives him a name that means \"Allah has heard my prayer\". The child grows up, then Allah chooses him to call his people to worship Him alone."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why does his mother choose this name?",
+          "options": [
+            "To remember that Allah answered her request.",
+            "So that her son will one day be king.",
+            "To give him the name of his father."
+          ],
+          "correctAnswer": 0,
+          "explanation": "In a very hard time, she turns to Allah. Her son's name keeps the memory of that prayer."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "One day, the leaders of the people come to see Samuel. Their enemies have driven them out of their homes and taken their children. They tell him: \"Give us a king, and we will fight for Allah.\" But Samuel asks them a question: \"And if you are told to fight, are you sure you will not refuse?\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will the leaders answer?",
+          "options": [
+            "They will ask for time to think.",
+            "They will admit that they are afraid.",
+            "They will promise that they are ready."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Their anger is great, and they feel very brave. But making a promise is easier than keeping it."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "\"Why would we refuse,\" they answer, \"when our homes and our children have been taken from us?\" Yet the Quran says that on the day they are told to fight, most of them back away. Only a small number keep their promise."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Keeping your word",
+          "moral": "It is easy to promise when you are angry or full of hope. Before you say yes, ask yourself whether you will still be there on the day it gets hard."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The king nobody expects",
+      "hook": "The leaders have their own idea of the king they need, and Samuel announces the name of Talut.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Samuel tells the leaders: \"Allah has sent you Talut as king.\" But Talut is not rich, and according to tradition, he does not come from the family of kings. Some accounts even say that he carries water for people or works with animal skins."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "How will the leaders react?",
+          "options": [
+            "They will celebrate their new king.",
+            "They will say they deserve the role more.",
+            "They will offer to give him money."
+          ],
+          "correctAnswer": 1,
+          "explanation": "They asked for a king, but they already have an idea of what he should be. Allah did not choose according to their habits."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "\"How can he be our king?\" they say. \"We deserve it more than he does, and he does not even have much money!\" Samuel answers that it is Allah who chose Talut, and that He gave him more knowledge and more strength than they have. Allah gives power to whom He wills."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "The leaders look at money. What qualities does Samuel point to in Talut?",
+          "options": [
+            "His family and his friends.",
+            "His age and his fine voice.",
+            "His knowledge and his strength."
+          ],
+          "correctAnswer": 2,
+          "explanation": "To guide a people through a hard time, you need to understand and to be strong. Money gives you neither."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Samuel then tells them of a sign: a chest will come back to them, carried by angels. It brings calm to people's hearts, and it holds things left by the families of Musa and Harun. According to tradition, enemies had taken this chest, and the angels set it down in front of Talut before the people's eyes."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "Samuel announces that Talut is king.",
+            "The angels bring back the chest.",
+            "The people ask Samuel for a king.",
+            "The leaders say that Talut is not rich."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Allah answers the people's request, then He gives a sign to those who doubt His choice."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Talut then sets out with his army against Jalut, a very powerful enemy leader. Those who stay with him are few, but Allah gives them victory, and it is a man from this army, Dawud, who kills Jalut. The Quran tells nothing more about the prophet who had announced this king."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Looking at real qualities",
+          "moral": "The leaders fail to see Talut's worth because he is not rich. Before you judge someone, look at what they know and what they do, not at what they own."
+        }
+      ]
+    }
+  ]
+}

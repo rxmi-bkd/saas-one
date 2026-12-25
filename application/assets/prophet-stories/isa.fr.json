@@ -1,0 +1,393 @@
+{
+  "storyTitle": "Isa (Jésus), le fils de Maryam",
+  "numberOfEpisodes": 6,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "La nouvelle de l'ange",
+      "hook": "Maryam est seule derrière un rideau quand quelqu'un apparaît devant elle.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "L'histoire d'Isa commence avec sa mère, Maryam. Elle est promise au service d'Allah avant même sa naissance, et elle grandit sous la garde du prophète Zakariya. Un jour, des anges lui disent qu'Allah l'a rendue pure et l'a choisie parmi toutes les femmes du monde, et ils lui demandent de continuer à prier."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Un autre jour, Maryam s'éloigne de sa famille et met un rideau entre elle et les autres. Allah lui envoie l'ange Jibril, qui se présente sous l'apparence d'un homme. Maryam est seule, et elle ne sait pas qui il est."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Maryam ?",
+          "options": [
+            "Demander à Allah de la protéger.",
+            "Appeler sa famille à l'aide.",
+            "Lui demander de l'eau et du pain."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Maryam dit : « Je demande au Tout Miséricordieux de me protéger de toi. Si tu crains Allah, laisse-moi ! » Quand elle a peur, elle se tourne d'abord vers Allah."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "L'ange la rassure : « Je suis seulement un messager de ton Seigneur, venu te donner un fils pur. » Ce fils s'appellera Al-Masih Isa, fils de Maryam. Il sera respecté dans cette vie et dans l'autre, proche d'Allah, et il parlera aux gens dès le berceau."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Maryam est-elle si étonnée ?",
+          "options": [
+            "Elle espérait avoir une fille.",
+            "Aucun homme ne l'a touchée.",
+            "Elle se trouve trop âgée."
+          ],
+          "correctAnswer": 1,
+          "explanation": "« Comment aurais-je un enfant ? » demande-t-elle. Maryam ne se moque pas de la nouvelle : elle cherche à comprendre."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "L'ange répond que c'est facile pour Allah, et que cet enfant sera un signe pour les gens et une bonté de Sa part. Quand Allah décide une chose, Il lui dit seulement « Sois », et elle est. Le Coran compare Isa à Adam : Allah a créé Adam avec de la terre, sans père ni mère, et Il lui a dit « Sois »."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Rien n'est impossible pour Allah",
+          "moral": "Maryam reçoit une nouvelle qui la dépasse, et elle pose sa question avec confiance. Quand tu ne comprends pas ce qui t'arrive, tourne-toi vers Allah et n'aie pas honte de demander."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Le bébé qui parle",
+      "hook": "Seule au pied d'un palmier, Maryam ne sait pas encore qu'elle va recevoir de l'aide.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Maryam attend un enfant, et elle part loin des siens. Selon la tradition, c'est à Bethléem que le bébé vient au monde. Les douleurs la prennent près du tronc d'un palmier, et d'après les commentateurs du Coran, elle sait que les gens ne la croiront pas. Elle dit : « J'aurais voulu mourir avant cela, et qu'on m'oublie complètement ! »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Alors une voix l'appelle : « Ne sois pas triste ! Ton Seigneur a mis une source à tes pieds. Secoue vers toi le tronc du palmier, et des dattes fraîches tomberont. » Pour certains savants, c'est la voix de l'ange Jibril ; pour d'autres, celle du bébé. La voix lui demande aussi de ne parler à personne ce jour-là."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi cette voix parle-t-elle à Maryam ?",
+          "options": [
+            "Pour lui montrer le chemin du retour.",
+            "Pour lui dire de cacher son bébé.",
+            "Pour la consoler et prendre soin d'elle."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Au moment le plus dur, Allah donne à Maryam de l'eau, des dattes et des mots qui apaisent. Elle se croyait seule, mais elle ne l'est pas."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Maryam revient chez les siens avec son bébé dans les bras. Ils sont choqués : « Maryam, tu as fait une chose très grave ! Ton père n'était pas un homme mauvais, et ta mère était une femme honnête. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Maryam a promis de ne pas parler. Que va-t-elle faire ?",
+          "options": [
+            "Montrer le bébé du doigt.",
+            "Repartir loin des siens.",
+            "Écrire sa réponse sur le sable."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Maryam garde sa promesse, même quand on l'accuse. Elle fait confiance à Allah pour répondre à sa place."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "« Comment parler à un bébé au berceau ? » demandent-ils. Alors Isa parle : « Je suis le serviteur d'Allah. Il m'a donné le Livre et Il a fait de moi un prophète. » Il dit qu'Allah lui demande de prier, de donner aux pauvres et d'être bon avec sa mère. Il ajoute que la paix est sur lui le jour de sa naissance, le jour de sa mort, et le jour où il sera ramené à la vie."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Maryam revient chez les siens.",
+            "Le bébé parle au berceau.",
+            "Maryam entend une voix.",
+            "Les gens accusent Maryam."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Maryam passe de la solitude à la honte qu'on veut lui faire porter. Mais la réponse d'Allah arrive là où personne ne l'attend : dans la bouche d'un bébé."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Rester digne",
+          "moral": "Tu n'as pas toujours besoin de répondre à ceux qui te jugent. Fais ce qui est juste, garde ta parole, et fais confiance à Allah pour montrer la vérité."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Avec la permission d'Allah",
+      "hook": "Isa forme un oiseau avec de l'argile, et une chose étonnante va arriver.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le Coran raconte très peu de choses sur l'enfance d'Isa. Allah lui apprend la sagesse et la Torah, le livre donné à Musa, et Il lui donne un nouveau livre, l'Évangile. Isa devient Son messager auprès des enfants d'Israël, et il leur dit : « Allah est mon Seigneur et votre Seigneur. Adorez-Le : voilà le chemin droit. »"
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Isa forme un oiseau en argile et souffle dedans. Que va-t-il arriver ?",
+          "options": [
+            "Il va durcir comme de la pierre.",
+            "Il va devenir un vrai oiseau.",
+            "Il va tomber en poussière."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Cela arrive avec la permission d'Allah. C'est un signe pour montrer aux gens qu'Isa dit la vérité."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Isa guérit des personnes aveugles de naissance et des malades de la lèpre, une maladie de la peau. Il ramène même des morts à la vie, et il dit aux gens ce qu'ils mangent et ce qu'ils gardent chez eux. Il répète que tout cela arrive avec la permission d'Allah."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Isa répète-t-il « avec la permission d'Allah » ?",
+          "options": [
+            "Pour que les gens remercient Allah, pas lui.",
+            "Pour que les malades attendent leur tour.",
+            "Pour que ses ennemis aient peur de lui."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Isa se présente comme un serviteur d'Allah. Il ne garde pas la gloire pour lui, il montre d'où vient le pouvoir."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Pourtant, certains refusent de croire et disent : « Ce n'est que de la magie ! » Le Prophète Muhammad raconte aussi une petite scène de sa vie. Isa voit un homme en train de voler et lui demande : « As-tu volé ? » L'homme jure que non, au nom d'Allah."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va répondre Isa ?",
+          "options": [
+            "« Rends vite ce que tu as pris. »",
+            "« Je vais appeler des témoins. »",
+            "« Mes yeux se sont trompés. »"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Isa dit : « Je crois en Allah, et je me dis que mes yeux se sont trompés. » Le nom d'Allah est si grand pour lui qu'il préfère croire cet homme."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Rester humble",
+          "moral": "Plus on reçoit, plus on doit se souvenir de Celui qui donne. Quand tu réussis quelque chose, remercie Allah, et sois doux avec les autres quand tu les juges."
+        }
+      ]
+    },
+    {
+      "episodeId": 4,
+      "title": "Une table venue du ciel",
+      "hook": "Isa cherche des compagnons prêts à l'aider, et ils vont lui faire une demande étonnante.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Isa sent que beaucoup de gens refusent de croire. Il demande : « Qui veut m'aider sur le chemin d'Allah ? » Ses compagnons les plus proches, qu'on appelle les apôtres, répondent : « Nous ! Nous croyons en Allah. » Puis ils demandent à Allah de les compter parmi ceux qui disent la vérité."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Beaucoup de gens se détournent d'Isa. Que font les apôtres ?",
+          "options": [
+            "Ils attendent de voir qui va gagner.",
+            "Ils s'engagent tout de suite à l'aider.",
+            "Ils lui conseillent de ne plus parler."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Il est facile de suivre quelqu'un que tout le monde applaudit. Les apôtres, eux, choisissent Isa au moment où beaucoup le rejettent."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Un jour, les apôtres lui posent une question : « Ton Seigneur peut-Il faire descendre pour nous, du ciel, une table pleine de nourriture ? » Isa leur dit : « Craignez Allah, si vous êtes croyants. »"
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Les apôtres croient déjà. Pourquoi veulent-ils cette table ?",
+          "options": [
+            "Pour devenir riches et célèbres.",
+            "Pour la montrer à leurs ennemis.",
+            "Pour avoir le cœur tranquille."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Ils veulent aussi en manger, être sûrs qu'Isa leur a dit la vérité et pouvoir en témoigner. On peut croire et avoir encore besoin d'être rassuré."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Alors Isa prie : « Allah, notre Seigneur, fais descendre du ciel une table qui soit une fête pour nous tous, du premier au dernier, et un signe venu de Toi. » Allah répond qu'Il la fera descendre, mais que celui qui refusera ensuite de croire sera puni très durement."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "La plupart des savants pensent que la table est vraiment descendue, et quelques-uns pensent que les apôtres ont finalement renoncé. Selon la tradition, il y a dessus du pain et du poisson."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Avoir besoin d'être rassuré",
+          "moral": "Avoir des questions ne veut pas dire que tu ne crois pas. Mais quand la vérité devient claire pour toi, elle te demande aussi d'être fidèle."
+        }
+      ]
+    },
+    {
+      "episodeId": 5,
+      "title": "Un plan contre Isa",
+      "hook": "Isa est en danger, mais Allah ne l'oublie pas.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Isa annonce une bonne nouvelle : après lui viendra un messager appelé Ahmad. C'est l'un des noms du Prophète Muhammad. Mais ceux qui refusent son message ne supportent plus Isa, et certains préparent un plan contre lui en secret."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va dire Allah à Isa ?",
+          "options": [
+            "Qu'il doit se battre contre eux.",
+            "Qu'Il va l'élever vers Lui.",
+            "Qu'il doit partir sur un bateau."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah lui dit : « Je vais te reprendre, t'élever vers Moi et t'éloigner de ceux qui ne croient pas. » Isa n'est pas abandonné au moment du danger."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Le Coran dit que ces gens font leur plan, mais qu'Allah a aussi le Sien, et que personne ne peut faire mieux que Lui. Ensuite, des gens disent qu'ils ont tué Isa."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Ces gens croient avoir réussi. Que dit le Coran ?",
+          "options": [
+            "Cela leur a seulement semblé ainsi.",
+            "Isa s'est caché dans une grotte.",
+            "Isa est parti vivre très loin."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ces gens se fient à ce qu'ils ont cru voir. Mais Allah protège Son messager d'une façon qu'ils ne comprennent pas."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Crucifier quelqu'un, c'est le mettre à mort sur une croix. Le Coran dit que ces gens n'ont ni tué ni crucifié Isa : cela leur a seulement semblé ainsi. En vérité, Allah l'a élevé vers Lui. C'est ce que croient les musulmans. Le Coran n'explique pas comment les choses se passent exactement, et les récits anciens ne racontent pas tous la même chose."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Le Prophète Muhammad dit que, de tous les gens, c'est lui le plus proche d'Isa. Il dit aussi que les prophètes sont comme des frères, et qu'ils ont tous la même religion."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Allah a le dernier mot",
+          "moral": "Les apparences peuvent tromper, et ceux qui font du mal ne décident pas de tout. Quand une situation te semble perdue, souviens-toi qu'Allah voit ce que tu ne vois pas."
+        }
+      ]
+    },
+    {
+      "episodeId": 6,
+      "title": "Le jour où il reviendra",
+      "hook": "Pour les musulmans, l'histoire d'Isa n'est pas terminée.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Les musulmans croient qu'Isa reviendra sur Terre avant la fin du monde. Le Prophète Muhammad jure qu'il descendra un jour parmi les gens, comme un juge juste. À ce moment-là, un grand menteur appelé Dajjal trompera beaucoup de monde."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Isa descendra près d'un minaret blanc, à l'est de Damas, les mains posées sur les ailes de deux anges. Il poursuivra Dajjal et mettra fin à sa vie. Un hadith, c'est-à-dire une parole du Prophète Muhammad, raconte aussi que le chef des musulmans invitera Isa à diriger la prière."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va répondre Isa à cette invitation ?",
+          "options": [
+            "Il acceptera tout de suite.",
+            "Il demandera à prier seul.",
+            "Il laissera le chef à sa place."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Isa dit que c'est un honneur qu'Allah fait à la communauté des musulmans. Il est un grand prophète, et pourtant il ne cherche pas la première place."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Isa ne viendra pas avec une nouvelle religion : les savants expliquent qu'il suivra le Coran et l'exemple du Prophète Muhammad. Le Prophète Muhammad dit que la haine et la jalousie disparaîtront, et qu'il y aura tellement de richesses que plus personne ne voudra en recevoir. Puis Isa mourra, comme tous les humains, et les musulmans feront la prière pour lui."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets ces événements dans l'ordre :",
+          "options": [
+            "Isa met fin à la vie de Dajjal.",
+            "Les musulmans prient pour Isa.",
+            "Dajjal trompe beaucoup de monde.",
+            "Isa descend près d'un minaret blanc."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "Isa revient quand le mensonge semble gagner. Avec lui, la justice et la paix reprennent leur place."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Au Jour du Jugement, Isa dira à Allah : « Je leur ai seulement dit ce que Tu m'as demandé : adorez Allah, mon Seigneur et votre Seigneur. » Et il dira, à propos des gens : « Si Tu les punis, ils sont Tes serviteurs. Si Tu leur pardonnes, c'est Toi le Puissant, le Sage. »"
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "La force de la douceur",
+          "moral": "Du berceau jusqu'au dernier jour, Isa se présente comme un serviteur d'Allah. Tu peux être quelqu'un d'important et rester humble, juste et doux avec les autres."
+        }
+      ]
+    }
+  ]
+}

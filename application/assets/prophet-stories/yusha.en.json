@@ -1,0 +1,159 @@
+{
+  "storyTitle": "Yusha (Joshua), the companion who became a guide",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Musa's young companion",
+      "hook": "Yusha travels with a great prophet, and he has to watch over a fish.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yusha's name is not in the Quran. We only find a young companion who travels with Musa, and it is the Prophet Muhammad who tells us his name: Yusha, son of Nun. The Quran does not say that he is a prophet either, but scholars like Ibn Kathir count him among the prophets."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Musa sets out to find al-Khidr, a servant of Allah who knows things that he does not. They take a fish in a basket, and Musa asks only one thing of Yusha: to tell him when the fish goes away, because that is where they will find al-Khidr. They stop near a rock, and Musa falls asleep. Suddenly, the fish slips out of the basket and goes into the sea."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will Yusha do?",
+          "options": [
+            "Dive in to catch the fish.",
+            "Go alone to look for al-Khidr.",
+            "Let Musa sleep a little longer."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yusha says to himself: \"I will not wake him.\" He means well, and he plans to tell him later."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "But when Musa opens his eyes, Yusha forgets to tell him. They walk on for the rest of the day and all night. In the morning, Musa is tired and asks for food. Then Yusha remembers, and he hides nothing: \"I forgot the fish near the rock, and it was Shaytan who made me forget to tell you.\""
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "They have walked a long way for nothing. How will Musa react?",
+          "options": [
+            "\"That is what we were looking for!\"",
+            "\"You will not travel with me again.\"",
+            "\"We must find another fish.\""
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa does not scold him. Thanks to Yusha's honest answer, he now knows where to go."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "They go back the way they came, and they find al-Khidr near the rock. Yusha also lives through a harder moment. Musa asks his people to enter the Holy Land, but they are afraid of those who live there. Only two men encourage them: \"Go in through the gate, and trust in Allah.\" According to tradition, they are Yusha and Kalib."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "What gives these two men courage?",
+          "options": [
+            "They think the city is empty.",
+            "They trust in Allah.",
+            "They want to become famous."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Nobody listens to them, and the people walk in the desert for forty years. But these two men said what was right, even facing the crowd."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Simply telling the truth",
+          "moral": "Yusha could have made up an excuse, but he said: \"I forgot.\" Anyone can forget. Saying so honestly lets you put things right and set off the right way again."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "The road to the Holy Land",
+      "hook": "Musa is gone, and it is up to Yusha to move forward.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "According to most scholars, Harun and then Musa die during the years in the desert. It is Yusha, the former travelling companion, who now guides the children of Israel, Musa's people. When the forty years come to an end, he sets out for the Holy Land with a new generation."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "A hadith tells the story of a prophet who sets out like this to take a city. He asks certain men not to come: the one who has just married, the one who has not finished the roof of his house, the one who is waiting for his lambs to be born. This hadith does not give his name, but scholars like Ibn Kathir say that he is Yusha."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Why must these men stay at home?",
+          "options": [
+            "They do not know how to fight.",
+            "They disobeyed their prophet.",
+            "They would think of what awaits them."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Each of them has left something important unfinished. For a hard task, it is better to be fully there."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "He arrives near the city in the afternoon, and the sun is already going down. According to tradition, it is a Friday. The Sabbath, the day of rest when the people are forbidden to fight, begins at sunset. So he has almost no time left."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "What will he do?",
+          "options": [
+            "Ask Allah to hold back the sun.",
+            "Fight during the day of rest.",
+            "Go back to the desert with his people."
+          ],
+          "correctAnswer": 0,
+          "explanation": "He wants neither to disobey nor to give up. So he asks for help from the One who commands the sun too."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "He says to the sun: \"You obey Allah, and so do I.\" Then he asks Allah to hold it back, and the sun does not set before the victory. Another hadith gives Yusha's name: the sun was held back for no other human being but him, when he was marching to Bayt al-Maqdis, that is, Jerusalem."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah asks the people to enter a city through the gate, bowing humbly, and to ask for forgiveness. According to tradition, this happens after that victory. But some of them change the words they were told to say, and Allah punishes them. According to Ibn Kathir, Yusha stays with his people and guides them with the Torah, the book given to Musa, until his death."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Put the story back in order:",
+          "options": [
+            "The sun is held back.",
+            "The people must enter bowing.",
+            "The forty years come to an end."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            1
+          ],
+          "explanation": "After the victory, Allah does not ask for a celebration, but for bowing and asking forgiveness. Those who win must stay humble too."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Learning, then guiding",
+          "moral": "Before guiding a whole people, Yusha travelled with Musa and carried small responsibilities. Take today's small tasks seriously: they prepare you for the big ones."
+        }
+      ]
+    }
+  ]
+}

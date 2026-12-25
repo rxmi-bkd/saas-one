@@ -1,0 +1,159 @@
+{
+  "storyTitle": "Yusha (Josué), le compagnon devenu guide",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le jeune compagnon de Musa",
+      "hook": "Yusha voyage avec un grand prophète, et il doit surveiller un poisson.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Le nom de Yusha n'est pas dans le Coran. On y trouve seulement un jeune compagnon qui voyage avec Musa, et c'est le Prophète Muhammad qui nous dit son nom : Yusha, fils de Nun. Le Coran ne dit pas non plus qu'il est prophète, mais des savants comme Ibn Kathir le comptent parmi les prophètes."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Musa part chercher al-Khidr, un serviteur d'Allah qui sait des choses que lui ne sait pas. Ils emportent un poisson dans un panier, et Musa demande une seule chose à Yusha : le prévenir quand le poisson s'en ira, car c'est là qu'ils trouveront al-Khidr. Ils s'arrêtent près d'un rocher, et Musa s'endort. Soudain, le poisson glisse hors du panier et part dans la mer."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Yusha ?",
+          "options": [
+            "Plonger pour rattraper le poisson.",
+            "Partir seul chercher al-Khidr.",
+            "Laisser Musa dormir encore un peu."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yusha se dit : « Je ne vais pas le réveiller. » Il veut bien faire, et il compte lui en parler plus tard."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Mais quand Musa ouvre les yeux, Yusha oublie de lui en parler. Ils marchent encore tout le reste du jour et toute la nuit. Le matin, Musa est fatigué et demande à manger. Alors Yusha se souvient, et il ne cache rien : « J'ai oublié le poisson près du rocher, et c'est Shaytan qui m'a fait oublier de t'en parler. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Ils ont beaucoup marché pour rien. Comment Musa va-t-il réagir ?",
+          "options": [
+            "« C'est ce que nous cherchions ! »",
+            "« Tu ne voyageras plus avec moi. »",
+            "« Il faut trouver un autre poisson. »"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Musa ne le gronde pas. Grâce à la réponse sincère de Yusha, il sait maintenant où aller."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Ils reviennent sur leurs pas, et ils trouvent al-Khidr près du rocher. Yusha vit aussi un moment plus difficile. Musa demande à son peuple d'entrer dans la Terre sainte, mais les gens ont peur de ceux qui y habitent. Deux hommes seulement les encouragent : « Entrez par la porte, et faites confiance à Allah. » Selon la tradition, ce sont Yusha et Kalib."
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Qu'est-ce qui donne du courage à ces deux hommes ?",
+          "options": [
+            "Ils pensent que la ville est vide.",
+            "Ils font confiance à Allah.",
+            "Ils veulent devenir célèbres."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Personne ne les écoute, et le peuple marche dans le désert pendant quarante ans. Mais ces deux hommes ont dit ce qui était juste, même face à la foule."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Dire simplement la vérité",
+          "moral": "Yusha aurait pu inventer une excuse, mais il a dit : « J'ai oublié. » Tout le monde peut oublier. Le dire franchement permet de réparer et de repartir du bon côté."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "La route vers la Terre sainte",
+      "hook": "Musa n'est plus là, et c'est à Yusha d'avancer.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Selon la plupart des savants, Harun puis Musa meurent pendant les années dans le désert. C'est Yusha, l'ancien compagnon de voyage, qui guide maintenant les enfants d'Israël, le peuple de Musa. Quand les quarante ans se terminent, il part vers la Terre sainte avec une nouvelle génération."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Un hadith raconte l'histoire d'un prophète qui part ainsi prendre une ville. Il demande à certains hommes de ne pas venir : celui qui vient de se marier, celui qui n'a pas fini le toit de sa maison, celui qui attend la naissance de ses agneaux. Ce hadith ne donne pas son nom, mais des savants comme Ibn Kathir disent que c'est Yusha."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi ces hommes doivent-ils rester chez eux ?",
+          "options": [
+            "Ils ne savent pas se battre.",
+            "Ils ont désobéi à leur prophète.",
+            "Ils penseraient à ce qui les attend."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Chacun d'eux a laissé quelque chose d'important en attente. Pour une tâche difficile, il vaut mieux être là tout entier."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Il arrive près de la ville l'après-midi, et le soleil descend déjà. Selon la tradition, c'est un vendredi. Le sabbat, le jour de repos où il est interdit au peuple de combattre, commence au coucher du soleil. Il n'a donc presque plus de temps."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va-t-il faire ?",
+          "options": [
+            "Demander à Allah de retenir le soleil.",
+            "Combattre pendant le jour de repos.",
+            "Rentrer dans le désert avec les siens."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Il ne veut ni désobéir ni abandonner. Alors il demande de l'aide à Celui qui commande aussi au soleil."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Il dit au soleil : « Tu obéis à Allah, et moi aussi. » Puis il demande à Allah de le retenir, et le soleil ne se couche pas avant la victoire. Un autre hadith cite Yusha par son nom : le soleil n'a été retenu pour aucun autre être humain que lui, quand il marchait vers Bayt al-Maqdis, c'est-à-dire Jérusalem."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Allah demande au peuple d'entrer dans une ville par la porte, en s'inclinant avec humilité, et de demander pardon. Selon la tradition, cela se passe après cette victoire. Mais certains changent les paroles qu'on leur a demandé de dire, et Allah les punit. Selon Ibn Kathir, Yusha reste avec son peuple et le guide avec la Torah, le livre donné à Musa, jusqu'à sa mort."
+        },
+        {
+          "index": 8,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Le soleil est retenu.",
+            "Le peuple doit entrer en s'inclinant.",
+            "Les quarante ans se terminent."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            1
+          ],
+          "explanation": "Après la victoire, Allah ne demande pas de faire la fête, mais de s'incliner et de demander pardon. Celui qui gagne doit aussi rester humble."
+        },
+        {
+          "index": 9,
+          "type": "lesson",
+          "lessonTitle": "Apprendre, puis guider",
+          "moral": "Avant de guider tout un peuple, Yusha a accompagné Musa et porté de petites responsabilités. Prends au sérieux les petites tâches d'aujourd'hui : elles te préparent aux grandes."
+        }
+      ]
+    }
+  ]
+}

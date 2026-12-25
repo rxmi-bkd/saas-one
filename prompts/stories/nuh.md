@@ -36,6 +36,7 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 
 | Passage | Source |
 |---|---|
+| Après Adam, les gens restent longtemps fidèles à son message | Parole d'Ibn Abbas, rapportée par Ibn Kathir sur Coran 2:213 |
 | L'origine des cinq statues | Sahih al-Bukhari 4920, parole d'Ibn Abbas |
 | Les noms des statues, « n'abandonnez pas vos statues » | Coran 71:23 |
 | L'appel à adorer Allah seul, la peur pour son peuple | Coran 7:59 |

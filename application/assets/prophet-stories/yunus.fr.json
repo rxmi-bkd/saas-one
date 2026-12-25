@@ -1,0 +1,210 @@
+{
+  "storyTitle": "Yunus (Jonas), l'homme au poisson",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Le bateau trop plein",
+      "hook": "Yunus parle à une ville entière, et personne ne veut l'écouter.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yunus est un messager d'Allah. Selon les commentateurs du Coran, Allah l'envoie aux habitants de Ninive, une ville située dans l'Irak d'aujourd'hui. Il les appelle à croire en Allah, mais ils refusent, et cela dure longtemps."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Yunus est en colère. Que va-t-il faire ?",
+          "options": [
+            "Se battre contre les habitants.",
+            "Se taire et rester chez lui.",
+            "Quitter la ville sans attendre."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yunus en a assez de ce refus. Mais il part avant qu'Allah ait décidé pour lui et pour son peuple."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yunus s'en va sans attendre la décision d'Allah, et il ne pense pas que ce départ va lui apporter une épreuve. Il monte dans un bateau déjà plein. Selon les commentateurs, les vagues deviennent très fortes, et tout le monde a peur de couler. Alors les passagers décident de tirer au sort."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi tirent-ils au sort ?",
+          "options": [
+            "Pour choisir celui qui conduira le bateau.",
+            "Pour choisir celui qui quittera le bateau.",
+            "Pour choisir celui qui videra l'eau."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Le bateau est trop lourd, et ils pensent qu'une personne en moins peut sauver toutes les autres. Personne ne veut choisir lui-même, alors ils font un tirage au sort."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Yunus est désigné. Selon les commentateurs, les passagers ne veulent pas le jeter à la mer, et ils recommencent, mais son nom sort trois fois. Yunus se jette alors à l'eau, et un très grand poisson l'avale."
+        },
+        {
+          "index": 6,
+          "type": "lesson",
+          "lessonTitle": "Ne pas partir trop vite",
+          "moral": "La fatigue et la colère donnent envie de tout quitter. Avant de partir, prends le temps de te calmer et de demander à Allah de te guider."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Dans le ventre du poisson",
+      "hook": "Yunus est seul au fond de la mer, et personne ne sait où il est.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Dans le ventre du poisson, tout est noir. Selon les commentateurs, il y a le noir de la nuit, celui de la mer et celui du ventre du poisson. Ils racontent aussi qu'Allah a ordonné au poisson de ne pas blesser Yunus."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que va faire Yunus dans ce noir ?",
+          "options": [
+            "Il va appeler Allah.",
+            "Il va frapper le poisson.",
+            "Il va perdre tout espoir."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Aucun humain ne peut l'entendre à cet endroit. Yunus sait qu'Allah, Lui, l'entend toujours."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Yunus appelle Allah : « Il n'y a pas d'autre divinité que Toi. Gloire à Toi ! J'ai vraiment été injuste. »"
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi dit-il qu'il a été injuste ?",
+          "options": [
+            "Il regrette d'avoir pris un bateau si plein.",
+            "Il pense avoir trompé les passagers.",
+            "Il reconnaît qu'il a fait une erreur."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Yunus n'accuse ni son peuple, ni les passagers, ni le poisson. Il parle seulement de ce qu'il a fait, lui."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Allah lui répond et le sauve de son angoisse. Le Coran dit que si Yunus n'avait pas été de ceux qui glorifient Allah, il serait resté dans ce ventre jusqu'au jour où les morts reviendront à la vie. On ne sait pas combien de temps il y reste."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Yunus reconnaît son erreur.",
+            "Allah le sauve de son angoisse.",
+            "Yunus quitte son peuple.",
+            "Le poisson avale Yunus."
+          ],
+          "correctAnswer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explanation": "Yunus s'est éloigné de sa mission, mais il ne s'est pas éloigné d'Allah. C'est en revenant vers Lui qu'il est sauvé."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Les mots de Yunus ne sont pas seulement pour lui. Le Prophète Muhammad explique que lorsqu'un musulman demande quelque chose avec ces mots, Allah lui répond."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Reconnaître son erreur",
+          "moral": "Tout le monde peut se tromper. Dis simplement ce que tu as fait, demande pardon à Allah, et ne crois jamais qu'il est trop tard."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Une nouvelle chance",
+      "hook": "Yunus est sauvé, et une surprise l'attend du côté de son peuple.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Yunus se retrouve sur une plage vide, faible et malade. Allah fait pousser au-dessus de lui une plante de la famille des courges. Selon les commentateurs, ses grandes feuilles donnent de l'ombre, et ses fruits se mangent."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Que montre cette plante à Yunus ?",
+          "options": [
+            "Qu'il doit rester vivre sur cette plage.",
+            "Qu'Allah continue de prendre soin de lui.",
+            "Qu'il est déjà revenu dans sa ville."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Allah ne l'a pas seulement sorti du poisson. Il lui donne aussi le temps et les moyens de reprendre des forces."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "Pendant ce temps, dans la ville que Yunus a quittée, tout a changé. Selon les commentateurs, les habitants voient une punition approcher, celle que Yunus avait annoncée. Ils comprennent qu'il disait la vérité."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont-ils faire ?",
+          "options": [
+            "Demander pardon à Allah.",
+            "Fuir vers une autre ville.",
+            "Se cacher dans leurs maisons."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Ils ont longtemps refusé d'écouter. Mais quand ils comprennent leur erreur, ils ne restent pas bloqués par leur orgueil."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Ils sortent tous ensemble, avec leurs enfants et leurs animaux, et ils demandent pardon. Ils croient, et Allah éloigne d'eux la punition. Le Coran les cite comme un exemple unique : une ville entière que sa foi a sauvée à ce moment-là."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Allah envoie Yunus vers cent mille personnes, ou même plus, et elles croient. Des commentateurs pensent que c'est le peuple qu'il avait quitté. Le Coran place Yunus parmi les gens de bien, et le Prophète Muhammad demande que personne ne dise : « Je suis meilleur que Yunus. »"
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Qu'ont en commun Yunus et son peuple ?",
+          "options": [
+            "Ils ont voyagé ensemble sur la mer.",
+            "Ils ont voulu quitter leur ville.",
+            "Ils sont revenus vers Allah."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Lui l'a fait dans le noir du poisson, eux en sortant tous ensemble de leur ville. Dans les deux cas, Allah a répondu."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Garder espoir pour les autres",
+          "moral": "Ne crois pas trop vite que quelqu'un ne changera jamais. Toi aussi, tu as le droit de te tromper, de revenir et de recommencer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "storyTitle": "Salih, le prophète de la chamelle",
+  "numberOfEpisodes": 3,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Des maisons dans la roche",
+      "hook": "Les Thamud taillent leurs maisons dans la montagne, et ils s'y sentent en sécurité.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Après les Ad, un autre peuple devient puissant : les Thamud. Ils vivent à al-Hijr, entre l'ouest de l'Arabie et la région de la Syrie, d'après les savants. Autour d'eux, il y a des jardins, des sources, des champs et des palmiers pleins de fruits."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Les Thamud construisent des palais dans les plaines. Ils savent aussi tailler des maisons dans les montagnes, directement dans la roche, et ils s'y sentent en sécurité. Mais ils adorent d'autres divinités qu'Allah, comme leurs ancêtres avant eux."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les Thamud savent tailler la roche. Qu'ont-ils pourtant oublié ?",
+          "options": [
+            "Comment bien construire dans les plaines.",
+            "Comment s'occuper de leurs champs.",
+            "Qui leur a donné tout cela."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Les Thamud sont fiers de ce qu'ils savent faire. Mais la terre, l'eau et leur talent viennent d'Allah, et ils n'y pensent plus."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Parmi eux vit Salih, un homme en qui tout le monde met de grands espoirs. Allah le choisit pour transmettre Son message. « Adorez Allah, dit Salih à son peuple. C'est Lui qui vous a créés à partir de la terre. Demandez-Lui pardon : Il est proche et Il répond. »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment les Thamud vont-ils réagir ?",
+          "options": [
+            "Ils vont lui dire qu'il les déçoit.",
+            "Ils vont lui demander de devenir leur chef.",
+            "Ils vont lui offrir une maison."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Les Thamud aimaient Salih tant qu'il ne les dérangeait pas. Dès qu'il leur demande de changer, ils ne voient plus en lui qu'une déception."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "« Salih, nous avions de grands espoirs en toi ! disent-ils. Veux-tu nous interdire d'adorer ce que nos ancêtres adoraient ? » Salih ne change pas de message pour leur plaire. Il leur répond : « Si je désobéis à Allah, qui me protégera ? »"
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Le peuple se divise alors en deux groupes. Les chefs demandent aux croyants, qui sont parmi les plus faibles : « Savez-vous vraiment si Salih est envoyé par son Seigneur ? » Ceux-ci répondent : « Oui, nous croyons à son message. »"
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Rester vrai, même si on déçoit",
+          "moral": "Salih perd l'admiration de son peuple, mais il ne change pas son message. Tu peux écouter les autres avec respect sans abandonner ce qui est juste pour leur plaire."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "La chamelle d'Allah",
+      "hook": "Les Thamud demandent un miracle à Salih, et ils vont en voir un.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "« Tu n'es qu'un homme comme nous, disent les Thamud à Salih. Montre-nous un miracle, si tu dis la vérité ! » La tradition raconte qu'ils lui montrent un rocher et lui demandent d'en faire sortir une chamelle. Ils promettent de croire si cela arrive."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Toujours selon la tradition, Salih prie, le rocher s'ouvre et une chamelle en sort. Le Coran ne raconte pas comment elle arrive, mais il l'appelle « la chamelle d'Allah » et dit qu'elle est un signe que tous peuvent voir."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont faire les Thamud devant ce miracle ?",
+          "options": [
+            "Ils vont tous croire Salih.",
+            "La plupart vont quand même refuser de croire.",
+            "Ils vont demander un deuxième miracle."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Quelques-uns croient, mais la plupart refusent. Ils demandaient une preuve et ils l'ont devant les yeux, mais on ne voit pas ce qu'on refuse de voir."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Salih leur donne une règle simple : un jour, l'eau est pour la chamelle, et le jour suivant, elle est pour eux. « Laissez-la manger sur la terre d'Allah, leur dit-il, et ne lui faites aucun mal, sinon une punition viendra. » Selon la tradition, les gens profitent aussi de son lait."
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi Allah leur demande-t-Il de partager l'eau ?",
+          "options": [
+            "Pour les mettre à l'épreuve.",
+            "Pour leur apprendre l'élevage.",
+            "Pour garder l'eau bien propre."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Le Coran dit que la chamelle est une épreuve pour les Thamud. La règle est facile à suivre : elle montre qui accepte d'obéir à Allah."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "Mais les Thamud ne veulent plus de cette chamelle. Ils appellent l'un des leurs, un homme puissant que son clan protège, et il la tue. Puis ils lancent à Salih : « Fais venir ta punition, si tu es vraiment un messager ! »"
+        },
+        {
+          "index": 7,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Un seul homme a tué la chamelle. Pourquoi les autres sont-ils aussi coupables ?",
+          "options": [
+            "Ils lui ont prêté leur maison.",
+            "Ils ont oublié de donner à boire.",
+            "Ils l'ont appelé pour le faire."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Le Coran dit que les Thamud ont tué la chamelle, comme si tous l'avaient fait. Celui qui pousse quelqu'un à faire le mal en porte aussi une part."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Ne pas pousser au mal",
+          "moral": "On peut faire du mal sans agir soi-même, en encourageant celui qui le fait. Quand un groupe s'en prend à plus faible que lui, ne le suis pas et n'applaudis pas."
+        }
+      ]
+    },
+    {
+      "episodeId": 3,
+      "title": "Les trois derniers jours",
+      "hook": "La chamelle est morte, et Salih annonce à son peuple qu'il ne reste que trois jours.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "« Profitez de vos maisons pendant trois jours, dit Salih. C'est une promesse qui se réalisera. » Il avait pourtant tout fait pour les prévenir : « Pourquoi êtes-vous si pressés de voir venir le mal ? Demandez plutôt pardon à Allah ! »"
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Dans la ville, neuf hommes sèment le désordre partout. Selon des récits rapportés par le savant Ibn Kathir, ce sont eux qui ont fait tuer la chamelle, et ils veulent se débarrasser de Salih avant la fin des trois jours."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Quel plan ces neuf hommes préparent-ils ?",
+          "options": [
+            "Payer Salih pour qu'il quitte la ville.",
+            "Attaquer la nuit, puis dire qu'ils n'ont rien vu.",
+            "Se moquer de lui devant tout le peuple."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ils veulent faire le mal et garder une bonne réputation. Ils savent donc très bien que ce qu'ils préparent est injuste."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Les neuf hommes jurent d'attaquer Salih et sa famille pendant la nuit. Ils diront ensuite : « Nous n'avons rien vu, et nous disons la vérité. » Mais Allah a aussi un plan, et ils ne s'en rendent pas compte : leur piège échoue."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Au matin, un cri terrible éclate et la terre tremble. Les Thamud meurent dans ces maisons où ils se croyaient en sécurité. Mais Allah sauve Salih et ceux qui ont cru avec lui."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Salih demande de partager l'eau avec la chamelle.",
+            "Un cri terrible éclate au matin.",
+            "La chamelle est tuée.",
+            "Salih annonce qu'il reste trois jours."
+          ],
+          "correctAnswer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "explanation": "Salih a donné une règle simple aux Thamud, et il les a prévenus. Ils ont eu le temps de l'écouter et de demander pardon à Allah."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Salih s'éloigne : « Mon peuple, je vous ai transmis le message et je vous ai bien conseillés, mais vous n'aimez pas ceux qui conseillent. » Longtemps après, le Prophète Muhammad passe par al-Hijr. Il demande à ses compagnons de prendre l'eau au puits de la chamelle, et de n'entrer dans ces maisons qu'en pleurant."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Écouter ceux qui nous veulent du bien",
+          "moral": "Un conseil sincère n'est pas toujours agréable à entendre. Quand quelqu'un te dit que tu te trompes, écoute-le : il est peut-être en train de t'aider, et il est encore temps de changer."
+        }
+      ]
+    }
+  ]
+}

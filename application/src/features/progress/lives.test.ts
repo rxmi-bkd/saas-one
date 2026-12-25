@@ -149,14 +149,16 @@ test("a wrong answer takes one Life, and a right one takes none", async () => {
 });
 
 test("a chronology takes one Life, once its last event is pressed in the wrong order", async () => {
-  // It is two Steps after the first Interaction of the third Episode. The right order is 1, 2, 0.
+  // It is two Steps after the second Interaction of the third Episode. The right order is 2, 0, 3, 1.
   fakeAsyncStorage.holdProgress(amina.id, '{"finishedEpisodes":{"adam":2}}');
   const episodeRun = await startAdam(2);
+  answerNext(episodeRun, "right");
   answerNext(episodeRun, "right");
   goOn(episodeRun);
   goOn(episodeRun);
 
   episodeRun.getState().pressOption(0);
+  episodeRun.getState().pressOption(3);
   episodeRun.getState().pressOption(2);
   expect(await shownLives()).toMatchObject({ count: 5 });
   episodeRun.getState().pressOption(1);

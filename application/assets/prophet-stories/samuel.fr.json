@@ -1,0 +1,143 @@
+{
+  "storyTitle": "Samuel, le prophète à qui l'on demande un roi",
+  "numberOfEpisodes": 2,
+  "episodes": [
+    {
+      "episodeId": 1,
+      "title": "Un peuple veut un roi",
+      "hook": "Chassé de ses maisons, un peuple vient demander de l'aide à son prophète.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Longtemps après Musa, les enfants d'Israël vivent des années difficiles. Le Coran raconte qu'ils vont voir leur prophète, mais il ne donne pas son nom. Selon la tradition, il s'agit de Samuel."
+        },
+        {
+          "index": 2,
+          "type": "narration",
+          "text": "Certains récits racontent sa naissance. Sa mère est enceinte, et son mari a été tué. Elle demande beaucoup à Allah de lui donner un garçon, et quand il naît, elle lui donne un nom qui veut dire « Allah a entendu ma prière ». L'enfant grandit, puis Allah le choisit pour appeler son peuple à L'adorer Lui seul."
+        },
+        {
+          "index": 3,
+          "type": "interaction",
+          "mechanism": "motivation",
+          "question": "Pourquoi sa mère choisit-elle ce nom ?",
+          "options": [
+            "Pour rappeler qu'Allah a répondu à sa demande.",
+            "Pour que son fils devienne un jour roi.",
+            "Pour lui donner le nom de son père."
+          ],
+          "correctAnswer": 0,
+          "explanation": "Dans une période très dure, elle se tourne vers Allah. Le nom de son fils garde le souvenir de cette prière."
+        },
+        {
+          "index": 4,
+          "type": "narration",
+          "text": "Un jour, les chefs du peuple viennent voir Samuel. Leurs ennemis les ont chassés de leurs maisons et ont pris leurs enfants. Ils lui disent : « Donne-nous un roi, et nous combattrons pour Allah. » Mais Samuel leur pose une question : « Et si on vous demande de combattre, êtes-vous sûrs que vous n'allez pas refuser ? »"
+        },
+        {
+          "index": 5,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Que vont répondre les chefs ?",
+          "options": [
+            "Ils vont demander du temps pour réfléchir.",
+            "Ils vont avouer qu'ils ont peur.",
+            "Ils vont promettre qu'ils sont prêts."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Leur colère est grande, et ils se sentent très courageux. Mais promettre est plus facile que tenir sa promesse."
+        },
+        {
+          "index": 6,
+          "type": "narration",
+          "text": "« Pourquoi refuser, répondent-ils, alors qu'on nous a pris nos maisons et nos enfants ? » Pourtant, le Coran dit que le jour où le combat leur est demandé, la plupart reculent. Seul un petit nombre tient sa promesse."
+        },
+        {
+          "index": 7,
+          "type": "lesson",
+          "lessonTitle": "Tenir parole",
+          "moral": "Il est facile de promettre quand on est en colère ou plein d'espoir. Avant de dire oui, demande-toi si tu seras encore là le jour où ce sera difficile."
+        }
+      ]
+    },
+    {
+      "episodeId": 2,
+      "title": "Le roi que personne n'attend",
+      "hook": "Les chefs ont leur idée du roi qu'il leur faut, et Samuel annonce le nom de Talut.",
+      "steps": [
+        {
+          "index": 1,
+          "type": "narration",
+          "text": "Samuel dit aux chefs : « Allah vous a envoyé Talut comme roi. » Or Talut n'est pas riche, et selon la tradition, il ne vient pas de la famille des rois. Certains récits racontent même qu'il porte de l'eau pour les gens ou qu'il travaille les peaux d'animaux."
+        },
+        {
+          "index": 2,
+          "type": "interaction",
+          "mechanism": "anticipation",
+          "question": "Comment les chefs vont-ils réagir ?",
+          "options": [
+            "Ils vont fêter leur nouveau roi.",
+            "Ils vont dire qu'ils méritent mieux ce rôle.",
+            "Ils vont proposer de lui donner de l'argent."
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ils ont demandé un roi, mais ils ont déjà une idée de ce qu'il doit être. Allah n'a pas choisi selon leurs habitudes."
+        },
+        {
+          "index": 3,
+          "type": "narration",
+          "text": "« Comment peut-il être notre roi ? disent-ils. Nous le méritons plus que lui, et il n'a même pas beaucoup d'argent ! » Samuel leur répond que c'est Allah qui a choisi Talut, et qu'Il lui a donné plus de savoir et plus de force qu'à eux. Allah donne le pouvoir à qui Il veut."
+        },
+        {
+          "index": 4,
+          "type": "interaction",
+          "mechanism": "contrast",
+          "question": "Les chefs regardent l'argent. Quelles qualités Samuel montre-t-il chez Talut ?",
+          "options": [
+            "Sa famille et ses amis.",
+            "Son âge et sa belle voix.",
+            "Son savoir et sa force."
+          ],
+          "correctAnswer": 2,
+          "explanation": "Pour guider un peuple dans un moment difficile, il faut comprendre et être solide. L'argent ne donne ni l'un ni l'autre."
+        },
+        {
+          "index": 5,
+          "type": "narration",
+          "text": "Samuel leur annonce alors un signe : un coffre va revenir vers eux, porté par des anges. Il apporte le calme dans les cœurs, et il contient des objets laissés par les familles de Musa et de Harun. Selon la tradition, des ennemis avaient pris ce coffre, et les anges le posent devant Talut sous les yeux du peuple."
+        },
+        {
+          "index": 6,
+          "type": "interaction",
+          "mechanism": "chronology",
+          "question": "Remets l'histoire dans l'ordre :",
+          "options": [
+            "Samuel annonce que Talut est roi.",
+            "Les anges rapportent le coffre.",
+            "Le peuple demande un roi à Samuel.",
+            "Les chefs disent que Talut n'est pas riche."
+          ],
+          "correctAnswer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Allah répond à la demande du peuple, puis Il donne un signe à ceux qui doutent de Son choix."
+        },
+        {
+          "index": 7,
+          "type": "narration",
+          "text": "Talut part ensuite avec son armée contre Jalut, un chef ennemi très puissant. Ceux qui restent avec lui sont peu nombreux, mais Allah leur donne la victoire, et c'est un homme de cette armée, Dawud, qui tue Jalut. Le Coran ne raconte rien d'autre sur le prophète qui avait annoncé ce roi."
+        },
+        {
+          "index": 8,
+          "type": "lesson",
+          "lessonTitle": "Regarder les vraies qualités",
+          "moral": "Les chefs passent à côté de Talut parce qu'il n'est pas riche. Avant de juger quelqu'un, regarde ce qu'il sait et ce qu'il fait, pas ce qu'il possède."
+        }
+      ]
+    }
+  ]
+}
