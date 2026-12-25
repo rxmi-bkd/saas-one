@@ -7,8 +7,7 @@ Consignes de rédaction :
 - Utilise un vocabulaire simple, courant et facile à comprendre au quotidien. Évite les mots compliqués, soutenus ou trop littéraires.
 - Remplace les mots difficiles par des mots de tous les jours : « les chefs » plutôt que « les notables », « tué à coups de pierres » plutôt que « lapidé ».
 - Raconte au présent. N'utilise jamais le passé simple.
-- Écris des phrases courtes, avec une seule idée chacune : environ 12 mots, 15 au maximum.
-- Garde un récit fluide, vivant et agréable à lire, avec des paragraphes courts (sans listes à puces).
+- Privilégie des phrases claires et directes, tout en gardant un récit fluide, vivant et agréable à lire, avec des paragraphes aérés (sans listes à puces). Les phrases peuvent être longues si elles restent faciles à suivre : ne hache pas le récit.
 - Dans les dialogues, redis le sens des versets avec des mots simples, sans le changer.
 - Si on ne sait rien de la vie du prophète avant sa mission, dis-le.
 - Si tu dois utiliser un terme religieux ou historique particulier, explique-le simplement avec des mots de tous les jours.

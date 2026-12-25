@@ -1,42 +1,34 @@
 # Nuh
 
-Après Adam, les gens adorent Allah seul pendant longtemps. Ils essaient de faire le bien. Parmi eux vivent des hommes très croyants, que tout le monde aime.
+Après Adam, les gens gardent longtemps son message : adorer Allah seul et faire le bien. Parmi eux vivent des hommes très croyants, que tout le monde aime. Quand ils meurent, Shaytan, l'ennemi des humains, souffle aux gens une idée qui semble gentille : faire des statues à l'endroit où ces hommes s'asseyaient, et leur donner leurs noms.
 
-Un jour, ces hommes meurent. Shaytan, l'ennemi des humains, donne alors une idée aux gens. Il leur dit de faire des statues aux noms de ces hommes. L'idée semble gentille. Au début, personne n'adore les statues.
+Au début, personne n'adore ces statues. Mais ceux qui les ont faites meurent à leur tour, et on oublie pourquoi elles sont là. Plus tard, les gens commencent à les adorer. Elles s'appellent Wadd, Suwa, Yaghuth, Yauq et Nasr.
 
-Mais le temps passe. Ceux qui ont fait les statues meurent à leur tour. Les gens oublient pourquoi elles sont là, et ils commencent à les adorer. Elles s'appellent Wadd, Suwa, Yaghuth, Yauq et Nasr.
+Allah choisit alors un homme de ce peuple, Nuh, et lui demande de transmettre Son message. On ne sait presque rien de sa vie avant ce moment. Nuh dit aux siens : « Adorez Allah, il n'y a pas d'autre divinité que Lui. » Il ne cherche ni l'argent ni le pouvoir : il a peur de ce qui peut leur arriver.
 
-Allah choisit alors un homme de ce peuple : Nuh. On ne sait presque rien de sa vie avant ce moment. Nuh devient un messager : il doit transmettre le message d'Allah. Il dit aux siens : « Adorez Allah. Il n'y a pas d'autre divinité que Lui. » Il a peur de ce qui peut leur arriver.
+Les chefs du peuple le prennent de haut. « Tu es un homme comme nous, lui disent-ils, et ceux qui te suivent sont les plus pauvres d'entre nous. » Entre eux, ils se répètent : « N'abandonnez jamais vos statues ! »
 
-Les chefs du peuple ne veulent pas l'écouter. « Tu es un homme comme nous, disent-ils. Et seuls des pauvres te suivent ! » Ils disent aux autres : « N'abandonnez pas vos statues ! »
+Nuh ne se décourage pas. Il parle à son peuple le jour et la nuit, devant tout le monde et aussi en secret. Il leur dit de demander pardon à Allah, qui leur donnera la pluie, des biens, des enfants, des jardins et des rivières. Mais plus il les appelle, plus ils s'éloignent. Ils se bouchent les oreilles et se cachent même sous leurs vêtements pour ne plus l'entendre.
 
-Nuh ne se décourage pas. Il parle à son peuple le jour et la nuit. Il leur parle devant tout le monde, et aussi en secret. « Demandez pardon à Allah, dit-il. Il vous donnera la pluie, des enfants et des jardins. » Mais plus il les appelle, plus ils s'éloignent. Ils se bouchent les oreilles. Ils se cachent même sous leurs vêtements.
+Les chefs ne supportent pas de voir des gens pauvres autour de lui. Nuh refuse pourtant de chasser ces croyants. Il répond qu'il ne demande d'argent à personne, qu'il ne dit pas posséder les trésors d'Allah ni être un ange, et qu'Allah sait mieux que personne ce que ces gens ont dans le cœur. Alors les chefs le menacent : « Si tu n'arrêtes pas, Nuh, nous te tuerons à coups de pierres ! »
 
-Quelques personnes croient Nuh. Beaucoup sont pauvres, et les chefs les méprisent. Ils ne veulent pas les voir près de lui. Nuh refuse de les chasser. Il ne demande d'argent à personne. Il ne dit pas qu'il est riche, ni qu'il est un ange. Il répond qu'Allah sait ce que ces gens ont dans le cœur.
+Nuh reste 950 ans avec son peuple, et malgré tout ce temps, très peu de gens le croient. Un jour, Allah lui dit que personne d'autre ne croira, et qu'il ne doit pas être triste. Nuh n'en peut plus. Il se tourne vers Allah : « J'ai perdu, viens à mon aide. » Il Lui demande de ne pas laisser sur Terre ceux qui refusent de croire, car il a peur qu'ils trompent les autres.
 
-Alors les chefs le menacent : « Arrête, ou nous te tuerons à coups de pierres ! » Mais Nuh continue. Il reste 950 ans avec son peuple, et très peu de gens le croient.
+Allah lui demande de construire une arche, un très grand bateau fait de planches et de clous, et Il lui montre comment faire. Chaque fois que les chefs passent près de lui, ils se moquent. Nuh leur répond qu'un jour ce sera leur tour, et il continue à travailler.
 
-Un jour, Allah lui dit que personne d'autre ne croira. Il lui dit de ne pas être triste. Nuh n'en peut plus. Il demande à Allah de l'aider. Il Lui demande aussi de ne pas laisser sur Terre ceux qui refusent de croire. Il a peur qu'ils trompent les autres.
+Puis le signe annoncé arrive : de l'eau sort d'un four. Allah dit à Nuh de faire monter un couple de chaque animal, sa famille et le petit groupe des croyants, mais pas ceux qui refusent de croire, même dans sa famille. Nuh leur dit : « Montez, l'arche avancera et s'arrêtera au nom d'Allah. » Alors une pluie très forte tombe du ciel, l'eau sort aussi de la terre, et les deux eaux se rejoignent.
 
-Allah demande à Nuh de construire une arche, un très grand bateau. Il lui montre comment faire. Nuh travaille avec des planches et des clous. Quand les chefs passent, ils se moquent de lui. Nuh répond qu'un jour, ce sera leur tour. Et il continue.
+L'arche avance entre des vagues hautes comme des montagnes quand Nuh voit l'un de ses fils, resté à l'écart. Il l'appelle : « Mon enfant, monte avec nous ! » Son fils répond qu'il va aller sur une montagne, et qu'elle le protégera de l'eau. Nuh lui dit que ce jour-là, rien ne peut le protéger, sauf la bonté d'Allah. Une vague passe entre eux, et son fils se noie.
 
-Puis le signe arrive : de l'eau sort d'un four. Allah dit à Nuh de faire monter un couple de chaque animal. Nuh fait aussi monter sa famille et les croyants. Mais ceux qui refusent de croire ne montent pas, même dans sa famille. « Montez, au nom d'Allah », dit Nuh.
+Enfin, Allah dit à la terre d'avaler son eau et au ciel de s'arrêter. L'eau descend, et l'arche se pose sur une montagne, le mont Judi.
 
-La pluie tombe très fort. L'eau sort aussi de la terre. L'arche avance entre des vagues hautes comme des montagnes.
+Nuh pense à son fils. Il dit à Allah : « Seigneur, mon fils est de ma famille, et Ta promesse est vraie. » Allah lui répond que ce fils n'est pas de sa famille, parce qu'il a mal agi, et lui dit de ne pas demander ce qu'il ne connaît pas. Nuh ne se met pas en colère : il demande tout de suite pardon. Sa femme aussi a refusé son message, et être mariée à un prophète ne l'a pas sauvée.
 
-Nuh voit alors l'un de ses fils, resté à l'écart. « Mon enfant, monte avec nous ! » lui dit-il. Son fils répond qu'il va aller sur une montagne, et qu'elle le protégera. Nuh lui dit que seul Allah peut protéger quelqu'un ce jour-là. Mais une vague les sépare, et son fils se noie.
+Allah lui dit alors de descendre de l'arche, avec Sa paix et Ses bénédictions, pour lui et pour des peuples qui naîtront de ceux qui sont avec lui. La vie recommence. Le Coran dit que ce sont les enfants de Nuh et leurs familles qui restent, et c'est pourquoi on l'appelle parfois le deuxième père des humains.
 
-Enfin, Allah dit à la terre d'avaler l'eau et au ciel de s'arrêter. L'eau descend. L'arche se pose sur une montagne, le mont Judi.
+Le Coran décrit Nuh comme un homme qui remercie beaucoup Allah. Le Prophète Muhammad raconte qu'au Jour du Jugement, les gens viendront le voir et l'appelleront le premier messager envoyé aux habitants de la Terre. Il raconte aussi que le peuple de Nuh dira n'avoir reçu aucun message. Mais la communauté de Muhammad dira la vérité : oui, Nuh a bien transmis ce qu'Allah lui a confié.
 
-Nuh pense à son fils. « Seigneur, mon fils est de ma famille », dit-il. Allah lui répond que non, car son fils a mal agi. Il lui dit de ne pas demander ce qu'il ne connaît pas. Nuh ne se met pas en colère. Il demande tout de suite pardon.
-
-La femme de Nuh aussi a refusé son message. Elle n'est pas sauvée, même si son mari est prophète.
-
-Allah dit à Nuh de descendre de l'arche, avec Sa paix et Ses bénédictions. La vie recommence. Le Coran dit que les enfants de Nuh et leurs familles sont ceux qui restent. C'est pourquoi on appelle parfois Nuh le deuxième père des humains.
-
-Le Coran dit aussi que Nuh remercie beaucoup Allah. Le Prophète Muhammad raconte ce qui se passera au Jour du Jugement. Les gens viendront voir Nuh. Ils l'appelleront le premier messager envoyé aux habitants de la Terre. Le peuple de Nuh dira qu'il n'a reçu aucun message. Mais la communauté de Muhammad dira la vérité : Nuh a bien transmis le message.
-
-L'histoire de Nuh nous apprend à continuer, même quand les résultats tardent. Elle nous apprend à ne pas juger les gens sur leur argent. Elle nous montre aussi que chacun est responsable de ses choix.
+L'histoire de Nuh nous apprend à continuer même quand les résultats tardent, à ne pas juger les gens sur leur argent, et à comprendre que chacun est responsable de ses choix. Nuh n'a pas convaincu tout le monde, mais il est allé jusqu'au bout de sa mission.
 
 ## Références
 
