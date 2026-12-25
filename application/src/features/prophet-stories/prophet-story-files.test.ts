@@ -117,3 +117,7 @@ test.each(fileNames)("the texts stay short enough to read: %s", (fileName) => {
 test.each(fileNames)("Allah is never called by another name: %s", (fileName) => {
   expect(readText(fileName)).not.toMatch(/\b(Dieu|God)\b/);
 });
+
+test.each(fileNames)("ﷺ follows the name of the Prophet Muhammad: %s", (fileName) => {
+  expect(readText(fileName)).not.toMatch(/Muhammad(?!('s)? ﷺ)/);
+});

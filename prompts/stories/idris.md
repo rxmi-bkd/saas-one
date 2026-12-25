@@ -8,7 +8,7 @@ Selon l'historien Ibn Ishaq, Idris est le premier homme à écrire avec une plum
 
 Le Coran dit aussi à son sujet : « Nous l'avons élevé à un haut rang. » Certains savants pensent que cela parle du Paradis, d'autres du quatrième ciel. Plusieurs histoires racontent comment il y est monté, mais Ibn Kathir explique qu'elles ne sont pas sûres. Nous ne les racontons donc pas ici.
 
-Bien plus tard, une nuit, le Prophète Muhammad monte à travers les cieux avec l'ange Jibril. C'est un voyage extraordinaire, qu'on appelle l'Ascension. Dans chaque ciel, un prophète ou deux l'attendent. Au quatrième ciel, il rencontre Idris et le salue.
+Bien plus tard, une nuit, le Prophète Muhammad ﷺ monte à travers les cieux avec l'ange Jibril. C'est un voyage extraordinaire, qu'on appelle l'Ascension. Dans chaque ciel, un prophète ou deux l'attendent. Au quatrième ciel, il rencontre Idris et le salue.
 
 Idris lui répond : « Bienvenue, frère et prophète ! » Puis il demande à Allah du bien pour lui. Les deux hommes n'ont pas vécu à la même époque, mais ils servent le même Seigneur, et Idris l'accueille comme un frère.
 

@@ -1,6 +1,6 @@
 # Zakariya
 
-Zakariya est un prophète des enfants d'Israël, le peuple de Musa et de Dawud. On ne sait presque rien de sa jeunesse, car le Coran parle surtout de lui quand il est déjà vieux. Le Prophète Muhammad raconte qu'il est menuisier : il gagne sa vie en travaillant le bois de ses mains.
+Zakariya est un prophète des enfants d'Israël, le peuple de Musa et de Dawud. On ne sait presque rien de sa jeunesse, car le Coran parle surtout de lui quand il est déjà vieux. Le Prophète Muhammad ﷺ raconte qu'il est menuisier : il gagne sa vie en travaillant le bois de ses mains.
 
 À son époque, la femme d'un homme appelé Imran attend un bébé. Selon la tradition, elle s'appelle Hanna, et elle a longtemps espéré un enfant avant d'en avoir un. Elle promet à Allah que ce bébé sera tout entier à Son service. D'après les commentateurs du Coran, elle pense au grand lieu de prière de Jérusalem.
 
@@ -18,7 +18,7 @@ Zakariya demande un signe. D'après les commentateurs, il ne doute pas : il veut
 
 La promesse se réalise : Allah guérit sa femme, et Yahya vient au monde. Allah lui donne la sagesse alors qu'il est encore un enfant, et le petit garçon est très bon avec ses parents. Le Coran décrit cette famille avec tendresse : ils se dépêchent de faire le bien, ils prient Allah avec espoir et avec crainte, et ils restent humbles devant Lui.
 
-Plus tard, Maryam reçoit à son tour une grande nouvelle : Allah lui donne un fils, Isa. Le Prophète Muhammad dit que Yahya et Isa sont cousins.
+Plus tard, Maryam reçoit à son tour une grande nouvelle : Allah lui donne un fils, Isa. Le Prophète Muhammad ﷺ dit que Yahya et Isa sont cousins.
 
 On ne sait pas avec certitude comment la vie de Zakariya se termine : les récits anciens ne sont pas d'accord entre eux. Mais le Coran garde de lui l'image d'un homme qui parle à Allah avec confiance, même quand tout semble impossible.
 

@@ -33,13 +33,13 @@
         {
           "index": 4,
           "type": "narration",
-          "text": "Le Coran dit aussi : « Nous l'avons élevé à un haut rang. » Certains savants pensent que cela parle du Paradis, d'autres du quatrième ciel. Bien plus tard, une nuit, le Prophète Muhammad monte à travers les cieux avec l'ange Jibril. C'est un voyage extraordinaire, qu'on appelle l'Ascension. Au quatrième ciel, il rencontre Idris et le salue."
+          "text": "Le Coran dit aussi : « Nous l'avons élevé à un haut rang. » Certains savants pensent que cela parle du Paradis, d'autres du quatrième ciel. Bien plus tard, une nuit, le Prophète Muhammad ﷺ monte à travers les cieux avec l'ange Jibril. C'est un voyage extraordinaire, qu'on appelle l'Ascension. Au quatrième ciel, il rencontre Idris et le salue."
         },
         {
           "index": 5,
           "type": "interaction",
           "mechanism": "anticipation",
-          "question": "Comment Idris va-t-il accueillir le Prophète Muhammad ?",
+          "question": "Comment Idris va-t-il accueillir le Prophète Muhammad ﷺ ?",
           "options": [
             "Comme un étranger qu'il faut interroger.",
             "Comme un élève qui vient apprendre.",

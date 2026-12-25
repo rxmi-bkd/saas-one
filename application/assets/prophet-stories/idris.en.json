@@ -33,13 +33,13 @@
         {
           "index": 4,
           "type": "narration",
-          "text": "The Quran also says: \"We raised him to a high rank.\" Some scholars think that this means Paradise, others the fourth heaven. Much later, one night, the Prophet Muhammad rises through the heavens with the angel Jibril. It is an extraordinary journey, called the Ascension. In the fourth heaven, he meets Idris and greets him."
+          "text": "The Quran also says: \"We raised him to a high rank.\" Some scholars think that this means Paradise, others the fourth heaven. Much later, one night, the Prophet Muhammad ﷺ rises through the heavens with the angel Jibril. It is an extraordinary journey, called the Ascension. In the fourth heaven, he meets Idris and greets him."
         },
         {
           "index": 5,
           "type": "interaction",
           "mechanism": "anticipation",
-          "question": "How will Idris welcome the Prophet Muhammad?",
+          "question": "How will Idris welcome the Prophet Muhammad ﷺ?",
           "options": [
             "Like a stranger who must be questioned.",
             "Like a student who comes to learn.",

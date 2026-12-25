@@ -14,7 +14,7 @@ N'ayant plus rien à répondre, les gens choisissent la force. « Brûlez-le, di
 
 Le Coran raconte aussi sa rencontre avec un roi très orgueilleux. La tradition appelle ce roi Namrud, et certains récits placent cette rencontre après le feu. Ibrahim lui dit : « Mon Seigneur est Celui qui donne la vie et la mort. » Le roi répond : « Moi aussi, je donne la vie et la mort. » « Allah fait venir le soleil de l'est, dit Ibrahim. Toi, fais-le donc venir de l'ouest ! » Le roi ne trouve plus rien à dire. C'est Allah qui lui a donné son royaume, mais il l'a oublié.
 
-Ibrahim comprend qu'il doit partir. « Je vais vers mon Seigneur, dit-il, Il me guidera. » Lut croit en lui, et Allah les conduit tous les deux vers une terre bénie. Le Prophète Muhammad raconte que Sarah, la femme d'Ibrahim, est aussi du voyage.
+Ibrahim comprend qu'il doit partir. « Je vais vers mon Seigneur, dit-il, Il me guidera. » Lut croit en lui, et Allah les conduit tous les deux vers une terre bénie. Le Prophète Muhammad ﷺ raconte que Sarah, la femme d'Ibrahim, est aussi du voyage.
 
 Un jour, Ibrahim demande à Allah de lui montrer comment Il redonne la vie aux morts. « Tu ne crois pas encore ? » lui demande Allah. « Si, répond Ibrahim, mais je veux que mon cœur soit rassuré. » Allah lui dit alors de prendre quatre oiseaux, d'en poser des morceaux sur plusieurs montagnes, puis de les appeler : ils viendront à lui très vite. Le Coran ne dit pas à quel moment de sa vie cela se passe.
 
@@ -30,11 +30,11 @@ Sarah est debout tout près, et elle rit. Les anges lui annoncent qu'elle va avo
 
 Ismail a grandi à La Mecque. Un jour, Ibrahim vient le voir et le trouve sous un arbre, en train de tailler ses flèches. Ils se retrouvent avec la tendresse d'un père et d'un fils. « Ismail, dit Ibrahim, Allah m'a demandé quelque chose. » « Fais ce que ton Seigneur te demande. » « M'aideras-tu ? » « Je t'aiderai. » Ibrahim montre une petite colline : c'est là qu'il doit construire la Kaaba, une maison où l'on adore Allah seul. Ismail apporte les pierres, et Ibrahim construit. Quand les murs deviennent trop hauts, Ismail lui apporte une grosse pierre pour monter dessus.
 
-Tout en travaillant, ils répètent : « Seigneur, accepte cela de nous. » Ils demandent aussi à Allah d'envoyer un jour, parmi leurs descendants, un messager qui enseignera aux gens le Livre et la sagesse. Le savant Ibn Kathir explique que ce messager est le Prophète Muhammad.
+Tout en travaillant, ils répètent : « Seigneur, accepte cela de nous. » Ils demandent aussi à Allah d'envoyer un jour, parmi leurs descendants, un messager qui enseignera aux gens le Livre et la sagesse. Le savant Ibn Kathir explique que ce messager est le Prophète Muhammad ﷺ.
 
 Allah demande ensuite à Ibrahim d'appeler les gens au pèlerinage, un voyage pour venir L'adorer à La Mecque. Certains récits racontent qu'Ibrahim se demande comment sa voix peut aller si loin, et qu'Allah promet de la faire entendre. Le Coran dit que les gens viendront à pied et sur des montures, par tous les chemins.
 
-Allah a pris Ibrahim pour ami, et Il fait de lui un exemple pour les gens. Après lui, beaucoup de prophètes naissent dans sa famille. Le Prophète Muhammad raconte qu'il l'a vu en rêve dans un jardin, avec autour de lui des enfants morts très jeunes. Il apprend aussi aux musulmans une prière qu'ils disent encore aujourd'hui, où ils demandent à Allah de bénir Muhammad et sa famille, comme Il a béni Ibrahim et sa famille.
+Allah a pris Ibrahim pour ami, et Il fait de lui un exemple pour les gens. Après lui, beaucoup de prophètes naissent dans sa famille. Le Prophète Muhammad ﷺ raconte qu'il l'a vu en rêve dans un jardin, avec autour de lui des enfants morts très jeunes. Il apprend aussi aux musulmans une prière qu'ils disent encore aujourd'hui, où ils demandent à Allah de bénir Muhammad ﷺ et sa famille, comme Il a béni Ibrahim et sa famille.
 
 L'histoire d'Ibrahim nous apprend à chercher la vérité même quand tout le monde pense autrement, à rester doux avec ceux qui nous repoussent, et à faire confiance à Allah dans les moments les plus difficiles.
 

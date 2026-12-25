@@ -1,6 +1,6 @@
 # Uzayr
 
-Le Coran nomme Uzayr une seule fois et ne raconte pas sa vie. Est-il un prophète ? Un hadith rapporte que le Prophète Muhammad a dit ne pas le savoir. Beaucoup de savants le comptent parmi les prophètes des enfants d'Israël, d'autres pensent que c'est un homme de bien.
+Le Coran nomme Uzayr une seule fois et ne raconte pas sa vie. Est-il un prophète ? Un hadith rapporte que le Prophète Muhammad ﷺ a dit ne pas le savoir. Beaucoup de savants le comptent parmi les prophètes des enfants d'Israël, d'autres pensent que c'est un homme de bien.
 
 Le Coran raconte aussi l'histoire d'un homme dont il ne donne pas le nom. Beaucoup de commentateurs pensent que c'est Uzayr. D'autres pensent à un autre prophète, Armiya (Jérémie).
 
@@ -23,7 +23,7 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadith dans une tradu
 | Passage | Source |
 |---|---|
 | Nommé une seule fois | Coran 9:30 |
-| Le Prophète Muhammad dit ne pas savoir s'il est un prophète | Sunan Abi Dawud 4674 (sahih selon al-Albani) |
+| Le Prophète Muhammad ﷺ dit ne pas savoir s'il est un prophète | Sunan Abi Dawud 4674 (sahih selon al-Albani) |
 | Prophète pour beaucoup, homme de bien pour d'autres | Al-Bidaya wa-n-Nihaya (« l'avis connu » est qu'il est prophète ; Ata et al-Hasan al-Basri sont cités pour l'avis contraire) |
 | L'homme et la ville détruite, les cent ans, la nourriture, l'âne, « Je sais qu'Allah est capable de tout » | Coran 2:259, qui ne nomme pas cet homme |
 | Cet homme est Uzayr, ou Armiya | Avis des commentateurs : Tafsir d'Ibn Kathir sur 2:259 ; Al-Bidaya wa-n-Nihaya |

@@ -6,13 +6,13 @@ Avant même sa naissance, les anges disent à son père quel homme il deviendra 
 
 Allah s'adresse à Yahya : « Yahya, tiens le Livre avec force ! » Ce Livre est la Torah, donnée autrefois à Musa. Tenir le Livre avec force, cela veut dire l'apprendre sérieusement et avec énergie. Et Allah lui donne la sagesse alors qu'il est encore un enfant.
 
-Selon la tradition, des enfants l'appellent un jour pour jouer avec eux. Il leur répond : « Je n'ai pas été créé pour jouer. » Ce récit ne vient pas du Prophète Muhammad, mais les commentateurs le citent pour montrer combien il est sérieux dès son plus jeune âge.
+Selon la tradition, des enfants l'appellent un jour pour jouer avec eux. Il leur répond : « Je n'ai pas été créé pour jouer. » Ce récit ne vient pas du Prophète Muhammad ﷺ, mais les commentateurs le citent pour montrer combien il est sérieux dès son plus jeune âge.
 
 Yahya n'est pas dur pour autant. Le Coran dit qu'Allah met en lui de la tendresse et un cœur pur. Il pense à Allah dans ce qu'il fait, il est très bon avec son père et sa mère, et il n'est ni violent ni désobéissant.
 
 Certains récits racontent qu'il aime être seul dans la nature. Il mange des feuilles d'arbres, il boit l'eau des rivières, et il se dit : « Qui est plus gâté que toi, Yahya ? » On raconte aussi qu'il pleure souvent, tant il prend au sérieux sa rencontre avec Allah.
 
-Le Prophète Muhammad raconte qu'un jour, Allah donne à Yahya cinq choses à faire, et lui demande de les transmettre aux enfants d'Israël. Yahya tarde un peu à parler. Isa, son cousin, le lui rappelle : « Soit tu leur transmets ces cinq choses, soit je le fais. » Yahya répond qu'il a peur d'être puni si Isa parle avant lui. Alors il réunit les gens à Jérusalem. Ils sont si nombreux que le lieu de prière est plein, et que certains s'assoient sur les balcons.
+Le Prophète Muhammad ﷺ raconte qu'un jour, Allah donne à Yahya cinq choses à faire, et lui demande de les transmettre aux enfants d'Israël. Yahya tarde un peu à parler. Isa, son cousin, le lui rappelle : « Soit tu leur transmets ces cinq choses, soit je le fais. » Yahya répond qu'il a peur d'être puni si Isa parle avant lui. Alors il réunit les gens à Jérusalem. Ils sont si nombreux que le lieu de prière est plein, et que certains s'assoient sur les balcons.
 
 Yahya explique chaque chose avec une image. La première est d'adorer Allah seul. Imaginez, dit-il, un homme qui paie un serviteur de son propre argent, mais ce serviteur donne à quelqu'un d'autre tout ce qu'il gagne. Qui voudrait d'un serviteur pareil ? La deuxième est la prière : quand on prie, on ne se détourne pas, car Allah est tourné vers celui qui Le prie.
 
@@ -20,7 +20,7 @@ La troisième est le jeûne. Celui qui jeûne est comme un homme qui porte un pe
 
 Le Coran ne raconte pas la mort de Yahya. Des récits anciens disent qu'il est tué injustement, mais leurs détails ne viennent pas d'une source sûre. Ce que le Coran dit est plus beau : la paix est sur lui le jour de sa naissance, le jour de sa mort, et le jour où il sera ramené à la vie.
 
-Bien plus tard, pendant la nuit où il monte au ciel, le Prophète Muhammad rencontre Yahya et Isa ensemble, au deuxième ciel. Il les salue, et tous les deux lui souhaitent la bienvenue comme à un frère.
+Bien plus tard, pendant la nuit où il monte au ciel, le Prophète Muhammad ﷺ rencontre Yahya et Isa ensemble, au deuxième ciel. Il les salue, et tous les deux lui souhaitent la bienvenue comme à un frère.
 
 L'histoire de Yahya nous apprend qu'on peut être jeune et sage, sérieux et tendre à la fois, et qu'il faut transmettre avec des mots simples ce qu'on a appris de bon.
 

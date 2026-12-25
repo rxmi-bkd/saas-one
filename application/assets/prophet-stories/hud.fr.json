@@ -188,20 +188,20 @@
         {
           "index": 6,
           "type": "narration",
-          "text": "Longtemps après, le visage du Prophète Muhammad devient inquiet quand il voit un nuage. Sa femme Aïcha s'étonne, car les autres se réjouissent en pensant à la pluie. Il lui explique qu'un peuple a été puni par le vent, alors qu'il disait : « Ce nuage nous apporte de la pluie. »"
+          "text": "Longtemps après, le visage du Prophète Muhammad ﷺ devient inquiet quand il voit un nuage. Sa femme Aïcha s'étonne, car les autres se réjouissent en pensant à la pluie. Il lui explique qu'un peuple a été puni par le vent, alors qu'il disait : « Ce nuage nous apporte de la pluie. »"
         },
         {
           "index": 7,
           "type": "interaction",
           "mechanism": "contrast",
-          "question": "Les Ad se croyaient intouchables. Et le Prophète Muhammad, devant un nuage ?",
+          "question": "Les Ad se croyaient intouchables. Et le Prophète Muhammad ﷺ, devant un nuage ?",
           "options": [
             "Il sait toujours ce qui va arriver.",
             "Il pense que rien ne peut le toucher.",
             "Il ne se croit pas à l'abri."
           ],
           "correctAnswer": 2,
-          "explanation": "Le Prophète Muhammad est un messager d'Allah, et pourtant il reste humble. L'histoire des Ad est pour lui un vrai rappel, pas une vieille légende."
+          "explanation": "Le Prophète Muhammad ﷺ est un messager d'Allah, et pourtant il reste humble. L'histoire des Ad est pour lui un vrai rappel, pas une vieille légende."
         },
         {
           "index": 8,

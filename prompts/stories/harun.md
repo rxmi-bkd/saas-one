@@ -18,9 +18,9 @@ Harun reste avec eux malgré tout. Il a peur de diviser le peuple, et que Musa l
 
 Musa revient, en colère et très triste. Il attrape Harun par la tête et le tire vers lui. « Qu'est-ce qui t'a empêché de me rejoindre ? » lui demande-t-il. Harun lui parle avec douceur : « Fils de ma mère, ces gens m'ont cru faible, et ils ont failli me tuer. Ne me mets pas avec ceux qui ont mal agi. » Il lui explique aussi qu'il a eu peur de diviser le peuple. Musa demande alors à Allah de leur pardonner à tous les deux, et de les couvrir de Sa bonté.
 
-Selon la plupart des savants, Harun meurt dans le désert, environ deux ans avant Musa. Le Coran garde de lui un beau souvenir : « Paix sur Musa et Harun. » Pendant son Voyage nocturne, une nuit où Allah le fait monter au ciel, le Prophète Muhammad le rencontre au cinquième ciel, et Harun l'accueille en l'appelant son frère.
+Selon la plupart des savants, Harun meurt dans le désert, environ deux ans avant Musa. Le Coran garde de lui un beau souvenir : « Paix sur Musa et Harun. » Pendant son Voyage nocturne, une nuit où Allah le fait monter au ciel, le Prophète Muhammad ﷺ le rencontre au cinquième ciel, et Harun l'accueille en l'appelant son frère.
 
-Un jour, le Prophète Muhammad part en voyage et confie Médine à son cousin Ali, qui est déçu de rester. Il lui dit : « Tu es pour moi comme Harun pour Musa, mais il n'y aura pas de prophète après moi. » Des siècles plus tard, on pense donc encore à Harun quand on parle d'un proche sur qui l'on peut compter.
+Un jour, le Prophète Muhammad ﷺ part en voyage et confie Médine à son cousin Ali, qui est déçu de rester. Il lui dit : « Tu es pour moi comme Harun pour Musa, mais il n'y aura pas de prophète après moi. » Des siècles plus tard, on pense donc encore à Harun quand on parle d'un proche sur qui l'on peut compter.
 
 L'histoire de Harun nous apprend qu'on peut faire de grandes choses en aidant quelqu'un d'autre, et qu'on peut rester doux sans accepter le mal.
 

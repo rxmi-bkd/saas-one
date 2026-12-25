@@ -4,9 +4,9 @@ Ayyub est un prophète de la famille d'Ibrahim. Le Coran ne raconte pas sa vie a
 
 Puis, selon ces mêmes commentateurs, il perd ses biens et ses enfants, et il tombe gravement malade. Peu à peu, les gens s'éloignent de lui. Sa femme, elle, reste à ses côtés. Elle vivait dans la richesse, et elle travaille maintenant chez les autres pour le nourrir. Malgré la douleur, Ayyub continue de penser à Allah, le jour et la nuit.
 
-Un récit parle aussi de deux amis qui continuent de lui rendre visite. Certains savants le font remonter au Prophète Muhammad, d'autres pensent qu'il vient plutôt d'un de ses compagnons. Un jour, l'un des deux amis dit à l'autre : « Ayyub a sûrement commis une faute très grave. Sinon, Allah l'aurait déjà guéri. »
+Un récit parle aussi de deux amis qui continuent de lui rendre visite. Certains savants le font remonter au Prophète Muhammad ﷺ, d'autres pensent qu'il vient plutôt d'un de ses compagnons. Un jour, l'un des deux amis dit à l'autre : « Ayyub a sûrement commis une faute très grave. Sinon, Allah l'aurait déjà guéri. »
 
-Quand Ayyub l'apprend, il répond qu'il ne voit pas de quoi cet homme parle. Il rappelle même qu'il faisait très attention au respect du nom d'Allah. Son ami se trompe : le Prophète Muhammad explique que les personnes les plus éprouvées sont justement les prophètes.
+Quand Ayyub l'apprend, il répond qu'il ne voit pas de quoi cet homme parle. Il rappelle même qu'il faisait très attention au respect du nom d'Allah. Son ami se trompe : le Prophète Muhammad ﷺ explique que les personnes les plus éprouvées sont justement les prophètes.
 
 L'épreuve dure longtemps. Le Coran ne dit pas combien de temps : selon les récits, c'est trois ans, sept ans ou dix-huit ans. Ayyub reste patient, puis il se tourne vers Allah : « Le mal m'a touché, et personne n'a plus de bonté que Toi. » Il dit aussi que Shaytan lui a apporté de la fatigue et de la souffrance. Il raconte sa douleur, mais il n'accuse pas Allah.
 
@@ -16,7 +16,7 @@ Selon le récit des deux amis, sa femme trouve qu'il met longtemps à revenir, e
 
 Allah lui rend sa famille, et autant de personnes encore avec elle. Certains savants pensent que ses enfants reviennent à la vie, d'autres qu'Allah lui en donne de nouveaux et qu'il retrouvera les premiers au Paradis.
 
-Le Prophète Muhammad raconte qu'un jour, pendant qu'Ayyub se lave, des sauterelles en or tombent sur lui. Il les ramasse dans son vêtement. Allah lui demande : « Ne t'ai-Je pas donné assez pour te passer de cela ? » Ayyub répond : « Si, Seigneur, mais je ne peux pas me passer de Ta bénédiction. »
+Le Prophète Muhammad ﷺ raconte qu'un jour, pendant qu'Ayyub se lave, des sauterelles en or tombent sur lui. Il les ramasse dans son vêtement. Allah lui demande : « Ne t'ai-Je pas donné assez pour te passer de cela ? » Ayyub répond : « Si, Seigneur, mais je ne peux pas me passer de Ta bénédiction. »
 
 Il reste une promesse à régler. Le Coran en parle, sans dire à qui elle se rapporte. Selon les commentateurs, Ayyub s'est fâché contre sa femme pendant sa maladie, et il a juré de la frapper quand il serait guéri. Mais elle s'est occupée de lui avec tant de bonté ! Allah lui montre alors une solution : prendre une poignée de brindilles et frapper avec, pour tenir sa parole. Les commentateurs expliquent que les brindilles sont fines et qu'un seul coup suffit : Allah lui évite ainsi de faire du mal à sa femme.
 

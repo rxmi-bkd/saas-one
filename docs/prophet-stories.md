@@ -31,7 +31,7 @@ const { data: prophetStories } = useQuery(prophetStoriesQuery(language));
 - **Identifier:** the `id` does not come from the file. It never changes, even when the title does, because the User's progress is kept under it.
 - **Language:** Prophet Stories are asked for in the language of the app, and each language is cached on its own. Changing it loads them again and leaves the progress alone. `useProphetStoriesWithProgress` does this for the screens.
 - **Translations:** every Prophet Story exists in every language of the app, under the same `id`. Only the words change: the Episodes, the Steps, the order of the options and the right answers are the same, because progress is a number of Episodes. `prophet-stories.test.ts` checks it. There is no fallback to another language.
-- **Wording:** God is called "Allah" in every language, and people keep their Arabic names (Hawwa, Qabil, Habil).
+- **Wording:** God is called "Allah" in every language, and people keep their Arabic names (Hawwa, Qabil, Habil). "ﷺ" follows the name of the Prophet Muhammad, and no other prophet's.
 - **Mockups:** `mockups/src/app/prophet-stories/` holds copies of Adam's files only: change both.
 - **Simulation:** `prophet-stories-api.ts` lists the files in the order of the app. When the backend serves Prophet Stories, replace it with a `backend.get<ProphetStoryResponse[]>` call, then delete `application/assets/prophet-stories/`.
 - Check a User's answer with `isCorrectAnswer(interaction, answer)`.

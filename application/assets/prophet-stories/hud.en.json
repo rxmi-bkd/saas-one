@@ -188,20 +188,20 @@
         {
           "index": 6,
           "type": "narration",
-          "text": "Long afterwards, the Prophet Muhammad's face looks worried when he sees a cloud. His wife Aisha is surprised, because other people are happy, thinking of the rain. He explains to her that a people was punished by the wind while they were saying: \"This cloud is bringing us rain.\""
+          "text": "Long afterwards, the Prophet Muhammad's ﷺ face looks worried when he sees a cloud. His wife Aisha is surprised, because other people are happy, thinking of the rain. He explains to her that a people was punished by the wind while they were saying: \"This cloud is bringing us rain.\""
         },
         {
           "index": 7,
           "type": "interaction",
           "mechanism": "contrast",
-          "question": "The people of Ad thought nothing could touch them. And the Prophet Muhammad, facing a cloud?",
+          "question": "The people of Ad thought nothing could touch them. And the Prophet Muhammad ﷺ, facing a cloud?",
           "options": [
             "He always knows what will happen.",
             "He thinks that nothing can touch him.",
             "He does not think he is safe."
           ],
           "correctAnswer": 2,
-          "explanation": "The Prophet Muhammad is a messenger of Allah, and yet he stays humble. For him, the story of Ad is a real reminder, not an old legend."
+          "explanation": "The Prophet Muhammad ﷺ is a messenger of Allah, and yet he stays humble. For him, the story of Ad is a real reminder, not an old legend."
         },
         {
           "index": 8,

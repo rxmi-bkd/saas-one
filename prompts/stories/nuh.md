@@ -26,7 +26,7 @@ Nuh pense à son fils. Il dit à Allah : « Seigneur, mon fils est de ma famille
 
 Allah lui dit alors de descendre de l'arche, avec Sa paix et Ses bénédictions, pour lui et pour des peuples qui naîtront de ceux qui sont avec lui. La vie recommence. Le Coran dit que ce sont les enfants de Nuh et leurs familles qui restent, et c'est pourquoi on l'appelle parfois le deuxième père des humains.
 
-Le Coran décrit Nuh comme un homme qui remercie beaucoup Allah. Le Prophète Muhammad raconte qu'au Jour du Jugement, les gens viendront le voir et l'appelleront le premier messager envoyé aux habitants de la Terre. Il raconte aussi que le peuple de Nuh dira n'avoir reçu aucun message. Mais la communauté de Muhammad dira la vérité : oui, Nuh a bien transmis ce qu'Allah lui a confié.
+Le Coran décrit Nuh comme un homme qui remercie beaucoup Allah. Le Prophète Muhammad ﷺ raconte qu'au Jour du Jugement, les gens viendront le voir et l'appelleront le premier messager envoyé aux habitants de la Terre. Il raconte aussi que le peuple de Nuh dira n'avoir reçu aucun message. Mais la communauté de Muhammad ﷺ dira la vérité : oui, Nuh a bien transmis ce qu'Allah lui a confié.
 
 L'histoire de Nuh nous apprend à continuer même quand les résultats tardent, à ne pas juger les gens sur leur argent, et à comprendre que chacun est responsable de ses choix. Nuh n'a pas convaincu tout le monde, mais il est allé jusqu'au bout de sa mission.
 

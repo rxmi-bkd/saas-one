@@ -6,7 +6,7 @@ Hajar le suit : « Ibrahim, où vas-tu ? Tu nous laisses dans cette vallée où 
 
 Hajar boit l'eau et allaite Ismail, mais bientôt le sac est vide, et l'enfant a très soif. Elle ne supporte pas de le voir souffrir. Elle monte sur la colline la plus proche, Safa, pour chercher quelqu'un du regard, mais elle ne voit personne. Elle descend, court dans la vallée et monte sur une autre colline, Marwa. Personne non plus. Elle fait ce trajet sept fois.
 
-La dernière fois, elle entend une voix. Elle voit un ange qui creuse le sol, et l'eau jaillit. Hajar l'entoure avec ses mains pour la garder, remplit son sac, boit et allaite son fils. « N'aie pas peur d'être abandonnée, lui dit l'ange. Ici, ce garçon et son père construiront la maison d'Allah. » Cette source s'appelle Zamzam. Et si les pèlerins marchent encore entre Safa et Marwa, explique le Prophète Muhammad, c'est à cause de Hajar.
+La dernière fois, elle entend une voix. Elle voit un ange qui creuse le sol, et l'eau jaillit. Hajar l'entoure avec ses mains pour la garder, remplit son sac, boit et allaite son fils. « N'aie pas peur d'être abandonnée, lui dit l'ange. Ici, ce garçon et son père construiront la maison d'Allah. » Cette source s'appelle Zamzam. Et si les pèlerins marchent encore entre Safa et Marwa, explique le Prophète Muhammad ﷺ, c'est à cause de Hajar.
 
 Plus tard, des gens de la tribu de Jurhum passent près de la vallée. Ils voient un oiseau tourner dans le ciel, comme ceux qui restent près de l'eau. Cela les étonne, car ils savent qu'il n'y a pas d'eau ici. Ils envoient quelqu'un voir, et c'est ainsi qu'ils trouvent la source, avec Hajar assise à côté. « Nous permets-tu de nous installer près de toi ? » « Oui, répond-elle, mais l'eau ne sera pas à vous. » Ils acceptent. Hajar est contente, car elle aime la compagnie. Les familles s'installent, et Ismail grandit au milieu d'elles. Il apprend l'arabe avec elles, et plus il grandit, plus on l'aime et on l'admire.
 
@@ -20,7 +20,7 @@ Ibrahim revient plus tard. Ismail est encore absent, mais sa nouvelle femme dit 
 
 Ismail est un prophète, et aussi un messager. Le Coran dit qu'il tient ses promesses, qu'il demande à sa famille de prier et de donner une part de ses biens aux pauvres, et qu'Allah est content de lui. Il dit aussi qu'il fait partie des gens patients.
 
-Bien plus tard, le Prophète Muhammad, qui descend d'Ismail, passe près de deux équipes qui s'entraînent à l'arc. « Tirez, enfants d'Ismail, leur dit-il, car votre père était un grand archer ! »
+Bien plus tard, le Prophète Muhammad ﷺ, qui descend d'Ismail, passe près de deux équipes qui s'entraînent à l'arc. « Tirez, enfants d'Ismail, leur dit-il, car votre père était un grand archer ! »
 
 L'histoire d'Ismail nous apprend qu'un lieu où il n'y a rien peut devenir un lieu plein de vie, qu'il faut remercier Allah même quand on a peu, et qu'une promesse est faite pour être tenue.
 
@@ -43,5 +43,5 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 | La construction de la Kaaba (racontée en entier dans l'histoire d'Ibrahim) | Sahih al-Bukhari 3364 ; Coran 2:127 |
 | Prophète et messager, fidèle à ses promesses, la prière et l'aumône | Coran 19:54-55 |
 | Sa patience | Coran 21:85 |
-| Le Prophète Muhammad, descendant d'Ismail | Sahih Muslim 5938 |
+| Le Prophète Muhammad ﷺ, descendant d'Ismail | Sahih Muslim 5938 |
 | Le grand archer | Sahih al-Bukhari 2899 et 3373 |

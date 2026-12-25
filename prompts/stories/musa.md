@@ -18,7 +18,7 @@ Il arrive à Madyan, près d'un point d'eau où des bergers font boire leurs bê
 
 Bientôt, l'une des deux femmes revient vers lui, avec pudeur : son père l'invite pour le remercier. Musa lui raconte son histoire, et le vieil homme le rassure : « N'aie pas peur, ici tu es en sécurité. » L'une de ses filles lui conseille d'engager Musa, parce qu'il est fort et qu'on peut lui faire confiance.
 
-Le père propose à Musa d'épouser l'une de ses filles et de travailler pour lui pendant huit ans, ou dix s'il le veut bien. Musa accepte. Ibn Abbas, un compagnon du Prophète Muhammad, dit qu'il choisit la durée la plus longue. Le Coran ne donne pas le nom de ce vieil homme : certains savants pensent que c'est le prophète Shuayb, d'autres non.
+Le père propose à Musa d'épouser l'une de ses filles et de travailler pour lui pendant huit ans, ou dix s'il le veut bien. Musa accepte. Ibn Abbas, un compagnon du Prophète Muhammad ﷺ, dit qu'il choisit la durée la plus longue. Le Coran ne donne pas le nom de ce vieil homme : certains savants pensent que c'est le prophète Shuayb, d'autres non.
 
 Une fois ce temps passé, Musa part avec sa famille. Du côté d'une montagne, il aperçoit un feu. Il demande aux siens de l'attendre : il veut rapporter de quoi se réchauffer, ou trouver quelqu'un qui lui indique le chemin.
 
@@ -44,7 +44,7 @@ Un jour, Allah ordonne à Musa de partir de nuit avec les croyants. Pharaon rass
 
 Allah lui dit de frapper la mer avec son bâton. La mer s'ouvre, et l'eau se dresse de chaque côté comme une grande montagne. Musa et les siens traversent sur un chemin sec. Pharaon et ses soldats les suivent, et l'eau se referme sur eux. Au moment de se noyer, Pharaon dit qu'il croit, mais il est trop tard. Allah garde son corps, pour qu'il serve de leçon à ceux qui viendront après.
 
-Pour remercier Allah, Musa jeûne ce jour-là. Bien plus tard, à Médine, le Prophète Muhammad apprend que des juifs jeûnent en souvenir de ce jour. Il jeûne lui aussi et demande aux musulmans de le faire : c'est le jour d'Achoura.
+Pour remercier Allah, Musa jeûne ce jour-là. Bien plus tard, à Médine, le Prophète Muhammad ﷺ apprend que des juifs jeûnent en souvenir de ce jour. Il jeûne lui aussi et demande aux musulmans de le faire : c'est le jour d'Achoura.
 
 Allah donne ensuite rendez-vous à Musa sur la montagne, pendant quarante nuits. Musa confie son peuple à son frère Harun, puis il part. Là-haut, Allah lui parle, et Musa Lui demande : « Seigneur, laisse-moi Te voir ! » Allah répond qu'il ne Le verra pas, et lui dit de regarder la montagne. Quand Allah Se montre à elle, la montagne tombe en poussière, et Musa perd connaissance. En se réveillant, il dit : « Gloire à Toi ! »
 
@@ -62,7 +62,7 @@ Deux hommes qui craignent Allah les encouragent : « Entrez par la porte, et vou
 
 Les autres refusent encore : « Va avec ton Seigneur, et combattez tous les deux. Nous, nous restons ici. » Musa se tourne vers Allah et Lui dit qu'il ne peut décider que pour lui-même et pour son frère. Allah répond que cette terre leur sera interdite pendant quarante ans, et qu'ils marcheront sans trouver leur route.
 
-Pourtant, Allah ne les laisse pas sans rien. Un nuage leur fait de l'ombre, et Il leur donne à manger la manne, une nourriture qui vient de Lui, et des cailles, de petits oiseaux. Quand l'eau manque, Musa frappe un rocher avec son bâton, et douze sources en sortent, une pour chaque tribu, c'est-à-dire chaque grande famille. Musa continue à guider son peuple, même quand des paroles le blessent. Des siècles plus tard, le Prophète Muhammad, blessé par une parole injuste, dira que Musa a été blessé encore plus que lui, et qu'il a été patient.
+Pourtant, Allah ne les laisse pas sans rien. Un nuage leur fait de l'ombre, et Il leur donne à manger la manne, une nourriture qui vient de Lui, et des cailles, de petits oiseaux. Quand l'eau manque, Musa frappe un rocher avec son bâton, et douze sources en sortent, une pour chaque tribu, c'est-à-dire chaque grande famille. Musa continue à guider son peuple, même quand des paroles le blessent. Des siècles plus tard, le Prophète Muhammad ﷺ, blessé par une parole injuste, dira que Musa a été blessé encore plus que lui, et qu'il a été patient.
 
 Un jour, on ne sait pas exactement quand, Musa parle devant son peuple, et on lui demande qui est l'homme le plus savant. « C'est moi », répond-il. Allah lui apprend alors qu'un de Ses serviteurs, à l'endroit où deux mers se rejoignent, sait des choses que lui ne sait pas. Musa veut le rencontrer, même s'il doit marcher pendant des années.
 
@@ -76,9 +76,9 @@ Quant au garçon, ses parents sont croyants, et il les aurait entraînés vers l
 
 Les années passent dans le désert. Selon la plupart des savants, Harun y meurt, puis Musa. Un hadith raconte que l'ange de la mort vient voir Musa, et que Musa le repousse. L'ange retourne vers Allah, qui le renvoie avec une proposition : Musa peut poser la main sur le dos d'un bœuf, et il vivra une année de plus pour chaque poil sous sa main.
 
-« Seigneur, et après ? » demande Musa. « Après, ce sera la mort. » Alors Musa répond : « Dans ce cas, maintenant. » Il demande seulement à mourir tout près de la Terre sainte. Le Prophète Muhammad dit que sa tombe se trouve au bord d'un chemin, près d'une dune rouge.
+« Seigneur, et après ? » demande Musa. « Après, ce sera la mort. » Alors Musa répond : « Dans ce cas, maintenant. » Il demande seulement à mourir tout près de la Terre sainte. Le Prophète Muhammad ﷺ dit que sa tombe se trouve au bord d'un chemin, près d'une dune rouge.
 
-Bien plus tard, pendant son Voyage nocturne, une nuit où Allah le fait monter au ciel, le Prophète Muhammad voit Musa en train de prier dans sa tombe. Cette même nuit, Allah demande aux musulmans cinquante prières par jour. Musa conseille au Prophète de retourner demander moins, car ce sera trop dur pour eux. Il le lui conseille plusieurs fois, jusqu'à ce qu'il en reste cinq, qui comptent comme cinquante.
+Bien plus tard, pendant son Voyage nocturne, une nuit où Allah le fait monter au ciel, le Prophète Muhammad ﷺ voit Musa en train de prier dans sa tombe. Cette même nuit, Allah demande aux musulmans cinquante prières par jour. Musa conseille au Prophète de retourner demander moins, car ce sera trop dur pour eux. Il le lui conseille plusieurs fois, jusqu'à ce qu'il en reste cinq, qui comptent comme cinquante.
 
 Le Coran raconte l'histoire de Musa dans de nombreux passages, et il dit qu'Allah lui a parlé directement. L'enfant posé sur le fleuve, l'homme en fuite et le berger de Madyan est devenu l'un des plus grands messagers.
 

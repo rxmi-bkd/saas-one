@@ -6,7 +6,7 @@ Le Coran ne parle pas de Shith. Ce qu'on sait de lui vient de la tradition, et o
 
 Selon l'historien Ibn Ishaq, quand Adam sent la mort approcher, il parle à Shith et lui confie ses recommandations. Il lui apprend les heures du jour et de la nuit, et la façon d'adorer Allah à chacune de ces heures. Il lui annonce aussi qu'une grande inondation arrivera plus tard.
 
-Toujours selon la tradition, Shith prend la suite de son père après la mort d'Adam et s'occupe des siens. Un compagnon du Prophète Muhammad, Ibn Abbas, dit que dix générations vivent entre Adam et Nuh, et que toutes suivent la bonne voie. Shith vit au début de cette longue période.
+Toujours selon la tradition, Shith prend la suite de son père après la mort d'Adam et s'occupe des siens. Un compagnon du Prophète Muhammad ﷺ, Ibn Abbas, dit que dix générations vivent entre Adam et Nuh, et que toutes suivent la bonne voie. Shith vit au début de cette longue période.
 
 Quand la vie de Shith se termine à son tour, il confie sa mission à son fils Anush. Certains disent que tous les humains d'aujourd'hui sont ses descendants, mais ce n'est pas certain.
 

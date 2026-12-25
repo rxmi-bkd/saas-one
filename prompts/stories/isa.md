@@ -22,7 +22,7 @@ Isa devient le messager d'Allah auprès des enfants d'Israël. Il leur dit : « 
 
 Il guérit des personnes aveugles de naissance et des malades de la lèpre, une maladie de la peau. Il ramène même des morts à la vie. Il dit aux gens ce qu'ils mangent et ce qu'ils gardent chez eux. Et il répète que tout cela arrive avec la permission d'Allah. Pourtant, certains disent : « Ce n'est que de la magie ! »
 
-Le Prophète Muhammad raconte aussi une petite scène de sa vie. Isa voit un homme en train de voler et lui demande : « As-tu volé ? » L'homme jure que non, au nom d'Allah. Isa répond : « Je crois en Allah, et je me dis que mes yeux se sont trompés. »
+Le Prophète Muhammad ﷺ raconte aussi une petite scène de sa vie. Isa voit un homme en train de voler et lui demande : « As-tu volé ? » L'homme jure que non, au nom d'Allah. Isa répond : « Je crois en Allah, et je me dis que mes yeux se sont trompés. »
 
 Isa sent que beaucoup de gens refusent de croire. Il demande : « Qui veut m'aider sur le chemin d'Allah ? » Ses compagnons les plus proches, qu'on appelle les apôtres, répondent : « Nous ! Nous croyons en Allah. » Puis ils demandent à Allah de les compter parmi ceux qui disent la vérité.
 
@@ -30,17 +30,17 @@ Un jour, les apôtres lui posent une question : « Ton Seigneur peut-Il faire de
 
 Alors Isa prie : « Allah, notre Seigneur, fais descendre du ciel une table qui soit une fête pour nous tous, du premier au dernier, et un signe venu de Toi. » Allah répond qu'Il la fera descendre, mais que celui qui refusera ensuite de croire sera puni très durement. La plupart des savants pensent que la table est vraiment descendue, et quelques-uns pensent que les apôtres ont finalement renoncé. Selon la tradition, il y a dessus du pain et du poisson.
 
-Isa annonce aussi une bonne nouvelle : après lui viendra un messager appelé Ahmad. C'est l'un des noms du Prophète Muhammad.
+Isa annonce aussi une bonne nouvelle : après lui viendra un messager appelé Ahmad. C'est l'un des noms du Prophète Muhammad ﷺ.
 
 Mais ceux qui refusent son message ne supportent plus Isa, et certains préparent un plan contre lui en secret. Allah lui dit : « Isa, Je vais te reprendre, t'élever vers Moi et t'éloigner de ceux qui ne croient pas. » Le Coran dit que ces gens font leur plan, mais qu'Allah a aussi le Sien, et que personne ne peut faire mieux que Lui.
 
 Des gens disent ensuite qu'ils ont tué Isa. Crucifier quelqu'un, c'est le mettre à mort sur une croix. Le Coran répond qu'ils ne l'ont ni tué ni crucifié : cela leur a seulement semblé ainsi. Ceux qui en discutent n'en sont pas sûrs. En vérité, Allah l'a élevé vers Lui. C'est ce que croient les musulmans. Le Coran n'explique pas comment les choses se passent exactement, et les récits anciens ne racontent pas tous la même chose.
 
-Le Prophète Muhammad dit que, de tous les gens, c'est lui le plus proche d'Isa. Il dit aussi que les prophètes sont comme des frères, et qu'ils ont tous la même religion.
+Le Prophète Muhammad ﷺ dit que, de tous les gens, c'est lui le plus proche d'Isa. Il dit aussi que les prophètes sont comme des frères, et qu'ils ont tous la même religion.
 
-Les musulmans croient qu'Isa reviendra sur Terre avant la fin du monde. Le Prophète Muhammad jure qu'il descendra un jour parmi les gens, comme un juge juste. À ce moment-là, un grand menteur appelé Dajjal trompera beaucoup de monde. Isa descendra près d'un minaret blanc, à l'est de Damas, les mains posées sur les ailes de deux anges. Il poursuivra Dajjal et mettra fin à sa vie.
+Les musulmans croient qu'Isa reviendra sur Terre avant la fin du monde. Le Prophète Muhammad ﷺ jure qu'il descendra un jour parmi les gens, comme un juge juste. À ce moment-là, un grand menteur appelé Dajjal trompera beaucoup de monde. Isa descendra près d'un minaret blanc, à l'est de Damas, les mains posées sur les ailes de deux anges. Il poursuivra Dajjal et mettra fin à sa vie.
 
-Un hadith raconte aussi que le chef des musulmans invitera Isa à diriger la prière. Isa refusera et le laissera à sa place, car c'est un honneur qu'Allah fait à la communauté des musulmans. Il ne viendra pas avec une nouvelle religion : les savants expliquent qu'il suivra le Coran et l'exemple du Prophète Muhammad. Le Prophète Muhammad dit que la haine et la jalousie disparaîtront, et qu'il y aura tellement de richesses que plus personne ne voudra en recevoir. Puis Isa mourra, comme tous les humains, et les musulmans feront la prière pour lui.
+Un hadith raconte aussi que le chef des musulmans invitera Isa à diriger la prière. Isa refusera et le laissera à sa place, car c'est un honneur qu'Allah fait à la communauté des musulmans. Il ne viendra pas avec une nouvelle religion : les savants expliquent qu'il suivra le Coran et l'exemple du Prophète Muhammad ﷺ. Le Prophète Muhammad ﷺ dit que la haine et la jalousie disparaîtront, et qu'il y aura tellement de richesses que plus personne ne voudra en recevoir. Puis Isa mourra, comme tous les humains, et les musulmans feront la prière pour lui.
 
 Au Jour du Jugement, Isa dira à Allah : « Je leur ai seulement dit ce que Tu m'as demandé : adorez Allah, mon Seigneur et votre Seigneur. » Et il dira, à propos des gens : « Si Tu les punis, ils sont Tes serviteurs. Si Tu leur pardonnes, c'est Toi le Puissant, le Sage. »
 
@@ -80,7 +80,7 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 | Le retour d'Isa, juge juste | Sahih al-Bukhari 2222, 3448 |
 | Dajjal, le minaret blanc, les deux anges | Sahih Muslim 7373 |
 | L'invitation à diriger la prière | Sahih Muslim 395 |
-| Il suivra le Coran et l'exemple du Prophète Muhammad | Explication du savant Ibn Abi Dhib, rapportée avec le hadith dans Sahih Muslim 394 (ce ne sont pas les mots du Prophète) |
+| Il suivra le Coran et l'exemple du Prophète Muhammad ﷺ | Explication du savant Ibn Abi Dhib, rapportée avec le hadith dans Sahih Muslim 394 (ce ne sont pas les mots du Prophète) |
 | La fin de la haine, les richesses | Sahih Muslim 391, Sahih al-Bukhari 2222 |
 | Sa mort et la prière des musulmans | Sunan Abi Dawud 4324, jugé sahih (Al-Albani) |
 | Ses paroles au Jour du Jugement | Coran 5:117-118 |

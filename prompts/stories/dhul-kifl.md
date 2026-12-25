@@ -22,4 +22,4 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, récit traditionnel d
 |---|---|
 | Dhul Kifl parmi les patients et les meilleurs, entré dans la bonté d'Allah | Coran 21:85-86, 38:48 |
 | Prophète ou homme juste : l'avis des savants | Ibn Kathir sur 21:85 : pour lui, il est sans doute prophète ; Mujahid le dit homme juste et non prophète ; Ibn Jarir ne tranche pas |
-| Alyasa, les trois promesses, le vieil homme à la porte, le sens du nom | Récit traditionnel : parole de Mujahid rapportée par Ibn Jarir, citée par Ibn Kathir sur 21:85. Ce n'est pas une parole du Prophète Muhammad |
+| Alyasa, les trois promesses, le vieil homme à la porte, le sens du nom | Récit traditionnel : parole de Mujahid rapportée par Ibn Jarir, citée par Ibn Kathir sur 21:85. Ce n'est pas une parole du Prophète Muhammad ﷺ |

@@ -6,7 +6,7 @@ Selon l'un de ces récits, on annonce à un roi qu'un garçon va naître et lui 
 
 Un autre récit raconte que, devenu grand, il est jeté par le roi de Babylone dans une fosse avec deux lions, et qu'ils ne le touchent pas. Allah lui envoie de quoi manger, et Daniyal dit : « Louange à Allah, qui n'oublie pas celui qui se souvient de Lui. »
 
-Bien plus tard, au temps du calife Umar, l'un des chefs des musulmans après le Prophète Muhammad, les musulmans entrent dans la ville de Tustar, dans l'Iran d'aujourd'hui. Ils y trouvent le corps d'un homme mort depuis très longtemps. On leur dit que c'est Daniyal. Quand la pluie manque, les habitants sortent son lit dehors et espèrent qu'elle va tomber.
+Bien plus tard, au temps du calife Umar, l'un des chefs des musulmans après le Prophète Muhammad ﷺ, les musulmans entrent dans la ville de Tustar, dans l'Iran d'aujourd'hui. Ils y trouvent le corps d'un homme mort depuis très longtemps. On leur dit que c'est Daniyal. Quand la pluie manque, les habitants sortent son lit dehors et espèrent qu'elle va tomber.
 
 Umar demande qu'on l'enterre dans un endroit que personne ne connaît. Un homme qui était là raconte qu'ils creusent treize tombes pendant la journée, et que la nuit, ils l'enterrent dans l'une d'elles. Puis ils les recouvrent toutes de la même façon, pour que personne ne vienne le déterrer. L'historien Ibn Kathir pense que cet homme est probablement Daniyal, mais il précise que ce n'est pas certain.
 
@@ -14,7 +14,7 @@ L'histoire de Daniyal nous apprend à ne pas oublier les bienfaits d'Allah, et �
 
 ## Références
 
-Coran vérifié dans la traduction de Muhammad Hamidullah. Récits traditionnels vérifiés dans le livre d'histoire d'Ibn Kathir, Al-Bidaya wa-n-Nihaya (texte arabe, « Un peu de l'histoire de Daniyal », Wikisource), et sur islamqa.info (réponse 233815). Aucune parole authentique du Prophète Muhammad n'a été trouvée sur Daniyal.
+Coran vérifié dans la traduction de Muhammad Hamidullah. Récits traditionnels vérifiés dans le livre d'histoire d'Ibn Kathir, Al-Bidaya wa-n-Nihaya (texte arabe, « Un peu de l'histoire de Daniyal », Wikisource), et sur islamqa.info (réponse 233815). Aucune parole authentique du Prophète Muhammad ﷺ n'a été trouvée sur Daniyal.
 
 | Passage | Source |
 |---|---|

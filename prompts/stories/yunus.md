@@ -12,7 +12,7 @@ Dans ce noir, Yunus appelle Allah : « Il n'y a pas d'autre divinité que Toi. G
 
 Allah lui répond et le sauve de son angoisse. Le Coran dit que si Yunus n'avait pas été de ceux qui glorifient Allah, il serait resté dans ce ventre jusqu'au jour où les morts reviendront à la vie. On ne sait pas combien de temps il y reste : certains disent moins d'une journée, d'autres trois, sept ou quarante jours.
 
-Les mots de Yunus ne sont pas seulement pour lui. Le Prophète Muhammad explique que lorsqu'un musulman demande quelque chose avec les mots de Yunus, Allah lui répond.
+Les mots de Yunus ne sont pas seulement pour lui. Le Prophète Muhammad ﷺ explique que lorsqu'un musulman demande quelque chose avec les mots de Yunus, Allah lui répond.
 
 Yunus se retrouve sur une plage vide, faible et malade. Allah fait pousser au-dessus de lui une plante de la famille des courges. Selon les commentateurs, ses grandes feuilles donnent de l'ombre, et ses fruits se mangent.
 
@@ -20,7 +20,7 @@ Pendant ce temps, à Ninive, le peuple de Yunus a changé. Les commentateurs rac
 
 Allah envoie Yunus vers cent mille personnes, ou même plus, et elles croient. Des commentateurs pensent que c'est le même peuple, celui qu'il avait quitté. Le Coran dit qu'Allah l'a choisi et l'a mis parmi les gens de bien.
 
-Le Prophète Muhammad demande que personne ne dise : « Je suis meilleur que Yunus. » Un jour, en passant sur un chemin de montagne, il dit aussi que c'est comme s'il voyait Yunus sur sa chamelle rousse, vêtu de laine, en train de répondre à l'appel d'Allah.
+Le Prophète Muhammad ﷺ demande que personne ne dise : « Je suis meilleur que Yunus. » Un jour, en passant sur un chemin de montagne, il dit aussi que c'est comme s'il voyait Yunus sur sa chamelle rousse, vêtu de laine, en train de répondre à l'appel d'Allah.
 
 L'histoire de Yunus nous apprend à rester patient, à reconnaître nos erreurs sans perdre espoir, et à ne pas croire trop vite que les autres ne changeront jamais.
 

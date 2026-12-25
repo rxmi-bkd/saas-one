@@ -24,7 +24,7 @@ Un vent glacé se lève en hurlant. Il souffle pendant sept nuits et huit jours 
 
 Allah protège Hud et ceux qui croient avec lui. Quand tout est fini, on ne voit plus que les maisons des Ad : il n'y a plus personne dedans.
 
-Longtemps après, le visage du Prophète Muhammad devient inquiet quand il voit un nuage. Sa femme Aïcha s'étonne, car les autres se réjouissent en pensant à la pluie. Il lui explique qu'un peuple a été puni par le vent, alors qu'il disait : « Ce nuage nous apporte de la pluie. » Il ne se croit pas à l'abri, même s'il est un messager d'Allah.
+Longtemps après, le visage du Prophète Muhammad ﷺ devient inquiet quand il voit un nuage. Sa femme Aïcha s'étonne, car les autres se réjouissent en pensant à la pluie. Il lui explique qu'un peuple a été puni par le vent, alors qu'il disait : « Ce nuage nous apporte de la pluie. » Il ne se croit pas à l'abri, même s'il est un messager d'Allah.
 
 L'histoire de Hud nous apprend que la force, les talents et les biens sont des cadeaux d'Allah. Elle nous apprend à rester humbles quand tout va bien, à écouter les bons conseils à temps, et à défendre ce qui est juste même quand on est seul, parce qu'on peut faire confiance à Allah.
 
@@ -52,4 +52,4 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 | Le nuage pris pour la pluie, les maisons vides | Coran 46:24-25 |
 | Le vent glacé, sept nuits et huit jours, les troncs de palmiers | Coran 41:16, 54:19-20, 69:6-7 |
 | Hud et les croyants sauvés | Coran 7:72, 11:58 |
-| L'inquiétude du Prophète Muhammad devant les nuages | Sahih al-Bukhari 4829, 3206 ; Sahih Muslim 2085 |
+| L'inquiétude du Prophète Muhammad ﷺ devant les nuages | Sahih al-Bukhari 4829, 3206 ; Sahih Muslim 2085 |

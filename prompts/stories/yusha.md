@@ -1,6 +1,6 @@
 # Yusha
 
-Le nom de Yusha n'est pas dans le Coran. On y trouve seulement un jeune compagnon qui voyage avec Musa, et c'est le Prophète Muhammad qui nous dit son nom : Yusha, fils de Nun. Selon la tradition, il descend du prophète Yusuf. Le Coran ne dit pas non plus qu'il est prophète, mais des savants comme Ibn Kathir le comptent parmi les prophètes.
+Le nom de Yusha n'est pas dans le Coran. On y trouve seulement un jeune compagnon qui voyage avec Musa, et c'est le Prophète Muhammad ﷺ qui nous dit son nom : Yusha, fils de Nun. Selon la tradition, il descend du prophète Yusuf. Le Coran ne dit pas non plus qu'il est prophète, mais des savants comme Ibn Kathir le comptent parmi les prophètes.
 
 On ne sait rien de son enfance. On le rencontre quand Musa part chercher al-Khidr, un serviteur d'Allah qui sait des choses que Musa ne sait pas. Ils emportent un poisson dans un panier, et Musa demande une seule chose à Yusha : le prévenir quand le poisson s'en ira, car c'est là qu'ils trouveront al-Khidr. Ils s'arrêtent près d'un rocher, et Musa s'endort. Soudain, le poisson glisse hors du panier et part dans la mer.
 
@@ -10,7 +10,7 @@ Musa ne le gronde pas. « C'est ce que nous cherchions ! » dit-il. Ils revienne
 
 Yusha vit aussi un moment difficile. Musa demande à son peuple d'entrer dans la Terre sainte, mais les gens ont peur de ceux qui y habitent. Deux hommes seulement les encouragent : « Entrez par la porte, et faites confiance à Allah. » Le Coran ne les nomme pas, mais selon la tradition, ce sont Yusha et Kalib. Personne ne les écoute, et le peuple marche dans le désert pendant quarante ans.
 
-Selon la plupart des savants, Harun puis Musa meurent pendant ces années. C'est Yusha, l'ancien compagnon de voyage, qui guide maintenant les enfants d'Israël, le peuple de Musa. Selon Ibn Abbas, un compagnon du Prophète Muhammad, ceux qui avaient plus de quarante ans sont morts eux aussi. Quand les quarante ans se terminent, Yusha part vers la Terre sainte avec une nouvelle génération.
+Selon la plupart des savants, Harun puis Musa meurent pendant ces années. C'est Yusha, l'ancien compagnon de voyage, qui guide maintenant les enfants d'Israël, le peuple de Musa. Selon Ibn Abbas, un compagnon du Prophète Muhammad ﷺ, ceux qui avaient plus de quarante ans sont morts eux aussi. Quand les quarante ans se terminent, Yusha part vers la Terre sainte avec une nouvelle génération.
 
 Un hadith raconte l'histoire d'un prophète qui part ainsi prendre une ville. Avant le départ, il demande à certains hommes de ne pas venir : celui qui vient de se marier et n'a pas encore commencé sa vie de couple, celui qui n'a pas fini le toit de sa maison, celui qui attend la naissance de ses agneaux. Ce hadith ne donne pas son nom, mais des savants comme Ibn Kathir disent que c'est Yusha.
 

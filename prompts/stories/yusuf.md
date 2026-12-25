@@ -14,7 +14,7 @@ Le soir, les frères reviennent en pleurant. Ils disent qu'ils ont fait la cours
 
 Une caravane, un groupe de voyageurs, s'arrête près du puits. L'homme chargé de l'eau descend son seau et s'écrie : « Bonne nouvelle, il y a un garçon ! » On cache Yusuf comme une marchandise, puis on le vend pour quelques pièces. L'homme qui l'achète vit en Égypte. Il dit à sa femme : « Traite-le bien. Il pourra nous être utile, ou nous l'adopterons comme notre fils. »
 
-Cet homme est important : le Coran l'appelle al-Aziz, et les savants expliquent que c'est un ministre du roi. Yusuf grandit dans sa maison. Quand il devient adulte, Allah lui donne la sagesse et le savoir. Il est aussi très beau : le Prophète Muhammad raconte qu'il a reçu la moitié de la beauté.
+Cet homme est important : le Coran l'appelle al-Aziz, et les savants expliquent que c'est un ministre du roi. Yusuf grandit dans sa maison. Quand il devient adulte, Allah lui donne la sagesse et le savoir. Il est aussi très beau : le Prophète Muhammad ﷺ raconte qu'il a reçu la moitié de la beauté.
 
 La femme du ministre, dont le Coran ne donne pas le nom, est attirée par lui. Un jour, elle ferme les portes et veut l'entraîner à faire ce qui est interdit. Yusuf refuse : « Qu'Allah me protège ! Mon maître m'a bien accueilli. Ceux qui agissent mal ne réussissent pas. » Allah éloigne de lui le mal, car il est l'un de Ses serviteurs choisis.
 
@@ -34,7 +34,7 @@ Le roi fait un rêve : sept vaches maigres mangent sept vaches grasses, et il vo
 
 Yusuf explique le rêve sans rien demander en échange. Pendant sept ans, les récoltes seront bonnes, et il faudra garder le blé dans ses épis, sauf le peu qu'on mange. Ensuite viendront sept années très dures, où l'on mangera ce qu'on a gardé. Puis viendra une année où la pluie tombera de nouveau.
 
-Le roi veut le faire sortir de prison, mais Yusuf renvoie le messager. Il veut d'abord que le roi demande la vérité sur les femmes qui se sont coupé les mains. Elles répondent : « Nous ne savons rien de mal sur lui. » Et la femme du ministre avoue : « Maintenant, la vérité est claire. C'est moi qui ai voulu l'entraîner, et lui dit la vérité. » Le Prophète Muhammad admire la patience de Yusuf : il dit qu'à sa place, après tant de temps en prison, il aurait accepté de sortir tout de suite.
+Le roi veut le faire sortir de prison, mais Yusuf renvoie le messager. Il veut d'abord que le roi demande la vérité sur les femmes qui se sont coupé les mains. Elles répondent : « Nous ne savons rien de mal sur lui. » Et la femme du ministre avoue : « Maintenant, la vérité est claire. C'est moi qui ai voulu l'entraîner, et lui dit la vérité. » Le Prophète Muhammad ﷺ admire la patience de Yusuf : il dit qu'à sa place, après tant de temps en prison, il aurait accepté de sortir tout de suite.
 
 Le roi parle avec Yusuf et lui donne toute sa confiance. Yusuf lui demande de s'occuper des réserves du pays, car il sait bien les garder. C'est ainsi qu'Allah lui donne une grande place en Égypte.
 
@@ -60,7 +60,7 @@ Toute la famille arrive en Égypte. Yusuf accueille ses parents, les installe su
 
 Yusuf remercie Allah de l'avoir fait sortir de prison et de lui avoir ramené sa famille. Quand il parle de la dispute avec ses frères, il dit que c'est Shaytan qui l'a provoquée. Puis il fait cette prière : « Fais-moi mourir en étant soumis à Toi, et mets-moi avec les gens de bien. »
 
-Yusuf est un prophète, et le Coran rappelle qu'il a apporté aux gens d'Égypte des preuves claires. Quand on demande au Prophète Muhammad qui est le plus noble des hommes, il répond d'abord que c'est celui qui respecte le mieux ce qu'Allah demande. Puis il cite Yusuf, prophète, fils de prophète, petit-fils de prophète.
+Yusuf est un prophète, et le Coran rappelle qu'il a apporté aux gens d'Égypte des preuves claires. Quand on demande au Prophète Muhammad ﷺ qui est le plus noble des hommes, il répond d'abord que c'est celui qui respecte le mieux ce qu'Allah demande. Puis il cite Yusuf, prophète, fils de prophète, petit-fils de prophète.
 
 L'histoire de Yusuf, que le Coran appelle le meilleur récit, nous apprend que la jalousie fait beaucoup de mal, qu'on peut refuser le mal même quand cela coûte cher, et que pardonner est plus grand que se venger.
 
@@ -90,7 +90,7 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 | Les deux prisonniers | Coran 12:36-42 |
 | Le rêve du roi et son explication | Coran 12:43-49 |
 | L'innocence reconnue | Coran 12:50-51 |
-| L'admiration du Prophète Muhammad | Sahih al-Bukhari 3372, 6992 |
+| L'admiration du Prophète Muhammad ﷺ | Sahih al-Bukhari 3372, 6992 |
 | Les réserves du pays | Coran 12:54-56 |
 | La faim dans le pays de Yaqub | Récit traditionnel, Tafsir d'Ibn Kathir sur 12:58 ; Coran 12:88 |
 | Les frères ne le reconnaissent pas | Coran 12:58 ; les raisons : Tafsir d'Ibn Kathir sur 12:58 |

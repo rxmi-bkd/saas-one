@@ -1,16 +1,16 @@
 # Sulayman
 
-Sulayman est le fils de Dawud, le roi prophète. Une nuit, des moutons entrent dans un champ et mangent tout. Le propriétaire du champ et celui des moutons viennent demander justice. Le Coran parle de cette affaire en quelques mots, et ce sont des compagnons du Prophète Muhammad qui en racontent les détails.
+Sulayman est le fils de Dawud, le roi prophète. Une nuit, des moutons entrent dans un champ et mangent tout. Le propriétaire du champ et celui des moutons viennent demander justice. Le Coran parle de cette affaire en quelques mots, et ce sont des compagnons du Prophète Muhammad ﷺ qui en racontent les détails.
 
 Selon eux, Dawud décide de donner les moutons au propriétaire du champ. Sulayman propose une autre solution. Le propriétaire des moutons soignera le champ jusqu'à ce qu'il repousse, et pendant ce temps, l'autre profitera des moutons. Ensuite, chacun reprendra ce qui est à lui. Le Coran dit que c'est Allah qui fait comprendre cette affaire à Sulayman, et qu'Il a donné à Dawud comme à lui le savoir et le don de juger.
 
-Le Prophète Muhammad raconte une autre histoire. Un loup emporte l'enfant d'une femme, et deux mères se disputent l'enfant qui reste : chacune dit qu'il est à elle. Dawud le donne à la plus âgée. En sortant, elles vont voir Sulayman, qui demande un couteau pour couper l'enfant en deux et le partager entre elles. La plus jeune s'écrie aussitôt : « Ne fais pas ça ! L'enfant est à elle. » Sulayman comprend alors que c'est elle, la vraie mère, et il lui rend l'enfant.
+Le Prophète Muhammad ﷺ raconte une autre histoire. Un loup emporte l'enfant d'une femme, et deux mères se disputent l'enfant qui reste : chacune dit qu'il est à elle. Dawud le donne à la plus âgée. En sortant, elles vont voir Sulayman, qui demande un couteau pour couper l'enfant en deux et le partager entre elles. La plus jeune s'écrie aussitôt : « Ne fais pas ça ! L'enfant est à elle. » Sulayman comprend alors que c'est elle, la vraie mère, et il lui rend l'enfant.
 
 Après Dawud, Sulayman devient roi, et il est prophète comme lui. Il dit aux gens qu'Allah leur a appris, à son père et à lui, le langage des oiseaux. Il n'en tire pas d'orgueil : pour lui, c'est un cadeau d'Allah.
 
 Sulayman demande un jour à Allah de lui pardonner et de lui donner un royaume que personne n'aura après lui. Allah accepte. Le vent souffle là où Sulayman le veut, et ce vent parcourt en une matinée la distance d'un mois de marche. Des djinns, des êtres créés par Allah que les humains ne voient pas, travaillent aussi pour lui, avec la permission d'Allah. Ils construisent de grands bâtiments et fabriquent d'immenses plats et marmites, et certains plongent dans la mer. Allah fait aussi couler pour lui une source de cuivre, un métal utile. Puis Il demande à la famille de Dawud de Le remercier par ses actes.
 
-Le Prophète Muhammad raconte que, quand Sulayman a fini de construire la mosquée de Jérusalem, il demande trois choses à Allah : juger en accord avec le jugement d'Allah, avoir ce royaume unique, et que celui qui vient dans cette mosquée seulement pour prier reparte sans aucun péché.
+Le Prophète Muhammad ﷺ raconte que, quand Sulayman a fini de construire la mosquée de Jérusalem, il demande trois choses à Allah : juger en accord avec le jugement d'Allah, avoir ce royaume unique, et que celui qui vient dans cette mosquée seulement pour prier reparte sans aucun péché.
 
 Un jour, Sulayman rassemble son immense armée, faite de djinns, d'humains et d'oiseaux, bien rangés. Quand ils arrivent près d'une vallée, une fourmi crie aux autres : « Rentrez chez vous, sinon Sulayman et son armée vont vous écraser sans s'en rendre compte ! » Sulayman sourit. Il demande à Allah de l'aider à Le remercier pour tout ce qu'Il lui a donné, à lui et à ses parents, à faire le bien, et de le compter parmi Ses bons serviteurs.
 

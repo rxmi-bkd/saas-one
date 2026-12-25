@@ -13,7 +13,7 @@ Consignes de rédaction :
 - Si tu dois utiliser un terme religieux ou historique particulier, explique-le simplement avec des mots de tous les jours.
 - Écris toujours « Allah », jamais « Dieu ».
 - Garde les noms arabes des personnages (par exemple Hawwa, Qabil, Habil, Nuh), sans les remplacer par leur équivalent français. Pour les prophètes, utilise l'orthographe de `prophets.txt`.
-- N'ajoute pas de formule après le nom des prophètes (« paix sur lui »).
+- Écris toujours « ﷺ » après le nom du Prophète Muhammad : « le Prophète Muhammad ﷺ ». N'ajoute pas de formule après le nom des autres prophètes.
 - Respecte `shared_events.md` : un événement raconté en entier dans l'histoire d'un autre prophète est seulement rappelé ici.
 
 Sources :

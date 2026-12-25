@@ -6,7 +6,7 @@ Selon ces récits, Alyasa est proche du prophète Ilyas. Certains disent même q
 
 Puis Ilyas n'est plus là, et Allah choisit Alyasa comme prophète après lui. Il n'invente pas un nouveau chemin : il continue d'appeler les gens vers Allah et il reste fidèle à ce qu'Ilyas enseignait, jusqu'à la fin de sa vie. Après sa mort, selon ces récits, les fautes et les injustices deviennent nombreuses.
 
-Le Coran dit qu'Alyasa fait partie des meilleurs. Après l'avoir nommé avec d'autres prophètes, il dit qu'Allah leur a donné le Livre, la sagesse et la prophétie, et il demande au Prophète Muhammad de suivre leur chemin.
+Le Coran dit qu'Alyasa fait partie des meilleurs. Après l'avoir nommé avec d'autres prophètes, il dit qu'Allah leur a donné le Livre, la sagesse et la prophétie, et il demande au Prophète Muhammad ﷺ de suivre leur chemin.
 
 L'histoire d'Alyasa nous apprend qu'on peut faire une grande chose en continuant le bien commencé par un autre. Les gens connaissent peu sa vie, mais Allah, Lui, la connaît.
 

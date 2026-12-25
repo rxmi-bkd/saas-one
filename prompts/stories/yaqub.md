@@ -18,7 +18,7 @@ Ses fils ont honte. Ils lui demandent de prier Allah de leur pardonner. Yaqub ne
 
 Quand Yaqub sent que la mort approche, il parle à ses fils et leur pose une question : « Qu'adorerez-vous après moi ? » Ils répondent : « Nous adorerons ton Seigneur, Celui d'Ibrahim, d'Ismail et d'Ishaq. Il est unique, et nous Lui sommes soumis. » Être soumis à Allah, c'est Lui faire confiance et suivre ce qu'Il demande. Comme Ibrahim avant lui, Yaqub donne ce conseil à ses fils : Allah a choisi pour eux cette religion, et ils doivent y rester fidèles jusqu'à leur mort.
 
-Bien plus tard, Aïcha, l'épouse du Prophète Muhammad, est accusée à tort. Pour parler de sa peine, elle ne trouve pas de meilleur exemple que le père de Yusuf, et elle répète ses mots sur la patience. Peu après, Allah fait connaître son innocence.
+Bien plus tard, Aïcha, l'épouse du Prophète Muhammad ﷺ, est accusée à tort. Pour parler de sa peine, elle ne trouve pas de meilleur exemple que le père de Yusuf, et elle répète ses mots sur la patience. Peu après, Allah fait connaître son innocence.
 
 Le Coran décrit Ibrahim, Ishaq et Yaqub comme des serviteurs forts, qui voient clair, et qui pensent à la vie après la mort.
 

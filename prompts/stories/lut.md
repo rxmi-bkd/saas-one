@@ -12,7 +12,7 @@ Un jour, des anges quittent la maison d'Ibrahim, où ils ont annoncé la naissan
 
 Les gens de la ville lui ont interdit de recevoir du monde. Quand ils apprennent qu'il a des invités, ils accourent chez lui, bien décidés à s'en prendre à eux. Lut essaie de les arrêter : « Voici mes filles, elles sont plus pures pour vous. » Beaucoup de savants expliquent qu'il parle des femmes de son peuple, qu'ils peuvent épouser, car un prophète est comme un père pour les siens. Il ajoute : « Craignez Allah, et ne me faites pas honte devant mes invités. N'y a-t-il pas parmi vous un homme raisonnable ? »
 
-Mais personne ne l'écoute. Lut se sent seul : « Si seulement j'avais la force de vous résister, ou un appui solide ! » Bien plus tard, le Prophète Muhammad demande à Allah de faire miséricorde à Lut, et il dit que Lut avait déjà un appui très solide. Les savants expliquent que cet appui, c'est Allah.
+Mais personne ne l'écoute. Lut se sent seul : « Si seulement j'avais la force de vous résister, ou un appui solide ! » Bien plus tard, le Prophète Muhammad ﷺ demande à Allah de faire miséricorde à Lut, et il dit que Lut avait déjà un appui très solide. Les savants expliquent que cet appui, c'est Allah.
 
 Alors les invités lui disent qui ils sont : « Lut, nous sommes les envoyés de ton Seigneur. Ces gens ne pourront pas t'atteindre. » Et Allah fait perdre la vue à ceux qui veulent s'en prendre à eux.
 

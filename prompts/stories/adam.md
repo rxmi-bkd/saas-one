@@ -2,7 +2,7 @@
 
 Avant les humains, il y a déjà les anges, créés de lumière, et les djinns, des êtres créés de feu que nous ne voyons pas. Un jour, Allah annonce aux anges qu'Il va placer un khalifa sur la Terre : l'être humain, qui va y vivre de génération en génération. Les anges s'étonnent : « Vas-Tu y mettre quelqu'un qui fera le mal et versera le sang, alors que nous, nous T'adorons ? » Ils ne se révoltent pas, ils veulent comprendre. Allah leur répond : « Je sais ce que vous ne savez pas. »
 
-Allah crée Adam avec une poignée de terre prise sur toute la Terre. Le Prophète Muhammad explique que c'est pour cela que les humains ont des couleurs et des caractères différents. Puis Allah donne la vie à Adam et l'envoie saluer un groupe d'anges. Adam leur dit : « As-salamu alaykum », ce qui veut dire « que la paix soit sur vous ». Les anges lui rendent son salut et ajoutent : « et la bonté d'Allah ». C'est encore ainsi que les musulmans se saluent aujourd'hui.
+Allah crée Adam avec une poignée de terre prise sur toute la Terre. Le Prophète Muhammad ﷺ explique que c'est pour cela que les humains ont des couleurs et des caractères différents. Puis Allah donne la vie à Adam et l'envoie saluer un groupe d'anges. Adam leur dit : « As-salamu alaykum », ce qui veut dire « que la paix soit sur vous ». Les anges lui rendent son salut et ajoutent : « et la bonté d'Allah ». C'est encore ainsi que les musulmans se saluent aujourd'hui.
 
 Allah apprend à Adam le nom de toutes les choses, puis Il demande ces noms aux anges. Ils répondent : « Nous savons seulement ce que Tu nous as appris. » Adam, lui, donne tous les noms, car Allah les lui a appris.
 
@@ -24,19 +24,19 @@ Sur la Terre, Adam et Hawwa ont beaucoup d'enfants. Le Coran raconte l'histoire 
 
 Selon la tradition, Habil élève des moutons, et il offre une belle bête. Qabil cultive la terre, et il donne ce qu'il a de moins bon. L'offrande de Habil est acceptée, mais pas celle de Qabil.
 
-Au lieu de se remettre en question, Qabil est jaloux et menace son frère : « Je te tuerai ! » Habil lui répond qu'Allah accepte les offrandes de ceux qui Le respectent. Il ajoute : « Même si tu lèves la main sur moi pour me tuer, je ne lèverai pas la main sur toi, car je crains Allah. » Un compagnon du Prophète Muhammad, Abdullah ibn Amr, dit que Habil était pourtant le plus fort des deux.
+Au lieu de se remettre en question, Qabil est jaloux et menace son frère : « Je te tuerai ! » Habil lui répond qu'Allah accepte les offrandes de ceux qui Le respectent. Il ajoute : « Même si tu lèves la main sur moi pour me tuer, je ne lèverai pas la main sur toi, car je crains Allah. » Un compagnon du Prophète Muhammad ﷺ, Abdullah ibn Amr, dit que Habil était pourtant le plus fort des deux.
 
 Mais Qabil se laisse emporter, et il tue son frère. C'est le premier meurtre de l'histoire. Il ne sait pas quoi faire du corps. Allah envoie alors un corbeau qui gratte la terre, pour lui montrer comment enterrer son frère. « Malheur à moi ! dit Qabil. Je n'ai même pas su faire comme ce corbeau ! » Il est rempli de regrets, mais il ne peut pas revenir en arrière.
 
-Selon la tradition, Adam et Hawwa ont un autre fils après la mort de Habil. Ils l'appellent Shith, un nom qui veut dire « cadeau d'Allah ». Adam est le premier prophète. Selon Ibn Abbas, un compagnon du Prophète Muhammad, les dix générations qui vivent entre Adam et Nuh suivent la bonne voie.
+Selon la tradition, Adam et Hawwa ont un autre fils après la mort de Habil. Ils l'appellent Shith, un nom qui veut dire « cadeau d'Allah ». Adam est le premier prophète. Selon Ibn Abbas, un compagnon du Prophète Muhammad ﷺ, les dix générations qui vivent entre Adam et Nuh suivent la bonne voie.
 
-Le Prophète Muhammad raconte qu'Allah a montré à Adam tous ses descendants, avec une lumière entre les yeux de chacun. L'un d'eux brille d'une façon qui l'étonne. C'est Dawud, un prophète qui vivra bien plus tard. Adam trouve que sa vie sera trop courte, et il demande à Allah de lui donner des années de la sienne.
+Le Prophète Muhammad ﷺ raconte qu'Allah a montré à Adam tous ses descendants, avec une lumière entre les yeux de chacun. L'un d'eux brille d'une façon qui l'étonne. C'est Dawud, un prophète qui vivra bien plus tard. Adam trouve que sa vie sera trop courte, et il demande à Allah de lui donner des années de la sienne.
 
-La vie d'Adam devait durer mille ans. Quand l'ange de la mort arrive, Adam lui dit qu'il vient trop tôt, car il ne se souvient plus du cadeau fait à Dawud. Le Prophète Muhammad explique que les humains oublient comme leur père Adam a oublié.
+La vie d'Adam devait durer mille ans. Quand l'ange de la mort arrive, Adam lui dit qu'il vient trop tôt, car il ne se souvient plus du cadeau fait à Dawud. Le Prophète Muhammad ﷺ explique que les humains oublient comme leur père Adam a oublié.
 
 Un compagnon du Prophète, Ubayy ibn Kab, raconte la mort d'Adam. Des anges viennent avec un tissu et du parfum. Ils lavent son corps, l'enveloppent, prient pour lui et l'enterrent. Puis ils disent à ses enfants que c'est ainsi qu'ils doivent faire pour leurs morts.
 
-Le Prophète Muhammad rappelle aux gens qu'ils sont tous les enfants d'Adam, et qu'Adam a été créé de terre. Personne ne peut donc se vanter de sa famille ou de son origine. Le Coran dit que le meilleur, pour Allah, est celui qui Le respecte le plus.
+Le Prophète Muhammad ﷺ rappelle aux gens qu'ils sont tous les enfants d'Adam, et qu'Adam a été créé de terre. Personne ne peut donc se vanter de sa famille ou de son origine. Le Coran dit que le meilleur, pour Allah, est celui qui Le respecte le plus.
 
 L'histoire d'Adam nous apprend à nous méfier de l'orgueil et de la jalousie, et à demander pardon quand nous nous trompons. Elle nous rappelle aussi que tous les humains forment une seule famille.
 

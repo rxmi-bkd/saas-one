@@ -26,7 +26,7 @@ Au matin, un cri terrible éclate et la terre tremble. Les Thamud meurent dans c
 
 Salih s'éloigne : « Mon peuple, je vous ai transmis le message et je vous ai bien conseillés, mais vous n'aimez pas ceux qui conseillent. »
 
-Longtemps après, le Prophète Muhammad passe par al-Hijr. Il demande à ses compagnons de prendre l'eau au puits de la chamelle, et de n'entrer dans ces maisons qu'en pleurant.
+Longtemps après, le Prophète Muhammad ﷺ passe par al-Hijr. Il demande à ses compagnons de prendre l'eau au puits de la chamelle, et de n'entrer dans ces maisons qu'en pleurant.
 
 L'histoire de Salih nous apprend à rester fidèles à ce qui est juste, même si cela déçoit les autres. Elle nous apprend aussi que celui qui encourage le mal en porte une part, et qu'un conseil sincère mérite d'être écouté tant qu'il est encore temps.
 
@@ -58,4 +58,4 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 | Le cri, la terre qui tremble, au matin | Coran 7:78, 11:67, 15:83 |
 | Salih et les croyants sauvés | Coran 11:66, 27:53 |
 | Les paroles de Salih à la fin | Coran 7:79 |
-| Le Prophète Muhammad à al-Hijr | Sahih al-Bukhari 3379, 3380, 3381 |
+| Le Prophète Muhammad ﷺ à al-Hijr | Sahih al-Bukhari 3379, 3380, 3381 |

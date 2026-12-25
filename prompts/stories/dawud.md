@@ -10,23 +10,23 @@ Devant l'ennemi, les croyants demandent à Allah la patience, le courage de ne p
 
 Allah donne à Dawud le pouvoir et la sagesse. Dawud devient roi, et il est aussi un prophète. Allah lui donne un livre, le Zabur, et il le récite très vite, le temps qu'on prépare ses animaux pour partir.
 
-Matin et soir, quand Dawud dit la grandeur d'Allah, les montagnes la disent avec lui, et les oiseaux se rassemblent pour faire de même. Sa voix est très belle. Bien plus tard, quand le Prophète Muhammad entend un de ses compagnons réciter le Coran, il compare sa voix à celles de la famille de Dawud.
+Matin et soir, quand Dawud dit la grandeur d'Allah, les montagnes la disent avec lui, et les oiseaux se rassemblent pour faire de même. Sa voix est très belle. Bien plus tard, quand le Prophète Muhammad ﷺ entend un de ses compagnons réciter le Coran, il compare sa voix à celles de la famille de Dawud.
 
 Allah rend aussi le fer souple pour Dawud, et selon la tradition, il peut le plier dans ses mains sans le chauffer. Allah lui apprend à fabriquer des vêtements faits de petits anneaux de fer, qui protègent les gens pendant les combats. Il lui demande de bien mesurer les anneaux et de faire le bien.
 
-Dawud est roi et pourrait vivre sans travailler. Pourtant, le Prophète Muhammad raconte qu'il ne mange que ce qu'il gagne par le travail de ses mains. Il dit que personne n'a jamais mangé de meilleur repas que celui-là.
+Dawud est roi et pourrait vivre sans travailler. Pourtant, le Prophète Muhammad ﷺ raconte qu'il ne mange que ce qu'il gagne par le travail de ses mains. Il dit que personne n'a jamais mangé de meilleur repas que celui-là.
 
 Allah a donné à Dawud la sagesse et le don de bien juger. Un jour, il est dans son lieu de prière, à l'écart des gens. Soudain, deux hommes montent par-dessus le mur et entrent chez lui, et Dawud a peur. « N'aie pas peur, lui disent-ils. L'un de nous a fait du tort à l'autre. Juge entre nous avec justice. »
 
 Le premier explique : « Mon frère a quatre-vingt-dix-neuf brebis, et moi, je n'en ai qu'une. Il m'a dit de la lui confier, et il a tellement insisté que je n'ai pas pu lui tenir tête. » Dawud répond : « Il a été injuste avec toi en te demandant ta brebis en plus des siennes. » Il ajoute que beaucoup de gens qui partagent des biens se font du tort, sauf ceux qui croient et font le bien, et ils sont peu nombreux.
 
-Puis Dawud comprend qu'à travers cette affaire, Allah vient de le tester. Il demande pardon et se prosterne, le front au sol. Allah lui pardonne et lui promet une place près de Lui. Le Coran ne dit pas ce que Dawud se reproche, et des savants comme Ibn Kathir conseillent de ne pas chercher plus loin. Quand le Prophète Muhammad récite ce passage, il se prosterne lui aussi.
+Puis Dawud comprend qu'à travers cette affaire, Allah vient de le tester. Il demande pardon et se prosterne, le front au sol. Allah lui pardonne et lui promet une place près de Lui. Le Coran ne dit pas ce que Dawud se reproche, et des savants comme Ibn Kathir conseillent de ne pas chercher plus loin. Quand le Prophète Muhammad ﷺ récite ce passage, il se prosterne lui aussi.
 
 Allah lui dit ensuite : « Dawud, Nous t'avons confié une responsabilité sur la Terre. Juge entre les gens avec justice, et ne suis pas tes envies, car elles t'éloigneraient du chemin d'Allah. »
 
-Malgré tout son travail, Dawud garde du temps pour Allah. Le Prophète Muhammad raconte qu'il dort la première moitié de la nuit, puis se lève pour prier pendant un tiers de la nuit, et se rendort un peu avant le matin. Il dit que c'est la prière de nuit qu'Allah aime le plus.
+Malgré tout son travail, Dawud garde du temps pour Allah. Le Prophète Muhammad ﷺ raconte qu'il dort la première moitié de la nuit, puis se lève pour prier pendant un tiers de la nuit, et se rendort un peu avant le matin. Il dit que c'est la prière de nuit qu'Allah aime le plus.
 
-Dawud jeûne un jour, puis mange le jour suivant. Un compagnon du Prophète Muhammad veut jeûner tous les jours et prier toutes les nuits. Le Prophète lui répond que son corps va se fatiguer, et il lui donne l'exemple de Dawud, qui jeûne un jour sur deux et ne s'enfuit pas devant l'ennemi.
+Dawud jeûne un jour, puis mange le jour suivant. Un compagnon du Prophète Muhammad ﷺ veut jeûner tous les jours et prier toutes les nuits. Le Prophète lui répond que son corps va se fatiguer, et il lui donne l'exemple de Dawud, qui jeûne un jour sur deux et ne s'enfuit pas devant l'ennemi.
 
 Allah donne aussi à Dawud un fils, Sulayman. Un jour, tous deux doivent juger une affaire de moutons entrés la nuit dans un champ, et c'est à Sulayman qu'Allah fait comprendre la meilleure solution. Le Coran ne fait pourtant aucun reproche à Dawud : il dit que les deux ont reçu le savoir et le don de juger.
 
@@ -53,7 +53,7 @@ Coran vérifié dans la traduction de Muhammad Hamidullah, hadiths dans une trad
 | Le travail de ses mains | Sahih al-Bukhari 2072, 2073, 3417 |
 | Les deux hommes, la brebis, la demande de pardon | Coran 38:20-25 |
 | Ne pas chercher plus loin que le Coran | Ibn Kathir sur 38:21 |
-| Le Prophète Muhammad se prosterne à ce passage | Sahih al-Bukhari 4807 |
+| Le Prophète Muhammad ﷺ se prosterne à ce passage | Sahih al-Bukhari 4807 |
 | « Juge entre les gens avec justice » | Coran 38:26 |
 | La prière de nuit, le jeûne un jour sur deux | Sahih al-Bukhari 1131, 3420 |
 | Le conseil au compagnon (Abdullah ibn Amr) | Sahih al-Bukhari 1979, 3419 |
